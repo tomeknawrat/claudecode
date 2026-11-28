@@ -3308,7 +3308,7 @@ function setPose(cam, pose) {
     const zoomMs = zoomSteps * 150;
     sendCmd(cam, 'down');
     logMsg('info', `CAM${cam}: Pozice → sedí (tilt ${tiltMs}ms, zoom ${zoomMs}ms)`);
-    setTimeout(() => sendCmd(cam, 'stop'), tiltMs);
+    setTimeout(() => sendStopRepeated(cam, 'stop'), tiltMs);   // opakovaný stop (0/150/400 ms) — jediný stop kamera občas ignoruje a náklon by jel dál
     setTimeout(() => sendCmd(cam, 'zoomin'),   tiltMs + 100);
     setTimeout(() => sendCmd(cam, 'zoomstop'), tiltMs + 100 + zoomMs);
   } else {
@@ -3318,7 +3318,7 @@ function setPose(cam, pose) {
     const zoomMs = zoomSteps * 150;
     sendCmd(cam, 'up');
     logMsg('info', `CAM${cam}: Pozice → stojí (tilt ${tiltMs}ms, zoom ${zoomMs}ms)`);
-    setTimeout(() => sendCmd(cam, 'stop'), tiltMs);
+    setTimeout(() => sendStopRepeated(cam, 'stop'), tiltMs);   // opakovaný stop (0/150/400 ms) — náklon NAHORU by jinak při ztraceném stopu jel až do stropu
     setTimeout(() => sendCmd(cam, 'zoomout'),  tiltMs + 100);
     setTimeout(() => sendCmd(cam, 'zoomstop'), tiltMs + 100 + zoomMs);
   }
@@ -6245,8 +6245,8 @@ async function _zoomFindOccupant(seatNum, W, H) {
   if (_scan.zoomTiltUpMs > 0) {
     sendCmd(2, 'up');
     await _sleep(_scan.zoomTiltUpMs);
-    sendCmd(2, 'stop');
-    await _sleep(350);
+    sendStopRepeated(2, 'stop');   // opakovaný stop (0/150/400 ms) — jediný stop kamera občas ignoruje a náklon NAHORU by jel dál až do stropu
+    await _sleep(500);             // počkej, až doběhnou i opožděné stopy, teprve pak zoom
     if (_scan.aborting) return null;
   }
   // Přibliž na nejtěsnější úroveň
@@ -6511,8 +6511,8 @@ async function startScan(targetSlotIdx = null) {
     if (_scan.scanTiltMs > 0) {
       sendCmd(2, _scan.scanTiltDir);
       await _sleep(_scan.scanTiltMs);
-      sendCmd(2, 'stop');
-      await _sleep(400);
+      sendStopRepeated(2, 'stop');   // opakovaný stop (0/150/400 ms) — jinak kamera občas v náklonu pokračuje (až do stropu)
+      await _sleep(500);             // počkej i na opožděné stopy
       if (_scan.aborting) break;
     }
 

@@ -2,7 +2,7 @@
 
 > Přehled hotového, rozpracovaného a dalšího směru. Doplňuje
 > `KONTEXT_PRO_NOVY_CHAT.md` (popis projektu) a `SESSION_HANDOFF.md` (stav práce).
-> Aktualizováno: **25. 11. 2026**. Hlavní větev: `ptzcameracontroller`.
+> Aktualizováno: **28. 11. 2026**. Hlavní větev: `ptzcameracontroller`.
 > Hlavní soubor appky: **`SL Meeting_Ovládání PTZ kamer.html`**.
 
 ---
@@ -44,6 +44,7 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 |--------|-------|--------|
 | Větve | Konsolidace veškeré PTZ práce do `ptzcameracontroller` | — |
 | **Stop kamery** ⭐ | Pan/tilt stop je `?ptzcmd&ptzstop`, ne `stop` (VHD/PTZOptics). Ověřeno `stop_test.py` | `1f6f440`, `81c71a9` |
+| **Fix: náklon do stropu při skenu** 🐛 | Náklon NAHORU (sken: tilt před zoomem i tilt nudge; pozice Sedící/Stojící) posílal `stop` jen 1×; když kamera stop ignorovala (jede moc brzy po pohybu), pokračovala až do stropu (naostro ~3–4 místa). Nově všude `sendStopRepeated` (0/150/400 ms) + čekání na doběh. **Ověřit naostro** | `28. 11.` |
 | **Video náhled** | WHEP CORS proxy v `ptz_server.py` (:8890) obchází CORS MediaMTX 1.20 | `846ce68` |
 | Presety | Deduplikace preset karet při načtení z IndexedDB | `2a1ca70` |
 | Rozpoznávání | Diagnostika, dedup osob, `minConfidence` 0.3 | `bbcc353` |

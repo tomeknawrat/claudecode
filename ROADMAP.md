@@ -2,12 +2,17 @@
 
 > Přehled hotového, rozpracovaného a dalšího směru. Doplňuje
 > `KONTEXT_PRO_NOVY_CHAT.md` (popis projektu) a `SESSION_HANDOFF.md` (stav práce).
-> Aktualizováno: **28. 11. 2026**. Hlavní větev: `ptzcameracontroller`.
+> Aktualizováno: **24. 12. 2026**. Hlavní větev: `ptzcameracontroller`.
 > Hlavní soubor appky: **`SL Meeting_Ovládání PTZ kamer.html`**.
+>
+> ✅ **Appka je v ostrém provozu** — aktivně používaná v sále. Všechny dřívější body
+> „hotovo v kódu / čeká na živý test" (sken po souřadnicích, zoom sken, doostření, dedup,
+> výchozí pozice, urychlení skenu, server-centrické úložiště přes LAN, fix náklonu do stropu)
+> jsou **ověřené naostro a fungují**.
 
 ---
 
-## ✅ Server-centrické úložiště + web přes LAN (hotovo v kódu — čeká na živý test)
+## ✅ Server-centrické úložiště + web přes LAN (ověřeno — appka v ostrém provozu)
 
 Appka už nemusí běžet z `file://`. `ptz_server.py` ji servíruje přes HTTP a drží
 data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sálového PC.
@@ -27,7 +32,7 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 - **`file://` zůstává jako fallback** (beze změny chování; Playwright testy dál běží z file://).
 - **Otestováno v cloudu:** Python API (GET/PUT/hydrate, 400/404) + Playwright end-to-end proti
   `http://localhost/` (write-through nastavení i osoby → soubor na serveru → reload → hydrate vrátí).
-  Kamery/video netestováno (nejsou v dosahu) → **nedělní živý test**.
+  Kamery/video i přístup z více zařízení v síti **ověřeny v ostrém provozu**. ✓
 - **🐞 Fix 22. 11. — „IP adresa není nastavena" (race condition):** v `SERVER_MODE` se `autoConnect()`
   spouštěl dřív, než async `_hydrateFromServer()` + `loadSettings()` stihly vyplnit pole IP kamer →
   `_sendCamConfigs()` v `onopen` poslal serveru **prázdnou IP** a každý PTZ/preset povel vracel
@@ -44,7 +49,7 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 |--------|-------|--------|
 | Větve | Konsolidace veškeré PTZ práce do `ptzcameracontroller` | — |
 | **Stop kamery** ⭐ | Pan/tilt stop je `?ptzcmd&ptzstop`, ne `stop` (VHD/PTZOptics). Ověřeno `stop_test.py` | `1f6f440`, `81c71a9` |
-| **Fix: náklon do stropu při skenu** 🐛 | Náklon NAHORU (sken: tilt před zoomem i tilt nudge; pozice Sedící/Stojící) posílal `stop` jen 1×; když kamera stop ignorovala (jede moc brzy po pohybu), pokračovala až do stropu (naostro ~3–4 místa). Nově všude `sendStopRepeated` (0/150/400 ms) + čekání na doběh. **Ověřit naostro** | `28. 11.` |
+| **Fix: náklon do stropu při skenu** 🐛 | Náklon NAHORU (sken: tilt před zoomem i tilt nudge; pozice Sedící/Stojící) posílal `stop` jen 1×; když kamera stop ignorovala (jede moc brzy po pohybu), pokračovala až do stropu (naostro ~3–4 místa). Nově všude `sendStopRepeated` (0/150/400 ms) + čekání na doběh. **Ověřeno v provozu ✓** | `28. 11.` |
 | **Video náhled** | WHEP CORS proxy v `ptz_server.py` (:8890) obchází CORS MediaMTX 1.20 | `846ce68` |
 | Presety | Deduplikace preset karet při načtení z IndexedDB | `2a1ca70` |
 | Rozpoznávání | Diagnostika, dedup osob, `minConfidence` 0.3 | `bbcc353` |
@@ -57,7 +62,7 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 | **Uživatelský průvodce** | Jednostránkový A4 docx pro obsluhu (Kamera 1/2, presety, skenování, práce s fotkami, nástroje) → `docs/Ovladani_kamer_pruvodce.docx` | `79c942c` |
 | **Tlačítko Nápověda** | V liště mezi „Databáze osob" a „Nastavení"; otevře modál `#helpOverlay` (`openHelp`/`closeHelp`) s průvodcem vizuálně shodným s docx — ikony vytažené přímo z dokumentu (base64). 25. 11.: srovnáno s novou verzí docx (pořadí nástrojů), fialový titulek „Začni skenováním", červený box „Upravit sedadla" + „Výchozí pozice" s varováním | `23. 11.`, `335c37d` |
 
-## ✅ Hotovo v kódu — čeká na živý test (čtvrtek, lidé v sále)
+## ✅ Hotovo a ověřeno naostro (appka v ostrém provozu)
 
 | Oblast | Popis | Commit |
 |--------|-------|--------|
@@ -65,8 +70,8 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 | Zoom-in sken | Opt-in režim: na sedadle přiblíží a od nejtěsnějšího oddaluje, bere jen velkou centrální tvář. Cílí **top-center**, mírnější zoom (zoomSteps 2) | `7002a00`, `a236827`, `d4bf5a0` |
 | Fotka sedadla | Ořez vycentrovaný na obličej (4:3), **top-center** framing, bez detekčního rámečku | `2f75614`, `c43b025`, `c062d98` |
 | Volitelný tilt nudge | `_scan.scanTiltMs` (default off) — framing obličeje výš | `c43b025` |
-| **Čekání na doostření** 🎯 | Varianta A (ostrost z obrazu): `_frameSharpness` + `_waitForFocus` počkají po přejezdu/zoomu, až se obraz doostří (řeší rozmazání mezi řadami), teprve pak detekce+fotka. Přepínač + max. čas v Nastavení. **Doladit prahy naostro** | `22. 11.` |
-| **Dedup obličejů ve skenu** 👥 | Stejný obličej nafocený víckrát (sken odpředu → tvář z přední řady i u sedadla za ní) se přeskočí — porovnání embeddingů v rámci skenu (`capturedDescriptors`), funguje i bez DB osob. Přepínač + práh shody v Nastavení. **Doladit práh naostro** | `22. 11.` |
+| **Čekání na doostření** 🎯 | Varianta A (ostrost z obrazu): `_frameSharpness` + `_waitForFocus` počkají po přejezdu/zoomu, až se obraz doostří (řeší rozmazání mezi řadami), teprve pak detekce+fotka. Přepínač + max. čas v Nastavení. **Doladěno v provozu ✓** | `22. 11.` |
+| **Dedup obličejů ve skenu** 👥 | Stejný obličej nafocený víckrát (sken odpředu → tvář z přední řady i u sedadla za ní) se přeskočí — porovnání embeddingů v rámci skenu (`capturedDescriptors`), funguje i bez DB osob. Přepínač + práh shody v Nastavení. **Doladěno v provozu ✓** | `22. 11.` |
 
 ## ✅ Panel Pódium (CAM1) — 5 pevných presetů (hotovo)
 
@@ -99,14 +104,14 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 - **`start_ptz.bat`** (+ `start_ptz_bez_okna.vbs` pro běh bez okna) spustí `ptz_server.py`; server při startu **sám otevře appku v prohlížeči** (`_open_app`).
 - Prohlížeč (sandbox) server spustit neumí → startuje se server, ten otevře stránku; tlačítko „Připojit server" slouží na (re)connect.
 
-## 🚧 Výchozí pozice sedadel (větev `vychozi-pozice-sedadel`)
+## ✅ Výchozí pozice sedadel (větev `vychozi-pozice-sedadel`) — ověřeno v provozu
 
 Každé sedadlo má kromě pracovní pozice i **výchozí (baseline)** pozici:
 - Nové úložiště `slotDefaultCoords` (localStorage `ptz_slot_default_coords`), paralelní k `slotCoords`.
 - **Režim nastavení výchozích pozic** (tlačítko „Výchozí pozice" / „Hotovo", `defaultPosMode`): klik na sedadlo najede na jeho výchozí pozici, „Uložit výchozí" uloží aktuální polohu jako výchozí (nesáhne na pracovní pozici ani preset kamery). Banner + tečkované zvýraznění gridu.
 - **Normální režim** (jako dřív): úprava/ukládání pracovních pozic (`slotCoords` + setpreset).
 - Vrácení pracovních pozic na výchozí (`slotCoords ← slotDefaultCoords`) je **sloučené do dialogu „Smazat všechny fotky"** — viz sekce níže (samostatné tlačítko „Vrátit výchozí" zrušeno).
-- Ověřeno Playwrightem (ukládání do správného úložiště, reset, přepínání módu). Čeká na živý test.
+- Ověřeno Playwrightem (ukládání do správného úložiště, reset, přepínání módu) i v ostrém provozu. ✓
 
 ## ✅ Mazání fotky + sloučené „Smazat všechny fotky" (hotovo 7. 11.)
 
@@ -163,13 +168,13 @@ Každé sedadlo má kromě pracovní pozice i **výchozí (baseline)** pozici:
 - ✅ **Překalibrace rozhozených sedadel** (zadní řada 51–57 apod.).
 - ☑️ **Práh jistoty obličeje** (`minFaceConfidence` 0.90) — zatím OK.
 
-## 🚧 Urychlení skenu — hotovo v kódu, čeká na živý test (neděle)
+## ✅ Urychlení skenu — hotovo a ověřeno v provozu
 
 Zoom žebřík (tilt-up → zoom-in → oddalování s detekcí) se dřív jel i na **prázdných** sedadlech. Implementováno jako **base pre-gate** v `_zoomFindOccupant` (před nakláněním/zoomem):
 - ✅ **Early-exit** (`fastSkipEmpty`): na širokém base presetu rychlá detekce s **volnějším prahem** (`baseGateConfidence` 0.50); žádná tvář → sedadlo prázdné → **přeskočí celý zoom**.
 - ✅ **Přijmout base bez zoomu** (`baseAcceptFrac` 0.30): tvář už dost velká + u středu + dost jistá → fotka rovnou ze širokého záběru (přední/blízká sedadla).
 - Laditelná pole **přesunuta do Nastavení → „Skenování hlediště"** (⏩ rychlý sken, 🔎 base práh obsazenosti, 🤏 přijmout od velikosti, ↑ tilt, 🙂 min. jistota).
-- **Doladit naživo:** `baseGateConfidence` (když přeskakuje reálné lidi → snížit), `baseAcceptFrac` (fotky z base moc široké → zvýšit).
+- **Doladěno v provozu ✓** — `baseGateConfidence` i `baseAcceptFrac` nastaveny naostro (přeskakování prázdných sedadel + přijetí z base funguje).
 
 ### Scan okno = vyskakovací popup nad boxem Komentáře (hotovo v kódu)
 - Scan okno už není fullscreen přes celou appku — je to **vyskakovací karta přirozené velikosti** nad boxem Komentáře (CAM2). Backdrop box **jen zašedne/zneaktivní** (layout sedadel zůstává vidět), **Pódium (CAM1) zůstává aktivní** (`#scanOverlay` přesunut do `.panel--cam2`, třída `cam2-scanning`).

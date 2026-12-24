@@ -4,6 +4,12 @@
 
 Webová aplikace pro ovládání dvou PTZ kamer v konferenční/jednací sále. Běží jako **lokální HTML soubor** (`file://`) na Windows PC v sále. Komunikuje s Python WebSocket serverem (`ptz_server.py`), který posílá HTTP CGI příkazy na kamery přes LAN.
 
+> ✅ **Stav: v ostrém provozu** — appka se **aktivně používá v sále**. Kromě `file://` běží i
+> **server-centricky**: `ptz_server.py` ji servíruje přes HTTP (port 80) a drží data na serveru,
+> takže je dostupná z jakéhokoli zařízení v síti přes IP sálového PC. Sken po souřadnicích (VISCA),
+> rozpoznávání/dedup obličejů, výchozí pozice sedadel i urychlení skenu jsou **ověřené naostro**.
+> Zbývají už jen volitelná vylepšení a budoucí verze (V3.0 rozpoznávání tváří, V4.0 OBS) — viz `ROADMAP.md`.
+
 > 📄 **Uživatelský průvodce pro obsluhu:** `docs/Ovladani_kamer_pruvodce.docx` — jednostránkový
 > A4 návod (Kamera 1 Pódium / Kamera 2 Hlediště, presety, skenování, práce s fotkami sedadel,
 > nástroje nad hledištěm). Finální verze z OneDrive, do repa vložená beze změny.

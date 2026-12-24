@@ -1664,52 +1664,6 @@ console.warn = (...args) => {
   .scan-speed-row input[type=range] { width: 80px; accent-color: #7c3aed; }
   .scan-speed-val { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--text-2); min-width: 12px; }
 
-  /* ── OSOBY (rozpoznávání tváří) ── */
-  /* ── Databáze osob — seznam (sloupec jmen + fotky) ── */
-  .persons-list { display: flex; flex-direction: column; gap: 6px; max-height: 46vh; overflow-y: auto; margin-bottom: 10px; }
-  .person-empty { font-size: 12px; color: var(--text-3); text-align: center; padding: 10px 0; }
-  .person-row {
-    display: grid; grid-template-columns: 1fr auto auto auto; align-items: center; gap: 8px;
-    padding: 6px 8px; border: 1.5px solid var(--border); border-radius: var(--r-sm); background: var(--surface2);
-  }
-  .person-row:hover { border-color: var(--border2); }
-  .person-name { font-size: 13px; font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-  .person-photo-btn, .person-scan-btn {
-    font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600; cursor: pointer; white-space: nowrap;
-    padding: 6px 10px; border-radius: var(--r-xs); border: 1.5px dashed var(--border2); background: var(--surface); color: var(--text-2); transition: all .15s;
-  }
-  .person-photo-btn:hover, .person-scan-btn:hover { background: var(--surface3); border-color: var(--text-3); color: var(--text); }
-  .person-scan-btn { opacity: .8; }
-  .person-photo-thumb { width: 40px; height: 40px; border-radius: 8px; object-fit: cover; border: 2px solid var(--border2); cursor: pointer; display: block; transition: border-color .15s; }
-  .person-photo-thumb:hover { border-color: var(--blue); }
-  .person-del-btn {
-    width: 28px; height: 28px; border-radius: var(--r-xs); background: none; border: none;
-    display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--text-3); transition: all .15s;
-  }
-  .person-del-btn:hover { background: var(--red-soft); color: var(--red); }
-  .person-add-row { display: flex; gap: 6px; }
-  .person-add-row input {
-    flex: 1; padding: 8px 10px; border-radius: var(--r-xs); border: 1.5px solid var(--border);
-    background: var(--surface2); font-family: 'DM Sans', sans-serif; font-size: 13px; color: var(--text); outline: none;
-  }
-  .person-add-row input:focus { border-color: var(--blue-mid); }
-  .person-add-btn {
-    padding: 8px 16px; border-radius: var(--r-xs); border: 1.5px solid var(--blue-mid); background: var(--blue-soft);
-    font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 700; cursor: pointer; color: var(--blue); white-space: nowrap; transition: all .15s;
-  }
-  .person-add-btn:hover { background: #dbeafe; }
-  /* Lightbox zvětšené oficiální fotky */
-  .person-lightbox { position: fixed; inset: 0; z-index: 2000; background: rgba(15,23,42,.6); display: none; align-items: center; justify-content: center; }
-  .person-lightbox.show { display: flex; }
-  .person-lightbox-inner { position: relative; }
-  .person-lightbox-inner img { max-width: 80vw; max-height: 80vh; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,.4); display: block; }
-  .person-lightbox-edit, .person-lightbox-close {
-    position: absolute; top: 10px; width: 36px; height: 36px; border-radius: 50%; border: none; cursor: pointer;
-    display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(0,0,0,.25); transition: transform .12s;
-  }
-  .person-lightbox-edit:hover, .person-lightbox-close:hover { transform: scale(1.08); }
-  .person-lightbox-edit { right: 54px; background: #fff; color: var(--blue-d); }
-  .person-lightbox-close { right: 10px; background: #fff; color: var(--text-2); font-size: 16px; }
 
   /* ── SLOT EDIT — struktura (řady, sekce, akční tlačítka) ── */
   .sed-hall { display:flex;flex-wrap:wrap;gap:var(--hall-gap);align-items:flex-start; }
@@ -1808,10 +1762,6 @@ console.warn = (...args) => {
     <div class="status-pill status-pill--dot" id="headerStatusPill" title="Server nepřipojen">
       <div class="status-dot err" id="statusDot"></div>
     </div>
-    <button class="settings-btn" id="personsDbBtn" onclick="openPersonsDb()" title="Databáze osob">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      Databáze osob
-    </button>
     <button class="settings-btn" id="helpBtn" onclick="openHelp()" title="Nápověda — průvodce ovládáním">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
       Nápověda
@@ -2380,40 +2330,6 @@ console.warn = (...args) => {
 </div>
 
 
-<!-- ══ DATABÁZE OSOB (rozpoznávání tváří) ══ -->
-<div class="modal-overlay" id="personsDbOverlay" onclick="if(event.target===this)closePersonsDb()">
-  <div class="modal" style="width:540px;max-width:94vw">
-    <div class="modal-title">Databáze osob</div>
-
-          <!-- Seznam osob (sloupec jmen + fotky) -->
-          <div id="personsList" class="persons-list"></div>
-
-          <!-- Přidání osoby (dole) -->
-          <div class="person-add-row">
-            <input type="text" id="newPersonName" placeholder="Příjmení a Jméno"
-              onkeydown="if(event.key==='Enter')addPersonFromInput()">
-            <button onclick="addPersonFromInput()" class="person-add-btn">＋ Přidat osobu</button>
-          </div>
-
-          <!-- Sdílený file input (oficiální fotka / úprava) -->
-          <input type="file" id="personPhotoInput" accept="image/*" style="display:none" onchange="handlePersonPhotoFile(event)">
-
-          <div id="personsStatus" style="margin-top:8px;font-size:11px;font-family:'DM Mono',monospace;color:var(--text-3);min-height:16px;"></div>
-
-          <div class="drawer-section-divider" style="margin:12px 0"></div>
-          <div style="font-size:11px;color:var(--text-3);margin-bottom:6px;">Práh rozpoznávání (0.0–1.0, nižší = přísnější)</div>
-          <div style="display:flex;align-items:center;gap:8px;">
-            <input type="range" id="faceMatchThreshold" min="0.3" max="0.8" step="0.05" value="0.5"
-              style="flex:1;accent-color:#7c3aed"
-              oninput="document.getElementById('faceMatchThresholdVal').textContent=this.value;saveSettings()">
-            <span id="faceMatchThresholdVal" style="font-family:'DM Mono',monospace;font-size:12px;min-width:30px;">0.5</span>
-          </div>
-    <div class="modal-btns">
-      <button class="modal-btn modal-btn-cancel" onclick="closePersonsDb()">Zavřít</button>
-    </div>
-  </div>
-</div>
-
 <!-- ══ NÁPOVĚDA (průvodce ovládáním kamer) ══ -->
 <div class="modal-overlay help-overlay" id="helpOverlay" onclick="if(event.target===this)closeHelp()">
   <div class="help-modal">
@@ -2485,16 +2401,6 @@ console.warn = (...args) => {
   </div>
 </div>
 
-<!-- Zvětšená oficiální fotka osoby (lightbox) -->
-<div id="personPhotoLightbox" class="person-lightbox" onclick="if(event.target===this)_closePhotoLightbox()">
-  <div class="person-lightbox-inner">
-    <img id="personLightboxImg" alt="Oficiální fotka">
-    <button class="person-lightbox-edit" onclick="_editLightboxPhoto()" title="Upravit fotku" aria-label="Upravit fotku">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-    </button>
-    <button class="person-lightbox-close" onclick="_closePhotoLightbox()" title="Zavřít" aria-label="Zavřít">✕</button>
-  </div>
-</div>
 <!-- ══ SCAN MODÁL ══ -->
 <div class="scan-overlay" id="scanOverlay">
   <div class="scan-modal">
@@ -2757,13 +2663,6 @@ function _collectSlots() {
   };
 }
 
-// Serializuje osoby pro server (Float32Array descriptor → obyčejné pole).
-function _personsForServer() {
-  try {
-    return (_persons || []).map(p => ({ ...p, descriptor: p.descriptor ? Array.from(p.descriptor) : null }));
-  } catch(e) { return []; }
-}
-
 // Natáhne data ze serveru do localStorage/IndexedDB PŘED spuštěním load funkcí.
 async function _hydrateFromServer() {
   if (!SERVER_MODE) return;
@@ -2796,18 +2695,6 @@ async function _hydrateFromServer() {
       st.put(JSON.stringify(d.presets.cam2 || []), 'cam2');
       await new Promise((res, rej) => { tx.oncomplete = res; tx.onerror = e => rej(e.target.error); });
     } catch(e) { try { logMsg('err', 'Hydratace presetů selhala: ' + e.message); } catch(_){} }
-  }
-
-  // osoby → IndexedDB (ptz_persons/persons)
-  if (Array.isArray(d.persons)) {
-    try {
-      const db = await _openPersonsDB();
-      const tx = db.transaction('persons', 'readwrite');
-      const st = tx.objectStore('persons');
-      st.clear();
-      d.persons.forEach(p => st.put(p));
-      await new Promise((res, rej) => { tx.oncomplete = res; tx.onerror = e => rej(e.target.error); });
-    } catch(e) { try { logMsg('err', 'Hydratace osob selhala: ' + e.message); } catch(_){} }
   }
 }
 
@@ -2930,7 +2817,6 @@ function saveSettings() {
     mediamtxUrl:   `http://${APP_HOST}:8889/cam2`,
     streamType:    'whep',
     rtspUrl:       (document.getElementById('rtspUrl')              || {}).value || '',
-    faceMatchThreshold: (document.getElementById('faceMatchThreshold') || {}).value || '0.5',
   };
   localStorage.setItem('ptz_settings', JSON.stringify(s));
   _srvPut('settings', s);
@@ -2955,11 +2841,6 @@ function loadSettings() {
     set('poseStandTilt', s.poseStandTilt);
     set('poseStandZoom', s.poseStandZoom);
     if (s.rtspUrl)     set('rtspUrl',     s.rtspUrl);
-    if (s.faceMatchThreshold) {
-      set('faceMatchThreshold', s.faceMatchThreshold);
-      const el = document.getElementById('faceMatchThresholdVal');
-      if (el) el.textContent = s.faceMatchThreshold;
-    }
   } catch(e) {}
 }
 
@@ -3925,9 +3806,6 @@ document.addEventListener('paste', e => {
 //  EXPORT / IMPORT
 // ══════════════════════════════════════════════════
 function exportPresets() {
-  // Osoby (rozpoznávání) z paměti — descriptor Float32Array → obyčejné pole kvůli JSON
-  let persons = null;
-  try { persons = (_persons || []).map(p => ({ ...p, descriptor: p.descriptor ? Array.from(p.descriptor) : null })); } catch(e) {}
   let settings = null;
   try { settings = JSON.parse(localStorage.getItem('ptz_settings') || 'null'); } catch(e) {}
   const data = {
@@ -3940,7 +3818,6 @@ function exportPresets() {
     slotCoords: slotCoords ? [...slotCoords] : null,                 // pracovní VISCA souřadnice sedadel
     slotDefaultCoords: slotDefaultCoords ? [...slotDefaultCoords] : null, // výchozí pozice sedadel
     settings,                                                         // IP/hesla/rychlosti/RTSP…
-    persons,                                                          // osoby + embeddingy pro rozpoznávání
   };
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
@@ -3987,19 +3864,12 @@ function importPresets(e) {
         if (window.loadSettings) loadSettings();
         if (window._sendCamConfigs) _sendCamConfigs();
       }
-      // Osoby + embeddingy (v2)
-      if (Array.isArray(data.persons)) {
-        _persons = data.persons.map(p => ({ ...p, descriptor: p.descriptor ? new Float32Array(p.descriptor) : null }));
-        if (window._savePersonsDB) await _savePersonsDB();
-        if (window._renderPersonsList) _renderPersonsList();
-      }
       await savePresetsStorage();
       // Migrace na server: vynuť kompletní uložení všech kbelíků (settings se jinak
       // při importu jen zapíše do localStorage a nepushne). Tím Import = naplnění serveru.
       if (SERVER_MODE) {
         try { const st = JSON.parse(localStorage.getItem('ptz_settings') || 'null'); if (st) _srvPut('settings', st); } catch(e) {}
         _srvPut('slots', _collectSlots());
-        _srvPut('persons', _personsForServer());
       }
       renderPresets();
       if (window.applyZoom) window.applyZoom();
@@ -4009,7 +3879,6 @@ function importPresets(e) {
       if (Array.isArray(data.slotCoords)) bits.push('souřadnice');
       if (Array.isArray(data.slotDefaultCoords)) bits.push('výchozí pozice');
       if (data.settings) bits.push('nastavení');
-      if (Array.isArray(data.persons)) bits.push(`osoby (${data.persons.length})`);
       logMsg('info', `Import úspěšný (v${data.version || 1}): ${bits.join(', ')}.`);
       showToast('Import zálohy dokončen 👍');
     } catch(err) { logMsg('err', 'Chyba importu: ' + err.message); }
@@ -5938,7 +5807,6 @@ const _scan = {
   focusStableN: 2,          // kolik po sobě jdoucích „plochých" vzorků = ustáleno
   focusStableDelta: 0.04,   // rel. změna ostrosti pod tímto prahem = plochý vzorek
   focusPeakFrac: 0.85,      // navíc musí být ostrost aspoň takhle blízko vrcholu (ne rozmazané plató)
-  recognizedIds: null,   // Set id osob rozpoznaných v tomto skenu (dedup ZNÁMÝCH osob — 2. výskyt se ignoruje)
   // ── Dedup napříč sedadly (stejný obličej nafocený víckrát) ──
   // Sken jede odpředu → stejnou tvář z přední řady může kamera zachytit i u sedadla za ní.
   // Porovnáváme embedding každé nové tváře proti už nafoceným v tomto skenu (i bez DB osob).
@@ -6426,7 +6294,6 @@ async function startScan(targetSlotIdx = null) {
 
   _scan.active = true; _scan.aborting = false;
   _scan.seatsDone = 0; _scan.extraDone = 0; _scan.skipDone = 0;
-  _scan.recognizedIds = new Set(); // reset dedup známých osob — každý sken začíná načisto
   _scan.capturedDescriptors = [];  // reset dedup napříč sedadly (embeddingy tváří)
   _sUpdateStats();
 
@@ -6440,14 +6307,12 @@ async function startScan(targetSlotIdx = null) {
   const model = await _loadModel();
   if (!model) { _finishScan(); return; }
 
-  // Načti face-api modely, když máme osoby (rozpoznání) NEBO je zapnutý dedup napříč
-  // sedadly (ten taky potřebuje embeddingy tváří, i bez databáze osob).
-  if (_persons.length > 0 || _scan.dedupFaces) {
-    const why = _persons.length > 0 ? `pro ${_persons.length} osob` : 'pro dedup stejných obličejů';
-    _sLog(`Načítám modely rozpoznávání tváří ${why}…`);
+  // Načti face-api modely pro dedup napříč sedadly (potřebuje embeddingy tváří).
+  if (_scan.dedupFaces) {
+    _sLog('Načítám modely pro dedup stejných obličejů…');
     await _loadFaceApi();
-    if (_faceApiLoaded) _sLog('Face recognition připravený', 'ok');
-    else _sLog('Face recognition nedostupný — bez dedup/rozpoznání, použijí se screenshoty', 'warn');
+    if (_faceApiLoaded) _sLog('Dedup obličejů připravený', 'ok');
+    else _sLog('Modely nedostupné — bez dedup, použijí se screenshoty', 'warn');
   }
 
   const cv = document.getElementById('scanCanvas');
@@ -6557,12 +6422,12 @@ async function startScan(targetSlotIdx = null) {
       break;
     }
 
-    // Embedding tváře — spočítá se JEDNOU a použije pro dedup napříč sedadly i pro
-    // rozpoznání osoby z DB. Jen když je něco z toho potřeba a modely jsou načtené.
+    // Embedding tváře — spočítá se JEDNOU pro dedup napříč sedadly. Jen když je dedup
+    // zapnutý a modely jsou načtené.
     let finalPhoto = facePhoto;
     let finalName  = `Sedadlo ${seatNum}`;
     let faceDesc = null;
-    if (_faceApiLoaded && (_scan.dedupFaces || _persons.length > 0)) {
+    if (_faceApiLoaded && _scan.dedupFaces) {
       faceDesc = await _faceDescriptorForFace(bestFace);
       if (_scan.aborting) break;
     }
@@ -6581,27 +6446,6 @@ async function startScan(targetSlotIdx = null) {
         _scan.skipDone++;
         _sUpdateStats();
         continue;
-      }
-    }
-
-    // ── Rozpoznání osoby z databáze (jméno + oficiální fotka) + dedup známých osob ──
-    if (_persons.length > 0 && _faceApiLoaded) {
-      const res = faceDesc ? _findBestMatch(faceDesc) : null;
-      if (res && res.matched) {
-        if (_scan.recognizedIds.has(res.person.id)) {
-          _sLog(`  Sedadlo ${seatNum}: ${res.person.name} už rozpoznán dříve (dist: ${res.distance.toFixed(3)}) → ignoruji`, 'warn');
-          _scan.skipDone++;
-          _sUpdateStats();
-          continue;
-        }
-        _scan.recognizedIds.add(res.person.id);
-        finalPhoto = res.person.photoDataUrl;
-        finalName  = res.person.name;
-        _sLog(`  Rozpoznána: ${res.person.name} (dist: ${res.distance.toFixed(3)})`, 'ok');
-      } else if (!faceDesc) {
-        _sLog(`  Sedadlo ${seatNum}: v ořezu nenalezena tvář pro embedding → screenshot`, 'warn');
-      } else if (res && res.person) {
-        _sLog(`  Sedadlo ${seatNum}: nejblíže ${res.person.name} (dist: ${res.distance.toFixed(3)}) > práh ${res.threshold} → screenshot`, 'warn');
       }
     }
 
@@ -6681,58 +6525,10 @@ function closeScanModal() {
 }
 
 // ══════════════════════════════════════════════════
-//  OSOBY — rozpoznávání tváří (face-api.js)
+//  DETEKCE / EMBEDDINGY TVÁŘÍ (face-api.js) — pro dedup stejných obličejů ve skenu
 // ══════════════════════════════════════════════════
 
-// Struktura osoby: { id, name, photoDataUrl, descriptor: Float32Array }
-let _persons = []; // načítá se z IndexedDB při startu
 let _faceApiLoaded = false;
-let _pendingPersonPhoto = null; // base64 dočasná fotka při přidávání
-
-// ── IndexedDB pro osoby ──
-async function _openPersonsDB() {
-  return new Promise((resolve, reject) => {
-    const req = indexedDB.open('ptz_persons', 1);
-    req.onupgradeneeded = e => {
-      const db = e.target.result;
-      if (!db.objectStoreNames.contains('persons')) {
-        db.createObjectStore('persons', { keyPath: 'id' });
-      }
-    };
-    req.onsuccess = e => resolve(e.target.result);
-    req.onerror   = e => reject(e.target.error);
-  });
-}
-
-async function _savePersonsDB() {
-  try {
-    const db = await _openPersonsDB();
-    const tx = db.transaction('persons', 'readwrite');
-    const store = tx.objectStore('persons');
-    store.clear();
-    // Serializuj descriptor (Float32Array → Array)
-    _persons.forEach(p => {
-      store.put({ ...p, descriptor: p.descriptor ? Array.from(p.descriptor) : null });
-    });
-    await new Promise((res, rej) => { tx.oncomplete = res; tx.onerror = e => rej(e.target.error); });
-    _srvPut('persons', _personsForServer());
-  } catch(e) { logMsg('err', 'Chyba ukládání osob: ' + e.message); }
-}
-
-async function _loadPersonsDB() {
-  try {
-    const db = await _openPersonsDB();
-    const tx = db.transaction('persons', 'readonly');
-    const store = tx.objectStore('persons');
-    const req = store.getAll();
-    await new Promise((res, rej) => { tx.oncomplete = res; tx.onerror = e => rej(e.target.error); });
-    _persons = (req.result || []).map(p => ({
-      ...p,
-      descriptor: p.descriptor ? new Float32Array(p.descriptor) : null,
-    }));
-    _renderPersonsList();
-  } catch(e) { _persons = []; }
-}
 
 // ── Načítání face-api modelů ──
 async function _loadFaceApi() {
@@ -6810,26 +6606,9 @@ function _faceDistance(d1, d2) {
   return faceapi.euclideanDistance(d1, d2);
 }
 
-// ── Hledání nejlepší shody pro descriptor ──
-function _findBestMatch(descriptor) {
-  const threshold = parseFloat(
-    (document.getElementById('faceMatchThreshold') || {}).value || '0.5'
-  );
-  let bestPerson = null;
-  let bestDist = Infinity;
-  _persons.forEach(p => {
-    if (!p.descriptor) return;
-    const dist = _faceDistance(descriptor, p.descriptor);
-    if (dist < bestDist) { bestDist = dist; bestPerson = p; }
-  });
-  if (!bestPerson) return null; // žádná uložená osoba nemá embedding
-  // Vrací nejbližší osobu vždy + zda prošla prahem — volající to využije pro logování near-miss
-  return { person: bestPerson, distance: bestDist, matched: bestDist <= threshold, threshold };
-}
-
 // ── Spočítej face descriptor (embedding) pro detekovanou tvář ──
 // Výřez oblasti tváře z scanCanvas + _computeDescriptor. Vrací Float32Array nebo null.
-// Používá se jak pro rozpoznání z DB, tak pro dedup napříč sedadly (ať se počítá jen jednou).
+// Používá se pro dedup napříč sedadly ve skenu (ať se počítá jen jednou).
 async function _faceDescriptorForFace(face) {
   if (!_faceApiLoaded) return null;
   const cv = document.getElementById('scanCanvas');
@@ -6849,29 +6628,6 @@ async function _faceDescriptorForFace(face) {
   return _computeDescriptor(tmp);
 }
 
-// ── Rozpoznej tvář z canvasu (výřez oblasti tváře) ──
-async function _recognizeFace(face) {
-  if (_persons.length === 0 || !_faceApiLoaded) return null;
-  const descriptor = await _faceDescriptorForFace(face);
-  if (!descriptor) return { noFace: true }; // v ořezu se nepodařilo detekovat tvář
-  return _findBestMatch(descriptor); // { person, distance, matched, threshold } nebo null
-}
-
-// ── Databáze osob (modal) ──
-function openPersonsDb() {
-  const ov = document.getElementById('personsDbOverlay');
-  if (!ov) return;
-  if (window._renderPersonsList) _renderPersonsList();
-  const thr = document.getElementById('faceMatchThreshold');
-  const thrVal = document.getElementById('faceMatchThresholdVal');
-  if (thr && thrVal) thrVal.textContent = thr.value;
-  ov.classList.add('show');
-}
-function closePersonsDb() {
-  const ov = document.getElementById('personsDbOverlay');
-  if (ov) ov.classList.remove('show');
-}
-
 // ── Nápověda (průvodce ovládáním kamer) ──
 let _helpEscHandler = null;
 function openHelp() {
@@ -6889,132 +6645,6 @@ function closeHelp() {
   if (_helpEscHandler) { document.removeEventListener('keydown', _helpEscHandler); _helpEscHandler = null; }
 }
 
-// ── UI: render seznamu osob ──
-// Řazení podle příjmení: jména jsou ve formátu „Příjmení Jméno", takže abecední
-// řazení celého řetězce (česká kolace) = řazení podle příjmení.
-function _sortPersons() {
-  _persons.sort((a, b) => String(a.name).localeCompare(String(b.name), 'cs'));
-}
-
-function _esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-
-function _renderPersonsList() {
-  const list = document.getElementById('personsList');
-  if (!list) return;
-  _sortPersons();
-  list.innerHTML = '';
-  if (_persons.length === 0) {
-    list.innerHTML = '<div class="person-empty">Žádné osoby</div>';
-    return;
-  }
-  _persons.forEach(p => {
-    const official = p.officialPhoto || p.photoDataUrl || null;   // fallback na starý formát
-    const row = document.createElement('div');
-    row.className = 'person-row';
-    const officialHtml = official
-      ? `<img class="person-photo-thumb" src="${official}" title="Zvětšit / upravit oficiální fotku" onclick="_openPhotoLightbox('${p.id}')">`
-      : `<button class="person-photo-btn" title="Přidat oficiální fotku" onclick="_pickPersonPhoto('${p.id}','official')">＋ Oficiální fotka</button>`;
-    const scanHtml = p.scanPhoto
-      ? `<img class="person-photo-thumb" src="${p.scanPhoto}" title="Fotka ze skenu" onclick="_openPhotoLightbox('${p.id}','scan')">`
-      : `<button class="person-scan-btn" title="Přidat fotku ze skenu (připravujeme ve v3.0)" onclick="_scanPhotoTodo()">＋ Fotka ze skenu</button>`;
-    row.innerHTML = `
-      <div class="person-name" title="${_esc(p.name)}">${_esc(p.name)}</div>
-      ${officialHtml}
-      ${scanHtml}
-      <button class="person-del-btn" title="Smazat osobu" onclick="deletePerson('${p.id}')">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4h6v2"/></svg>
-      </button>`;
-    list.appendChild(row);
-  });
-}
-
-// ── Obsluha výběru fotky ──
-// ── Fotky osoby (oficiální / sken) ──
-let _photoTarget = null;      // { id, kind:'official'|'scan' } — pro sdílený file input
-let _lightboxPersonId = null; // id osoby zobrazené v lightboxu
-
-// Otevře průzkumník souborů pro danou osobu + druh fotky.
-function _pickPersonPhoto(id, kind) {
-  _photoTarget = { id, kind: kind || 'official' };
-  const inp = document.getElementById('personPhotoInput');
-  if (inp) inp.click();
-}
-
-// Zpracuje vybraný soubor → uloží fotku k osobě (bez výpočtu embeddingu — to je v3.0).
-function handlePersonPhotoFile(e) {
-  const file = e.target.files && e.target.files[0];
-  e.target.value = '';
-  if (!file || !_photoTarget) return;
-  const { id, kind } = _photoTarget;
-  const reader = new FileReader();
-  reader.onload = async ev => {
-    const p = _persons.find(x => x.id === id);
-    if (!p) return;
-    if (kind === 'scan') p.scanPhoto = ev.target.result;
-    else p.officialPhoto = ev.target.result;
-    await _savePersonsDB();
-    _renderPersonsList();
-    // Pokud je právě otevřený lightbox této osoby, obnov v něm obrázek.
-    if (_lightboxPersonId === id) {
-      const img = document.getElementById('personLightboxImg');
-      if (img) img.src = p.officialPhoto || p.photoDataUrl || '';
-    }
-  };
-  reader.readAsDataURL(file);
-}
-
-// Zvětší oficiální (nebo skenovou) fotku v lightboxu; prázdná oficiální → rovnou picker.
-function _openPhotoLightbox(id, kind) {
-  const p = _persons.find(x => x.id === id);
-  if (!p) return;
-  const src = (kind === 'scan') ? p.scanPhoto : (p.officialPhoto || p.photoDataUrl);
-  if (!src) { _pickPersonPhoto(id, kind || 'official'); return; }
-  _lightboxPersonId = id;
-  const img = document.getElementById('personLightboxImg');
-  if (img) img.src = src;
-  const lb = document.getElementById('personPhotoLightbox');
-  if (lb) lb.classList.add('show');
-}
-function _closePhotoLightbox() {
-  const lb = document.getElementById('personPhotoLightbox');
-  if (lb) lb.classList.remove('show');
-  _lightboxPersonId = null;
-}
-// Tužka v lightboxu → znovu otevře průzkumník souborů (úprava oficiální fotky).
-function _editLightboxPhoto() {
-  if (_lightboxPersonId) _pickPersonPhoto(_lightboxPersonId, 'official');
-}
-// „Přidat fotku ze skenu" — funkce se řeší později.
-function _scanPhotoTodo() {
-  const s = document.getElementById('personsStatus');
-  if (s) { s.textContent = 'ℹ Přidání fotky ze skenu připravujeme (v3.0).'; s.style.color = 'var(--text-3)'; }
-}
-
-// ── Přidání osoby (jen jméno; fotky se doplňují zvlášť) ──
-async function addPersonFromInput() {
-  const nameEl = document.getElementById('newPersonName');
-  const statusEl = document.getElementById('personsStatus');
-  const name = (nameEl ? nameEl.value.trim() : '');
-  if (!name) {
-    if (statusEl) { statusEl.textContent = '❌ Zadejte jméno osoby'; statusEl.style.color = 'var(--red)'; }
-    return;
-  }
-  _persons.push({ id: Date.now().toString() + Math.random().toString(36).slice(2,6), name, officialPhoto: null, scanPhoto: null, descriptor: null });
-  _sortPersons();
-  await _savePersonsDB();
-  _renderPersonsList();
-  if (nameEl) { nameEl.value = ''; nameEl.focus(); }
-  if (statusEl) { statusEl.textContent = `✅ ${name} přidán(a)`; statusEl.style.color = '#16a34a'; }
-}
-
-
-// ── Smazání osoby ──
-async function deletePerson(id) {
-  _persons = _persons.filter(p => p.id !== id);
-  await _savePersonsDB();
-  _renderPersonsList();
-}
-
 // Boot: v SERVER_MODE nejdřív natáhni data ze serveru do localStorage/IndexedDB,
 // teprve pak spusť load funkce (ty čtou z lokálních úložišť). Ve file:// je
 // _hydrateFromServer no-op, takže pořadí i chování zůstává jako dřív.
@@ -7027,7 +6657,6 @@ async function deletePerson(id) {
   // async a stihne doplnit IP až po připojení) → server by měl prázdnou IP a
   // hlásil „IP adresa není nastavena". Připojení po loadSettings čte už vyplněný DOM.
   autoConnect();
-  await _loadPersonsDB();
   loadSlotPresetsStorage();
   loadPresets();
   if (SERVER_MODE) logMsg('info', 'Úložiště: server (' + API_BASE + ')');

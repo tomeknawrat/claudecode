@@ -60,7 +60,7 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 | **Přidání sedadla** | Vkládá se v číselné posloupnosti řady (17 vlevo k 16, 149 vpravo k 148), ne na kraj — `_insertSeatOrdered` | `22. 11.` |
 | **Póza Sedící/Stojící** | Recall sedadla odznačí pózu (`resetPose(2)`) → po přesunu jde rovnou kliknout Stojící bez mezikroku Sedící | `22. 11.` |
 | **Uživatelský průvodce** | Jednostránkový A4 docx pro obsluhu (Kamera 1/2, presety, skenování, práce s fotkami, nástroje) → `docs/Ovladani_kamer_pruvodce.docx` | `79c942c` |
-| **Tlačítko Nápověda** | V liště mezi „Databáze osob" a „Nastavení"; otevře modál `#helpOverlay` (`openHelp`/`closeHelp`) s průvodcem vizuálně shodným s docx — ikony vytažené přímo z dokumentu (base64). 25. 11.: srovnáno s novou verzí docx (pořadí nástrojů), fialový titulek „Začni skenováním", červený box „Upravit sedadla" + „Výchozí pozice" s varováním | `23. 11.`, `335c37d` |
+| **Tlačítko Nápověda** | V liště u „Nastavení"; otevře modál `#helpOverlay` (`openHelp`/`closeHelp`) s průvodcem vizuálně shodným s docx — ikony vytažené přímo z dokumentu (base64). 25. 11.: srovnáno s novou verzí docx (pořadí nástrojů), fialový titulek „Začni skenováním", červený box „Upravit sedadla" + „Výchozí pozice" s varováním | `23. 11.`, `335c37d` |
 
 ## ✅ Hotovo a ověřeno naostro (appka v ostrém provozu)
 
@@ -201,19 +201,15 @@ Zoom žebřík (tilt-up → zoom-in → oddalování s detekcí) se dřív jel i
 
 ## 🧩 Budoucí verze
 
-- **Databáze osob — layout hotový (20. 11.):** sloupec osob řazený podle příjmení, oficiální fotka (file picker + lightbox s tužkou), „Přidat osobu" dole. *Fotka ze skenu = placeholder, přidání nepočítá embedding. Hromadné přidání a popisek nahoře odebrány.*
-- **V3.0 — Face recognition:**
-  - Rozpoznávání při skenu — propojit oficiální fotky s detekcí, doladit práh z `dist:` hodnot.
-  - „Přidat fotku ze skenu" dodělat (zatím placeholder).
-  - Víc referenčních fotek na osobu (robustnější rozpoznávání).
-- **V4.0 — OBS integrace (`obs-websocket`):** propojení preset/souřadnice kamery ↔ scéna (rozpoznaný řečník → kamera + přepnutí programu = poloautomatická režie). Alternativa hostování: **Browser dock** (appka jako Custom Browser Dock uvnitř OBS, skoro beze změny kódu). *Server-centrické úložiště (viz nahoře) je pro to ideální základ — žádný konflikt.*
+- **V3.0 — OBS integrace (`obs-websocket`):** propojení preset/souřadnice kamery ↔ scéna (řečník → kamera + přepnutí programu = poloautomatická režie). Alternativa hostování: **Browser dock** (appka jako Custom Browser Dock uvnitř OBS, skoro beze změny kódu). *Server-centrické úložiště (viz nahoře) je pro to ideální základ — žádný konflikt.*
+- ~~**Databáze osob + rozpoznávání tváří (face recognition)**~~ — **zrušeno (24. 12.), nebude se používat.** Odstraněno z appky: tlačítko „Databáze osob", modál, úložiště osob (`ptz_persons`), práh rozpoznávání i rozpoznávací cesta ve skenu (`_findBestMatch`/`recognizedIds`). **Dedup stejných obličejů ve skenu zůstává** (nepotřebuje databázi osob).
 - ~~**Dynamický layout — rozšíření**~~ — zahozeno (stávající přidat/smazat sedadlo zůstává).
 
 ---
 
 ## Poznámky
 
-- Živé testování PTZ i rozpoznávání běží **jen lokálně** na PC v sále (LAN ke kamerám). Cloud/remote session je na úpravy kódu + render UI náhledů.
+- Živé testování PTZ běží **jen lokálně** na PC v sále (LAN ke kamerám). Cloud/remote session je na úpravy kódu + render UI náhledů.
 - **VISCA-over-IP běží na portu 1259 (raw)**, CGI na portu 80. Stop přes CGI = `ptzstop`.
 - Hardware joystick (AVMatrix PKC3500) jede přes RS485/Pelco-D a **sdílí preset paměť kamery** s appkou — proto přechod na sken po souřadnicích.
 - Diagnostické skripty: `stop_test.py` (stop příkaz), `coords_test.py` (VISCA pozice/abs najetí).

@@ -7,14 +7,15 @@ Webová aplikace pro ovládání dvou PTZ kamer v konferenční/jednací sále. 
 > ✅ **Stav: v ostrém provozu** — appka se **aktivně používá v sále**. Kromě `file://` běží i
 > **server-centricky**: `ptz_server.py` ji servíruje přes HTTP (port 80) a drží data na serveru,
 > takže je dostupná z jakéhokoli zařízení v síti přes IP sálového PC. Sken po souřadnicích (VISCA),
-> rozpoznávání/dedup obličejů, výchozí pozice sedadel i urychlení skenu jsou **ověřené naostro**.
-> Zbývají už jen volitelná vylepšení a budoucí verze (V3.0 rozpoznávání tváří, V4.0 OBS) — viz `ROADMAP.md`.
+> dedup obličejů ve skenu, výchozí pozice sedadel i urychlení skenu jsou **ověřené naostro**.
+> Zbývají už jen volitelná vylepšení a budoucí verze (V3.0 OBS integrace) — viz `ROADMAP.md`.
+> *(Databáze osob + rozpoznávání tváří bylo 24. 12. zrušeno — viz níže.)*
 
 > 📄 **Uživatelský průvodce pro obsluhu:** `docs/Ovladani_kamer_pruvodce.docx` — jednostránkový
 > A4 návod (Kamera 1 Pódium / Kamera 2 Hlediště, presety, skenování, práce s fotkami sedadel,
 > nástroje nad hledištěm). Finální verze z OneDrive, do repa vložená beze změny.
 >
-> 💡 **Nápověda přímo v appce:** tlačítko „Nápověda" v hlavičce (mezi „Databáze osob" a „Nastavení",
+> 💡 **Nápověda přímo v appce:** tlačítko „Nápověda" v hlavičce (vedle „Nastavení",
 > `#helpBtn` → `openHelp()`/`closeHelp()`) otevře modál `#helpOverlay` s obsahem a vzhledem shodným
 > s tím docx — ikony jsou vytažené přímo z dokumentu (base64 v HTML). Když se upraví docx průvodce,
 > měl by se podle něj srovnat i tenhle modál.
@@ -151,28 +152,21 @@ Původní pevný layout z jednacího hlediště (obnovený na žádost):
 - Výběr tváře: nejblíž **top-center** (`_pickSeatFace`), brána obsazenosti
 - Fotka sedadla: 4:3 ořez vycentrovaný na obličej, top-center, **bez detekčního rámečku** (`_faceCropPhoto`)
 - **Zoom-in sken** (`_scan.zoomScan`) — defaultně zapnutý napevno (zaškrtávátko zrušeno) — přiblíží a od nejtěsnějšího oddaluje
-- Rozpoznávání tváří přes face-api.js (ssdMobilenetv1 + faceLandmark68Net + faceRecognitionNet)
-- Modely se stáhnou z CDN při prvním použití (~12MB)
-- Rozpoznané osoby = presety (fotka + jméno), uložené v IndexedDB
-- **Dedup obličejů (dva druhy):** (1) **známé osoby** — rozpoznaná osoba z DB už viděná v tomto skenu (`_scan.recognizedIds` dle `person.id`) → 2. výskyt skip; (2) **napříč sedadly i bez DB** (`_scan.dedupFaces`, default on) — embedding každé přijaté tváře se ukládá do `_scan.capturedDescriptors` a nová tvář se porovná (Euklid, práh `dedupDistance` default 0.5) proti dřív nafoceným v tomto skenu → shoda = duplikát, skip. Řeší „sken jede odpředu, stejná tvář zachycená i u sedadla za ní". Embedding počítá `_faceDescriptorForFace` (jednou, sdílí dedup i `_findBestMatch`); face-api modely se načtou i při prázdné DB, když je dedup zapnutý.
+- Detekce + embeddingy tváří přes face-api.js (ssdMobilenetv1 + faceLandmark68Net + faceRecognitionNet) — **jen pro dedup** stejných obličejů ve skenu
+- Modely se stáhnou z CDN při prvním použití (~12MB), **jen když je dedup zapnutý**
+- **Dedup obličejů napříč sedadly** (`_scan.dedupFaces`, default on) — embedding každé přijaté tváře se ukládá do `_scan.capturedDescriptors` a nová tvář se porovná (Euklid, práh `dedupDistance` default 0.5) proti dřív nafoceným v tomto skenu → shoda = duplikát, skip. Řeší „sken jede odpředu, stejná tvář zachycená i u sedadla za ní". Embedding počítá `_faceDescriptorForFace` (jednou).
 
-### Osoby — modal „Databáze osob" (layout předělán 20. 11. 2026)
-- **Samostatný modal** (`#personsDbOverlay`, otevírá tlačítko `personsDbBtn` v hlavičce přes `openPersonsDb()`); **přesunuto z bočního panelu Nastavení** (10. 11. 2026).
-- **Layout:** sloupec osob **řazený podle příjmení** (`_sortPersons` = `localeCompare 'cs'` celého jména; jména jsou ve formátu „**Příjmení Jméno**", takže řazení celého řetězce = podle příjmení; česká kolace řeší i Ch/Š/Ž). Řádek (`.person-row`): jméno + **oficiální fotka** + **fotka ze skenu** + koš. „**Přidat osobu**" (jen jméno, placeholder „Příjmení a Jméno") je **dole**; po přidání se seznam znovu seřadí. (Hromadné přidání osob i popisek nad seznamem odebrány 20. 11.)
-- **Oficiální fotka** (`_pickPersonPhoto`/`handlePersonPhotoFile`, sdílený `#personPhotoInput`): prázdná = tlačítko „＋ Oficiální fotka" → průzkumník souborů; s fotkou = náhled → klik **zvětší v lightboxu** (`#personPhotoLightbox`) s **tužkou** (`_editLightboxPhoto` → znovu průzkumník). Pole osoby: `officialPhoto` (fallback na starý `photoDataUrl`).
-- **Fotka ze skenu** (`scanPhoto`) — tlačítko je zatím **placeholder** (`_scanPhotoTodo`), funkce se dodělá později.
-- **Pozn.:** přidání osoby **už nepočítá facial embedding** (face recognition = v3.0; `descriptor` zůstává `null`).
-- Threshold slider 0.3–0.8 (default 0.5). Osoby v IndexedDB (`ptz_persons`); ukládá se celý objekt osoby (nová pole se persistují).
+### ~~Databáze osob~~ — ZRUŠENO (24. 12. 2026)
+- **Databáze osob + rozpoznávání tváří z databáze bylo odstraněno** (nebude se používat). Z appky zmizelo: tlačítko „Databáze osob" (`personsDbBtn`), modál `#personsDbOverlay`, lightbox fotek, úložiště osob (IndexedDB `ptz_persons` + persons kbelík na serveru, `_persons`, `_savePersonsDB`/`_loadPersonsDB`), rozpoznávací cesta ve skenu (`_findBestMatch`, `_recognizeFace`, `recognizedIds`) i práh rozpoznávání (`faceMatchThreshold`).
+- **Co zůstalo:** detekce tváří pro fotky sedadel a **dedup stejných obličejů** ve skenu (viz výše) — ty databázi osob nepotřebují.
 
 ### Nastavení (boční panel)
 - **Připojit / Restartovat server** (úplně nahoře) — samostatné tlačítko (`connectBtn`, `toggleConnect`), přesunuto z hlavičky; v hlavičce zůstala jen stavová tečka.
-- **Záloha / obnova (vše)** — export/import JSON pokrývá presety+fotky, `slotCoords`, `slotDefaultCoords`, `slotPresets`, `slotAssignments`, nastavení (`ptz_settings`) i osoby (`ptz_persons` vč. embeddingů). Verze 2, zpětně kompatibilní s v1. Pro přenos na jiný PC.
+- **Záloha / obnova (vše)** — export/import JSON pokrývá presety+fotky, `slotCoords`, `slotDefaultCoords`, `slotPresets`, `slotAssignments` a nastavení (`ptz_settings`). Verze 2, zpětně kompatibilní s v1. Pro přenos na jiný PC. *(Osoby se už neexportují — Databáze osob zrušena.)*
 - Kamera 1 – IP, user, pass, rychlosti, test připojení
 - Kamera 2 – IP, user, pass, rychlosti, test, RTSP URL, „✓ Použít RTSP URL" (spustí MediaMTX)
 - Pozice sedí/stojí (čísla presetů pro speciální pozice)
 - Log
-
-> Pozn.: **Osoby (rozpoznávání)** už nejsou v Nastavení — přesunuty do samostatného modalu „Databáze osob" (viz výše).
 
 ---
 
@@ -195,10 +189,9 @@ jen jako lokální cache naplněná ze serveru.
 
 | Kbelík na serveru (`ptz_data/<b>.json`) | Obsah | Lokální cache |
 |------|-----|-----|
-| `settings` | IP, hesla, rychlosti, pozice, RTSP, práh rozpoznávání | localStorage `ptz_settings` |
+| `settings` | IP, hesla, rychlosti, pozice, RTSP | localStorage `ptz_settings` |
 | `slots` | assignments + presets + coords + default_coords + seat_layout | localStorage `ptz_slot_*`, `ptz_seat_layout` |
 | `presets` | `{cam1, cam2}` — presety vč. fotek | IndexedDB `ptz_controller/presets` |
-| `persons` | osoby vč. fotek + descriptor (jako pole) | IndexedDB `ptz_persons/persons` |
 
 **file:// fallback:** žádný server — data žijí jen v localStorage/IndexedDB daného prohlížeče
 (původní chování). `_srvPut`/`_hydrateFromServer` jsou no-op.

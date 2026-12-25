@@ -9,6 +9,16 @@
 > „hotovo v kódu / čeká na živý test" (sken po souřadnicích, zoom sken, doostření, dedup,
 > výchozí pozice, urychlení skenu, server-centrické úložiště přes LAN, fix náklonu do stropu)
 > jsou **ověřené naostro a fungují**.
+>
+> 🗂️ **Vše dosud upravené je hotové a OK — bereme jako historii** (sekce níže v dokumentu).
+
+## 🎯 Co nás čeká (jediné zbývající body)
+
+1. **Lehce doupravit sekci „Skenování hlediště" v Nastavení** — drobné úpravy uspořádání/vzhledu parametrů skenu.
+2. **Možné doladění a zrychlení skenu** (bavíme se o tom delší dobu) — detekce už *během* zoom-inu + zastavit dřív, zkrátit prodlevy (`settleMs`/`zoomStepMs`/`zoomSettleMs`), **inkrementální sken** (přeskočit už vyfocená sedadla). Ladit naostro.
+3. **V3.0 — OBS integrace (`obs-websocket`)** — zvolený řečník → kamera + přepnutí scény (poloautomatická režie); alternativa **Browser dock** v OBS.
+
+*Vše ostatní v tomto dokumentu je hotové a v ostrém provozu — historie.*
 
 ---
 

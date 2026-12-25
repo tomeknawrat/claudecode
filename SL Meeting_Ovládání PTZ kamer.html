@@ -239,12 +239,12 @@ console.warn = (...args) => {
   .drawer-collapsible-header {
     display: flex; align-items: center; justify-content: space-between;
     padding: 11px 14px; border-radius: var(--r-sm);
-    background: var(--surface2); border: 1px solid var(--border);
+    background: var(--surface2); border: 1px solid transparent;
     cursor: pointer; user-select: none;
     transition: background .15s, border-color .15s;
     margin-bottom: 2px;
   }
-  .drawer-collapsible-header:hover { background: var(--surface3); border-color: var(--border2); }
+  .drawer-collapsible-header:hover { background: var(--surface3); border-color: transparent; }
   .drawer-collapsible-header.open { border-radius: var(--r-sm) var(--r-sm) 0 0; border-bottom-color: transparent; margin-bottom: 0; }
   .drawer-collapsible-label {
     font-size: 11px; font-weight: 700; letter-spacing: .8px;
@@ -270,9 +270,27 @@ console.warn = (...args) => {
   }
   .drawer-collapsible-body.open {
     max-height: 800px;
-    border-color: var(--border);
+    border-color: transparent;
   }
   .drawer-collapsible-inner { padding: 14px; }
+
+  /* ── Zámek sekce „Kamery a skenování" — jen pole na heslo, bez popisků ── */
+  .cams-lock { padding: 12px 2px; }
+  .cams-pass-input {
+    width: 100%; box-sizing: border-box; padding: 11px 14px;
+    border: 1.5px solid var(--border); border-radius: var(--r-sm);
+    background: var(--surface2); color: var(--text);
+    font-family: 'DM Mono', monospace; font-size: 16px; /* 16px = iOS nezoomuje při fokusu */
+    text-align: center; letter-spacing: 3px; outline: none;
+    transition: border-color .15s;
+  }
+  .cams-pass-input:focus { border-color: var(--blue); }
+  .cams-pass-input.shake { animation: cams-shake .35s; border-color: var(--red); }
+  @keyframes cams-shake {
+    0%,100% { transform: translateX(0); }
+    20%,60% { transform: translateX(-6px); }
+    40%,80% { transform: translateX(6px); }
+  }
 
   .drawer-row {
     display: flex; align-items: center; justify-content: space-between;
@@ -1837,8 +1855,18 @@ console.warn = (...args) => {
       </div>
     </div>
 
-    <!-- KAMERA 1 -->
+    <!-- KAMERY A SKENOVÁNÍ (zaheslováno) -->
     <div class="drawer-section-divider"></div>
+    <div class="drawer-section">
+      <div class="drawer-collapsible-header" id="camsHeader" onclick="toggleCamsSection()">
+        <span class="drawer-collapsible-label">Kamery a skenování</span>
+        <span class="drawer-collapsible-arrow"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+      <div id="camsWrap" style="display:none">
+        <div id="camsLock" class="cams-lock">
+          <input type="password" id="camsPass" class="cams-pass-input" autocomplete="off" onkeydown="if(event.key==='Enter')camsUnlock()">
+        </div>
+        <div id="camsContent" style="display:none">
     <div class="drawer-section">
       <div class="drawer-collapsible-header" onclick="toggleDrawerSection(this)">
         <span class="drawer-collapsible-label">Kamera 1 – Pódium</span>
@@ -2008,6 +2036,10 @@ console.warn = (...args) => {
       </div>
     </div>
 
+
+        </div>
+      </div>
+    </div>
 
     <!-- LOG -->
     <div class="drawer-section-divider"></div>
@@ -5805,6 +5837,55 @@ function toggleDrawerSection(el) {
   const isOpen = body.classList.contains('open');
   header.classList.toggle('open', !isOpen);
   body.classList.toggle('open', !isOpen);
+}
+
+// ── Zaheslovaná sekce „Kamery a skenování" ──
+// Heslo (prozatím): 32.19. Každé rozbalení ukáže nejdřív jen pole na heslo;
+// po správném heslu se objeví vnitřní sekce. Zabalením se zase zamkne.
+const CAMS_PASSWORD = '32.19';
+function toggleCamsSection() {
+  const header = document.getElementById('camsHeader');
+  const wrap = document.getElementById('camsWrap');
+  if (!header || !wrap) return;
+  const isOpen = wrap.style.display !== 'none';
+  if (isOpen) {
+    // zabalit → zamknout (příště zase vyskočí heslo)
+    wrap.style.display = 'none';
+    header.classList.remove('open');
+    _camsLock();
+  } else {
+    wrap.style.display = 'block';
+    header.classList.add('open');
+    _camsLock();
+    const inp = document.getElementById('camsPass');
+    if (inp) setTimeout(() => { try { inp.focus(); } catch(e){} }, 60);
+  }
+}
+function _camsLock() {
+  const lock = document.getElementById('camsLock');
+  const content = document.getElementById('camsContent');
+  const inp = document.getElementById('camsPass');
+  if (lock) lock.style.display = '';
+  if (content) content.style.display = 'none';
+  if (inp) inp.value = '';
+}
+function camsUnlock() {
+  const inp = document.getElementById('camsPass');
+  if (!inp) return;
+  if (inp.value === CAMS_PASSWORD) {
+    const lock = document.getElementById('camsLock');
+    const content = document.getElementById('camsContent');
+    if (lock) lock.style.display = 'none';
+    if (content) content.style.display = 'block';
+    inp.value = '';
+  } else {
+    inp.value = '';
+    inp.classList.remove('shake');
+    void inp.offsetWidth;            // restart animace
+    inp.classList.add('shake');
+    setTimeout(() => inp.classList.remove('shake'), 400);
+    try { inp.focus(); } catch(e){}
+  }
 }
 
 // ══════════════════════════════════════════════════

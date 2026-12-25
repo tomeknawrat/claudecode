@@ -1815,18 +1815,25 @@ console.warn = (...args) => {
 
     <div class="drawer-section-divider"></div>
 
-    <!-- ZÁLOHA PRESETŮ — vždy viditelná, bez collapse -->
-    <div class="drawer-section backup-section">
-      <div class="drawer-section-title">Záloha / obnova (vše)</div>
-      <div style="font-size:11px;color:var(--text-3);margin:-4px 0 8px;line-height:1.35">Presety a fotky, souřadnice sedadel, výchozí pozice, nastavení (IP/hesla) i osoby — jeden soubor pro přenos na jiný PC.</div>
-      <div style="display:flex;gap:8px;">
-        <button class="btn btn-backup-import" onclick="document.getElementById('importFileInput').click()">
-          ⬆ Import
-        </button>
-        <button class="btn btn-backup-export" onclick="exportPresets()">
-          ⬇ Export
-        </button>
-        <input type="file" id="importFileInput" accept=".json" style="display:none" onchange="importPresets(event)">
+    <!-- ZÁLOHA — rozbalovací (šedý podnadpis → po kliknutí box), jako sekce kamer -->
+    <div class="drawer-section">
+      <div class="drawer-collapsible-header" onclick="toggleDrawerSection(this)">
+        <span class="drawer-collapsible-label">Zálohovat / Obnovit</span>
+        <span class="drawer-collapsible-arrow"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+      <div class="drawer-collapsible-body">
+        <div class="drawer-collapsible-inner">
+          <div style="font-size:11px;color:var(--text-3);margin:0 0 8px;line-height:1.35">Zálohuj, nebo obnov vše – presety, souřadnice sedadel, výchozí pozice a veškeré nastavení — jeden soubor pro přenos na jiné zařízení.</div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn btn-backup-import" onclick="document.getElementById('importFileInput').click()">
+              ⬆ Import
+            </button>
+            <button class="btn btn-backup-export" onclick="exportPresets()">
+              ⬇ Export
+            </button>
+            <input type="file" id="importFileInput" accept=".json" style="display:none" onchange="importPresets(event)">
+          </div>
+        </div>
       </div>
     </div>
 

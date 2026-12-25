@@ -548,11 +548,15 @@ console.warn = (...args) => {
     border-color: #92400e;
     box-shadow: none;
   }
-  .cam2-pose .pose-btn img {
-    width: 28px !important; height: 28px !important;
-    /* panáček/židle přebarvené na #92400e (barva slov „Kompaktní zobrazení").
-       !important přebije inline šedý filtr napevno na <img>. Shoda ověřená canvas samplingem. */
-    filter: brightness(0) saturate(100%) invert(25%) sepia(56%) saturate(1650%) hue-rotate(352deg) brightness(94%) contrast(94%) !important;
+  /* Pose ikona (Sedící/Stojící) přebarvená na #92400e deterministicky přes mask +
+     background-color (ne filtr s hue-rotate → správná barva i na iOS Safari).
+     JS (relocateCam2Pose) nahradí <img> za <span class="cam2-pose-ico">. */
+  .cam2-pose .pose-btn .cam2-pose-ico {
+    display: inline-block; width: 28px; height: 28px;
+    background-color: #92400e;
+    -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+    -webkit-mask-position: center;  mask-position: center;
+    -webkit-mask-size: contain;     mask-size: contain;
   }
   .cam2-pose .pose-btn.active { border-color: #92400e; }
   /* Hover: jen lehce ztmavit výplň, rámeček #92400e i ikona zůstanou (jako .cam2-tool-btn). */
@@ -3247,6 +3251,16 @@ function resetPose(cam) {
     const row = seatBtn.parentElement;                 // flex lišta tlačítek CAM2
     if (poseBtns && row) {
       poseBtns.classList.add('cam2-pose');
+      // Pose ikony (Sedící/Stojící) přebarvit deterministicky přes mask + background-color
+      // místo PNG filtru s hue-rotate (ten renderoval na iOS Safari jinou barvu).
+      poseBtns.querySelectorAll('.pose-btn img').forEach(img => {
+        const src = img.getAttribute('src');
+        const span = document.createElement('span');
+        span.className = 'cam2-pose-ico';
+        span.style.webkitMaskImage = `url("${src}")`;
+        span.style.maskImage = `url("${src}")`;
+        img.replaceWith(span);
+      });
       poseBtns.style.marginLeft = 'auto';              // cluster doprava
       seatBtn.style.marginLeft = '';                   // auto přesunuto na pose cluster
       row.insertBefore(poseBtns, seatBtn);             // pose vlevo od „Kompaktní zobrazení"

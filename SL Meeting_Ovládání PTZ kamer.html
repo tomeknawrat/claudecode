@@ -2705,12 +2705,15 @@ function _srvPut(bucket, data) {
   if (!SERVER_MODE) return _srvPutQueue;
   _srvPutQueue = _srvPutQueue.then(async () => {
     try {
+      const headers = { 'Content-Type': 'application/json' };
+      // Chráněný kbelík „settings" vyžaduje odemykací token (získaný heslem).
+      if (window._unlockToken) headers['X-Unlock-Token'] = window._unlockToken;
       const r = await fetch(`${API_BASE}/api/data/${bucket}`, {
         method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
+        headers,
         body: JSON.stringify(data),
       });
-      if (!r.ok) throw new Error('HTTP ' + r.status);
+      if (!r.ok) throw new Error('HTTP ' + r.status + (r.status === 403 ? ' (zamčeno — odemkni heslem)' : ''));
     } catch (e) {
       try { logMsg('err', `Uložení na server (${bucket}) selhalo: ${e.message}`); } catch(_) {}
     }
@@ -5840,9 +5843,12 @@ function toggleDrawerSection(el) {
 }
 
 // ── Zaheslovaná sekce „Kamery a skenování" ──
-// Heslo (prozatím): 32.19. Každé rozbalení ukáže nejdřív jen pole na heslo;
-// po správném heslu se objeví vnitřní sekce. Zabalením se zase zamkne.
-const CAMS_PASSWORD = '32.19';
+// Heslo se ověřuje NA SERVERU (POST /api/unlock) — v klientském zdroji žádné
+// heslo není. Po správném heslu server vrátí token (window._unlockToken), který
+// je pak nutný i pro zápis kbelíku „settings" → bez hesla nejde nastavení měnit
+// ani přes API/kód. Každé rozbalení ukáže nejdřív jen pole na heslo; zabalením
+// se zase zamkne (token zůstává do zavření stránky). Ve file:// (bez serveru)
+// se ověřit nedá → sekce se otevře rovnou (lokální soubor = plný přístup tak jako tak).
 function toggleCamsSection() {
   const header = document.getElementById('camsHeader');
   const wrap = document.getElementById('camsWrap');
@@ -5869,22 +5875,45 @@ function _camsLock() {
   if (content) content.style.display = 'none';
   if (inp) inp.value = '';
 }
-function camsUnlock() {
+function _camsReveal() {
+  const lock = document.getElementById('camsLock');
+  const content = document.getElementById('camsContent');
+  const inp = document.getElementById('camsPass');
+  if (lock) lock.style.display = 'none';
+  if (content) content.style.display = 'block';
+  if (inp) inp.value = '';
+}
+function _camsReject() {
   const inp = document.getElementById('camsPass');
   if (!inp) return;
-  if (inp.value === CAMS_PASSWORD) {
-    const lock = document.getElementById('camsLock');
-    const content = document.getElementById('camsContent');
-    if (lock) lock.style.display = 'none';
-    if (content) content.style.display = 'block';
-    inp.value = '';
-  } else {
-    inp.value = '';
-    inp.classList.remove('shake');
-    void inp.offsetWidth;            // restart animace
-    inp.classList.add('shake');
-    setTimeout(() => inp.classList.remove('shake'), 400);
-    try { inp.focus(); } catch(e){}
+  inp.value = '';
+  inp.classList.remove('shake');
+  void inp.offsetWidth;              // restart animace
+  inp.classList.add('shake');
+  setTimeout(() => inp.classList.remove('shake'), 400);
+  try { inp.focus(); } catch(e){}
+}
+async function camsUnlock() {
+  const inp = document.getElementById('camsPass');
+  if (!inp) return;
+  const pwd = inp.value;
+  // file:// (bez serveru) — ověřit nelze, otevři rovnou (lokální fallback).
+  if (!SERVER_MODE) { _camsReveal(); return; }
+  try {
+    const r = await fetch(`${API_BASE}/api/unlock`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password: pwd }),
+    });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok && j && j.ok && j.token) {
+      window._unlockToken = j.token;   // token pro zápis chráněného „settings"
+      _camsReveal();
+    } else {
+      _camsReject();
+    }
+  } catch (e) {
+    _camsReject();
   }
 }
 

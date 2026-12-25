@@ -212,6 +212,12 @@ Proto `autoConnect()` žije uvnitř `_boot()` za `loadSettings()`, ne na top-lev
   HTML na `/` a datové API `GET /api/data` (vše najednou), `GET/PUT /api/data/<bucket>`
   (buckety `settings|slots|presets|persons`, atomický zápis temp+rename do `ptz_data/`,
   strop 128 MB, validace JSON). `_lan_ip()` po startu vypíše adresu pro ostatní zařízení.
+- **Zámek nastavení (serverové heslo):** `POST /api/unlock {password}` → při shodě s `UI_PASSWORD`
+  (default `32.19`, přepsatelné `ptz_data/ui_password.txt` nebo env `PTZ_UI_PASSWORD`) vrátí token
+  (`secrets.token_hex`, drží se v paměti `_unlock_tokens` do restartu), jinak 401. Zápis
+  **chráněných kbelíků** (`PROTECTED_BUCKETS = ('settings',)`) vyžaduje platný token v hlavičce
+  `X-Unlock-Token`, jinak **403**. Čtení otevřené. Klient: `camsUnlock()` → `/api/unlock`,
+  token uloží do `window._unlockToken` a `_srvPut` ho posílá při zápisu. Heslo není v klientském zdroji.
 - WS server bind `0.0.0.0:8765` (dřív `localhost`), WHEP proxy bind `0.0.0.0:8890` (dřív `127.0.0.1`) — kvůli LAN přístupu
 - `_open_app` otevírá `http://localhost/` (port `APP_PORT`, default 80; dřív `file://`)
 - Každý PTZ příkaz běží jako samostatný `asyncio.ensure_future` task (aby stop nečekal za pomalým HTTP requestem)

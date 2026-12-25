@@ -11,6 +11,7 @@ import urllib.error
 import base64
 import websockets
 import os
+import secrets
 import sys
 import webbrowser
 import subprocess
@@ -50,6 +51,30 @@ DATA_DIR     = os.path.join(BASE_DIR, 'ptz_data')
 DATA_BUCKETS = ('settings', 'slots', 'presets', 'persons')
 MAX_PUT_BYTES = 128 * 1024 * 1024  # 128 MB strop na jeden zápis (fotky v base64)
 _data_lock = threading.Lock()
+
+# ── Ochrana sekce „Kamery a skenování" (serverové ověření hesla) ──
+# Heslo se NEposílá do klienta (není ve zdroji stránky) — ověřuje se přes
+# POST /api/unlock, který vrátí token. Zápis kbelíku `settings` (konfigurace
+# kamer, pozice, parametry skenu) pak vyžaduje platný token → bez hesla nejde
+# nastavení změnit ani přes API/kód. Čtení zůstává otevřené (boot potřebuje IP).
+# Default heslo 32.19; lze přepsat souborem ptz_data/ui_password.txt nebo
+# proměnnou prostředí PTZ_UI_PASSWORD.
+def _load_ui_password():
+    try:
+        p = os.path.join(DATA_DIR, 'ui_password.txt')
+        if os.path.exists(p):
+            with open(p, 'r', encoding='utf-8') as f:
+                v = f.read().strip()
+                if v:
+                    return v
+    except Exception:
+        pass
+    return os.environ.get('PTZ_UI_PASSWORD') or '32.19'
+
+UI_PASSWORD    = _load_ui_password()
+_unlock_tokens = set()            # platné tokeny (žijí do restartu serveru)
+_tokens_lock   = threading.Lock()
+PROTECTED_BUCKETS = ('settings',) # kbelíky, jejichž zápis vyžaduje odemčení
 
 # Globální proces MediaMTX
 _mediamtx_proc = None
@@ -376,10 +401,32 @@ class _AppHandler(http.server.BaseHTTPRequestHandler):
     def do_OPTIONS(self):
         self.send_response(204)
         self.send_header('Access-Control-Allow-Origin', '*')
-        self.send_header('Access-Control-Allow-Methods', 'GET, PUT, OPTIONS')
+        self.send_header('Access-Control-Allow-Methods', 'GET, PUT, POST, OPTIONS')
         self.send_header('Access-Control-Allow-Headers', '*')
         self.send_header('Content-Length', '0')
         self.end_headers()
+
+    def do_POST(self):
+        path = self.path.split('?', 1)[0]
+        if path == '/api/unlock':
+            try:
+                length = int(self.headers.get('Content-Length', 0) or 0)
+            except ValueError:
+                length = 0
+            raw = self.rfile.read(length) if 0 < length <= 4096 else b''
+            try:
+                pwd = (json.loads(raw.decode('utf-8')) or {}).get('password', '')
+            except Exception:
+                pwd = ''
+            if isinstance(pwd, str) and pwd != '' and secrets.compare_digest(pwd, UI_PASSWORD):
+                tok = secrets.token_hex(16)
+                with _tokens_lock:
+                    _unlock_tokens.add(tok)
+                self._send_json({'ok': True, 'token': tok})
+            else:
+                self._send_json({'ok': False}, status=401)
+            return
+        self._send_json({'ok': False, 'msg': 'neznámý endpoint'}, status=404)
 
     def do_GET(self):
         path = self.path.split('?', 1)[0]
@@ -419,6 +466,15 @@ class _AppHandler(http.server.BaseHTTPRequestHandler):
         if bucket not in DATA_BUCKETS:
             self._send_json({'ok': False, 'msg': 'neznámý kbelík'}, status=404)
             return
+        # Chráněné kbelíky (nastavení kamer/skenu) jdou zapsat jen s platným tokenem
+        # (získaným heslem přes /api/unlock) → bez hesla nejde nastavení měnit ani přes API.
+        if bucket in PROTECTED_BUCKETS:
+            tok = self.headers.get('X-Unlock-Token', '')
+            with _tokens_lock:
+                valid = bool(tok) and tok in _unlock_tokens
+            if not valid:
+                self._send_json({'ok': False, 'msg': 'zamčeno — odemkni heslem (sekce Kamery a skenování)'}, status=403)
+                return
         try:
             length = int(self.headers.get('Content-Length', 0) or 0)
         except ValueError:

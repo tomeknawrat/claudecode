@@ -39,7 +39,7 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
   „CAM1: IP adresa není nastavena". Opraveno: `autoConnect()` se volá **až v `_boot()` po `loadSettings()`**
   (ne na top-level), takže `onopen` čte už vyplněný DOM. Ve `file://` se chyba neprojevila (bez hydratace).
   Ověřeno Playwrightem (simulace pomalé hydratace 600 ms → na WS dorazí config se správnými IP).
-- **Bez autentizace** (LAN-only, důvěryhodná síť v sále). `ptz_data/` je v `.gitignore` (osobní údaje nikdy do repa).
+- **LAN-only** (důvěryhodná síť v sále); čtení dat bez autentizace. **Zápis nastavení kamer/skenu (kbelík `settings`) je chráněný heslem serverově** — `POST /api/unlock` vrátí token, `PUT /api/data/settings` bez platného tokenu → 403. Heslo drží server (`UI_PASSWORD`, default `32.19`, přepsatelné `ptz_data/ui_password.txt` / env `PTZ_UI_PASSWORD`), není v klientském zdroji. `ptz_data/` je v `.gitignore` (osobní údaje nikdy do repa).
 
 ---
 

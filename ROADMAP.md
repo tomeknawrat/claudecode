@@ -2,7 +2,7 @@
 
 > Přehled hotového, rozpracovaného a dalšího směru. Doplňuje
 > `KONTEXT_PRO_NOVY_CHAT.md` (popis projektu) a `SESSION_HANDOFF.md` (stav práce).
-> Aktualizováno: **24. 12. 2026**. Hlavní větev: `ptzcameracontroller`.
+> Aktualizováno: **25. 12. 2026**. Hlavní větev: `ptzcameracontroller`.
 > Hlavní soubor appky: **`SL Meeting_Ovládání PTZ kamer.html`**.
 >
 > ✅ **Appka je v ostrém provozu** — aktivně používaná v sále. Všechny dřívější body

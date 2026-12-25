@@ -285,6 +285,7 @@ console.warn = (...args) => {
     transition: border-color .15s;
   }
   .cams-pass-input:focus { border-color: var(--blue); }
+  .cams-pass-input::placeholder { color: var(--text-3); opacity: 1; letter-spacing: normal; }
   .cams-pass-input.shake { animation: cams-shake .35s; border-color: var(--red); }
   @keyframes cams-shake {
     0%,100% { transform: translateX(0); }
@@ -1864,9 +1865,9 @@ console.warn = (...args) => {
       </div>
       <div id="camsWrap" style="display:none">
         <div id="camsLock" class="cams-lock">
-          <input type="password" id="camsPass" class="cams-pass-input" autocomplete="off" onkeydown="if(event.key==='Enter')camsUnlock()">
+          <input type="password" id="camsPass" class="cams-pass-input" placeholder="Heslo" autocomplete="off" onkeydown="if(event.key==='Enter')camsUnlock()">
         </div>
-        <div id="camsContent" style="display:none">
+        <div id="camsContent" style="display:none;margin-top:12px">
     <div class="drawer-section">
       <div class="drawer-collapsible-header" onclick="toggleDrawerSection(this)">
         <span class="drawer-collapsible-label">Kamera 1 – Pódium</span>

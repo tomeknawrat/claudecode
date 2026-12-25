@@ -147,8 +147,27 @@ console.warn = (...args) => {
   }
   .settings-btn:hover { background: var(--surface); border-color: var(--border2); color: var(--text); box-shadow: var(--sh); }
   .settings-btn.active { background: var(--blue-soft); border-color: var(--blue-mid); color: var(--blue); }
-  .settings-btn svg { transition: transform .4s cubic-bezier(.34,1.56,.64,1); }
+  .settings-btn svg { transition: transform .4s cubic-bezier(.34,1.56,.64,1); flex-shrink: 0; }
   .settings-btn.active svg { transform: rotate(65deg); }
+
+  /* ── Telefon: ať se hlavička vejde (jinak header-right přetéká za pravý okraj
+     a stránka má vodorovný scroll → „schovává se za sebe"). ── */
+  @media (max-width: 560px) {
+    header { padding: 0 10px; }
+    .logo { gap: 8px; }
+    .logo-icon { width: 32px; height: 32px; }
+    .logo-title { font-size: 18px; letter-spacing: 1.5px; white-space: nowrap; }
+    .header-right { gap: 6px; }
+    /* tlačítka v liště = jen ikona (text skrytý přes font-size:0) */
+    .settings-btn { padding: 9px; gap: 0; font-size: 0; }
+    .settings-btn svg { width: 18px; height: 18px; }
+    /* Pódium na telefonu: „Uložit pozici" vlevo + joystick vpravo na jednom řádku,
+       5 presetů vycentrovaných na samostatném řádku pod tím (jinak joystick
+       přetékal přes 5. preset). */
+    .cam1-btn-col { order: 1; }
+    .cam1-preset-spacer { order: 2; }
+    .panel--cam1 .presets-grid { order: 3; flex: 0 0 100% !important; flex-wrap: wrap !important; }
+  }
 
   /* ── DRAWER ── */
   .drawer-overlay {
@@ -1486,10 +1505,14 @@ console.warn = (...args) => {
   .panel--cam1 .cam1-fixed-preset.saving { border-color: #1d4ed8 !important; box-shadow: 0 0 0 3px rgba(29,78,216,.3) !important; z-index: 1; }
   .panel--cam1 .cam1-fixed-preset.recalled { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(59,130,246,.35); z-index: 1; }
   .panel--cam1 .cam1-preset-icons { display: flex; align-items: center; justify-content: center; gap: 0; }
-  .panel--cam1 .cam1-preset-icons img {
-    height: 31px; width: auto; margin: 0 -3px; /* výškově sladit s osobními ikonami + přitáhnout 2 ikony blíž */
-    /* přebarvení PNG ikony (scénky) na modrou */
-    filter: brightness(0) saturate(100%) invert(26%) sepia(89%) saturate(1583%) hue-rotate(211deg) brightness(94%) contrast(92%);
+  .panel--cam1 .cam1-preset-icons .cam1-scene-ico {
+    display: inline-block; width: 30px; height: 31px; margin: 0 -3px; /* výškově sladit s osobními ikonami + přitáhnout 2 blíž */
+    /* Přebarvení scénické ikony na modrou přes mask + background-color — deterministické
+       na všech prohlížečích (dřívější filtr s hue-rotate renderoval na iOS Safari fialově). */
+    background-color: var(--blue-d);
+    -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+    -webkit-mask-position: center;  mask-position: center;
+    -webkit-mask-size: contain;     mask-size: contain;
   }
   .panel--cam1 .cam1-preset-icons .cam1-person { width: 36px; height: 36px; color: var(--blue-d); }
   .panel--cam1 .cam1-preset-label { display: none; } /* popisky odstraněny */
@@ -2997,8 +3020,9 @@ function renderCam1FixedPresets() {
     card.dataset.idx = idx; card.dataset.cam = 1;
     card.title = p.name; // popisek jen jako tooltip (texty odstraněny)
     let icons;
-    if (p.kind === 'scene-sit')        icons = `<img src="${sitSrc}" alt=""><img src="${sitSrc}" alt="">`;
-    else if (p.kind === 'scene-stand') icons = `<img src="${standSrc}" alt=""><img src="${standSrc}" alt="">`;
+    const _sceneIco = (src) => `<span class="cam1-scene-ico" style="-webkit-mask-image:url('${src}');mask-image:url('${src}')"></span>`;
+    if (p.kind === 'scene-sit')        icons = _sceneIco(sitSrc) + _sceneIco(sitSrc);
+    else if (p.kind === 'scene-stand') icons = _sceneIco(standSrc) + _sceneIco(standSrc);
     else                               icons = _cam1Icon(p.kind);
     card.innerHTML = `<div class="cam1-preset-icons">${icons}</div>`;
     _attachCam1PresetHandlers(card, idx);

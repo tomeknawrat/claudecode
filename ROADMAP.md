@@ -22,6 +22,11 @@
 
 ---
 
+## ✅ Aktivní preset zůstává orámovaný (hotovo 25. 12.)
+
+Vybraný preset má trvalý 3px rámeček v barvě horní linky panelu (hlediště oranžová, pódium
+modrá) — v kompaktním i detailním zobrazení. Zruší se spuštěním skenu nebo tlačítkem střed.
+
 ## ✅ Server-centrické úložiště + web přes LAN (ověřeno — appka v ostrém provozu)
 
 Appka už nemusí běžet z `file://`. `ptz_server.py` ji servíruje přes HTTP a drží

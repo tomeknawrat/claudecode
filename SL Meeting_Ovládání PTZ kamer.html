@@ -699,6 +699,19 @@ console.warn = (...args) => {
     box-shadow: 0 0 0 3px rgba(180,83,9,.3) !important;
     transition: border-color .15s ease .1s, box-shadow .15s ease .1s;
   }
+  /* Trvalé zvýraznění aktivního (naposledy vybraného) presetu — rámeček kolem celé
+     karty ve stejné barvě a tloušťce jako horní linka panelu (3px = 1.5px border +
+     1.5px stín, takže se nemění rozměr karty): hlediště oranžová, pódium modrá. */
+  .preset-card.active-preset,
+  .seat-slot.active-preset {
+    border: 1.5px solid var(--amber) !important;
+    box-shadow: 0 0 0 1.5px var(--amber) !important;
+    filter: none; /* prázdné sedadlo je jinak odbarvené (saturate) */
+  }
+  .panel--cam1 .preset-card.active-preset {
+    border-color: var(--blue) !important;
+    box-shadow: 0 0 0 1.5px var(--blue) !important;
+  }
   .preset-card.recalled { border-color: var(--green) !important; box-shadow: 0 0 0 3px rgba(34,197,94,.3); animation: recall-pop .5s ease-out forwards; transition: none; }
   @keyframes save-ring {
     from { box-shadow: 0 0 0 2px rgba(245,158,11,.1); }
@@ -2100,7 +2113,7 @@ console.warn = (...args) => {
         <div class="ptz-btn" data-cam="1" data-cmd="up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div>
         <div class="ptz-btn" data-cam="1" data-cmd="ur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17V7H7M17 7L7 17"/></svg></div>
         <div class="ptz-btn" data-cam="1" data-cmd="left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></div>
-        <div class="ptz-btn ptz-center" onclick="sendCmd(1,'gotopreset',0)">
+        <div class="ptz-btn ptz-center" onclick="sendCmd(1,'gotopreset',0);_setActive(1,null)">
           <span style="font-size:18px">🏠</span>
         </div>
         <div class="ptz-btn" data-cam="1" data-cmd="right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
@@ -2189,7 +2202,7 @@ console.warn = (...args) => {
         <div class="ptz-btn" data-cam="2" data-cmd="up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div>
         <div class="ptz-btn" data-cam="2" data-cmd="ur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17V7H7M17 7L7 17"/></svg></div>
         <div class="ptz-btn" data-cam="2" data-cmd="left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></div>
-        <div class="ptz-btn ptz-center" onclick="sendCmd(2,'gotopreset',0)">
+        <div class="ptz-btn ptz-center" onclick="sendCmd(2,'gotopreset',0);_setActive(2,null)">
           <span style="font-size:18px">🏠</span>
         </div>
         <div class="ptz-btn" data-cam="2" data-cmd="right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
@@ -3244,6 +3257,7 @@ function renderPresets() {
     // Když po filtru (jen vyfocená sedadla) nic nezbylo, ukaž prázdný stav.
     if (!grid.children.length) empty.style.display = 'block';
   });
+  _markActive();
   // Přepočítej velikost karet podle aktuálního počtu presetů
   if (window.applyZoom) window.applyZoom();
 }
@@ -3503,6 +3517,31 @@ function toggleCtrl(el) {
   arrow.classList.toggle('collapsed', collapsed);
 }
 
+// ── Trvalé zvýraznění aktivního presetu / sedadla ──
+// CAM1: index presetu. CAM2: rozhoduje SEDADLO (slot) — detailní přehled si kartu dohledá
+// přes slotAssignments, takže zvýraznění sedí i po smazání/přesunu fotek a přepnutí zobrazení.
+var _activeCam1Idx = null;
+var _activeSlotIdx = null;
+
+// Přenese aktuální stav do DOM (volá se po výběru i po každém překreslení gridů).
+function _markActive() {
+  document.querySelectorAll('.active-preset').forEach(c => c.classList.remove('active-preset'));
+  const mark = sel => { const el = document.querySelector(sel); if (el) el.classList.add('active-preset'); };
+  if (_activeCam1Idx !== null) mark(`#presetsGrid1 .preset-card[data-idx="${_activeCam1Idx}"]`);
+  if (_activeSlotIdx !== null) {
+    const slot = document.querySelector(`#seatLayoutGrid2 .seat-slot[data-slot-idx="${_activeSlotIdx}"]`);
+    if (slot) (slot.querySelector('.preset-card') || slot).classList.add('active-preset');
+    const idx = slotAssignments ? slotAssignments[_activeSlotIdx] : null;
+    if (idx !== null && idx !== undefined) mark(`#presetsGrid2 .preset-card[data-idx="${idx}"]`);
+  }
+}
+
+// Nastaví aktivní preset (CAM1: index presetu, CAM2: index sedadla); null = nic není aktivní.
+function _setActive(cam, idx) {
+  if (cam === 1) _activeCam1Idx = idx; else _activeSlotIdx = idx;
+  _markActive();
+}
+
 function recallPreset(cam,idx) {
   const p=state.presets[cam][idx]; if(!p) return;
   sendCmd(cam,'gotopreset',p.num);
@@ -3516,6 +3555,11 @@ function recallPreset(cam,idx) {
   if(cam===2){
     const slotCard=document.querySelector(`#seatLayoutGrid2 .slot-card[data-idx="${idx}"]`);
     if(slotCard){slotCard.classList.add('recalled');setTimeout(()=>slotCard.classList.remove("recalled"),700);}
+  }
+  if (cam === 1) _setActive(1, idx);
+  else {
+    const si = slotAssignments ? slotAssignments.indexOf(idx) : -1;
+    _setActive(2, si >= 0 ? si : null);
   }
 }
 
@@ -4438,6 +4482,7 @@ function renderSeatLayout() {
   slotGrid.appendChild(hall);
   if (hideMode[2]) slotGrid.classList.add('hide-mode');
   else slotGrid.classList.remove('hide-mode');
+  _markActive();
 }
 
 function _makeViewSlotOld(seatNum) {
@@ -4473,6 +4518,7 @@ function _makeViewSlotOld(seatNum) {
       slot.classList.add('recalled');
       setTimeout(() => slot.classList.remove('recalled'), 600);
       _lastRecalledSeat = { si, seatNum };
+      _setActive(2, si);
     }
     t = null;
   });
@@ -5490,6 +5536,7 @@ function makePresetCardForSlot(presetIdx, slotIdx, seatNum) {
       }
       resetPose(2);  // nové sedadlo = nový start → odznač pózu, ať jde rovnou kliknout Stojící/Sedící
       _lastRecalledSeat = { si: slotIdx, seatNum };
+      _setActive(2, slotIdx);
       card.classList.add('recalled');
       setTimeout(() => card.classList.remove('recalled'), 600);
     }
@@ -6527,6 +6574,8 @@ async function startScan(targetSlotIdx = null) {
       _sLog(`Přeskočeno (bez kalibrace): ${uncalibrated.join(', ')}`, 'warn');
     }
   }
+
+  _setActive(2, null);   // sken kamerou odjede → dřívější výběr už neplatí
 
   // Projdi každé sedadlo
   for (let j = 0; j < calibrated.length; j++) {

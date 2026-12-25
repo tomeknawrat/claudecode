@@ -61,6 +61,7 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 | **Póza Sedící/Stojící** | Recall sedadla odznačí pózu (`resetPose(2)`) → po přesunu jde rovnou kliknout Stojící bez mezikroku Sedící | `22. 11.` |
 | **Uživatelský průvodce** | Jednostránkový A4 docx pro obsluhu (Kamera 1/2, presety, skenování, práce s fotkami, nástroje) → `docs/Ovladani_kamer_pruvodce.docx` | `79c942c` |
 | **Tlačítko Nápověda** | V liště u „Nastavení"; otevře modál `#helpOverlay` (`openHelp`/`closeHelp`) s průvodcem vizuálně shodným s docx — ikony vytažené přímo z dokumentu (base64). 25. 11.: srovnáno s novou verzí docx (pořadí nástrojů), fialový titulek „Začni skenováním", červený box „Upravit sedadla" + „Výchozí pozice" s varováním | `23. 11.`, `335c37d` |
+| **Responzivita napříč zařízeními** 📱 | Telefon: hlavička se vejde (logo menší, tlačítka jen ikony) → konec vodorovného scrollu; Pódium na úzkém: „Uložit pozici" + joystick na jednom řádku, 5 presetů pod tím. Ikony Pódia přebarveny přes `mask`+`background-color` (ne `filter`/hue-rotate) → modré i na iOS Safari (dřív fialové). Sedadla zvětšena — nejširší řada sahá k okraji boxu jako lišta (grid padding 24→2 px, `SEAT_PAD` 48→4), velikost responzivní. Ověřeno Playwrightem 375–1440; **iOS barvu potvrdit na telefonu** | `24. 12.` |
 
 ## ✅ Hotovo a ověřeno naostro (appka v ostrém provozu)
 

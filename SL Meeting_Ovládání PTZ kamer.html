@@ -1059,7 +1059,7 @@ console.warn = (...args) => {
   /* ── SLOT LAYOUT ── */
   /* Šířka: levý(4×105+3×6) + gap(20) + střed(6×105+5×6) + gap(20) + pravý(4×105+3×6) + 2×padding(20) = 1576px */
   .seat-layout-grid {
-    padding: 8px 24px; /* symetricky (součet 48 = SEAT_PAD) → středová ulička = střed panelu */
+    padding: 8px 2px; /* symetricky (součet 4 = SEAT_PAD) → sedadla sahají skoro k okraji boxu jako lišta nahoře */
     user-select: none;
     width: 100%;
     overflow-x: auto;
@@ -6732,7 +6732,7 @@ logMsg('info','Klávesnice: W/A/S/D nebo šipky = Pan/Tilt CAM1, +/- = Zoom');
     });
     return mx;
   }
-  const SEAT_PAD = 48; // padding gridu (32 vlevo + 16 vpravo)
+  const SEAT_PAD = 4; // horizontální padding gridu (2 vlevo + 2 vpravo) — sedadla sahají skoro k okraji boxu jako lišta nahoře
   function _seatTotalSide(C) { // dva sektory vedle sebe
     const { card, gap, hall } = _dims(C);
     return _blockW(SEAT_LAYOUT.left, INDENT_L, card, gap) + hall

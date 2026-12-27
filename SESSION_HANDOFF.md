@@ -4,7 +4,10 @@
 > **Není to doslovný přepis chatu** — je to kontext pro pokračování v nové (i remote) session.
 > Doplňuje `KONTEXT_PRO_NOVY_CHAT.md`, který popisuje celý projekt. Tento soubor popisuje, co se dělo naposledy a co zbývá.
 
-## TL;DR — kde to stojí (aktualizace 25. 12. 2026)
+## TL;DR — kde to stojí (aktualizace 27. 12. 2026)
+
+- 🖼️ **Fix: okno skenu se natahovalo na výšku (27. 12.)** — jak přibýval log, rostla výška řádku a náhled videa se natáhl s ním (deformovaný obraz). Příčina: `.scan-log { flex: 1 }` (základ 0 % = při neurčité výšce se počítá obsah) + `align-items: stretch` na `.scan-modal-body`. Oprava: `.scan-log { flex: 1 1 0px }` + `.scan-video-wrap { align-self: flex-start }` → náhled drží 16:9, log se roluje. Šlo jen o zobrazení, detekce počítá z plného snímku. Ověřeno Playwrightem v 7 šířkách (390–1920) + `node --check`.
+- ❓ **K prověření v sále (27. 12.):** na fotce ze skenu bylo po 7 sedadlech 0 uložených. Log: sedadlo 26 tvář 17 % a sedadlo 11 tvář 14 % výšky obrazu (práh `zoomMinAcceptFrac` 20 %) → zahozeno; na snímku je hlava uříznutá horním okrajem. Možné příčiny: malý náklon nahoru před zoomem (`zoomTiltUpMs`, v Nastavení) nebo nízko uložené pozice sedadel. Parametry zatím beze změny.
 
 - 🔲 **Aktivní preset zůstává orámovaný (25. 12.)** — vybraný preset má trvalý rámeček kolem celé karty ve stejné barvě a tloušťce (3px) jako horní linka panelu: hlediště oranžová, pódium modrá. CSS `.active-preset`; stav `_activeCam1Idx` (index presetu) a `_activeSlotIdx` (**sedadlo**, detailní přehled si kartu dohledá přes `slotAssignments`), `_setActive(cam, idx)` + `_markActive()` (volá se i po každém překreslení gridů). Funguje v kompaktním i detailním zobrazení a na sedadle bez fotky. Zruší se při spuštění skenu a tlačítkem střed (`gotopreset 0`); ruční doladění joystickem ho nechává. Stav se neukládá (po obnovení stránky není nic označené). Ověřeno Playwrightem + `node --check`.
 

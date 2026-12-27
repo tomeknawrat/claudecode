@@ -1599,6 +1599,7 @@ console.warn = (...args) => {
     position: relative; border-radius: var(--r-sm); overflow: hidden;
     background: #0f172a; border: 1px solid var(--border);
     width: min(560px, 58vw); aspect-ratio: 16/9; flex: none;
+    align-self: flex-start; /* výška vždy z poměru 16:9 — nenatahovat podle sloupce s logem */
   }
   @media (max-width: 760px) {
     .scan-modal-body { flex-direction: column; overflow-y: auto; }
@@ -1656,7 +1657,8 @@ console.warn = (...args) => {
 
   .scan-log {
     background: #1a2235; border-radius: var(--r-sm); padding: 9px 12px;
-    flex: 1; min-height: 70px; overflow-y: auto; font-family: 'DM Mono', monospace;
+    /* Základ 0px (ne 0 %): délka logu nesmí určovat výšku okna — log vyplní výšku videa a roluje se */
+    flex: 1 1 0px; min-height: 70px; overflow-y: auto; font-family: 'DM Mono', monospace;
     font-size: 10px; line-height: 1.7; color: #64748b;
     scrollbar-width: thin; scrollbar-color: #2d3a50 transparent;
   }

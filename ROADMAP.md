@@ -2,7 +2,7 @@
 
 > Přehled hotového, rozpracovaného a dalšího směru. Doplňuje
 > `KONTEXT_PRO_NOVY_CHAT.md` (popis projektu) a `SESSION_HANDOFF.md` (stav práce).
-> Aktualizováno: **25. 12. 2026**. Hlavní větev: `ptzcameracontroller`.
+> Aktualizováno: **27. 12. 2026**. Hlavní větev: `ptzcameracontroller`.
 > Hlavní soubor appky: **`SL Meeting_Ovládání PTZ kamer.html`**.
 >
 > ✅ **Appka je v ostrém provozu** — aktivně používaná v sále. Všechny dřívější body
@@ -15,12 +15,16 @@
 ## 🎯 Co nás čeká (jediné zbývající body)
 
 1. **Lehce doupravit sekci „Skenování hlediště" v Nastavení** — drobné úpravy uspořádání/vzhledu parametrů skenu.
-2. **Možné doladění a zrychlení skenu** (bavíme se o tom delší dobu) — detekce už *během* zoom-inu + zastavit dřív, zkrátit prodlevy (`settleMs`/`zoomStepMs`/`zoomSettleMs`), **inkrementální sken** (přeskočit už vyfocená sedadla). Ladit naostro.
+2. **Možné doladění a zrychlení skenu** (bavíme se o tom delší dobu) — detekce už *během* zoom-inu + zastavit dřív, zkrátit prodlevy (`settleMs`/`zoomStepMs`/`zoomSettleMs`), **inkrementální sken** (přeskočit už vyfocená sedadla). Ladit naostro. Prověřit i zahozené tváře ze skenu 27. 12. (tvář 14–17 % vs. práh 20 %, uříznutá hlava — viz `SESSION_HANDOFF.md`).
 3. **V3.0 — OBS integrace (`obs-websocket`)** — zvolený řečník → kamera + přepnutí scény (poloautomatická režie); alternativa **Browser dock** v OBS.
 
 *Vše ostatní v tomto dokumentu je hotové a v ostrém provozu — historie.*
 
 ---
+
+## ✅ Okno skenu se už nenatahuje (opraveno 27. 12.)
+
+Náhled videa při skenu drží poměr 16:9 bez ohledu na délku logu; log se roluje.
 
 ## ✅ Aktivní preset zůstává orámovaný (hotovo 25. 12.)
 

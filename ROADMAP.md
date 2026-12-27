@@ -15,7 +15,7 @@
 ## 🎯 Co nás čeká (jediné zbývající body)
 
 1. **Lehce doupravit sekci „Skenování hlediště" v Nastavení** — drobné úpravy uspořádání/vzhledu parametrů skenu.
-2. **Možné doladění a zrychlení skenu** (bavíme se o tom delší dobu) — detekce už *během* zoom-inu + zastavit dřív, zkrátit prodlevy (`settleMs`/`zoomStepMs`/`zoomSettleMs`), **inkrementální sken** (přeskočit už vyfocená sedadla). Ladit naostro. Prověřit i zahozené tváře ze skenu 27. 12. (tvář 14–17 % vs. práh 20 %, uříznutá hlava — viz `SESSION_HANDOFF.md`).
+2. **Možné doladění a zrychlení skenu** (bavíme se o tom delší dobu) — detekce už *během* zoom-inu + zastavit dřív, zkrátit prodlevy (`settleMs`/`zoomStepMs`/`zoomSettleMs`), **inkrementální sken** (přeskočit už vyfocená sedadla). Ladit naostro.
 3. **V3.0 — OBS integrace (`obs-websocket`)** — zvolený řečník → kamera + přepnutí scény (poloautomatická režie); alternativa **Browser dock** v OBS.
 
 *Vše ostatní v tomto dokumentu je hotové a v ostrém provozu — historie.*

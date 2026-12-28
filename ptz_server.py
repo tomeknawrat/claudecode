@@ -233,8 +233,15 @@ def visca_get_pos(ip):
         return None
     pan  = _visca_signed16(_visca_nib(r, 2, 4))
     tilt = _visca_signed16(_visca_nib(r, 6, 4))
-    z = _visca_send(ip, [0x81, 0x09, 0x04, 0x47, 0xFF])
-    zoom = _visca_nib(z, 2, 4) if (z and len(z) >= 7 and z[0] == 0x90) else 0
+    # Zoom bez odpovědi zkus ještě jednou; nikdy nevracej 0 „naslepo" — uložila by se
+    # k sedadlu poloha s úplně oddáleným záběrem.
+    for _ in range(2):
+        z = _visca_send(ip, [0x81, 0x09, 0x04, 0x47, 0xFF])
+        if z and len(z) >= 7 and z[0] == 0x90:
+            break
+    else:
+        return None
+    zoom = _visca_nib(z, 2, 4)
     return {'pan': pan, 'tilt': tilt, 'zoom': zoom}
 
 def visca_abs_move(ip, pan, tilt, zoom=None, pan_speed=0x10, tilt_speed=0x10):
@@ -366,6 +373,7 @@ class _AppHandler(http.server.BaseHTTPRequestHandler):
     - GET  /api/data              → všechny kbelíky najednou (boot hydratace)
     - GET  /api/data/<bucket>     → jeden kbelík
     - PUT  /api/data/<bucket>     → uloží jeden kbelík (JSON v těle)
+    - GET  /api/version           → čas posledního zápisu slotů a presetů
 
     Úložiště je jednouživatelské (bez zámků/verzí) — v sále appku obsluhuje
     jeden člověk z jednoho zařízení."""
@@ -433,6 +441,11 @@ class _AppHandler(http.server.BaseHTTPRequestHandler):
         if path == '/api/data':
             data = {b: _read_bucket(b) for b in DATA_BUCKETS}
             self._send_json({'ok': True, 'data': data})
+            return
+        if path == '/api/version':
+            # Čas posledního zápisu — appka podle něj pozná změnu z jiného zařízení
+            self._send_json({b: os.stat(_bucket_path(b)).st_mtime_ns if os.path.exists(_bucket_path(b)) else 0
+                             for b in ('slots', 'presets')})
             return
         if path.startswith('/api/data/'):
             bucket = path[len('/api/data/'):]

@@ -2,7 +2,7 @@
 
 > Přehled hotového, rozpracovaného a dalšího směru. Doplňuje
 > `KONTEXT_PRO_NOVY_CHAT.md` (popis projektu) a `SESSION_HANDOFF.md` (stav práce).
-> Aktualizováno: **27. 12. 2026**. Hlavní větev: `ptzcameracontroller`.
+> Aktualizováno: **28. 12. 2026**. Hlavní větev: `ptzcameracontroller`.
 > Hlavní soubor appky: **`SL Meeting_Ovládání PTZ kamer.html`**.
 >
 > ✅ **Appka je v ostrém provozu** — aktivně používaná v sále. Všechny dřívější body
@@ -22,6 +22,16 @@
 
 ---
 
+## 🔧 Opravy po ostrém provozu (28. 12.) — otestováno se simulovanou kamerou, v sále ověřit
+
+- **Výchozí pozice** se při uložení zapíše i jako pracovní → sedadlo na ni po odchodu z režimu opravdu najede.
+- **Vrácení na výchozí** platí pro všechna sedadla (i bez fotky); hláška řekne, kolik jich výchozí pozici nemá.
+- **Kompaktní přehled fotek** jezdí na pozici sedadla, ne na přiblížený preset ze skenu; „Uložit" už nepřepíše jiné sedadlo.
+- **Víc zařízení najednou:** ukládají se jen změněná sedadla a cizí změny se samy načtou (do 15 s).
+- **Celý plánek bez scrollování** od šířky okna 700 px; tlačítka Stojící/Sedící stejně velká i na dotyku.
+
+**Živý test v sále:** ☐ výchozí pozice (uložit → odejít z režimu → kliknout) ☐ klik na fotku v přehledu ☐ dvě zařízení naráz ☐ půlka Full HD monitoru ☐ iPhone lišta
+
 ## ✅ Okno skenu se už nenatahuje (opraveno 27. 12.)
 
 Náhled videa při skenu drží poměr 16:9 bez ohledu na délku logu; log se roluje.
@@ -40,7 +50,7 @@ data na serveru → dostupná z **jakéhokoli zařízení v síti** přes IP sá
 - **Úložiště na serveru:** složka `ptz_data/`, 4 JSON „kbelíky" — `settings`, `slots`
   (přiřazení/presety/souřadnice/layout), `presets` (cam1/cam2 vč. fotek),
   `persons` (osoby vč. fotek). API: `GET /api/data` (vše), `GET/PUT /api/data/<bucket>`
-  (atomický zápis temp+rename). Jednouživatelské, **bez zámků** (v sále obsluhuje jeden člověk).
+  (atomický zápis temp+rename). Bez zámků; `slots` se od 28. 12. slučují po sedadlech, u `presets` (fotky) platí poslední zápis.
 - **Appka:** `SERVER_MODE` podle `http(s)://` vs `file://`. Při startu `_hydrateFromServer()`
   natáhne data do localStorage/IndexedDB (stávající load funkce beze změny), při každém
   uložení jde „write-through" na server (`_srvPut`). Host pro WS/video je dynamický

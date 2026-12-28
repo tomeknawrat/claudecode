@@ -4,7 +4,16 @@
 > **Není to doslovný přepis chatu** — je to kontext pro pokračování v nové (i remote) session.
 > Doplňuje `KONTEXT_PRO_NOVY_CHAT.md`, který popisuje celý projekt. Tento soubor popisuje, co se dělo naposledy a co zbývá.
 
-## TL;DR — kde to stojí (aktualizace 27. 12. 2026)
+## TL;DR — kde to stojí (aktualizace 28. 12. 2026)
+
+- 🔧 **Šest oprav z provozu (28. 12.)** — ověřeno Playwrightem proti skutečnému `ptz_server.py` a simulované kameře (stará verze chyby zopakovala, nová prošla); **v sále zatím neověřeno**:
+  1. **Výchozí pozice „nešla uložit"** — ukládala se jen do `slotDefaultCoords`, klik mimo režim jel na staré `slotCoords`. `_saveSeat` / `_captureSlotCoords(…, true)` teď zapíše obojí (a preset kamery).
+  2. **Vrácení na výchozí** — bralo všechna sedadla už dřív, ale kvůli bodu 1 se to mohlo jevit jinak. Přibyl toast s počtem a výpis sedadel bez výchozí pozice do logu.
+  3. **Rozhozené pozice** — každé zařízení posílalo celý kbelík `slots`, takže stará otevřená stránka vrátila všechna sedadla. Nově `_srvPutSlots` + `_mergeSlots` (sloučení po číslech sedadel proti `_slotsBase`) a `_refreshFromServer` (návrat na stránku / `GET /api/version` každých 15 s). Zbývá: `presets` (fotky) se stále ukládají celé.
+  4. **Stojící/Sedící na iPhonu vyšší** — dotykové `.pose-btn { min-height: 52px }`; v liště CAM2 zrušeno, sjednoceno i zaoblení a mezera.
+  5. **Kompaktní přehled příliš přiblížený** — volal preset ze skenu (175+), uložený při zoomu na obličej. Všechny recally sedadel jdou přes `_recallSeat(si)`. Chybělo i nastavení `_lastRecalledSeat`, takže „Uložit" přepsalo dříve kliknuté jiné sedadlo. Nepřiřazená karta „Sedadlo N" se vrací na sedadlo N (`_fillUnassigned`), ne na první volné. Podržení karty uloží jen právě vyvolané sedadlo (`_holdSaveSeat`).
+  6. **Půlka Full HD** — `applyZoom` počítá i s výškou okna (`_seatAvailH`, `_fitH`), od šířky 700 px.
+  - Server: `visca_get_pos` při chybějící odpovědi na zoom zkusí znovu a pak vrátí chybu (dřív zoom 0). **Nahradit je nutné HTML i `ptz_server.py` a server restartovat.**
 
 - 🖼️ **Fix: okno skenu se natahovalo na výšku (27. 12.)** — jak přibýval log, rostla výška řádku a náhled videa se natáhl s ním (deformovaný obraz). Příčina: `.scan-log { flex: 1 }` (základ 0 % = při neurčité výšce se počítá obsah) + `align-items: stretch` na `.scan-modal-body`. Oprava: `.scan-log { flex: 1 1 0px }` + `.scan-video-wrap { align-self: flex-start }` → náhled drží 16:9, log se roluje. Šlo jen o zobrazení, detekce počítá z plného snímku. Ověřeno Playwrightem v 7 šířkách (390–1920) + `node --check`.
 - ℹ️ **Sken 27. 12. v sále: jinak v pořádku (potvrdil uživatel)** — na začátku přeskočil pár sedadel, u 11 a 26 byla tvář nalezená, ale zahozená jako malá (14 % a 17 % výšky obrazu, práh `zoomMinAcceptFrac` 20 %). Parametry skenu proto **beze změny**; když se to u stejných sedadel zopakuje, přeuložit jejich pozici (výš, hlava v záběru).

@@ -543,7 +543,7 @@ console.warn = (...args) => {
   .seat-pose-holder:empty { display: none; }
   /* Pose ikonky přesunuté do lišty vlevo od „Kompaktní zobrazení".
      Vedle sebe, zleva stojící → sedící (DOM pořadí je sit, stand → row-reverse). */
-  .cam2-pose { display: flex; flex-direction: row-reverse; align-items: center; gap: 4px; }
+  .cam2-pose { display: flex; flex-direction: row-reverse; align-items: center; gap: 8px; }
   .pose-btn {
     width: 42px; height: 42px;
     display: flex; align-items: center; justify-content: center;
@@ -572,6 +572,8 @@ console.warn = (...args) => {
      Výška sjednocená s ostatními tlačítky lišty. */
   .cam2-pose .pose-btn {
     width: 42px; min-width: 42px; height: 42px; padding: 0; justify-content: center;
+    border-radius: 7px; /* stejně jako ostatní tlačítka lišty */
+    min-height: 0; /* jinak je dotykové pravidlo .pose-btn (52px) udělá vyšší než zbytek lišty */
     background: #fef3c7;
     border-color: #92400e;
     box-shadow: none;
@@ -2361,7 +2363,7 @@ console.warn = (...args) => {
     <label id="clearResetChkRow" style="display:flex;gap:8px;align-items:center;cursor:pointer;padding:8px 10px;border:1px solid var(--border);border-radius:8px;margin-bottom:6px;">
       <input type="checkbox" id="clearResetAlsoReset" style="flex-shrink:0;width:16px;height:16px;cursor:pointer;">
       <span style="font-size:13.5px;color:var(--text-2);line-height:1.4;">
-        <strong style="color:var(--text)">Vrátit presety na výchozí pozice?</strong>
+        <strong style="color:var(--text)">Vrátit všechna sedadla na výchozí pozice?</strong> (i ta bez fotky)
       </span>
     </label>
     <div class="modal-btns">
@@ -2757,11 +2759,109 @@ function _collectSlots() {
   };
 }
 
+// Stav slotů, který toto zařízení naposledy načetlo/uložilo. Z rozdílu proti němu se pozná,
+// která sedadla se změnila TADY. null = ulož vše (import zálohy).
+let _slotsBase = null;
+
+// Uloží sloty na server po JEDNOTLIVÝCH sedadlech: vezme aktuální stav serveru a přepíše jen
+// to, co se změnilo na tomto zařízení. Dřív se posílal celý kbelík, takže zařízení se starou
+// otevřenou stránkou vrátilo VŠECHNA sedadla na své staré pozice.
+function _srvPutSlots() {
+  if (!SERVER_MODE) return _srvPutQueue;
+  const mine = JSON.parse(JSON.stringify(_collectSlots()));
+  _srvPutQueue = _srvPutQueue.then(async () => {
+    try {
+      const url = `${API_BASE}/api/data/slots`;
+      let out = mine;
+      if (_slotsBase) {
+        const g = await fetch(url, { cache: 'no-store' });
+        if (!g.ok) throw new Error('HTTP ' + g.status);
+        const cur = (await g.json()).data;
+        if (cur) out = _mergeSlots(_slotsBase, mine, cur);
+      }
+      const r = await fetch(url, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(out) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      _slotsBase = mine;      // až po úspěchu — neuložené změny se pošlou příště znovu
+    } catch (e) {
+      try { logMsg('err', `Uložení pozic na server selhalo: ${e.message}`); } catch(_) {}
+      try { showToast('⚠️ Pozice se nepodařilo uložit na server'); } catch(_) {}
+    }
+  });
+  return _srvPutQueue;
+}
+
+// Trojcestné sloučení podle ČÍSLA sedadla (indexy se mohou lišit, když se mezitím změnil layout).
+function _mergeSlots(base, mine, cur) {
+  const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
+  const nums = L => L ? [...L.left, ...L.right].flatMap(r => Array.isArray(r) ? r : [...r.left, ...r.right]) : [];
+  const layout = same(mine.seatLayout, base.seatLayout) ? (cur.seatLayout || mine.seatLayout) : mine.seatLayout;
+  const nB = nums(base.seatLayout), nM = nums(mine.seatLayout), nC = nums(cur.seatLayout || mine.seatLayout);
+  const at = (arr, n, num) => { const i = n.indexOf(num); return (i >= 0 && arr) ? (arr[i] ?? null) : null; };
+  const out = {};
+  ['slotPresets', 'slotCoords', 'slotDefaultCoords'].forEach(f => {
+    out[f] = nums(layout).map(num => {
+      const m = at(mine[f], nM, num);
+      return same(m, at(base[f], nB, num)) ? at(cur[f], nC, num) : m;
+    });
+  });
+  // Přiřazení fotek jsou indexy do seznamu presetů → drží pohromadě, neslučují se po sedadlech.
+  const src = same(mine.slotAssignments, base.slotAssignments) && cur.slotAssignments ? [cur.slotAssignments, nC] : [mine.slotAssignments, nM];
+  out.slotAssignments = nums(layout).map(num => at(src[0], src[1], num));
+  out.seatLayout = layout;
+  return out;
+}
+
+// Načte změny z jiných zařízení: po návratu k appce (odemčení telefonu, přepnutí okna) a každých
+// 15 s, když se na serveru něco změnilo. Během skenu, tažení, úprav nebo dialogu se nesahá na nic.
+let _refreshing = false, _saving = 0, _srvVersion = null;
+const _dataKey = (S, P) => JSON.stringify([S && [S.slotAssignments, S.slotPresets, S.slotCoords, S.slotDefaultCoords, S.seatLayout], P && [P.cam1, P.cam2]]);
+async function _refreshFromServer() {
+  const busy = () => _saving || _scan.active || _dragState || _dragArm || _classicDrag || slotEditActive
+    || seatLayoutEditMode || document.querySelector('.modal-overlay.show');
+  if (!SERVER_MODE || !_slotsBase || _refreshing || busy()) return;
+  _refreshing = true;
+  try {
+    // Neuložené místní změny (předchozí zápis selhal) pošli dřív, než se načte server.
+    if (JSON.stringify(_collectSlots()) !== JSON.stringify(_slotsBase)) _srvPutSlots();
+    const queue = _srvPutQueue;
+    await queue;
+    if (JSON.stringify(_collectSlots()) !== JSON.stringify(_slotsBase)) return;
+    const d = await _srvGetAll();
+    if (!d.slots || busy() || queue !== _srvPutQueue) return;
+    if (_dataKey(d.slots, d.presets) === _dataKey(_collectSlots(), d.presets && { cam1: state.presets[1], cam2: state.presets[2] })) return;
+    await _hydrateFromServer(d);
+    if (JSON.stringify(d.slots.seatLayout) !== JSON.stringify(SEAT_LAYOUT)) { _lastRecalledSeat = null; _activeSlotIdx = null; }
+    SEAT_LAYOUT = _loadSeatLayout(); _rebuildSeatMaps();
+    slotPresets = slotCoords = slotDefaultCoords = slotAssignments = null;
+    loadSlotPresetsStorage();
+    if (!slotAssignments) slotAssignments = new Array(TOTAL_SEATS).fill(null);
+    if (d.presets) { state.presets[1] = dedupePresets(d.presets.cam1); state.presets[2] = dedupePresets(d.presets.cam2); }
+    _slotsBase = JSON.parse(JSON.stringify(_collectSlots()));
+    _fillUnassigned();
+    renderPresets();
+    if (seatLayoutActive) renderSeatLayout();
+    logMsg('info', 'Načteny změny z jiného zařízení.');
+  } catch (e) {
+    logMsg('err', 'Načtení čerstvých dat selhalo: ' + e.message);
+  } finally { _refreshing = false; }
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) _refreshFromServer(); });
+window.addEventListener('focus', _refreshFromServer);
+if (SERVER_MODE) setInterval(async () => {
+  if (document.hidden) return;
+  try {
+    const r = await fetch(`${API_BASE}/api/version`, { cache: 'no-store' });
+    if (!r.ok) return;
+    const v = await r.text();
+    if (v !== _srvVersion) { _srvVersion = v; await _refreshFromServer(); }
+  } catch (e) {}
+}, 15000);
+
 // Natáhne data ze serveru do localStorage/IndexedDB PŘED spuštěním load funkcí.
-async function _hydrateFromServer() {
+async function _hydrateFromServer(data) {
   if (!SERVER_MODE) return;
   let d;
-  try { d = await _srvGetAll(); }
+  try { d = data || await _srvGetAll(); }
   catch (e) { try { logMsg('err', 'Serverové úložiště nedostupné: ' + e.message); } catch(_){} return; }
   if (!d) return;
 
@@ -2810,6 +2910,7 @@ function openDB() {
 }
 
 async function savePresetsStorage() {
+  _saving++;   // ať mezitím obnova ze serveru nepřepíše právě ukládanou změnu
   try {
     const db = await openDB();
     const tx = db.transaction('presets', 'readwrite');
@@ -2820,12 +2921,12 @@ async function savePresetsStorage() {
     _srvPut('presets', { cam1: state.presets[1], cam2: state.presets[2] });
   } catch(e) {
     logMsg('err', 'Presety se nepodařilo uložit: ' + e.message);
-  }
+  } finally { _saving--; }
   // Ulož slotAssignments do localStorage
   try {
     if (slotAssignments) localStorage.setItem('ptz_slot_assignments', JSON.stringify(slotAssignments));
   } catch(e) {}
-  _srvPut('slots', _collectSlots());
+  _srvPutSlots();
 }
 
 // Odstraní duplicitní presety podle čísla (num) — obrana proti poškozeným datům
@@ -3233,7 +3334,7 @@ function renderPresets() {
         barTimer=setTimeout(()=>{
           bar.style.transition=`width ${HOLD_MS-DELAY_MS}ms linear`; bar.style.width='100%';
         }, DELAY_MS);
-        holdTimer=setTimeout(()=>{savePresetNow(cam,idx);card.classList.remove('saving');bar.style.transition='';bar.style.width='0%';},HOLD_MS);
+        holdTimer=setTimeout(()=>{holdTimer=null;const si=_seatOfPreset(idx);if(si>=0)_holdSaveSeat(si);else savePresetNow(cam,idx);card.classList.remove('saving');bar.style.transition='';bar.style.width='0%';},HOLD_MS);
       };
       const endHold=(e)=>{
         if(holdTimer){
@@ -3544,25 +3645,43 @@ function _setActive(cam, idx) {
   _markActive();
 }
 
+// Najede na sedadlo — JEDINÁ cesta pro plánek i detailní přehled fotek. Primárně po uložených
+// souřadnicích, preset kamery jen když souřadnice nejsou.
+function _recallSeat(si) {
+  const seatNum = SEAT_NUMBERS[si];
+  // V režimu výchozích pozic najeď na VÝCHOZÍ (baseline), jinak na pracovní souřadnice.
+  const dc = defaultPosMode && slotDefaultCoords ? slotDefaultCoords[si] : null;
+  const target = dc || (slotCoords ? slotCoords[si] : null);
+  if (target) {
+    _wsAbsMove(2, target);
+    logMsg('info', `Sedadlo ${seatNum}: najeto na ${dc ? 'výchozí ' : ''}souřadnice`);
+  } else {
+    const presetNum = (slotPresets && slotPresets[si] !== null && slotPresets[si] !== undefined) ? slotPresets[si] : seatNum;
+    sendCmd(2, 'gotopreset', presetNum);
+    logMsg('info', `Sedadlo ${seatNum}: preset #${presetNum}`);
+  }
+  resetPose(2);  // nové sedadlo = nový start → odznač pózu, ať jde rovnou kliknout Stojící/Sedící
+  _lastRecalledSeat = { si, seatNum };
+  _setActive(2, si);
+}
+
+// Sedadlo, na kterém je karta (fotka) z CAM2; -1 = karta není na žádném sedadle.
+function _seatOfPreset(idx) { return slotAssignments ? slotAssignments.indexOf(idx) : -1; }
+
 function recallPreset(cam,idx) {
   const p=state.presets[cam][idx]; if(!p) return;
-  sendCmd(cam,'gotopreset',p.num);
-  _lastRecalledPreset[cam] = idx;   // pro „Uložit preset" (ruční doladění)
-  resetPose(cam);
-  logMsg('info',`CAM${cam}: Vyvolán preset "${p.name}" (#${p.num})`);
-  // Animace v běžném preset gridu — přesný selektor s cam i idx
   const card=document.querySelector(`#presetsGrid${cam} .preset-card[data-cam="${cam}"][data-idx="${idx}"]`);
   if(card){card.classList.add('recalled');setTimeout(()=>card.classList.remove("recalled"),700);}
-  // Animace v seat layout gridu — jen pro cam2
-  if(cam===2){
-    const slotCard=document.querySelector(`#seatLayoutGrid2 .slot-card[data-idx="${idx}"]`);
-    if(slotCard){slotCard.classList.add('recalled');setTimeout(()=>slotCard.classList.remove("recalled"),700);}
-  }
-  if (cam === 1) _setActive(1, idx);
-  else {
-    const si = slotAssignments ? slotAssignments.indexOf(idx) : -1;
-    _setActive(2, si >= 0 ? si : null);
-  }
+  // Fotka sedadla → pozice SEDADLA. Číslo p.num je preset ze skenu, uložený při přiblížení
+  // na obličej → kamera by najela moc zblízka.
+  const si = cam === 2 ? _seatOfPreset(idx) : -1;
+  if (si >= 0) { _recallSeat(si); return; }
+  sendCmd(cam,'gotopreset',p.num);
+  _lastRecalledPreset[cam] = idx;   // pro „Uložit preset" (ruční doladění)
+  if (cam === 2) _lastRecalledSeat = null;   // ať „Uložit" nepřepíše dřív vybrané sedadlo
+  resetPose(cam);
+  logMsg('info',`CAM${cam}: Vyvolán preset "${p.name}" (#${p.num})`);
+  _setActive(cam, cam === 1 ? idx : null);
 }
 
 function savePresetNow(cam, idx) {
@@ -3602,28 +3721,37 @@ function saveLastPresetManual(cam) {
 // Poslední vyvolané sedadlo — aby „Uložit preset" vědělo, kam uložit ručně doladěnou pozici
 let _lastRecalledSeat = null;
 
-// Uloží aktuální (ručně doladěnou) polohu kamery do presetu posledního vyvolaného sedadla.
+// Uloží aktuální (ručně doladěnou) polohu kamery do posledního vyvolaného sedadla.
 // Scénář: klik na sedadlo → kamera najede → dolaď joystickem → „Uložit preset".
-function saveSeatPresetManual() {
+async function saveSeatPresetManual() {
   if (!_lastRecalledSeat) {
     logMsg('err', 'Uložit preset: nejdřív klikni na sedadlo (kamera na něj najede), dolaď joystickem a pak ulož.');
+    showToast('Nejdřív klikni na sedadlo, pak ulož');
     return;
   }
-  const { si, seatNum } = _lastRecalledSeat;
+  const ok = await _saveSeat(_lastRecalledSeat.si);
   const b = document.getElementById('savePresetBtn2');
-  const flash = () => { if (b) { b.classList.add('saved-flash'); setTimeout(() => b.classList.remove('saved-flash'), 700); } };
-  if (defaultPosMode) {
-    // Režim výchozích pozic — ulož jen VÝCHOZÍ souřadnice (nemění pracovní pozici ani preset kamery)
-    _captureSlotCoords(si, seatNum, true);
-    flash();
-    return;
-  }
+  if (ok && b) { b.classList.add('saved-flash'); setTimeout(() => b.classList.remove('saved-flash'), 700); }
+}
+
+// Podržení karty (2 s) uloží jen sedadlo, na které kamera právě najela — jinak by náhodné
+// podržení prstu zapsalo k sedadlu polohu úplně jiného místa.
+function _holdSaveSeat(si) {
+  if (_lastRecalledSeat && _lastRecalledSeat.si === si) return _saveSeat(si);
+  showToast('Nejdřív na sedadlo klikni, pak ulož');
+}
+
+// Uloží aktuální polohu kamery k sedadlu. V režimu výchozích pozic ji uloží jako VÝCHOZÍ
+// i pracovní — jinak by po odchodu z režimu sedadlo najíždělo na starou pracovní pozici.
+async function _saveSeat(si) {
+  const seatNum = SEAT_NUMBERS[si], asDefault = defaultPosMode;
   const presetNum = (slotPresets && slotPresets[si] !== null && slotPresets[si] !== undefined) ? slotPresets[si] : seatNum;
   sendCmd(2, 'setpreset', presetNum);                 // přepíše pozici v preset paměti kamery
-  if (slotPresets) { slotPresets[si] = presetNum; saveSlotPresetsStorage(); }
-  _captureSlotCoords(si, seatNum, false);             // uloží i VISCA souřadnice (sken po souřadnicích)
-  logMsg('info', `Sedadlo ${seatNum}: pozice přeuložena do presetu #${presetNum} (aktuální poloha kamery).`);
-  flash();
+  if (slotPresets && slotPresets[si] !== presetNum) { slotPresets[si] = presetNum; saveSlotPresetsStorage(); }
+  const ok = await _captureSlotCoords(si, seatNum, asDefault);
+  showToast(!ok ? `⚠️ Sedadlo ${seatNum}: NEULOŽENO — nepodařilo se přečíst polohu kamery, zkus to znovu`
+    : `Sedadlo ${seatNum}: ${asDefault ? 'výchozí pozice' : 'pozice'} uložena`);
+  return ok;
 }
 
 // Přepne režim nastavování výchozích pozic. V tomto režimu „Uložit preset" ukládá
@@ -3643,6 +3771,7 @@ function toggleDefaultPosMode() {
   if (banner) banner.style.display = defaultPosMode ? 'flex' : 'none';
   const grid = document.getElementById('seatLayoutGrid2');
   if (grid) grid.classList.toggle('default-pos-mode', defaultPosMode);
+  if (window.applyZoom) window.applyZoom();   // banner režimu ubere výšku
   logMsg('info', defaultPosMode
     ? 'Režim VÝCHOZÍCH pozic zapnut — klikni na sedadlo, dolaď joystickem a dej „Uložit výchozí".'
     : 'Režim výchozích pozic ukončen.');
@@ -3662,6 +3791,9 @@ function _applyResetSeatsToDefault() {
   }
   saveSlotCoordsStorage();
   logMsg('info', `Pracovní pozice vráceny na výchozí (${cnt} sedadel).`);
+  const missing = SEAT_NUMBERS.filter((_, i) => !slotDefaultCoords[i]);
+  if (missing.length) logMsg('info', `Bez uložené výchozí pozice (zůstala jejich pozice): ${missing.join(', ')}`);
+  showToast(`Na výchozí pozice vráceno ${cnt} z ${TOTAL_SEATS} sedadel` + (missing.length ? ` — ${missing.length} nemá výchozí pozici uloženou` : ''), 5000);
   return cnt;
 }
 
@@ -3999,6 +4131,7 @@ function importPresets(e) {
         _rebuildSeatMaps();
         _saveSeatLayout();
       }
+      _slotsBase = null;   // import = přepsat na serveru vše
       if (Array.isArray(data.slotAssignments)) {
         slotAssignments = _fitSeatArray(data.slotAssignments);
         try { localStorage.setItem('ptz_slot_assignments', JSON.stringify(slotAssignments)); } catch(e) {}
@@ -4018,7 +4151,7 @@ function importPresets(e) {
       // při importu jen zapíše do localStorage a nepushne). Tím Import = naplnění serveru.
       if (SERVER_MODE) {
         try { const st = JSON.parse(localStorage.getItem('ptz_settings') || 'null'); if (st) _srvPut('settings', st); } catch(e) {}
-        _srvPut('slots', _collectSlots());
+        _srvPutSlots();
       }
       renderPresets();
       if (window.applyZoom) window.applyZoom();
@@ -4255,7 +4388,7 @@ function _loadSeatLayout() {
 }
 function _saveSeatLayout() {
   try { localStorage.setItem('ptz_seat_layout', JSON.stringify(SEAT_LAYOUT)); } catch (e) {}
-  _srvPut('slots', _collectSlots());
+  _srvPutSlots();
 }
 
 let SEAT_LAYOUT = _loadSeatLayout();
@@ -4305,7 +4438,7 @@ function _remapSeatStorageByNumber(oldNums) {
   if (slotDefaultCoords) { slotDefaultCoords = remap(slotDefaultCoords); saveSlotDefaultCoordsStorage(); }
   if (slotAssignments)   { slotAssignments = remap(slotAssignments);
     try { localStorage.setItem('ptz_slot_assignments', JSON.stringify(slotAssignments)); } catch (e) {} }
-  _srvPut('slots', _collectSlots());
+  _srvPutSlots();
 }
 
 // Přidá sedadlo `seatNum` do bloku ('left'/'right'), na konec řady `rowIdx`.
@@ -4504,23 +4637,9 @@ function _makeViewSlotOld(seatNum) {
     // na kartě jsou potlačené preventDefaultem, takže recall karty se stejně nespustí.
     // Vždy po souřadnicích (coords-first), takže žádný gotopreset „do stropu".
     if (Date.now() - t < 600) {
-      // V režimu výchozích pozic najeď na VÝCHOZÍ (baseline), jinak na pracovní souřadnice.
-      const dc = defaultPosMode && slotDefaultCoords ? slotDefaultCoords[si] : null;
-      const wc = slotCoords ? slotCoords[si] : null;
-      const target = dc || wc;
-      if (target) {
-        _wsAbsMove(2, target);
-        logMsg('info', `Sedadlo ${seatNum}: najeto na ${dc ? 'výchozí ' : ''}souřadnice`);
-      } else {
-        const presetNum = (slotPresets && slotPresets[si] !== null) ? slotPresets[si] : seatNum;
-        sendCmd(2, 'gotopreset', presetNum);
-        logMsg('info', `Sedadlo ${seatNum}: preset #${presetNum}`);
-      }
-      resetPose(2);  // nové sedadlo = nový start → odznač pózu, ať jde rovnou kliknout Stojící/Sedící
+      _recallSeat(si);
       slot.classList.add('recalled');
       setTimeout(() => slot.classList.remove('recalled'), 600);
-      _lastRecalledSeat = { si, seatNum };
-      _setActive(2, si);
     }
     t = null;
   });
@@ -5281,39 +5400,39 @@ async function scanSingleSeat(si, seatNum) {
 
 function saveSlotPresetsStorage() {
   try { localStorage.setItem('ptz_slot_presets', JSON.stringify(slotPresets)); } catch(e) {}
-  _srvPut('slots', _collectSlots());
+  _srvPutSlots();
 }
 
 function saveSlotCoordsStorage() {
   try { localStorage.setItem('ptz_slot_coords', JSON.stringify(slotCoords)); } catch(e) {}
-  _srvPut('slots', _collectSlots());
+  _srvPutSlots();
 }
 
 function saveSlotDefaultCoordsStorage() {
   try { localStorage.setItem('ptz_slot_default_coords', JSON.stringify(slotDefaultCoords)); } catch(e) {}
-  _srvPut('slots', _collectSlots());
+  _srvPutSlots();
 }
 
 // Přečte aktuální absolutní pozici kamery (VISCA) a uloží ji jako souřadnice sedadla.
-// toDefault=true → uloží do VÝCHOZÍCH pozic (slotDefaultCoords), jinak do pracovních (slotCoords).
+// Vždy uloží pracovní pozici (slotCoords); toDefault=true navíc i VÝCHOZÍ (slotDefaultCoords).
+// Vrací true, když se polohu podařilo přečíst.
 async function _captureSlotCoords(slotIdx, seatNum, toDefault) {
   const pos = await _wsGetPos(2);
-  if (pos && typeof pos.pan !== 'undefined') {
-    const c = { pan: pos.pan, tilt: pos.tilt, zoom: pos.zoom };
-    if (toDefault) {
-      if (!slotDefaultCoords) slotDefaultCoords = new Array(TOTAL_SEATS).fill(null);
-      slotDefaultCoords[slotIdx] = c;
-      saveSlotDefaultCoordsStorage();
-      logMsg('info', `Sedadlo ${seatNum}: VÝCHOZÍ pozice uložena (pan ${pos.pan}, tilt ${pos.tilt}, zoom ${pos.zoom}).`);
-    } else {
-      if (!slotCoords) slotCoords = new Array(TOTAL_SEATS).fill(null);
-      slotCoords[slotIdx] = c;
-      saveSlotCoordsStorage();
-      logMsg('info', `Sedadlo ${seatNum}: souřadnice uloženy (pan ${pos.pan}, tilt ${pos.tilt}, zoom ${pos.zoom}).`);
-    }
-  } else {
+  if (!pos || typeof pos.pan === 'undefined') {
     logMsg('err', `Sedadlo ${seatNum}: souřadnice se nepodařilo přečíst (VISCA 1259).`);
+    return false;
   }
+  const c = { pan: pos.pan, tilt: pos.tilt, zoom: pos.zoom };
+  if (toDefault) {
+    if (!slotDefaultCoords) slotDefaultCoords = new Array(TOTAL_SEATS).fill(null);
+    slotDefaultCoords[slotIdx] = { ...c };
+    saveSlotDefaultCoordsStorage();
+  }
+  if (!slotCoords) slotCoords = new Array(TOTAL_SEATS).fill(null);
+  slotCoords[slotIdx] = c;
+  saveSlotCoordsStorage();
+  logMsg('info', `Sedadlo ${seatNum}: ${toDefault ? 'VÝCHOZÍ i pracovní pozice uložena' : 'souřadnice uloženy'} (pan ${pos.pan}, tilt ${pos.tilt}, zoom ${pos.zoom}).`);
+  return true;
 }
 
 function loadSlotPresetsStorage() {
@@ -5366,6 +5485,23 @@ function loadSlotPresetsStorage() {
 }
 
 
+// Karty, které nejsou na žádném sedadle, doplní do plánku. Karta ze skenu („Sedadlo N") patří
+// na SVÉ sedadlo; dřív šla na první volné, takže fotka skončila u cizího místa.
+function _fillUnassigned() {
+  const assigned = new Set(slotAssignments.filter(x => x !== null));
+  let si = 0;
+  state.presets[2].forEach((p, idx) => {
+    if (assigned.has(idx)) return;
+    const m = /^Sedadlo (\d+)$/.exec(p.name || '');
+    const own = m ? SEAT_NUM_TO_IDX[+m[1]] : undefined;
+    if (own !== undefined) { if (slotAssignments[own] === null) slotAssignments[own] = idx; return; }
+    while (si < TOTAL_SEATS && slotAssignments[si] !== null) si++;
+    if (si < TOTAL_SEATS) slotAssignments[si++] = idx;
+  });
+  // Automatické doplnění není změna uživatele → nesmí při příštím uložení přepsat server.
+  if (_slotsBase) _slotsBase.slotAssignments = [...slotAssignments];
+}
+
 function toggleSeatLayout() {
   seatLayoutActive = !seatLayoutActive;
   if (!seatLayoutActive && defaultPosMode) toggleDefaultPosMode(); // odchod ze seat layoutu ukončí režim výchozích
@@ -5382,16 +5518,7 @@ function toggleSeatLayout() {
     const total = getTotalSlots();
     if (!slotAssignments) slotAssignments = new Array(total).fill(null);
 
-    // Nové presety které ještě nejsou v žádném slotu — doplň na první volná místa
-    const assignedIdxs = new Set(slotAssignments.filter(x => x !== null));
-    const unassigned = state.presets[2]
-      .map((p, idx) => ({ p, idx }))
-      .filter(({ idx }) => !assignedIdxs.has(idx));
-    let si = 0;
-    for (const { idx } of unassigned) {
-      while (si < total && slotAssignments[si] !== null) si++;
-      if (si < total) { slotAssignments[si] = idx; si++; }
-    }
+    _fillUnassigned();
     grid.style.display  = 'none';
     empty.style.display = 'none';
     document.getElementById('slotEditGrid2').style.display = 'none';
@@ -5512,37 +5639,15 @@ function makePresetCardForSlot(presetIdx, slotIdx, seatNum) {
       bar.style.width = '100%';
     }, DELAY_MS);
     holdTimer = setTimeout(() => {
-      savePresetNow(cam, presetIdx);
+      holdTimer = null;
+      _holdSaveSeat(slotIdx);
       card.classList.remove('saving');
       card.classList.add('saved');
       setTimeout(() => card.classList.remove('saved'), 600);
       bar.style.transition = ''; bar.style.width = '0%';
     }, HOLD_MS);
   };
-  const endHold = (e) => {
-    if (!holdTimer) return;
-    clearTimeout(holdTimer); holdTimer = null;
-    clearTimeout(barTimer); barTimer = null;
-    const elapsed = Date.now() - holdStart;
-    bar.style.transition = ''; bar.style.width = '0%';
-    card.classList.remove('saving');
-    const slotGrid = document.getElementById('seatLayoutGrid2');
-    if (elapsed < 500 && e.type !== 'mouseleave' && !seatLayoutEditMode && !slotGrid.classList.contains('hide-mode')) {
-      // Recall primárně po VISCA souřadnicích (nezávislé na přepsané preset paměti);
-      // jen když souřadnice nejsou, fallback na preset kamery.
-      if (slotCoords && slotCoords[slotIdx]) {
-        _wsAbsMove(2, slotCoords[slotIdx]);
-        logMsg('info', `Sedadlo ${seatNum}: najeto na souřadnice`);
-      } else {
-        recallPreset(cam, presetIdx);
-      }
-      resetPose(2);  // nové sedadlo = nový start → odznač pózu, ať jde rovnou kliknout Stojící/Sedící
-      _lastRecalledSeat = { si: slotIdx, seatNum };
-      _setActive(2, slotIdx);
-      card.classList.add('recalled');
-      setTimeout(() => card.classList.remove('recalled'), 600);
-    }
-  };
+  const endHold = cancelHold;   // krátký klik = vyvolat řeší slot (_makeViewSlotOld)
   card.addEventListener('mousedown', startHold);
   card.addEventListener('mouseup',   endHold);
   card.addEventListener('mouseleave',endHold);
@@ -5726,7 +5831,7 @@ function _onDragEnd(e) {
 
   // Ulož do localStorage
   try { localStorage.setItem('ptz_slot_assignments', JSON.stringify(slotAssignments)); } catch(e) {}
-  _srvPut('slots', _collectSlots());
+  _srvPutSlots();
 
   // Pro každý slot kde se změnil preset — přepiš preset pozicí slotu
   _applySlotPresetsToChangedSlots(savedAssignments, previewAssign);
@@ -6886,7 +6991,11 @@ function closeHelp() {
   // async a stihne doplnit IP až po připojení) → server by měl prázdnou IP a
   // hlásil „IP adresa není nastavena". Připojení po loadSettings čte už vyplněný DOM.
   autoConnect();
+  // Layout sedadel se při startu skriptu načetl ještě PŘED hydratací → načti znovu. Jinak by
+  // zařízení se starým layoutem mělo pozice posunuté o přidaná/smazaná sedadla.
+  SEAT_LAYOUT = _loadSeatLayout(); _rebuildSeatMaps();
   loadSlotPresetsStorage();
+  _slotsBase = JSON.parse(JSON.stringify(_collectSlots()));
   loadPresets();
   if (SERVER_MODE) logMsg('info', 'Úložiště: server (' + API_BASE + ')');
 })();
@@ -7028,6 +7137,28 @@ logMsg('info','Klávesnice: W/A/S/D nebo šipky = Pan/Tilt CAM1, +/- = Zoom');
     return 40;
   }
 
+  // Největší velikost, při které se panel Komentáře vejde do okna i na VÝŠKU (bez scrollování).
+  // Na telefonu (<700 px) se výška neřeší — sedadla by byla moc malá na ťuknutí.
+  const MIN_FIT_C = 60; // sedadlo aspoň 45 px; v nižším okně se raději scrolluje
+  function _seatAvailH(gridEl) {
+    if (window.innerWidth < 700 || !gridEl) return Infinity;
+    const g = gridEl.getBoundingClientRect();
+    const panel = gridEl.closest('.panel--cam2').getBoundingClientRect();
+    const app = document.querySelector('.app');
+    const below = (panel.bottom - g.bottom) + (parseFloat(getComputedStyle(app).paddingBottom) || 0);
+    return window.innerHeight - (g.top + window.scrollY) - below;
+  }
+  function _seatTotalH(C, stacked) {
+    const { card, gap } = _dims(C);
+    const h = n => n * (Math.ceil(card * 0.75) + 1) + Math.max(0, n - 1) * gap;
+    const l = SEAT_LAYOUT.left.length, r = SEAT_LAYOUT.right.length;
+    return 16 + (stacked ? h(l) + 26 + h(r) : h(Math.max(l, r)));  // 16 = svislý padding gridu, 26 = mezera sektorů
+  }
+  function _fitH(C, stacked, availH) {
+    while (C > MIN_FIT_C && _seatTotalH(C, stacked) > availH) C--;
+    return C;
+  }
+
   function applyZoom() {
     const vw = window.innerWidth;
     const vh = window.innerHeight;
@@ -7056,9 +7187,12 @@ logMsg('info','Klávesnice: W/A/S/D nebo šipky = Pan/Tilt CAM1, +/- = Zoom');
       // Seat layout: když by sedadla vedle sebe byla moc malá (nečitelná fotka
       // ze skenu), přepni na STACKED — sektory pod sebe a sedadla zvětši.
       const sideActual = Math.round(card * 0.75);
+      const availH = _seatAvailH(gridEl);
+      card = _fitH(card, false, availH);
       if (sideActual < 64) {
-        stacked = true;
-        card = calcCardWStacked(seatAvail);
+        // Nízké okno: když by pod sebou vyšla menší než vedle sebe, nech je vedle sebe.
+        const below = _fitH(calcCardWStacked(seatAvail), true, availH);
+        if (below > card || _seatTotalH(card, false) > availH) { stacked = true; card = below; }
         // cam1Base zůstává na „vedle sebe" hodnotě, aby Pódium nepřeteklo.
       }
     }
@@ -7088,6 +7222,7 @@ logMsg('info','Klávesnice: W/A/S/D nebo šipky = Pan/Tilt CAM1, +/- = Zoom');
   }
 
   applyZoom();
+  window.addEventListener('load', applyZoom);   // po načtení písem se může změnit výška hlavičky
   window.addEventListener('resize', applyZoom);
   window.applyZoom = applyZoom;
 })();

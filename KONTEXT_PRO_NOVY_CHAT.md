@@ -82,7 +82,7 @@ ptz_server.py   (Python, systray app; HTTP appky :80 (APP_PORT), WS :8765, WHEP 
 
 ### CAM 1 — Pódium (levý panel)
 - Manuální ovládání (šipky, zoom, focus; hold = plynulý pohyb, klik = krátký pohyb 350ms) se od 19. 11. otevírá **ikonkou joysticku** (`#ctrlFloatBtn1`) jako **plovoucí okno** — viz sekce „Plovoucí okno manuálního ovládání" níže. Hlavička „PÓDIUM" byla odebrána.
-- Presety: karty s fotkou, klik = vyvolat preset, hold 2s = uložit aktuální polohu
+- Presety: karty s fotkou, klik = vyvolat preset, hold 2s = uložit aktuální polohu (u sedadel CAM2 jen na právě vyvolaném sedadle)
 - **Aktivní preset zůstává orámovaný** (obě kamery; `.active-preset`, `_setActive`/`_markActive`) — 3px rámeček v barvě horní linky panelu (CAM1 modrá, CAM2 oranžová). U CAM2 je zdrojem pravdy sedadlo (`_activeSlotIdx`). Zruší ho sken a tlačítko střed.
 - **Lišta presetů**: vlevo tlačítko **Uložit preset** (zelené, `saveLastPresetManual(1)` — uloží ruční doladění do posledního vyvolaného presetu), vpravo **ikonka joysticku** (`#ctrlFloatBtn1`, modrá — otevře plovoucí ovládání; umístěna vpravo jako u CAM2, kvůli úspoře vertikálního místa). *(„Přidat preset" na CAM1 bylo 7. 11. úplně odstraněno.)*
 - **5 pevných presetů** (`CAM1_FIXED`, `renderCam1FixedPresets`, **bez kontext menu, nemazatelné**) jako **ikonový pruh s malými mezerami (6px) a bez textových popisků** (jméno jen tooltip): Scénka sedící (2× pose-sedící) / Řečník nižší / Předsedající / Řečník vyšší / Scénka stojící (2× pose-stojící). Ikony 3 „osobních" presetů (`_cam1Icon`) = **jednotný panáček v saku s kravatou** (`_CAM1_SUIT`): předsedající + čárka (pultík) pod ním, vyšší + šipka nahoru vpravo, nižší + šipka dolů vlevo. Na úzkém okně se pruh zalomí **pod** tlačítko (`cam1-preset-layout` flex-wrap).
@@ -136,7 +136,7 @@ Původní pevný layout z jednacího hlediště (obnovený na žádost):
 
 Čísla sedadel = čísla presetů na CAM2 (přímé mapování).
 
-**Responsivní viewport (`applyZoom`):** velikost sedadla (`--card-w`) se dopočítává podle šířky okna. Na širokém okně oba bloky **vedle sebe**. Na úzkém (např. 1080p split-screen) by byly moc malé → **STACKED režim** (třída `seat-stacked` na `<html>`): bloky **pod sebou** (`.seat-hall-live` sloupec) a sedadla **zvětšená** (`calcCardWStacked`, strop `STACK_MAX_C`). CAM1 velikost (`--cam1-card-w`) je na stacked nezávislá (`cam1Base`).
+**Responsivní viewport (`applyZoom`):** velikost sedadla (`--card-w`) se dopočítává podle šířky okna a od 700 px i podle výšky, aby se panel vešel bez scrollování (`_seatAvailH`/`_fitH`, sedadlo min. 45 px). Na širokém okně oba bloky **vedle sebe**. Na úzkém (např. 1080p split-screen) by byly moc malé → **STACKED režim** (třída `seat-stacked` na `<html>`): bloky **pod sebou** (`.seat-hall-live` sloupec) a sedadla **zvětšená** (`calcCardWStacked`, strop `STACK_MAX_C`). CAM1 velikost (`--cam1-card-w`) je na stacked nezávislá (`cam1Base`).
 
 **Vycentrování sektorů:** řady v obou blocích jsou vycentrované (symetrická pyramida, `align-items:center`, odsazení `INDENT_L/R` = 0), celá skupina je vycentrovaná v panelu. **Výjimka: řada [0,1]** zůstává vlevo (`align-self:flex-start`).
 
@@ -182,6 +182,12 @@ Původní pevný layout z jednacího hlediště (obnovený na žádost):
 ---
 
 ## Úložiště dat
+
+**Pozice sedadel (od 28. 12.):** plánek i přehled fotek najíždějí přes `_recallSeat(si)` (souřadnice, preset jen jako záloha) a ukládají přes `_saveSeat(si)`; v režimu výchozích pozic se uloží výchozí i pracovní.
+
+**Víc zařízení:** `slots` se ukládají přes `_srvPutSlots()` — načte stav serveru a přepíše jen sedadla změněná tady (`_mergeSlots`, základ `_slotsBase`). Cizí změny načte `_refreshFromServer()` po návratu na stránku nebo do 15 s (`GET /api/version`). `presets` se ukládají celé, platí poslední zápis.
+
+**Aktualizace na sálovém PC:** nahradit jen soubory appky (HTML, `ptz_server.py`), složku `ptz_data/` nechat; pak restart serveru a obnovení stránky na všech zařízeních.
 
 **SERVER_MODE (http://…/, port 80):** zdroj pravdy je server — složka `ptz_data/`, 4 JSON kbelíky.
 Appka si je při startu natáhne (`_hydrateFromServer`) do localStorage/IndexedDB a při každém

@@ -71,6 +71,7 @@ ptz_server.py   (Python, systray app; HTTP appky :80 (APP_PORT), WS :8765, WHEP 
 | `SL Meeting_Ovládání PTZ kamer.html` | Hlavní appka (~5300 řádků), standalone HTML |
 | `ptz_server.py` | Python WebSocket server + MediaMTX manager |
 | `mediamtx.exe` + `mediamtx.yml` | RTSP→WebRTC konvertor (vedle ptz_server.py) |
+| `.claude/agents/ptz-checker.md` | Nezávislý revizor pro Claude Code (jen čte a hlásí) — spouštět v nové session |
 
 **Instalace:** `pip install websockets pillow pystray`.
 

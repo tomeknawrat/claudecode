@@ -1,5 +1,5 @@
 // Pravidla hry. Modul nic neví o síti: room.js mu předává akce hráčů a stará se o časomíru.
-import { OPEN, YESNO, TOPICS } from './questions.js';
+import { OPEN, YESNO } from './questions.js';
 import { isCorrect, initials } from './answers.js';
 import { SIZE, winningGroup } from './board.js';
 
@@ -10,7 +10,7 @@ const TIERS = { lehka: [[1], [2], [3]], mix: [[1, 2, 3]], tezka: [[3], [2], [1]]
 export class Game {
   constructor(random = Math.random) {
     this.random = random;
-    this.settings = { difficulty: 'mix', time: 45, topics: TOPICS.map((t) => t.id) };
+    this.settings = { difficulty: 'mix', time: 45 };
     this.used = new Set();
     this.wins = [0, 0];
     this.phase = 'lobby'; // lobby → pick → answer → (steal) → result → pick … → over
@@ -25,14 +25,10 @@ export class Game {
     this.winCells = [];
   }
 
-  configure({ difficulty, time, topics }) {
+  configure({ difficulty, time }) {
     if (this.phase !== 'lobby' && this.phase !== 'over') return false;
     if (DIFFICULTIES.includes(difficulty)) this.settings.difficulty = difficulty;
     if (TIMES.includes(time)) this.settings.time = time;
-    if (Array.isArray(topics)) {
-      const valid = TOPICS.map((t) => t.id).filter((id) => topics.includes(id));
-      if (valid.length) this.settings.topics = valid;
-    }
     return true;
   }
 
@@ -62,9 +58,7 @@ export class Game {
   }
 
   drawOpen() {
-    const { topics, difficulty } = this.settings;
-    const pool = OPEN.filter((q) => topics.includes(q.topic));
-    return this.draw(TIERS[difficulty].map((levels) => pool.filter((q) => levels.includes(q.level))));
+    return this.draw(TIERS[this.settings.difficulty].map((levels) => OPEN.filter((q) => levels.includes(q.level))));
   }
 
   pick(player, cell) {

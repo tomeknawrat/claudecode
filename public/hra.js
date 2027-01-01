@@ -167,8 +167,7 @@ function settingsView(s) {
   const dis = s.host ? '' : 'disabled';
   const chip = (key, value, label, on) => `<button class="chip" type="button" data-set="${key}" data-value="${value}" aria-pressed="${on}" ${dis}>${label}</button>`;
   return `<fieldset><legend>Obtížnost</legend><div class="chips">${Object.entries(DIFF).map(([v, l]) => chip('difficulty', v, l, s.settings.difficulty === v)).join('')}</div></fieldset>
-    <fieldset><legend>Čas na odpověď</legend><div class="chips">${[20, 30, 45, 60, 0].map((v) => chip('time', v, v ? `${v} s` : 'Bez limitu', s.settings.time === v)).join('')}</div></fieldset>
-    <fieldset><legend>Témata</legend><div class="chips">${info.topics.map((t) => chip('topics', t.id, t.name, s.settings.topics.includes(t.id))).join('')}</div></fieldset>`;
+    <fieldset><legend>Čas na odpověď</legend><div class="chips">${[20, 30, 45, 60, 0].map((v) => chip('time', v, v ? `${v} s` : 'Bez limitu', s.settings.time === v)).join('')}</div></fieldset>`;
 }
 function lobbyView(s) {
   const link = `${location.origin}/?hra=${s.code}`;
@@ -313,10 +312,7 @@ function activate(target) {
   const { do: action, set, value, yes, cell } = el.dataset;
   if (action) ACTIONS[action](el);
   else if (yes) answer(yes === '1');
-  else if (set === 'topics') {
-    const now = state.settings.topics;
-    send({ type: 'settings', topics: now.includes(value) ? now.filter((t) => t !== value) : [...now, value] });
-  } else if (set) send({ type: 'settings', [set]: set === 'time' ? Number(value) : value });
+  else if (set) send({ type: 'settings', [set]: set === 'time' ? Number(value) : value });
   else if (cell) send({ type: 'pick', cell: Number(cell) });
 }
 app.addEventListener('click', (e) => activate(e.target));

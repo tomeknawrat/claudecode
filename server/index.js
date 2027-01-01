@@ -1,0 +1,87 @@
+import http from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { extname, normalize as normalizePath, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { WebSocketServer } from 'ws';
+import QRCode from 'qrcode';
+import { Room, rooms, sweep } from './room.js';
+import { OPEN, YESNO, TOPICS } from './questions.js';
+
+const PUBLIC = fileURLToPath(new URL('../public/', import.meta.url));
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' };
+const HEADERS = {
+  'X-Content-Type-Options': 'nosniff',
+  'Referrer-Policy': 'no-referrer',
+  'Content-Security-Policy': "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ws: wss:; frame-ancestors 'none'",
+};
+
+const server = http.createServer(async (req, res) => {
+  const send = (status, body, type = 'text/plain; charset=utf-8', cache = 'no-cache') => {
+    res.writeHead(status, { ...HEADERS, 'Content-Type': type, 'Cache-Control': cache });
+    res.end(body);
+  };
+  try {
+    const url = new URL(req.url, 'http://localhost');
+    if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, 'Nepovolená metoda');
+    if (url.pathname === '/zdravi') return send(200, 'ok');
+    if (url.pathname === '/info.json') return send(200, JSON.stringify({ topics: TOPICS.map(({ id, name }) => ({ id, name })), open: OPEN.length, yesno: YESNO.length }), 'application/json');
+    if (url.pathname === '/qr.svg') {
+      const text = url.searchParams.get('t') ?? '';
+      if (!/^https?:\/\/.{1,200}$/.test(text)) return send(400, 'Chybná adresa');
+      return send(200, await QRCode.toString(text, { type: 'svg', margin: 1 }), 'image/svg+xml');
+    }
+    const path = normalizePath(decodeURIComponent(url.pathname)).replace(/^[/\\]+/, '') || 'index.html';
+    if (path.startsWith('..') || !TYPES[extname(path)]) return send(404, 'Nenalezeno');
+    const body = await readFile(join(PUBLIC, path));
+    return send(200, body, TYPES[extname(path)], extname(path) === '.woff2' ? 'public, max-age=31536000, immutable' : 'no-cache');
+  } catch (err) {
+    if (err instanceof URIError || err.code === 'ERR_INVALID_URL') return send(400, 'Chybná adresa');
+    if (err.code !== 'ENOENT' && err.code !== 'EISDIR' && err.code !== 'ERR_INVALID_ARG_VALUE') console.error(err);
+    return send(404, 'Nenalezeno');
+  }
+});
+
+const wss = new WebSocketServer({ server, path: '/ws', maxPayload: 32 * 1024 });
+
+wss.on('connection', (socket) => {
+  socket.alive = true;
+  socket.room = null;
+  let budget = 120; // ochrana proti zahlcení: nejvýš 120 zpráv za 10 sekund
+  const refill = setInterval(() => { budget = 120; }, 10_000);
+  const fail = (code, message) => socket.send(JSON.stringify({ type: 'error', code, message }));
+
+  socket.on('pong', () => { socket.alive = true; });
+  socket.on('error', () => {});
+  socket.on('message', (data) => {
+    if (--budget < 0) return socket.close(4008, 'Příliš mnoho zpráv');
+    let msg;
+    try { msg = JSON.parse(data); } catch { return undefined; }
+    if (!msg || typeof msg !== 'object') return undefined;
+    if (msg.type === 'ping') return undefined;
+    if (msg.type === 'create' || msg.type === 'join') {
+      if (socket.room) socket.room.leave(socket);
+      const room = msg.type === 'create' ? Room.create() : rooms.get(String(msg.code ?? '').toUpperCase());
+      if (!room) return msg.type === 'create' ? fail('full', 'Server je teď plný, zkuste to za chvíli.') : fail('missing', 'Místnost s tímto kódem neexistuje nebo už skončila.');
+      const problem = room.join(socket, msg);
+      return problem ? fail('full', problem) : undefined;
+    }
+    if (msg.type === 'leave') return socket.room?.leave(socket, true);
+    return socket.room?.handle(socket, msg);
+  });
+  socket.on('close', () => {
+    clearInterval(refill);
+    socket.room?.leave(socket);
+  });
+});
+
+setInterval(() => {
+  for (const socket of wss.clients) {
+    if (!socket.alive) { socket.terminate(); continue; }
+    socket.alive = false;
+    socket.ping();
+  }
+  sweep();
+}, 25_000).unref();
+
+const port = Number(process.env.PORT) || 3000;
+server.listen(port, '0.0.0.0', () => console.log(`Hra běží na http://localhost:${port} (${OPEN.length} otázek, ${YESNO.length} ANO/NE)`));

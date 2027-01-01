@@ -1,0 +1,80 @@
+# První křesťané, dopisy a Zjevení
+1|Jak se jmenuje svátek, o kterém dostali učedníci svatý duch?|Letnice|44:2:1-4|svátek letnic;svátek týdnů
+2|Kolik lidí bylo pokřtěno o Letnicích roku 33?|Tři tisíce|44:2:41|3000;asi tři tisíce;3 tisíce;3 000
+2|Kdo byl vybrán jako apoštol místo Jidáše?|Matyáš|44:1:26|mattias;matěj;matias
+3|Jak se jmenoval druhý muž, o kterém se losovalo spolu s Matyášem?|Josef Barsabáš|44:1:23|josef;barsabáš;justus;josef barsabas
+2|Který muž lhal apoštolům o ceně prodaného pole?|Ananiáš|44:5:1-3|ananiaš;ananias
+2|Jak se jmenovala Ananiášova manželka?|Safira|44:5:1|sapfira;zafira
+2|Který učitel Zákona poradil Sanhedrinu, aby nechal apoštoly být?|Gamaliel|44:5:34-38|gamáliel
+1|Kdo byl první křesťanský mučedník?|Štěpán|44:7:59-60|stefan;štefan
+2|Jakým způsobem byl Štěpán zabit?|Kamenování|44:7:58|ukamenování;ukamenován;kamenováním
+2|Který evangelista vysvětlil Písmo etiopskému dvořanovi?|Filip|44:8:26-35
+3|Kterou knihu četl etiopský dvořan ve voze?|Izajáš|44:8:28|izaiáš;kniha izajáš;izajáše
+2|Který muž chtěl od apoštolů koupit moc udělovat svatý duch?|Šimon|44:8:18|šimon mág;simon;šimon kouzelník
+1|Jak se jinak jmenoval apoštol Pavel?|Saul|44:13:9|saulus;šavel;saul z tarsu
+1|Do kterého města cestoval Saul, když ho oslepilo světlo?|Damašek|44:9:3|do damašku
+2|Ze kterého města pocházel apoštol Pavel?|Tarsus|44:21:39|tarz;tars
+2|Který učedník v Damašku vrátil Saulovi zrak?|Ananiáš|44:9:17|ananiaš;ananias
+2|Co vyráběl apoštol Pavel, když pracoval s Aquilou?|Stany|44:18:2-3|stan;výroba stanů;stanař
+2|Kterou ženu Petr vzkřísil v Joppe?|Tabitha|44:9:36-41|dorkas;tabita
+2|Který římský setník se stal jedním z prvních nežidovských křesťanů?|Kornélius|44:10:1|kornelius
+3|U koho byl Petr v Joppe ubytovaný? Byl to koželuh.|Šimon|44:10:6|koželuh šimon;simon
+2|Který král dal popravit apoštola Jakuba?|Herodes|44:12:1-2|herodes agrippa;herodés
+2|Kdo vysvobodil Petra z vězení?|Anděl|44:12:7|jehovův anděl
+3|Která služka přišla otevřít Petrovi, když byl osvobozen z vězení?|Rhode|44:12:13|rode;rhoda;rhodé
+1|V kterém městě se učedníci začali poprvé nazývat křesťané?|Antiochie|44:11:26|antiochia;syrská antiochie
+2|Kdo šel s Pavlem na první misionářskou cestu?|Barnabáš|44:13:2|barnabas
+3|Který ostrov navštívili Pavel a Barnabáš na začátku první cesty?|Kypr|44:13:4
+3|Který kouzelník na Kypru oslepl, když odporoval Pavlovi?|Elymas|44:13:8-11|elymás;bar ježíš;elymas
+3|Který prokonzul na Kypru uvěřil?|Sergius Paulus|44:13:7-12|sergius;paulus;sergius pavel
+3|Za kterého boha považovali lidé v Lystře Pavla?|Hermes|44:14:12|hermés;merkur
+3|Za kterého boha považovali lidé v Lystře Barnabáše?|Zeus|44:14:12|dia;jupiter
+2|Která prodavačka purpuru byla pokřtěna ve Filipech?|Lydie|44:16:14-15|lýdie;lydia
+2|S kým byl Pavel ve vězení ve Filipech, kde zpívali Bohu?|Silas|44:16:25|sílas;silván;silvanus
+2|Co otřáslo vězením, kde byl Pavel ve Filipech?|Zemětřesení|44:16:26|velké zemětřesení
+2|Který mladík z Lystry se přidal k Pavlovi? Jeho matka byla Židovka a otec Řek.|Timoteus|44:16:1-3|timotej;timoteos
+2|Jak se jmenovala Timoteova babička?|Lois|55:1:5|loida;loidé;lóis
+3|Jak se jmenovala Timoteova matka?|Euniké|55:1:5|eunika;eunice;eunike
+2|Lidé ve kterém městě pečlivě zkoumali Písmo, jestli to, co slyší, je pravda?|Beroa|44:17:10-11|beroia;berea;beroe;berója;beroja;beroea
+2|Ve kterém městě mluvil Pavel na Areopagu?|Atény|44:17:22|athény;v aténách
+2|Která manželka Aquily pomáhala Pavlovi?|Priscilla|44:18:2|priska;priscila
+3|Který výmluvný muž z Alexandrie uměl dobře používat Písmo?|Apollos|44:18:24|apolo;apollo
+2|Bohyni jakého jména uctívali v Efezu?|Artemis|44:19:28|artemida;artemidu;diana
+3|Který stříbrotepec vyvolal v Efezu nepokoje?|Demetrios|44:19:24-29|demetrius
+2|Který mladík usnul při Pavlově řeči a spadl z okna?|Eutychos|44:20:9|eutychus
+2|U kterého ostrova Pavel ztroskotal cestou do Říma?|Malta|44:28:1|melita
+2|Co Pavla na Maltě uštklo?|Zmije|44:28:3|had
+2|Ke komu se Pavel odvolal při soudu?|Císař|44:25:11|k císaři;caesar;césar
+3|Který místodržitel nechal Pavla dva roky ve vězení, protože čekal úplatek?|Felix|44:24:26-27|félix
+3|Který král Pavlovi řekl, že by ho za chvíli přesvědčil, aby se stal křesťanem?|Agrippa|44:26:28|herodes agrippa;agripa
+2|Který lékař napsal knihu Skutky?|Lukáš|51:4:14
+2|Komu napsal Pavel dopis kvůli uprchlému otrokovi?|Filemon|57:1:1|filémon;filemonovi
+2|Jak se jmenoval uprchlý otrok, kterého Pavel poslal zpátky?|Onesimus|57:1:10|onezim;onesimos;onézimos
+2|Kterého spolupracovníka nechal Pavel na Krétě?|Titus|56:1:4-5|tit;titos
+1|Která vlastnost je podle Pavla větší než víra a naděje?|Láska|46:13:13
+2|Co podle Pavla trochu nakvasí celé těsto?|Kvas|46:5:6|trocha kvasu;kvásek;droždí
+2|Co je podle 1. Timoteovi kořenem mnoha špatných věcí?|Láska k penězům|54:6:10|láska k penezum;peníze
+2|Která část duchovní výzbroje představuje víru?|Štít|49:6:16|velký štít;štít víry
+2|Která část duchovní výzbroje představuje naději na záchranu?|Přilba|52:5:8|helma;přílba;přilba záchrany
+2|Co je „mečem ducha“?|Boží slovo|49:6:17|bible;slovo boží;písmo
+3|Která vlastnost je v 5. kapitole Galaťanům uvedena jako druhá složka ovoce ducha, hned po lásce?|Radost|48:5:22
+2|Kterou malou část těla Jakub přirovnal k ohni?|Jazyk|59:3:6
+2|Komu se máme postavit na odpor, aby od nás utekl?|Ďábel|59:4:7|satan;ďáblovi;dábel
+2|Ke kterému zvířeti přirovnal Petr Ďábla?|Lev|60:5:8|řvoucí lev;řvoucímu lvu
+2|Kdo podle 1. Jana 4:8 je láska?|Bůh|62:4:8|jehova;bůh jehova
+3|O čí tělo se přel archanděl Michael s Ďáblem?|Mojžíš|65:1:9|mojžíšovo;mojžíšovo tělo
+2|Na kterém ostrově dostal Jan Zjevení?|Patmos|66:1:9|patmós
+2|Kolika sborům v Asii byla poslána kniha Zjevení?|Sedm|66:1:4|7;sedmi
+3|Který sbor nebyl ani studený, ani horký?|Laodicea|66:3:14-16|laodikea;laodikeia;laodikeja;v laodiceji
+3|Který sbor opustil lásku, kterou měl na začátku?|Efez|66:2:1-4|efezský
+2|Jakou barvu měl první kůň ze Zjevení?|Bílá|66:6:2|bílou;bílý
+2|Jakou barvu měl druhý kůň ze Zjevení, jehož jezdec odebral zemi mír?|Ohnivě červená|66:6:4|červená;rudá;ohnivá;ohnivě rudá;ohnivě červený;červený;rudý
+3|Jak se jmenoval jezdec na bledém koni?|Smrt|66:6:8
+2|Kdo vedl v nebi válku proti drakovi?|Michael|66:12:7|michal;archanděl michael
+2|Kdo je „prahad“ ze Zjevení?|Satan|66:12:9|ďábel;satan ďábel;dábel
+2|Jaké je číslo divokého zvířete ze Zjevení?|Šest set šedesát šest|66:13:18|666;šestsetšedesátšest;šest set šedesát šest
+2|Jak se jmenuje místo „války velkého dne Boha Všemohoucího“?|Armagedon|66:16:14-16|harmagedon;armageddon
+2|Jak se jmenuje symbolická nevěstka ve Zjevení?|Velký Babylon|66:17:5|babylon velký;babylón veliký;babylon;babylon veliký
+2|Na kolik let bude svázán Satan?|Tisíc|66:20:2|1000;tisíc let;1000 let
+2|Kolik je těch, kdo stojí s Beránkem na hoře Sion?|Sto čtyřicet čtyři tisíc|66:14:1|144000;144 000;144 tisíc
+1|Co Bůh setře lidem z očí?|Slzy|66:21:4|každou slzu;slza;slzu

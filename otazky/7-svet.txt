@@ -1,0 +1,63 @@
+# Biblický svět, pojmy a moudrost
+1|Jaké je Boží jméno?|Jehova|19:83:18
+1|Jak se jmenuje první kniha Bible?|První Mojžíšova|d:1001061171|genesis;1. mojžíšova;1 mojžíšova;mojžíšova;1mojžíšova;1. mojžíšova kniha
+1|Jak se jmenuje poslední kniha Bible?|Zjevení|d:1001061171|zjevení janovo;apokalypsa
+2|Kolik knih má Bible?|Šedesát šest|d:1001061171|66
+2|Kterým jazykem byla napsána většina Hebrejských písem?|Hebrejština|d:1001061203|hebrejsky;hebrejštinou;starohebrejština
+2|Která biblická kniha obsahuje 150 posvátných písní?|Žalmy|19:150:1|žalm;kniha žalmů
+2|Který král složil mnoho žalmů, například žalm „Jehova je můj pastýř“?|David|19:23:1|david
+2|Kdo podle 23. žalmu pase Davida?|Jehova|19:23:1|bůh;pastýř jehova
+2|Čím je podle Žalmu 119 Boží slovo pro naše nohy?|Lampa|19:119:105|svítilna;světlo
+2|Od kterého hmyzu se má učit lenoch?|Mravenec|20:6:6|od mravence;mravenci
+2|Co podle Přísloví předchází pádu?|Pýcha|20:16:18|domýšlivost;domýšlivý duch;arogance
+2|Co podle Přísloví odvrátí vztek?|Mírná odpověď|20:15:1|laskavá odpověď;vlídná odpověď;odpověď
+2|Bázeň před kým je začátkem moudrosti?|Jehova|20:9:10|před jehovou;bůh;jehovou
+3|Nad jakou ozdobu má podle Přísloví větší cenu schopná manželka?|Korály|20:31:10|korál
+2|Kdo složil tři tisíce přísloví?|Šalomoun|11:4:30-32|šalamoun
+3|Čí výroky obsahuje 30. kapitola Přísloví?|Agur|20:30:1|agúr;agura
+3|Čí matka ho učila to, co je napsáno v 31. kapitole Přísloví?|Lemuel|20:31:1|král lemuel;lemuél
+2|Ke kterému ptáku Izajáš přirovnal ty, kdo doufají v Jehovu a neunaví se?|Orel|23:40:31|orli;orlovi;orlové
+3|Kterého vodního tvora z knihy Job nejde chytit na udici?|Leviatan|18:41:1|krokodýl;leviathan
+2|Který velký pták se směje koni i jezdci?|Pštros|18:39:13-18|pštrosice;samice pštrosa
+2|Které město bylo hlavním městem severního izraelského království?|Samaří|11:16:29|samařsko;samaria;samari
+2|Ve kterém městě stál chrám, který postavil Šalomoun?|Jeruzalém|14:3:1|jeruzalem
+3|Jak dnes říkáme Solnému moři, do kterého se vlévá Jordán?|Mrtvé moře|d:1001061226|mrtvé
+2|Jak se jmenuje moře, po kterém Ježíš často plul s učedníky?|Galilejské moře|40:4:18|galilejské;genezaretské jezero;tiberiadské moře
+3|Která hora je v Bibli nazvaná Sirjon a ležela na severu Izraele?|Hermon|5:3:8-9|hora hermon;hermón
+2|Jak se nazývala přenosná stavba pro uctívání Boha v pustině?|Svatostánek|2:26:1|stánek;stan setkání;svatyně
+2|Jak se nazývala nejvnitřnější místnost svatostánku?|Nejsvětější|2:26:33|svatyně svatých;velesvatyně;nejsvětější místnost
+2|Kdo směl jednou za rok vejít do Nejsvětější?|Velekněz|3:16:2;58:9:7|nejvyšší kněz
+2|Která římská stříbrná mince odpovídala jednodenní mzdě?|Denár|d:1001061236|denáry;denar
+2|Jak se jmenovala židovská měděná mince, kterou darovala chudá vdova?|Lepton|d:1001061236|lepta
+2|Která jednotka váhy a peněz u Izraelitů vážila asi 11,4 gramu?|Šekel|d:1001061236|šekely
+3|Kolik šekelů měla jedna mina?|Padesát|d:1001061236|50
+3|Kolik min měl jeden talent?|Šedesát|d:1001061236|60
+2|Jak se nazývala míra délky od lokte po špičku prostředníku?|Loket|d:1001061175|lokty
+2|V kterém hebrejském měsíci se slavil Pesach?|Nisan|d:1001061237|abib;nísan
+3|V kterém hebrejském měsíci byl Den smíření?|Tišri|d:1001061237|etanim;tišrí
+3|Jak se jmenuje dvanáctý měsíc židovského kalendáře, kdy se slaví Purim?|Adar|17:9:17-26|ádar
+2|Jak se jmenuje den, kdy velekněz obětoval za hříchy celého národa?|Den smíření|3:23:27-28|jom kippur;jom kipur
+2|Jak se nazýval každý padesátý rok, kdy se v Izraeli vyhlašovala svoboda?|Jubilejní rok|3:25:10|jubileum;milostivé léto;jubilejní;rok jubilea
+1|Jak se jmenoval týdenní den odpočinku u Izraelitů?|Sabat|2:20:8|šabat;sobota
+2|Jak se nazýval židovský nejvyšší soud v Jeruzalémě?|Sanhedrin|d:1001061175|sanhedrín;synedrium;velerada
+2|Která židovská náboženská skupina nevěřila ve vzkříšení?|Saduceové|44:23:8|saduceus;saducej
+2|Která židovská skupina přísně dodržovala tradice a často odporovala Ježíšovi?|Farizeové|41:7:3|farizeus;farizej
+2|Jak se nazývala budova, kde se Židé scházeli k četbě Písma a modlitbám?|Synagoga|d:1001061175|synagóga
+2|Jak se nazývali ti, kdo skládali slib a nesměli pít víno ani si stříhat vlasy?|Nazirejci|4:6:2-5|nazirej;nazirejec;nazireové;nazíři
+2|Jakým slovem se vyjadřuje souhlas na konci modlitby?|Amen|d:1001061175|ámen
+2|Který hebrejský výraz se překládá jako „chvalte Jah“?|Haleluja|66:19:1|aleluja;hallelujah;halelujah
+2|Které řecké slovo označuje společný hrob lidstva?|Hádes|d:1001061175|hades
+3|Jaké hebrejské slovo odpovídá řeckému slovu hádes?|Šeol|d:1001061175|šeól;sheol
+2|Které řecké jméno údolí Hinnom symbolizuje úplné zničení?|Gehenna|d:1001061175|gehena
+3|Jak se jmenoval Ábelův a Setův synovec, první syn Kaina?|Enoch|1:4:17|henoch
+3|Které předměty nosil velekněz v náprsníku spolu s urim?|Tumim|2:28:30|thummim;tummim;tummím
+2|Jaká voňavá pryskyřice se pálila na oltáři?|Kadidlo|2:30:7
+2|Kolik kmenů měl izraelský národ?|Dvanáct|1:49:28|12
+2|Který kmen nedostal v Zaslíbené zemi dědičné území?|Levi|6:13:33|lévi;levité
+1|Kdo byl stvořitelem nebe a země?|Bůh|1:1:1|jehova;bůh jehova
+1|Který den podle 1. Mojžíšovy Bůh začal odpočívat?|Sedmý|1:2:2|sedmý den;7
+3|Jak se odborně označují čtyři hebrejská písmena Božího jména?|Tetragram|d:1001061204|tetragrammaton;tetragramaton
+2|Která světová velmoc podle Daniela následovala po Babylonu?|Médo-Persie|d:1001061229|médo persie;persie;medopersie;médopersie
+2|Která světová velmoc zničila Jeruzalém v roce 70 n. l.?|Řím|d:1001061229|římané;římská říše
+3|Který řecký panovník dobyl Persii v roce 331 př. n. l.?|Alexandr Veliký|d:1001061229|alexandr makedonský;alexandr
+2|Co doslova znamenají tituly Mesiáš a Kristus?|Pomazaný|d:1001061175|boží pomazaný;ten pomazaný

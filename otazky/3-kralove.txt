@@ -1,0 +1,80 @@
+# Králové a království
+1|Jak se jmenoval první izraelský král?|Saul|9:11:15|saúl
+2|Jak se jmenovala matka proroka Samuela?|Hana|9:1:20|anna;channa;hanna
+2|Který velekněz vychovával Samuela ve svatostánku?|Eli|9:3:1|élí;heli;éli
+3|Jak se jmenoval Eliho syn, který byl stejně špatný jako jeho bratr Pinechas?|Chofni|9:1:3|ofni;hofni;chofní
+3|Jak se jmenoval Samuelův otec?|Elkana|9:1:19-20|elkána
+1|Který chlapec v noci slyšel, jak ho Jehova volá jménem?|Samuel|9:3:4|samuél
+2|Který národ ukořistil truhlu smlouvy za Eliho dnů?|Filištíni|9:5:1|filištínci;pelištejci;filištínský
+2|Co hledal Saul, když se poprvé setkal se Samuelem?|Oslice|9:9:3|otcovy oslice;osly;osli;ztracené oslice
+2|Jak se jmenoval Saulův otec?|Kiš|9:9:1-2|kíš
+2|Ze kterého kmene pocházel král Saul?|Benjamín|9:9:21|benjamin;z kmene benjamín
+1|Který pastýř se stal izraelským králem po Saulovi?|David|10:5:3-4
+2|Jak se jmenoval Davidův otec?|Jišai|9:16:1|izaj;jesse;jišaj;isai
+1|Na který hudební nástroj hrál David Saulovi?|Harfa|9:16:23|lyra;na harfu
+1|Jak se jmenoval filištínský obr, kterého David porazil?|Goliáš|9:17:4|goliat;goliath
+1|Jakou zbraní David srazil Goliáše?|Prak|9:17:50|prakem;prak a kámen;kámen z praku
+2|Ze kterého města pocházel Goliáš?|Gat|9:17:4|gath;gát
+1|Který Saulův syn byl blízkým Davidovým přítelem?|Jonatan|9:18:1|jonathan;jónatan
+2|Která Saulova dcera se stala Davidovou manželkou?|Mikal|9:18:27|míkal;michal;mikol
+2|Jak se jmenovala moudrá manželka hrubého Nabala?|Abigail|9:25:3|abigajil
+3|Který král Gatu poskytl Davidovi útočiště?|Akiš|9:27:2-3|achiš;ákiš
+3|Ve kterém městě vyhledal Saul ženu, která vyvolávala duchy?|En-dor|9:28:7|endor;en dor
+2|Na které hoře zemřel Saul v boji s Filištíny?|Gilboa|9:31:8|hora gilboa;gelboe
+2|Ve kterém městě vládl David jako král nejdřív, než získal Jeruzalém?|Hebron|10:5:5|hebrón;chebron
+2|Kterému národu patřil Jeruzalém, než ho dobyl David?|Jebusejci|10:5:6|jebusité;jebuzejci;jebúsejci
+2|Kdo byl velitelem Davidova vojska?|Joab|10:8:16|jóab
+3|Kdo zemřel, když se dotkl truhly smlouvy?|Uzza|10:6:6-7|uza;uzzah
+2|Který prorok pokáral Davida příběhem o chudém muži a ovečce?|Natan|10:12:1-7|nátan;nathan
+2|Jak se jmenoval manžel Bat-šeby, kterého David nechal poslat do nejtvrdšího boje?|Urijáš|10:11:3|uriáš;uriáš chetita;chetita urijáš
+2|Jak se jmenovala Šalomounova matka?|Bat-šeba|11:1:11|batšeba;betsabé;bat šeba;betsabe
+2|Který Davidův syn se vzbouřil a snažil se získat trůn?|Absalom|10:15:10|abšalom;absolon;absalón
+2|V čem uvízla Absalomova hlava, když jel na mezkovi?|Strom|10:18:9|větve;velký strom;větve stromu;dub;ve větvích;v koruně stromu
+3|Který Davidův rádce se přidal k Absalomovi a pak se oběsil?|Achitofel|10:17:23|achítofel
+3|Který Davidův přítel zmařil radu Achitofela?|Chušai|10:17:14|chúšaj;chušaj;husaj
+2|Který ochrnutý Jonatanův syn jedl u Davidova stolu?|Mefibošet|10:9:13|mefibóšet;mefiboset
+3|Od koho David koupil mlat, aby tam postavil oltář?|Aravna|10:24:24|ornan;arauna
+2|Který Davidův syn se pokusil stát králem místo Šalomouna?|Adonijáš|11:1:5|adoniáš;adonija
+1|O co požádal Šalomoun Boha, když mohl žádat cokoli?|Moudrost|14:1:10|moudrost a poznání;o moudrost;poslušné srdce;rozum
+1|Který král postavil Jehovův chrám v Jeruzalémě?|Šalomoun|11:6:1|šalamoun;salomon
+2|Kolik let trvala stavba Šalomounova chrámu?|Sedm let|11:6:38|sedm;7;7 let;sedm a půl
+2|Který král Tyru dodával Šalomounovi dřevo?|Chiram|11:5:8-10|hiram;chíram
+2|Jaké dřevo z Libanonu se používalo na stavbu chrámu?|Cedr|11:5:6|cedrové;cedrové dřevo;cedry
+3|Jak se jmenoval pravý sloup u vchodu do Šalomounova chrámu?|Jakin|11:7:21|jachin;jákin
+3|Jak se jmenoval levý sloup u vchodu do Šalomounova chrámu?|Boaz|11:7:21|bóaz
+2|Z které země přijela královna, aby vyzkoušela Šalomouna?|Sába|11:10:1|šeba;ze sáby;sáby
+2|Který Šalomounův syn odmítl ulehčit lidu?|Rechoboam|11:12:6-14;14:10:13-14|rehoboam;rechabeám;roboam
+2|Kdo se stal prvním králem desetikmenného izraelského království?|Jeroboam|11:12:20|jeroboám;jarobeám
+3|Ve kterém městě na severu dal Jeroboam postavit zlaté tele? Druhé stálo v Betelu.|Dan|11:12:28-29|dán
+1|Který král Izraele měl za manželku Jezábel?|Achab|11:16:30-31|achav;ahab
+2|Kterému muži patřila vinice, po které toužil král Achab?|Nabot|11:21:1|nábot;naboth
+1|Který prorok řekl králi Achabovi, že nebude rosa ani déšť?|Elijáš|11:17:1|eliáš;elias
+1|Kteří ptáci nosili Elijášovi jídlo u potoka Kerit?|Krkavci|11:17:5-6|havrani;krkavec;havran
+2|Na které hoře se Elijáš utkal s Baalovými proroky?|Karmel|11:18:19-20|hora karmel
+3|Ve kterém městě patřícím Sidonu bydlela vdova, která se postarala o Elijáše?|Carefat|11:17:9|sarepta;sarefta;sarfat;carefath
+3|Který správce Achabova domu ukryl sto Jehovových proroků?|Obadjáš|11:18:3-4|obadiáš;abdiáš;obadjá
+1|Kdo se stal Elijášovým nástupcem?|Eliša|12:2:15|elizeus;elíša;elišeus
+2|V čem vystoupil Elijáš k nebesům?|Větrná bouře|12:2:11|vichřice;ve větrné bouři;ve vichřici;vichr;smršť;bouře
+1|Který syrský velitel byl uzdraven z malomocenství?|Naaman|12:5:1|náman;naáman
+2|Kolikrát se měl Naaman ponořit do Jordánu?|Sedmkrát|12:5:10|sedm;7;7x;7 krát
+2|Který Elišův sluha onemocněl malomocenstvím kvůli své chamtivosti?|Gechazi|12:5:25-27|géchazi;gehazi
+3|Co vyplavalo na hladinu, když Eliša hodil do Jordánu kus dřeva?|Sekera|12:6:5-6|sekyra;železo;železná sekera;ostří sekery;hlavice sekery
+2|Který izraelský velitel a pozdější král byl známý svou zběsilou jízdou na voze?|Jehu|12:9:20|jéhu
+1|Která zlá královna byla vyhozena z okna?|Jezábel|12:9:30-33|jezabel;izebel
+3|Která žena si přivlastnila judský trůn a pobila královské potomstvo?|Atalja|12:11:1|atalia;athalia;atalie
+2|Který chlapec se stal judským králem v sedmi letech?|Jehoaš|12:11:21|joaš;jóaš
+3|Který velekněz ukryl malého Jehoaše a pomohl mu na trůn?|Jehojada|14:23:1|jojada;jehojáda
+2|Který judský král ukázal babylonským vyslancům všechno, co měl ve své pokladnici?|Ezekjáš|12:20:13|ezechiáš;chizkijáš;chizkiáš
+2|Kolik let života přidal Jehova nemocnému Ezekjášovi?|Patnáct|12:20:6|15;15 let;patnáct let
+2|Který asyrský král ohrožoval Jeruzalém za dnů krále Ezekjáše?|Senacherib|12:18:13|sancherib;sinacherib;sennacherib
+3|Kolik asyrských vojáků pobil v jedné noci Jehovův anděl?|Sto osmdesát pět tisíc|12:19:35|185000;185 000;185 tisíc;185
+2|Který velmi zlý judský král vládl 55 let?|Manasse|12:21:1|manases;manasses
+2|Který král začal vládnout v osmi letech a odstranil z Judska modlářství?|Josijáš|12:22:1|joziáš;josiáš;jošijáš
+3|Který velekněz našel za krále Josijáše v chrámu knihu Zákona?|Chilkijáš|12:22:8|chilkiáš;hilkiáš
+3|Která prorokyně žila za dnů krále Josijáše?|Chulda|12:22:14|hulda;chuldá
+2|Který babylonský král zničil Jeruzalém?|Nebukadnecar|12:25:1|nabuchodonozor;nebukadnesar;nabukadnezar
+2|Kdo byl posledním judským králem v Jeruzalémě?|Sedekjáš|12:24:18|sedechiáš;cidkijáš;sidkijáš
+2|Jakou nemocí byl potrestán král Uzzijáš, když chtěl v chrámu obětovat kadidlo?|Malomocenství|14:26:19|lepra
+2|Který judský král se modlil o pomoc a zpěváci pak šli před vojskem?|Jehošafat|14:20:20-21|jošafat;jóšafat
+3|Který judský král porazil obrovské vojsko Etiopana Zeracha?|Asa|14:14:9-12|ása
+3|Který král Izraele založil město Samaří?|Omri|11:16:23-24|omrí

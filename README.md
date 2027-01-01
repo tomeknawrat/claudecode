@@ -1,1 +1,38 @@
-# claudecode
+# Biblická plástev
+
+Online vědomostní duel pro dva hráče ve stylu televizních kvízů se šestiúhelníky. Hráči odpovídají na biblické otázky podle počátečních písmen a snaží se spojit všechny tři strany pole.
+
+- Jeden hráč založí hru, druhý se připojí kódem, odkazem nebo QR kódem. Další zařízení (třeba televize) mohou hru sledovat.
+- 552 otázek ve třech obtížnostech a osmi tématech a 103 otázek ano/ne pro šedá pole.
+- Otázky vycházejí z Překladu nového světa a stránek jw.org. U každé odpovědi je odkaz na zdroj.
+
+Soukromý projekt, není to oficiální aplikace svědků Jehovových ani České televize.
+
+## Nasazení na Render
+
+1. Přihlaste se na [render.com](https://render.com) přes GitHub.
+2. Zvolte **New → Blueprint** a vyberte tento repozitář a větev. Nastavení se načte z `render.yaml`.
+3. Potvrďte **Apply**. Po nasazení dostanete adresu `https://….onrender.com`.
+
+Bezplatná verze po 15 minutách bez provozu usne a první načtení pak trvá asi minutu. Rozehrané hry jsou jen v paměti serveru, po uspání nebo novém nasazení zaniknou.
+
+## Spuštění u sebe
+
+Potřebujete Node.js 20 nebo novější.
+
+```
+npm install
+npm start      # http://localhost:3000
+npm test
+```
+
+## Úprava otázek
+
+Otázky jsou v textových souborech ve složce `otazky/`, na každém řádku jedna:
+
+```
+obtížnost 1–3|otázka|odpověď|zdroj|další uznávané odpovědi;oddělené;středníkem
+1|Kdo postavil archu?|Noe|1:6:13-14|
+```
+
+Zdroj je `kniha:kapitola:verš` (1 = 1. Mojžíšova, 66 = Zjevení). Po úpravě spusťte `npm test`.

@@ -1,0 +1,25 @@
+# Svědkové Jehovovi dnes
+1|Jak se jmenuje oficiální web svědků Jehovových?|Jw.org|u:/cs/|jw org;jworg;www.jw.org;jw
+1|Jak se jmenuje místo, kde se svědkové Jehovovi scházejí k uctívání?|Sál Království|f:svedkove-jehovovi-sal-kralovstvi|sál
+1|Který časopis svědkové Jehovovi studují na víkendovém shromáždění?|Strážná věž|f:svedkove-jehovovi-skoleni-pro-sluzbu|strážná veš;strážná věž studijní vydání
+1|Jak se jmenuje bible, kterou vydávají svědkové Jehovovi?|Překlad nového světa|f:svedkove-jehovovi-bible|nový svět;překlad nový svět;pns
+2|Jak se jmenovali stoupenci Charlese Russella na konci 19. století?|Badatelé Bible|f:zakladatel|badatelé
+2|Kdo byl prvním vydavatelem časopisu Strážná věž?|Charles Taze Russell|f:zakladatel|russell;charles russell;rusel;russel
+3|Poblíž kterého amerického města začala skupina badatelů Bible koncem 19. století zkoumat Bibli?|Pittsburgh|f:zakladatel|pitsburg;pittsburg
+2|Ve kterém městě je světové ústředí svědků Jehovových?|Warwick|f:organizace-sboru|warwick new york;varvik
+2|Ve kterém americkém státě leží světové ústředí svědků Jehovových?|New York|f:organizace-sboru
+2|Jak se nazývá skupina zkušených křesťanů, která poskytuje vedení svědkům po celém světě?|Vedoucí sbor|f:vedouci-sbor-pomocnici
+2|Kdo se stará o každý sbor svědků Jehovových?|Rada starších|f:organizace-sboru|starší;sboroví starší
+2|Jak se říká cestujícímu staršímu, který navštěvuje sbory?|Krajský dozorce|f:organizace-sboru
+3|Kolik sborů přibližně tvoří jeden kraj?|Dvacet|f:organizace-sboru|20
+2|Jak se jmenuje misionářská škola Strážné věže založená v roce 1943?|Gilead|f:misijni-cinnost|škola gilead
+2|Jak se nazývá každoroční připomínka Ježíšovy smrti?|Památná slavnost|f:panova-vecere|slavnost na památku kristovy smrti;památná;pánova večeře
+2|Na který den měsíce nisanu připadá Památná slavnost?|Čtrnáctý|f:panova-vecere|14;14. nisan;čtrnáctého;čtrnáctého nisanu;čtrnáctý nisan
+2|Jaký nápoj se podává kolem při Památné slavnosti?|Červené víno|f:panova-vecere|víno
+2|Jaký chléb se používá při Památné slavnosti?|Nekvašený|f:panova-vecere|nekvašený chléb;bez kvasu
+2|Koho svědkové Jehovovi považují za zakladatele křesťanství?|Ježíš Kristus|f:zakladatel|ježíš;kristus;ježíše krista
+3|Ve kterém státě USA byla v roce 1884 založena korporace Watch Tower Society?|Pensylvánie|f:watchtower-society|pennsylvania;pensylvania
+3|Který výbor vedoucího sboru má na starosti program shromáždění, škol a videí?|Vyučovací|f:vedouci-sbor-pomocnici|vyučovací výbor
+3|Který výbor vedoucího sboru pečuje o členy rodiny betel?|Personální|f:vedouci-sbor-pomocnici|personální výbor
+3|Který výbor vedoucího sboru dohlíží na tištěné texty a překládání?|Redakční|f:vedouci-sbor-pomocnici|redakční výbor
+1|Kolikrát týdně se konají sborová shromáždění?|Dvakrát|f:svedkove-jehovovi-skoleni-pro-sluzbu|2;2x;dva;2 krát

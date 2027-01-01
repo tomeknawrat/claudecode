@@ -1,0 +1,68 @@
+# Proroci a vyhnanství
+1|Koho spolkla velká ryba?|Jonáš|32:1:17|jonáše;jona
+1|Do kterého města Jehova poslal Jonáše?|Ninive|32:1:2
+2|Do kterého města chtěl Jonáš utéct lodí z Joppe?|Taršiš|32:1:3|tarsis;taršíš
+2|Jak dlouho byl Jonáš v břiše ryby?|Tři dny|32:1:17|tři;3;tři dny a tři noci;3 dny
+2|Která rostlina poskytla Jonášovi stín?|Tykev|32:4:6|lahvová tykev;tykev lahvová;skočec
+2|Co zničilo rostlinu, která stínila Jonášovi?|Červ|32:4:7|červi
+1|Který prorok byl vhozen do jámy se lvy?|Daniel|27:6:16|daniél
+1|Kterým zvířatům zavřel Boží anděl tlamy, aby Danielovi neublížila?|Lvi|27:6:22|lev;lvům;lvice
+2|Jaké babylonské jméno dostal Daniel?|Beltšacar|27:1:7|baltazar;beltesasar;beltšasar;beltešacar
+2|Jaké babylonské jméno dostal Danielův přítel Chananjáš?|Šadrak|27:1:7|sidrach;šadrach
+2|Jaké babylonské jméno dostal Danielův přítel Mišael?|Mešak|27:1:7|mízach;mešach
+2|Jaké babylonské jméno dostal Danielův přítel Azarjáš?|Abednego|27:1:7|abed nego;abdenago
+1|Kam dal král hodit tři Židy, kteří se nepoklonili jeho zlaté soše?|Ohnivá pec|27:3:20|do ohnivé pece;pec;do pece;rozpálená pec
+2|Z jakého kovu byla hlava sochy ve snu babylonského krále?|Zlato|27:2:32|ze zlata;zlatá
+2|Z čeho byly ve snu babylonského krále chodidla sochy? Ze železa a z ...|Hlína|27:2:33|hlíny;z hlíny;jíl;keramická hlína;pálená hlína
+2|Co ve snu rozdrtilo obrovskou sochu?|Kámen|27:2:34|kamenem
+2|Který král žil jako zvíře a jedl trávu?|Nebukadnecar|27:4:33|nabuchodonozor;nebukadnesar;nabukadnezar
+2|Na hostině kterého krále psala ruka na zeď?|Belšacar|27:5:1-5|balsazar;belšasar;baltazar;belsazar
+3|Které slovo bylo na zdi napsáno dvakrát?|Mene|27:5:25|mené
+2|Který médský panovník dal Daniela vhodit do lví jámy?|Dareios|27:6:9-16|darius;dareios médský;dárius
+2|Který anděl vysvětlil Danielovi význam vidění?|Gabriel|27:8:16|gabriél
+2|Které zvíře ve vidění představovalo krále Médie a Persie?|Beran|27:8:20
+3|Jaké zvíře představovalo ve vidění řeckého krále?|Kozel|27:8:21|chlupatý kozel
+2|Který perský král dovolil Židům vrátit se a postavit chrám?|Kýros|15:1:1-3|kyros;cyrus;kýr
+2|Pod čím vedením se první Židé vraceli z Babylonu? Byl to judský místodržitel.|Zerubbabel|15:2:2|zorobábel;zerubábel;zerubabel
+3|Který velekněz sloužil v době obnovy chrámu spolu se Zerubbabelem?|Ješua|15:3:2|jozue;jošua;ješúa
+2|Který opisovač a kněz vedl Židy z Babylonu a učil je Zákon?|Ezra|15:7:6|ezdráš;ezdra
+1|Kdo přijel z Persie do Jeruzaléma, aby znovu postavil jeho hradby?|Nehemjáš|16:1:1;16:2:11-18|nehemiáš;nehemjá
+2|Jakou práci dělal Nehemjáš u perského krále?|Číšník|16:1:11|královský číšník
+3|Kterému perskému králi sloužil Nehemjáš?|Artaxerxes|16:2:1|artaxerxés
+3|Který Choroňan se posmíval Židům při stavbě hradeb?|Sanballat|16:2:10;16:4:1|sanbalat
+1|Která židovská dívka se stala perskou královnou?|Ester|17:2:17|ester;esther;hadasa
+2|Jaké bylo Esteřino hebrejské jméno?|Hadassa|17:2:7|hadasa
+1|Kdo vychoval osiřelou Ester?|Mordekai|17:2:7|mardocheus;mordechaj;mordokaj
+1|Kdo chtěl vyhladit všechny Židy v Perské říši?|Haman|17:3:5-6|hámán;amán
+2|Která královna odmítla přijít na hostinu k perskému králi?|Vašti|17:1:12|vašta;vaští
+2|Jak se jmenoval Esteřin manžel, perský král?|Ahasverus|17:2:16|ahasver;xerxes;achašveroš
+2|Ve kterém hlavním městě se odehrává kniha Ester?|Šušan|17:1:2|súsy;šúšan;susa
+2|Který svátek připomíná záchranu Židů za dnů Ester?|Purim|17:9:26|púrim
+3|Jak se jmenovala Hamanova manželka?|Zereš|17:5:10|zareš
+2|Kdo dostal v domě hrnčíře názorné poučení o Jehovově moci utvářet národy?|Jeremjáš|24:18:1-6|jeremiáš
+2|Kdo byl tajemníkem proroka Jeremjáše?|Baruk|24:36:4|báruk;baruch
+3|Který král spálil svitek s Jeremjášovými slovy?|Jehojakim|24:36:22-28|jojakim;jehójákím
+3|Kam byl spuštěn prorok Jeremjáš po provazech, takže začal zapadat do bahna?|Nádrž na vodu|24:38:6|nádrž;do nádrže na vodu;do nádrže;cisterna;cisterny;studna;jáma
+3|Který Etiopan zachránil Jeremjáše z nádrže na vodu?|Ebed-melek|24:38:7-13|ebedmelech;ebed melek;ebedmelek
+2|Na kolik let předpověděl Jeremjáš zpustošení Judska?|Sedmdesát|24:25:11|70;70 let;sedmdesát let
+2|Ze kterého města pocházel Jeremjáš?|Anatot|24:1:1|anatót;anatoth
+3|Který falešný prorok zlomil jho, které měl Jeremjáš na krku?|Chananjáš|24:28:10|chananiáš;hananiáš
+3|Čí rod byl příkladem poslušnosti, protože nepil víno?|Rekabovci|24:35:5-6|rechabité;rekabovců;rekabité;rekab
+2|Který prorok měl vidění údolí plného suchých kostí?|Ezekiel|26:37:1;26:24:24|ezechiel
+2|U které řeky v Babylonii měl Ezekiel vidění?|Kebar|26:1:1|kebár
+2|Který prorok si vzal za manželku nevěrnou Gomer?|Ozeáš|28:1:2-3|hoseáš;ozeaš
+2|Který prorok předpověděl, že z Betléma vyjde ten, kdo bude vládnout v Izraeli?|Micheáš|33:1:1;33:5:2|micheaš
+2|Který prorok byl pastýř a pěstoval fíky?|Amos|30:7:14|ámos
+3|Ve kterém městě žil prorok Amos?|Tekoa|30:1:1|tekóa
+2|Který prorok řekl: „Tady jsem! Pošli mě!“?|Izajáš|23:1:1;23:6:8|izaiáš
+2|Jaké jméno znamená „S námi je Bůh“?|Immanuel|40:1:23|emanuel;imanuel
+2|V co měli lidé podle Izajáše překovat své meče?|Radlice|23:2:4|v radlice;pluhy
+2|S kterým dravcem bude podle Izajáše chvíli odpočívat beránek?|Vlk|23:11:6|s vlkem
+2|Které velkoměsto dobyli Médové a Peršané v noci, kdy zemřel král Belšacar?|Babylon|d:1001061229|babylón
+3|O pádu kterého města prorokoval Nahum?|Ninive|34:1:1
+3|Proti kterému národu prorokoval Obadjáš?|Edom|31:1:1|edomité
+3|Který prorok předpověděl, že Bůh vylije svého ducha na lidi všeho druhu?|Joel|29:1:1;29:2:28|jóel
+3|Který prorok napsal, že bezúhonný bude žít díky své věrnosti?|Habakuk|35:1:1;35:2:4|abakuk
+2|Která kniha je poslední v Hebrejských písmech?|Malachiáš|d:1001061171|malachi
+3|Kdo spolu s prorokem Zecharjášem povzbuzoval Židy k obnově chrámu?|Ageus|15:5:1|aggeus;haggaj
+2|Na jakém zvířeti měl podle Zecharjáše přijet pokorný král?|Osel|38:9:9|na oslu;oslátko;oslík;oslice

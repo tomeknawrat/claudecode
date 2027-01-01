@@ -1,0 +1,79 @@
+# Mojžíš a Zaslíbená země
+1|Koho našla faraonova dcera v košíku na Nilu?|Mojžíš|2:2:5-10|mojžíše;malý mojžíš
+1|Jak se jmenoval Mojžíšův bratr?|Áron|2:4:14|áaron;aaron
+1|Jak se jmenovala Mojžíšova a Áronova sestra?|Miriam|4:26:59|mirjam
+2|Jak se jmenovala Mojžíšova matka?|Jokebed|2:6:20|jochebed;jochabed
+3|Jak se jmenoval Mojžíšův otec?|Amram|2:6:20|amrám
+3|Která hebrejská porodní bába spolu s Puou neposlechla faraonův rozkaz?|Šifra|2:1:15|sifra;šifrá
+1|Co u hory Choreb hořelo, ale neshořelo?|Keř|2:3:2|trnitý keř;hořící keř;trní;trnový keř
+2|Jak se jmenovala Mojžíšova manželka?|Cippora|2:2:21|sipora;zipora;cipora;sefora
+2|Jak se jmenoval Mojžíšův tchán, kněz v Midianu?|Jetro|2:3:1|jitro;reuel
+3|Jak se jmenoval Mojžíšův prvorozený syn?|Geršom|2:2:22|geršóm;geršon
+2|Do které země Mojžíš utekl před faraonem?|Midian|2:2:15|midián;do midianu
+2|V co se změnila Áronova hůl před faraonem?|Velký had|2:7:10|had;hada;drak
+1|V co se změnila voda v Nilu při první ráně?|Krev|2:7:20|v krev;krve
+1|Kteří obojživelníci zaplavili Egypt při druhé ráně?|Žáby|2:8:6|žába
+2|Jaký hmyz sežral v Egyptě všechno, co zbylo po krupobití?|Sarančata|2:10:14-15|kobylky;kobylka;saranče;sarance
+2|Jaká byla devátá rána, která postihla Egypt?|Tma|2:10:22|temnota;třídenní tma
+1|Jak se jmenuje svátek, který připomínal vysvobození Izraelitů z Egypta?|Pesach|2:12:11|pasach;pascha
+2|Které mladé zvíře měla každá izraelská rodina v Egyptě porazit jako pesachovou oběť?|Beránek|2:12:3-5|beránka;ovce;beran;jehně;ovce nebo koza
+1|Které moře Jehova rozdělil, aby Izraelité mohli projít?|Rudé moře|2:13:18|rudé
+2|Jak se jmenovalo jídlo, které Bůh dával Izraelitům v pustině?|Mana|2:16:31|manna
+2|Které ptáky poslal Bůh Izraelitům k jídlu v pustině?|Křepelky|2:16:13|křepelka
+3|Který národ zaútočil na Izraelity v Refidimu?|Amalekité|2:17:8|amalečané;amalek
+3|Kdo spolu s Áronem podpíral Mojžíšovi ruce během bitvy?|Chur|2:17:12|hur;chúr
+1|Na které hoře dostal Mojžíš Deset přikázání?|Sinaj|2:34:28-29|hora sinaj;choreb
+1|Kolik přikázání napsal Bůh na dvě kamenné desky?|Deset|2:34:28|10
+1|Jaké zvíře ze zlata uctívali Izraelité u Sinaje?|Tele|2:32:4|zlaté tele;socha telete
+2|Který řemeslník z kmene Juda vedl práce na svatostánku?|Becalel|2:31:2-5|besaleel;becaleel;besalel
+3|Který řemeslník z kmene Dan pomáhal při stavbě svatostánku?|Oholiab|2:31:6|aholiab;oholíab
+1|Jak se jmenovala posvátná schránka, ve které byly uložené kamenné desky?|Truhla smlouvy|4:10:33|archa úmluvy;archa smlouvy;truhla;truhla svědectví
+2|Jaké bytosti ze zlata byly na víku truhly smlouvy?|Cherubíni|2:25:18|cherubové;cherub;cherubi;dva cherubíni
+2|Z jakého dřeva byla zhotovena truhla smlouvy?|Akácie|2:25:10|akát;akáciové dřevo;akáciové;z akácie
+3|Jak se jmenoval Áronův syn, který spolu s Abihuem obětoval nepovolený oheň?|Nadab|3:10:1|nádab
+2|Který Áronův syn se po něm stal veleknězem?|Eleazar|4:20:28|eleazár
+1|Z kterého kmene byli muži, kteří sloužili u svatostánku?|Levi|4:3:6-7|lévi;z kmene levi;levité
+2|Jakou nemocí byla potrestána Miriam, když mluvila proti Mojžíšovi?|Malomocenství|4:12:10|lepra;malomocná
+2|Kolik vyzvědačů poslal Mojžíš do Kanaánu?|Dvanáct|5:1:23|12
+1|Který ze dvou věrných vyzvědačů pocházel z kmene Juda?|Kaleb|4:13:6|káleb
+3|Ve kterém údolí uřízli vyzvědači obrovský hrozen?|Eškol|4:13:23|údolí eškol;eškól
+2|Kdo vedl vzpouru proti Mojžíšovi a Áronovi spolu s Datanem a Abiramem?|Korach|4:16:1-3|kórach;korah
+2|Jaké plody vyrostly přes noc na Áronově holi?|Mandle|4:17:8|zralé mandle;mandlí
+1|Z jakého kovu byl had, kterého Mojžíš upevnil na kůl?|Měď|4:21:9|měděný;z mědi;bronz
+2|Které zvíře promluvilo na Baláma?|Oslice|4:22:28|osel;oslík
+2|Který moabský král chtěl, aby Balám proklel Izrael?|Balak|4:22:4-6|balák
+3|Který Áronův vnuk horlivě zakročil, když se Izraelité dopouštěli modlářství s Moabkami?|Pinechas|4:25:7-8|pinchas;finees;pinehas
+3|Ze které hory si Mojžíš prohlédl Zaslíbenou zemi?|Nebo|5:34:1|hora nebo;pisga
+3|Který král Bašanu měl obrovské železné máry?|Og|5:3:11|óg
+1|Kdo vedl Izraelity do Zaslíbené země po Mojžíšově smrti?|Jozue|6:1:1-2|josue
+1|Jak se jmenovala žena v Jerichu, která ukryla vyzvědače?|Raab|6:2:1|rachab;rahab;ráchab
+2|Jakou barvu měla šňůra, kterou Raab uvázala v okně?|Červená|6:2:18|šarlatová;šarlat;šarlatově červená;červenou
+2|Co na střeše zakrývalo zvědy v Jerichu?|Stonky lnu|6:2:6|len;lněné stonky;lnem;stvoly lnu
+1|Hradby kterého města se zřítily po sedmi dnech obcházení?|Jericho|6:6:2-20
+1|Kterou řeku přešli Izraelité po suchu při vstupu do Zaslíbené země?|Jordán|6:3:17
+2|Kdo ukradl v Jerichu stříbro, zlato a krásný oděv?|Achan|6:7:20-21|ákan;achán
+3|Obyvatelé kterého města lstí uzavřeli s Jozuem mír?|Gibeon|6:9:3-15|gibeón;gabaon
+2|Které nebeské těleso se zastavilo při bitvě u Gibeonu spolu s Měsícem?|Slunce|6:10:12-13
+3|Jak se nazývala města, kam mohl utéct ten, kdo někoho neúmyslně zabil?|Útočištná města|6:20:2-3|útočištná;útočištné město;město útočiště;města útočiště
+2|Jak se jmenovala prorokyně, která soudila Izrael?|Debora|7:4:4|debóra
+2|Kdo na Deborinu výzvu vedl izraelské vojsko proti Siserovi?|Barak|7:4:6-7|barák
+2|Která žena zabila vojevůdce Siseru stanovým kolíkem?|Jael|7:4:21|jáhel;jaél
+2|Který levoruký soudce zabil moabského krále Eglona?|Ehud|7:3:15-21|ehúd;éhud
+1|Který soudce porazil Midianity s pouhými 300 muži?|Gideon|7:7:7|gedeon;gideón
+2|Jaký předmět nechal Gideon přes noc na mlatu jako znamení?|Rouno|7:6:37|ovčí rouno;vlna;rouno vlny
+3|Který Gideonův syn se dal prohlásit králem a zabil své bratry?|Abimelek|7:9:1-6|abimelech
+2|Který soudce dal neuvážený slib, který se týkal jeho dcery?|Jefta|7:11:30-35|jefte;jiftach
+1|Který silný soudce přišel o svou sílu, když mu oholili vlasy?|Samson|7:16:17-20|samsón;šimšon
+1|Která žena zradila Samsona?|Delila|7:16:18|dalila
+2|Jaké zvíře roztrhal Samson holýma rukama?|Lev|7:14:5-6|mladý lev;lva
+2|Co našel Samson v mršině lva?|Med|7:14:8|roj včel;včely;včely a med
+2|Kterou zvířecí kostí pobil Samson tisíc mužů?|Oslí čelist|7:15:15-16|čelist osla;čelist;čelistí osla
+2|Ve kterém městě Samson zahynul ve zříceném domě?|Gaza|7:16:21-30
+3|Kterému filištínskému bohu Filištíni přinášeli oběti, když zajali Samsona?|Dagon|7:16:23|dágon
+3|Jak se jmenoval Samsonův otec?|Manoach|7:13:2|manoah;manóach
+1|Která Moabka doprovodila svou tchyni do Betléma?|Rut|8:1:22|rút;ruth
+1|Jak se jmenovala Rutina tchyně?|Noemi|8:1:22|naomi;noemí
+1|Kdo si vzal Rut za manželku?|Boaz|8:4:13|bóaz;boáz
+3|Jak se jmenovala druhá snacha Noemi, která se vrátila do Moabu?|Orpa|8:1:14|orpah
+2|Jak se jmenoval syn Rut a Boaze?|Obed|8:4:17|óbed;obéd
+3|Jak se jmenoval muž Noemi?|Elimelek|8:1:2|elimelech

@@ -1,0 +1,78 @@
+// Načte otázky z textových souborů ve složce otazky/.
+//
+// Otevřené otázky:  obtížnost|otázka|odpověď|zdroj|další uznávané odpovědi;oddělené;středníkem
+// ANO/NE (ano-ne.txt): A nebo N|otázka|zdroj|upřesnění
+//
+// Zdroj: kniha:kapitola:verš (např. 1:3:20), d:číslo dokumentu na wol.jw.org,
+//        f:název stránky v Častých otázkách na jw.org, u:cesta na jw.org
+import { readFileSync } from 'node:fs';
+
+const DIR = new URL('../otazky/', import.meta.url);
+
+export const TOPICS = [
+  { id: 'pocatky', file: '1-pocatky.txt', name: 'Počátky a patriarchové' },
+  { id: 'mojzis', file: '2-mojzis.txt', name: 'Mojžíš a Zaslíbená země' },
+  { id: 'kralove', file: '3-kralove.txt', name: 'Králové a království' },
+  { id: 'proroci', file: '4-proroci.txt', name: 'Proroci a vyhnanství' },
+  { id: 'jezis', file: '5-jezis.txt', name: 'Ježíšův život' },
+  { id: 'krestane', file: '6-krestane.txt', name: 'První křesťané' },
+  { id: 'svet', file: '7-svet.txt', name: 'Biblický svět a pojmy' },
+  { id: 'svedkove', file: '8-svedkove.txt', name: 'Svědkové Jehovovi' },
+];
+
+const BOOKS = ['1. Mojžíšova', '2. Mojžíšova', '3. Mojžíšova', '4. Mojžíšova', '5. Mojžíšova', 'Jozue', 'Soudci', 'Rut',
+  '1. Samuelova', '2. Samuelova', '1. Královská', '2. Královská', '1. Paralipomenon', '2. Paralipomenon', 'Ezra', 'Nehemjáš',
+  'Ester', 'Job', 'Žalm', 'Přísloví', 'Kazatel', 'Šalomounova píseň', 'Izajáš', 'Jeremjáš', 'Nářky', 'Ezekiel', 'Daniel',
+  'Ozeáš', 'Joel', 'Amos', 'Obadjáš', 'Jonáš', 'Micheáš', 'Nahum', 'Habakuk', 'Sefanjáš', 'Ageus', 'Zecharjáš', 'Malachiáš',
+  'Matouš', 'Marek', 'Lukáš', 'Jan', 'Skutky', 'Římanům', '1. Korinťanům', '2. Korinťanům', 'Galaťanům', 'Efezanům',
+  'Filipanům', 'Kolosanům', '1. Tesaloničanům', '2. Tesaloničanům', '1. Timoteovi', '2. Timoteovi', 'Titovi', 'Filemonovi',
+  'Hebrejcům', 'Jakub', '1. Petra', '2. Petra', '1. Jana', '2. Jana', '3. Jana', 'Juda', 'Zjevení'];
+
+const DOCS = {
+  1001061171: 'Přehled biblických knih', 1001061175: 'Slovníček biblických pojmů', 1001061203: 'Bible, příloha A3',
+  1001061204: 'Bible, příloha A4', 1001061226: 'Bible, příloha B6', 1001061229: 'Bible, příloha B9',
+  1001061236: 'Bible, příloha B14', 1001061237: 'Bible, příloha B15',
+};
+
+// Stálé ID podle textu otázky, aby si prohlížeče pamatovaly viděné otázky i po úpravě souborů.
+function hash(text) {
+  let h = 0x811c9dc5;
+  for (const ch of text) h = Math.imul(h ^ ch.codePointAt(0), 0x01000193) >>> 0;
+  return h.toString(36);
+}
+
+export function parseSource(ref) {
+  if (ref.startsWith('d:')) {
+    const id = ref.slice(2);
+    if (!DOCS[id]) throw new Error(`Neznámý dokument: ${ref}`);
+    return [{ label: DOCS[id], url: `https://wol.jw.org/cs/wol/d/r29/lp-b/${id}` }];
+  }
+  if (ref.startsWith('f:')) {
+    return [{ label: 'jw.org – Časté otázky', url: `https://www.jw.org/cs/svedkove-jehovovi/caste-otazky/${ref.slice(2)}/` }];
+  }
+  if (ref.startsWith('u:')) return [{ label: 'jw.org', url: `https://www.jw.org${ref.slice(2)}` }];
+  return ref.split(';').map((part) => {
+    const m = /^(\d+):(\d+):(\d+)(?:-(\d+))?$/.exec(part);
+    if (!m || !BOOKS[m[1] - 1]) throw new Error(`Neplatný odkaz: ${ref}`);
+    const [, b, c, v, to] = m;
+    const range = to ? `${v}–${to}` : v;
+    return { label: `${BOOKS[b - 1]} ${c}:${range}`, url: `https://wol.jw.org/cs/wol/b/r29/lp-b/nwt/${b}/${c}#study=discover&v=${b}:${c}:${v}` };
+  });
+}
+
+const lines = (file) => readFileSync(new URL(file, DIR), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+
+export const OPEN = TOPICS.flatMap((topic) => lines(topic.file).map((line) => {
+  const [level, text, answer, ref, alts = ''] = line.split('|');
+  if (!/^[123]$/.test(level) || !text || !answer || !ref) throw new Error(`${topic.file}: chybný řádek „${line}“`);
+  return {
+    id: hash(text), topic: topic.id, topicName: topic.name, level: Number(level), text, answer,
+    accept: [answer, ...alts.split(';').map((a) => a.trim()).filter(Boolean)], sources: parseSource(ref),
+  };
+}));
+
+export const YESNO = lines('ano-ne.txt').map((line) => {
+  const [value, text, ref, note = ''] = line.split('|');
+  if (!/^[AN]$/.test(value) || !text || !ref) throw new Error(`ano-ne.txt: chybný řádek „${line}“`);
+  return { id: hash(text), text, yes: value === 'A', note, sources: parseSource(ref) };
+});

@@ -1,0 +1,86 @@
+# Ježíšův život a učení
+1|Ve kterém městě se narodil Ježíš?|Betlém|40:2:1|betlem
+1|Jak se jmenovala Ježíšova matka?|Marie|40:1:18|maria;panna marie
+1|Ve kterém městě Ježíš vyrůstal?|Nazaret|40:2:23|nazareth
+1|Jaké řemeslo se Ježíš vyučil?|Tesař|41:6:3|tesařem;truhlář
+1|Který anděl oznámil Marii, že porodí Ježíše?|Gabriel|42:1:26-27|gabriél
+1|Kdo jako první dostal od anděla zprávu, že se narodil Ježíš?|Pastýři|42:2:8-11|pastýř;betlémští pastýři
+1|Do čeho uložila Marie novorozeného Ježíše?|Jesle|42:2:7|do jeslí;jesličky;žlab
+2|Kdo přišel z Východu do Jeruzaléma hledat narozeného krále Židů?|Astrologové|40:2:1-2|astrolog;mágové;mudrci;hvězdáři;tři mudrci
+2|Jaký dar přinesli astrologové Ježíšovi kromě zlata a myrhy?|Kadidlo|40:2:11
+2|Který král dal povraždit chlapce v Betlémě?|Herodes|40:2:16|herodes veliký;herodés;král herodes
+1|Do které země utekl Josef s Marií a malým Ježíšem?|Egypt|40:2:13-14|do egypta
+2|Který stařec vzal v chrámu do náruče malého Ježíše?|Simeon|42:2:25-28|simeón;šimeon
+2|Jak se jmenovala stará prorokyně, která byla pořád v chrámu?|Anna|42:2:36-37|hana
+2|Kolik let bylo Ježíšovi, když v chrámu hovořil s učiteli?|Dvanáct|42:2:42|12;12 let;dvanáct let
+1|Kdo pokřtil Ježíše?|Jan Křtitel|40:3:13|jan;jan křtitel
+1|Ve které řece byl Ježíš pokřtěn?|Jordán|40:3:13
+2|V podobě jakého ptáka sestoupil na Ježíše svatý duch?|Holubice|40:3:16|holub
+2|Kdo byla matka Jana Křtitele?|Alžběta|42:1:13
+2|Jak se jmenoval otec Jana Křtitele?|Zecharjáš|42:1:13|zachariáš;zecharjá
+2|Z čeho měl Jan Křtitel oděv? Ze srsti tohoto zvířete.|Velbloud|40:3:4|z velblouda;velbloudí;velbloudí srst
+2|Jaký hmyz jedl Jan Křtitel?|Sarančata|40:3:4|kobylky;kobylka;saranče;luční kobylky
+1|Kdo pokoušel Ježíše v pustině?|Ďábel|40:4:1|satan;satan ďábel;dábel
+2|Kolik dnů se Ježíš v pustině postil?|Čtyřicet|40:4:2|40;40 dnů;čtyřicet dní;čtyřicet dnů
+2|V co měl Ježíš podle pokušitele proměnit kameny?|Chléb|40:4:3|v chléb;chleby;chleba;bochníky chleba
+1|Kolik apoštolů si Ježíš vybral?|Dvanáct|40:10:2|12
+1|Jaké povolání měli Petr a Ondřej?|Rybáři|40:4:18|rybář
+1|Jak se jmenoval Petrův bratr, který také byl apoštolem?|Ondřej|40:10:2|andrej
+2|Kdo byl otcem apoštolů Jakuba a Jana?|Zebedeus|40:4:21|zebedeáš
+2|Jaké aramejské jméno dal Ježíš Šimonovi?|Kéfas|43:1:42|kefas;kéfa
+2|Který apoštol byl výběrčím daní?|Matouš|40:10:3|levi
+2|Který apoštol nejdřív nevěřil, že Ježíš vstal z mrtvých?|Tomáš|43:20:24-25|didymos
+2|Kdo přivedl Natanaela k Ježíšovi?|Filip|43:1:45
+3|Jaké jméno, které znamená „synové hromu“, dal Ježíš Jakubovi a Janovi?|Boanerges|41:3:17|boanerges;boaneržes
+1|Ve kterém městě proměnil Ježíš vodu ve víno?|Kána|43:2:1-11|káně;káni;kána galilejská
+1|Kolika chleby nasytil Ježíš pět tisíc mužů?|Pět|40:14:17-21|5;pěti;pět chlebů
+2|Kolik košů zbylo, když Ježíš nasytil pět tisíc mužů?|Dvanáct|40:14:20|12;dvanáct košů
+1|Který apoštol chodil po vodě k Ježíšovi?|Petr|40:14:29|šimon petr;šimon
+1|Koho vzkřísil Ježíš čtyři dny po smrti?|Lazar|43:11:39-44|lazara;lazar z betanie
+2|Jak se jmenovala Lazarova sestra, kterou zaměstnávaly domácí práce?|Marta|42:10:40
+2|Ve které vesnici bydlel Lazar se svými sestrami?|Betanie|43:11:1|betánie
+2|Jak se jmenoval otec dvanáctileté dívky, kterou Ježíš vzkřísil?|Jairos|42:8:41-42|jairus;jair
+2|U kterého města vzkřísil Ježíš vdovina syna?|Nain|42:7:11-15|naim
+2|Který farizeus přišel za Ježíšem v noci?|Nikodém|43:3:1-2|nikodem
+2|Který vrchní výběrčí daní vylezl na strom, aby viděl Ježíše?|Zacheus|42:19:2-4|zakeus;zachej;zakcheus
+3|Na jaký strom vylezl malý muž, aby viděl Ježíše?|Sykomora|42:19:4|na sykomoru;fíkovník sykomora
+3|Jak se jmenoval slepý žebrák u Jericha?|Bartimaios|41:10:46|bartimeus;bartimej;bartimaeus
+2|U studny kterého patriarchy Ježíš mluvil se Samaritánkou?|Jákob|43:4:6|jákobova;jakub;jákobova studna
+2|Kolik malomocných Ježíš uzdravil najednou? Jen jeden se vrátil poděkovat.|Deset|42:17:12-17|10
+2|V jakém rybníku se měl umýt slepec, kterého Ježíš uzdravil?|Siloe|43:9:7|siloam;siloamský;šíloach
+3|U jakého rybníka uzdravil Ježíš muže nemocného 38 let?|Betzata|43:5:2-9|bethesda;betesda
+1|Kdo v podobenství pomohl zraněnému muži u cesty?|Samaritán|42:10:33|milosrdný samaritán;samařan
+2|Do kterého města cestoval muž z podobenství, kterého přepadli lupiči?|Jericho|42:10:30|do jericha
+1|Kolik ovcí nechal pastýř v podobenství, aby hledal jednu ztracenou?|Devadesát devět|42:15:4|99
+2|Jaká zvířata pásl marnotratný syn?|Prasata|42:15:15|prase;vepře;svině;vepři
+2|K semínku jaké rostliny přirovnal Ježíš nebeské Království?|Hořčice|40:13:31|hořčičné;hořčičné zrnko;hořčičné semínko
+2|Kolik z deseti panen bylo pošetilých?|Pět|40:25:2|5
+2|Co pošetilým pannám chybělo do lamp?|Olej|40:25:3|oleje
+2|Jaké peníze svěřil pán v podobenství svým třem otrokům?|Talenty|40:25:14-15|talent;hřivny
+2|Co podle podobenství našel muž zakopané v poli?|Poklad|40:13:44|skrytý poklad
+2|Jakou vzácnou věc hledal v podobenství obchodník?|Perla|40:13:45-46|perly;perlu;krásné perly
+1|Na čem postavil svůj dům rozumný muž?|Skála|40:7:24|na skále;skalní masiv;na skalním masivu
+1|Na čem postavil svůj dům pošetilý muž?|Písek|40:7:26|na písku
+2|Jak se říká řeči, ve které Ježíš řekl: „Šťastní jsou mírumilovní“?|Kázání na hoře|40:5:1-9|horské kázání;kázání z hory
+1|Na čem jel Ježíš slavnostně do Jeruzaléma?|Osel|40:21:5-7|oslátko;na oslu;oslík;oslice
+2|Kolik drobných mincí vhodila chudá vdova do pokladnice?|Dvě|42:21:2|2;dvě mince
+1|Kdo zradil Ježíše?|Jidáš Iškariotský|40:26:14-16|jidáš;judáš;jidáš iškariot;judáš iškariotský
+1|Kolik stříbrných dostal zrádce za Ježíše?|Třicet|40:26:15|30;třicet stříbrných;třicet stříbrňáků
+2|Jak se jmenuje zahrada, kde se Ježíš modlil před zatčením?|Getsemane|40:26:36|getsemany;gethsemane;getsemanská;getsemanská zahrada
+2|Jaké znamení použil zrádce, aby označil Ježíše?|Polibek|40:26:48-49|políbení;polibkem;pusa
+3|Jak se jmenoval otrok, kterému Petr usekl ucho?|Malchos|43:18:10|malchus
+1|Kolikrát Petr zapřel Ježíše?|Třikrát|40:26:75|3;3x;tři;3 krát
+1|Jaké zvíře zakokrhalo poté, co Petr zapřel Ježíše?|Kohout|40:26:74
+2|Který velekněz předsedal Ježíšovu soudu?|Kaifáš|40:26:57|kajfáš;kaifaš
+2|Který římský místodržitel vydal Ježíše na smrt?|Pontius Pilát|42:3:1;40:27:26|pilát;poncius pilát;pontský pilát
+1|Koho si lidé vybrali, aby byl propuštěn místo Ježíše?|Barabáš|40:27:20-21|barabbáš;barabas
+1|Z čeho byla koruna, kterou vojáci dali Ježíšovi na hlavu?|Trny|40:27:29|trní;z trní;trnová;trn
+2|Kdo byl přinucen nést Ježíšův mučednický kůl?|Šimon z Kyréné|40:27:32|šimon;šimon z kyrény;simon z kyreny;šimon kyrénský
+2|Které místo se v překladu nazývá „místo lebky“?|Golgota|40:27:33|golgotha;kalvárie
+2|Kdo z Arimatie uložil Ježíše do své hrobky?|Josef|40:27:57-60|josef z arimatie
+2|Co se v chrámu roztrhlo odshora dolů, když Ježíš zemřel?|Opona|40:27:51|závěs;chrámová opona
+1|Kolikátý den po smrti byl Ježíš vzkříšen?|Třetí|42:24:46|třetí den;3;tři
+2|Které ženě se zjevil vzkříšený Ježíš a ona ho považovala za zahradníka?|Marie Magdaléna|43:20:15-18|marie magdalena;maria magdalena;magdaléna;magdalena;marie z magdaly
+3|Do které vesnice šli dva učedníci, když se k nim připojil vzkříšený Ježíš?|Emauzy|42:24:13|emaus;emausy
+2|Kolik dnů se vzkříšený Ježíš zjevoval učedníkům?|Čtyřicet|44:1:3|40;čtyřicet dnů;čtyřicet dní;40 dní
+2|Z které hory vystoupil Ježíš do nebe?|Olivová hora|44:1:9-12|olivová;olivetská hora;hora olivová;olivetská

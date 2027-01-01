@@ -1,0 +1,79 @@
+# Počátky a patriarchové
+1|Jak se jmenoval první člověk?|Adam|1:3:20
+1|Jak se jmenovala první žena?|Eva|1:3:20
+1|V jaké zahradě žili první lidé?|Eden|1:2:8|zahrada Eden;v Edenu
+1|Které zvíře promluvilo k první ženě a oklamalo ji?|Had|1:3:1
+2|Z čeho Bůh vytvořil prvního člověka?|Prach země|1:2:7|prach;z prachu;z prachu země;hlína
+2|Kterou část těla Bůh vzal muži, aby vytvořil ženu?|Žebro|1:2:22
+1|Kdo zabil svého bratra Ábela?|Kain|1:4:8
+2|Čím se živil Ábel?|Pastýř ovcí|1:4:2|pastýř;pastevec;pastevec ovcí;pásl ovce
+2|Jak se jmenoval syn, který se první ženě narodil po Ábelově smrti?|Set|1:4:25
+3|Která žena byla matkou Jabala a Jubala?|Ada|1:4:20
+3|Kdo byl předkem všech, kdo hrají na harfu a píšťalu?|Jubal|1:4:21
+3|Kdo koval nejrůznější měděné a železné nástroje?|Tubal-kajin|1:4:22|tubalkain;tubal kain;tubal-kain;tubalkajin
+2|Který muž se dožil 969 let?|Metuzalém|1:5:27|metuzalem;matuzalém;metušelach
+3|Jak se jmenoval Noemův otec?|Lamek|1:5:28-29|lámek;lamech;lámech
+2|Který potomek Adama chodil s pravým Bohem a Bůh ho vzal?|Enoch|1:5:24|henoch
+1|Kdo postavil archu?|Noe|1:6:13-14
+1|Čím Bůh zničil bezbožný svět za Noemových dnů?|Potopa|1:6:17|potopou;voda;vodou
+2|Kterého ptáka vypustil Noe z archy jako prvního?|Krkavec|1:8:7|havran;krkavce;havrana
+2|List z jakého stromu přinesla holubice Noemovi?|Oliva|1:8:11|olivovník;olivový list;olivový;z olivy;olivy
+2|Na kterých horách spočinula archa?|Ararat|1:8:4|hory ararat;araratské hory;pohoří ararat
+1|Co Bůh dal do oblak jako znamení smlouvy, že už nepřijde celosvětová potopa?|Duha|1:9:13
+2|Který Noemův syn byl předkem Abrahama?|Sem|1:11:10-26|šem
+2|Který syn viděl Noema nahého a řekl to svým bratrům?|Cham|1:9:22|chám;ham
+2|Kdo byl mocným lovcem, který odporoval Jehovovi?|Nimrod|1:10:9
+1|U stavby kterého města Bůh zmátl lidem jazyk?|Bábel|1:11:9|babel;babylon
+3|Ve které zemi byla pláň, kde lidé začali stavět město s věží?|Šinar|1:11:2|šineár
+2|Jak se jmenoval Abrahamův otec?|Terach|1:11:27|tera;terah
+2|Z kterého chaldejského města Abraham pocházel?|Ur|1:11:31
+1|Jaké bylo původní jméno Abrahama?|Abram|1:17:5
+2|Jaké bylo původní jméno Abrahamovy manželky Sáry?|Sarai|1:17:15|saraj
+1|Který Abrahamův synovec bydlel v Sodomě?|Lot|1:14:12
+1|V co se proměnila Lotova manželka, když se ohlédla?|Solný sloup|1:19:26|sloup soli;v solný sloup;sůl
+1|Které město bylo zničeno ohněm a sírou spolu se Sodomou?|Gomora|1:19:24|gomorra
+3|Do kterého malého města utekl Lot před zničením Sodomy?|Coar|1:19:22-23|zoar;soar
+2|Který král a kněz vyšel Abramovi naproti s chlebem a vínem?|Melchisedek|1:14:18|melchizedek
+3|Ve kterém městě vládl Melchisedek?|Salem|1:14:18|sálem;šalem
+2|Jak se jmenovala Sářina egyptská služebná?|Hagar|1:16:1|agar
+2|Jak se jmenoval syn, kterého měl Abraham s Hagar?|Išmael|1:16:15|izmael;ismael
+1|Kterého syna měl Abraham obětovat?|Izák|1:22:2|izak;isaac
+2|Ve které zemi se měl Abraham připravit obětovat svého syna?|Moria|1:22:2|morija;morijah;moriah
+2|Jaké zvíře obětoval Abraham místo svého syna?|Beran|1:22:13|berana
+1|Jak se jmenovala Izákova manželka?|Rebeka|1:24:67|rebeka
+3|Jak se jmenoval otec Rebeky?|Betuel|1:24:24|bethuel
+3|V jaké jeskyni Abraham pohřbil Sáru?|Makpela|1:23:19|machpela;jeskyně makpela
+3|Od koho Abraham koupil pole s jeskyní pro hrob?|Efron|1:23:17-18|efron chetita;chetita efron
+3|Jak se jmenovala Abrahamova manželka, se kterou se oženil po Sářině smrti?|Ketura|1:25:1|keturah
+1|Kdo byl Jákobovým dvojčetem?|Ezau|1:25:24-26|ezaú
+2|Za jaké jídlo prodal Ezau své právo prvorozeného?|Dušená čočka|1:25:34|čočka;čočková polévka;čočkový pokrm;dušená čočka;čočku;vařená čočka
+2|Jaké jméno dostal Ezau podle červeného pokrmu?|Edom|1:25:30
+1|Co viděl Jákob ve snu sahat ze země až k nebi?|Schody|1:28:12|schodiště;žebřík
+2|Jak Jákob pojmenoval místo, kde měl sen o andělech?|Betel|1:28:19|bethel
+1|U kterého příbuzného Jákob sloužil, aby získal manželku?|Laban|1:29:15-18|lában;strýc laban
+1|Kterou Labanovu dceru Jákob miloval?|Ráchel|1:29:18|rachel
+1|Kterou ze sester dostal Jákob za manželku jako první?|Lea|1:29:23-25|lia
+1|Jaké nové jméno dostal Jákob po zápase s andělem?|Izrael|1:32:28
+3|Jak Jákob pojmenoval místo, kde zápasil s andělem?|Peniel|1:32:30|penuel
+3|Jak se jmenovala Jákobova dcera?|Dina|1:34:1|dína
+2|Kdo byl Jákobův prvorozený syn?|Ruben|1:35:23|rúben
+2|Kdo byl nejmladší z Jákobových dvanácti synů?|Benjamín|1:35:16-18|benjamin
+2|U kterého města pohřbili Ráchel?|Betlém|1:35:19|efrata;efrat;efrath;betlem
+1|Který Jákobův syn dostal od otce zvláštní dlouhé roucho?|Josef|1:37:3
+2|Do které země prodali obchodníci Josefa?|Egypt|1:37:28|do egypta
+2|Kdo koupil Josefa jako otroka v Egyptě?|Potifar|1:39:1|potífar;putifar
+2|Kterému vězni Josef vyložil sen o vinném kmeni?|Číšník|1:40:9|vrchní číšník;číšníkovi;vrchní číšník faraona
+2|Kolik tučných krav viděl ve snu faraon?|Sedm|1:41:2|7
+2|Kterého bratra nechal Josef spoutat a ponechal si ho v Egyptě jako rukojmí?|Simeon|1:42:24|simeón;šimeon
+2|Co dal Josef schovat do Benjamínova pytle?|Stříbrný pohár|1:44:2|pohár;stříbrná číše;číše;kalich;stříbrný kalich
+2|Ve které egyptské oblasti se usadil Jákob se svou rodinou?|Gošen|1:47:6|góšen;gosen;země gošen
+2|Jak se jmenoval Josefův prvorozený syn?|Manasse|1:41:51|manases;manasses;menaše
+2|Který z Josefových synů dostal od Jákoba přednost, přestože byl mladší?|Efrajim|1:48:19-20|efraim
+3|Jak se jmenovala Josefova egyptská manželka?|Asenat|1:41:45|asenath;asnat
+2|Kterému synovi Jákob předpověděl, že od něj neodejde žezlo?|Juda|1:49:10|júda;judovi
+3|Kterého syna Jákob přirovnal k vlku, který trhá kořist?|Benjamín|1:49:27|benjamin
+2|Jak se jmenuje země, kterou Jehova slíbil Abrahamovu potomstvu?|Kanaán|1:17:8|kanán;kanaan;kenaan
+1|Který věrný muž přišel o děti, majetek i zdraví, ale neproklel Boha?|Job|18:1:20-22|jób
+2|Ve které zemi žil Job?|Uc|18:1:1|us;úc;země uc
+3|Který ze tří Jobových společníků promluvil jako první?|Elifaz|18:4:1|elífaz
+3|Který mladý muž se rozhněval na Joba i na jeho tři společníky?|Elihu|18:32:2-6|elíhu

@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: biblicka-plastev
+    name: bible-bee
     runtime: node
     plan: free
     region: frankfurt

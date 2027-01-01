@@ -4,15 +4,15 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 
 // Úložiště nemusí být dostupné (anonymní režim), hra musí běžet i bez něj.
 const store = {
-  get(key, fallback) { try { return JSON.parse(localStorage.getItem(`plastev.${key}`)) ?? fallback; } catch { return fallback; } },
-  set(key, value) { try { localStorage.setItem(`plastev.${key}`, JSON.stringify(value)); } catch { /* nevadí */ } },
+  get(key, fallback) { try { return JSON.parse(localStorage.getItem(`biblebee.${key}`)) ?? fallback; } catch { return fallback; } },
+  set(key, value) { try { localStorage.setItem(`biblebee.${key}`, JSON.stringify(value)); } catch { /* nevadí */ } },
 };
 
 const info = await fetch('/info.json').then((r) => r.json());
 let state = null; // poslední stav ze serveru
 let deadline = null;
 // { code, token, watch, tab }. Každá karta má vlastní relaci, uložená v zařízení slouží k návratu po zavření.
-const tabStore = { get() { try { return JSON.parse(sessionStorage.getItem('plastev')); } catch { return null; } }, set(v) { try { sessionStorage.setItem('plastev', JSON.stringify(v)); } catch { /* nevadí */ } } };
+const tabStore = { get() { try { return JSON.parse(sessionStorage.getItem('biblebee')); } catch { return null; } }, set(v) { try { sessionStorage.setItem('biblebee', JSON.stringify(v)); } catch { /* nevadí */ } } };
 const saveSession = () => { tabStore.set(session); store.set('session', session); };
 let session = tabStore.get() ?? store.get('session', null);
 if (session) session.tab = Boolean(tabStore.get());
@@ -140,7 +140,7 @@ function headline(s) {
 function homeView() {
   const invited = new URLSearchParams(location.search).get('hra')?.toUpperCase().slice(0, 4) ?? '';
   return `<div class="home">
-    <header><h1>Biblická plástev</h1><p class="lead">Vědomostní duel pro dva. Odpovídejte, získávejte políčka a spojte všechny tři strany.</p>${boardSvg({ board: ART }, true)}</header>
+    <header><h1>Bible Bee</h1><p class="lead">Vědomostní duel pro dva. Odpovídejte, získávejte políčka a spojte všechny tři strany.</p>${boardSvg({ board: ART }, true)}</header>
     <form id="home" autocomplete="off">
       ${error ? `<p class="error" role="alert">${esc(error)}</p>` : ''}
       <label class="field"><span>Vaše jméno</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>
@@ -302,7 +302,7 @@ const ACTIONS = {
   share: async (button) => {
     const url = `${location.origin}/?hra=${state.code}`;
     try {
-      if (navigator.share) await navigator.share({ title: 'Biblická plástev', text: `Pojďte si zahrát, kód hry je ${state.code}.`, url });
+      if (navigator.share) await navigator.share({ title: 'Bible Bee', text: `Pojďte si zahrát, kód hry je ${state.code}.`, url });
       else { await navigator.clipboard.writeText(url); button.textContent = 'Odkaz zkopírován'; }
     } catch (err) { if (err.name !== 'AbortError') prompt('Odkaz do hry:', url); }
   },

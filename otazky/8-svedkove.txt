@@ -23,3 +23,81 @@
 3|Který výbor vedoucího sboru pečuje o členy rodiny betel?|Personální|f:vedouci-sbor-pomocnici|personální výbor
 3|Který výbor vedoucího sboru dohlíží na tištěné texty a překládání?|Redakční|f:vedouci-sbor-pomocnici|redakční výbor
 1|Kolikrát týdně se konají sborová shromáždění?|Dvakrát|f:svedkove-jehovovi-skoleni-pro-sluzbu|2;2x;dva;2 krát
+
+# Dějiny a organizace (kniha Hlasatelé Božího Království, Boží království panuje!, Organizovaně sloužíme Jehovovi aj.)
+1|V jakém oboru podnikal mladý Charles Russell se svým otcem? Prodávali pánské…|Oděvy|d:1101993006|obleky;oblečení;šaty
+3|Ve kterém městečku, dnes součásti Pittsburghu, se Charles Russell narodil?|Allegheny|d:1101993006|alegheny;allegeny;aleghany
+3|Jak se jmenoval vydavatel z Rochesteru, který Charlese Russella přesvědčil, že Kristus je už neviditelně přítomen?|Nelson Barbour|d:1101993006|barbour;nelson h barbour;barbur
+3|Jak se jmenoval vydavatel časopisu Bible Examiner, který pomohl Charlesi Russellovi lépe porozumět Bibli?|George Storrs|d:1101993006|storrs;stors
+2|Ve kterém roce vyšlo první číslo Strážné věže?|1879|d:1102014241
+3|V jakém dopravním prostředku Charles Russell roku 1916 zemřel?|Ve vlaku|d:1101993007|vlak;vlaku
+3|Ve kterém americkém státě Charles Russell roku 1916 zemřel?|Texas|d:1101993007|v texasu
+2|Jak se jmenovalo osmihodinové představení badatelů Bible, které spojovalo film, diapozitivy a zvuk?|Fotodrama stvoření|d:1101993006|fotodrama;photodrama
+2|Ve kterém roce začali badatelé Bible promítat „Fotodrama stvoření“?|1914|d:1102014246
+3|Jak se nazývala levnější verze „Fotodramatu stvoření“ určená pro menší města?|Drama Eureka|d:1102014246|eureka
+3|Na kolik částí se promítalo „Fotodrama stvoření“?|Čtyři|d:1101993024|4;čtyři části;na čtyři
+3|Do které části New Yorku přesunuli badatelé Bible v roce 1909 své ústředí?|Brooklyn|d:1101993006|do brooklynu;bruklyn
+1|Jak se říká domovu, kde žijí a slouží pracovníci poboček svědků Jehovových?|Betel|d:1102012162|bétel;bethel
+2|Co znamená slovo betel?|Boží dům|d:1102012162|dům boží
+2|Jak se dříve říkalo průkopníkům, kteří rozšiřovali biblickou literaturu?|Kolportéři|d:1101993007|kolportér;kolporteři;kolportér knih
+2|Jak se říká svědkovi, který si zařídil život tak, aby mohl kázat podstatně víc než ostatní?|Průkopník|d:1102012154|pravidelný průkopník;pionýr
+2|Kdo se stal prezidentem Společnosti po smrti Charlese Russella?|Joseph Rutherford|d:1101993007|rutherford;joseph franklin rutherford;j f rutherford;rutheford;ruterford
+3|Jaké povolání měl Joseph Rutherford, než se stal prezidentem Společnosti?|Právník|d:1101993007|advokát;soudce
+3|Ke kolika letům vězení byl v roce 1918 odsouzen Joseph Rutherford se svými spolupracovníky?|Dvacet|d:1101993007|20;dvacet let;20 let
+3|Ve kterém městě byl Joseph Rutherford v letech 1918 a 1919 vězněn?|Atlanta|d:1101993007|v atlantě
+3|Jakou hru hrál bratr Macmillan ve věznici, když ho tam bratr Rutherford hledal?|Tenis|d:1101993008
+2|Ve kterém roce vyzval Joseph Rutherford posluchače: „Zvěstujte Krále a jeho království“?|1922|d:1101993008
+3|Jak se jmenovalo místo v Ohiu, kde zazněla výzva „Zvěstujte Krále a jeho království“?|Cedar Point|d:1101993008|cedarpoint;sidar point
+2|Ve kterém roce přijali badatelé Bible jméno svědkové Jehovovi?|1931|d:1102014243
+3|Ve kterém městě přijali badatelé Bible nové jméno svědkové Jehovovi?|Columbus|d:1102014243|columbus ohio;kolumbus
+2|Ze které biblické knihy pochází výrok „jste mí svědkové“, podle něhož přijali svědkové Jehovovi své jméno?|Izajáš|d:1102012143|izaiáš;izaiaš;kniha izajáš
+2|Jak se původně jmenoval časopis, který dnes známe jako Probuďte se!?|Zlatý věk|d:1101993007
+3|Jak se jmenoval časopis, který v roce 1946 nahradilo Probuďte se!?|Útěcha|d:1101993009
+3|Ve kterém americkém městě měl Joseph Rutherford v dubnu 1922 přednášku, kterou v rozhlase slyšelo asi 50 000 lidí?|Philadelphia|d:1102014246|filadelfie;filadelfia;philadelphie
+2|Ve kterém desetiletí začali badatelé Bible používat k šíření dobré zprávy rozhlas? Ve…|Dvacátých letech|d:1102014246|dvacátá léta;20. léta;20. letech;dvacátých
+3|Jaká čtyři písmena tvořila název vlastní rozhlasové stanice badatelů Bible v New Yorku?|WBBR|d:1101993008|w b b r
+2|Který přístroj nosili svědkové ve 30. letech ke dveřím, aby přehráli biblickou přednášku?|Gramofon|d:1101993035|přenosný gramofon
+3|Co podávali svědkové od roku 1933 lidem u dveří místo úvodních slov? Kartu se…|Svědectvím|d:1101993035|svědectví;kartu se svědectvím
+2|Co na sobě svědkové nosili při pochodech, kterými zvali na veřejné přednášky?|Plakáty|d:1101993020|plakát;sendvičové plakáty;reklamní tabule
+3|Kdo v roce 1935 navrhl název „sál Království“?|Joseph Rutherford|d:1101993023|rutherford;j f rutherford;rutheford;ruterford
+3|Ve kterém hlavním městě zazněl v roce 1935 proslov, který objasnil, kdo je „velký zástup“?|Washington|d:1102014244
+2|Podle které biblické postavy, společníka krále Jehua, se ve 30. letech říkalo lidem s nadějí na život na zemi?|Jonadab|d:1101993008|jehonadab;jonadabové;jonadáb
+2|Jakou naději má podle Bible „velký zástup“? Věčný život na…|Zemi|d:1102014244|země;na zemi
+3|Ve kterém roce slavili pracovníci brooklynského betelu Vánoce naposledy?|1926|d:1102014249
+3|Jaký odznak nosili badatelé Bible jako poznávací znamení? Kříž a…|Koruna|d:1101993016|korunu;kříž a koruna
+3|Kterou starověkou stavbu v Gíze považoval Charles Russell za Božího kamenného svědka?|Velká pyramida|d:1101993016|pyramida;cheopsova pyramida;velkou pyramidu
+2|Kdo byl zvolen prezidentem Společnosti v roce 1942?|Nathan Knorr|d:1101993018|knorr;nathan h knorr;nathan homer knorr;knor
+3|Kdo se stal v roce 1977 čtvrtým prezidentem Společnosti?|Frederick Franz|d:1101993021|franz;fred franz;frederick w franz;frederik franz
+3|Jak se jmenoval právník, který byl v roce 1942 zvolen viceprezidentem Společnosti?|Hayden Covington|d:1101993009|covington;hayden c covington;kovington
+2|Kolik studentů měla první třída školy Gilead?|Sto|d:1101993009|100
+2|Pro jaké služebníky byla v roce 1943 založena škola Gilead?|Misionáři|d:1101993009|misionáře;pro misionáře;misionář
+3|Ve kterém měsíci roku 1943 začalo vyučování první třídy Gileadu?|Únor|d:1101993009|v únoru;únoru
+3|Na kterém newyorském stadionu byl poprvé představen Překlad nového světa?|Yankee|d:1101993020|yankee stadium;yankee stadion;stadion yankee;jenky
+2|Ve kterém roce vyšla první část Překladu nového světa?|1950|d:1101993020
+3|Ve kterém městě se v roce 1958 sešlo na sjezdu přes čtvrt milionu posluchačů?|New York|d:1101993020
+3|Který newyorský stadion se roku 1958 použil vedle stadionu Yankee, aby se vešli všichni účastníci sjezdu?|Polo Grounds|d:1101993020|polo ground;pologrounds
+3|Ve kterém německém městě se v roce 1946 konal sjezd na místě, kde Hitler dříve pořádal vojenské přehlídky?|Norimberk|d:1101993020|v norimberku;nurnberg
+2|Jak se jmenuje videoprogram o věrnosti německé rodiny svědků Jehovových za nacismu? Fialové…|Trojúhelníky|d:1101993036|fialové trojúhelníky;trojúhelník
+2|Co odmítla ve škole zdravit dvanáctiletá Lillian Gobitasová?|Vlajku|d:1102014253|vlajka;americkou vlajku;státní vlajku
+3|Ve kterém roce Nejvyšší soud USA rozhodl, že nikdo nesmí být nucen zdravit vlajku?|1943|d:1101993016
+3|Ve které zemi byl Minos Kokkinakis mnohokrát odsouzen za kázání?|Řecko|d:1102014252|v řecku
+3|Ve které africké zemi byli svědkové tvrdě pronásledováni, protože si nechtěli koupit legitimaci vládní strany?|Malawi|d:1101993016|malavi
+2|Jak se jmenuje ilustrovaná publikace pro děti z roku 1978? Moje kniha…|Biblických příběhů|d:1101993010|moje kniha biblických příběhů;biblické příběhy
+3|Která studijní kniha vyšla v roce 1968? Pravda, která vede…|K věčnému životu|d:1101993009|pravda která vede k věčnému životu;do věčného života
+3|Ve kterém roce převzala dozor nad každým sborem rada starších místo jediného sborového služebníka?|1972|d:1102014251
+2|Jaká čtyři písmena má název počítačového systému pro sazbu publikací v mnoha jazycích?|MEPS|d:1101993010|m e p s
+2|Jak se jmenuje studijní kniha, podle které se dnes zájemci učí základní biblické pravdy?|Radujte se ze života navždy|d:1102014948|radujte se ze života;radujte se;radujte se ze života navždy!
+1|Jak se říká večeru, kdy rodina doma společně studuje Bibli? Rodinné…|Uctívání|d:1102012151|rodinné uctívání
+1|Jak se říká bratrům, kteří ve sboru pomáhají starším s praktickými úkoly? Služební…|Pomocníci|d:1102012157|služební pomocníci;pomocník
+2|Který starší má na starosti sborové záznamy?|Tajemník|d:1102014935|sekretář
+2|Který starší dohlíží na propracovávání sborového obvodu? Dozorce…|Služby|d:1102014939|dozorce služby;službu
+2|Jak se jmenuje shromáždění, které se koná během pracovního týdne? Náš křesťanský život a…|Služba|d:1102014937|služba jehovovi;náš křesťanský život a služba
+2|Kolik krajských sjezdů se koná za rok?|Dva|d:1102014255|2;dvakrát
+2|Jak se jmenuje sjezd, na který se svědkové Jehovovi scházejí jednou za rok a který není krajský?|Regionální|d:1102014255|regionální sjezd;oblastní;oblastní sjezd
+1|Z čeho je financována činnost svědků Jehovových? Z dobrovolných…|Darů|d:1102012165|dary;z darů;dobrovolné dary;příspěvků;dobrovolných darů
+2|Co se na shromážděních svědků Jehovových nikdy nepořádá? Peněžní…|Sbírky|d:1101993024|sbírka;peněžní sbírky
+2|Kdo je podle Ježíšova podobenství tím, kdo dává duchovní pokrm „v pravý čas“? Věrný a rozvážný…|Otrok|d:1102012160|věrný a rozvážný otrok;služebník
+1|Jakým způsobem se křtí noví svědkové Jehovovi? Úplným ponořením do…|Vody|d:1101993031|voda;do vody;ve vodě
+2|Jak se nazývají výbory, které pomáhají svědkům, když potřebují léčbu bez krve? Výbory pro styk s…|Nemocnicemi|d:1102014935|nemocnice;nemocnicí;výbory pro styk s nemocnicemi
+1|Jakou léčbu svědkové Jehovovi na základě Bible odmítají? Transfuzi…|Krve|d:1102014250|krev;transfuze krve;transfuzi krve
+3|V jakém písmu začaly od roku 1924 vycházet publikace pro nevidomé?|Braillovo|d:1101993036|braillovo písmo;braillově;brailovo;v braillově písmu

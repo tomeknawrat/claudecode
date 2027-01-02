@@ -65,7 +65,7 @@ export class Room {
         player.socket.close(4001, 'Otevřeno jinde');
       }
       player.socket = socket;
-      player.name = cleanName(name, player.name || `Hráč ${slot + 1}`);
+      player.name = this.mode === 'solo' ? 'Já' : cleanName(name, player.name || `Hráč ${slot + 1}`);
       if (Array.isArray(seen)) for (const id of seen.slice(-1000)) if (typeof id === 'string' && id.length < 10) this.seen.add(id);
     } else this.watchers.add(socket);
     socket.room = this;

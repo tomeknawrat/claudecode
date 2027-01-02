@@ -31,7 +31,7 @@ function playOut(room, match, slot) {
 test('trénink: hraje jediný hráč, chyba pole začerní a dá se opakovat', () => {
   const { room, all: [a] } = open('solo', 1, { settings: { difficulty: 'lehka', time: 0 } });
   const { game } = room.matches[0];
-  assert.equal(a.state.phase, 'pick'); assert.equal(a.state.players.length, 1); assert.equal(a.state.settings.time, 0);
+  assert.equal(a.state.phase, 'pick'); assert.equal(a.state.players.length, 1); assert.equal(a.state.players[0].name, 'Já'); assert.equal(a.state.settings.time, 0);
   room.handle(a, { type: 'pick', cell: 0 });
   room.handle(a, { type: 'answer', question: game.current.question.id, value: 'nesmysl' });
   assert.equal(a.state.phase, 'result'); assert.equal(a.state.board[0], 'gray'); assert.deepEqual(a.state.question.grantable, [0]);

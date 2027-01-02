@@ -382,7 +382,7 @@ addEventListener('popstate', () => {
   render();
 });
 const ACTIONS = {
-  solo: () => create('solo', { name: store.get('name', '') || 'Já' }),
+  solo: () => create('solo'),
   create: (button) => create(button.dataset.mode),
   watch: () => enter(true),
   back: () => {

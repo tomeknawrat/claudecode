@@ -162,6 +162,33 @@ function headline(s) {
   return '';
 }
 
+/* ---------- Čtení nahlas ---------- */
+// Používá český hlas zařízení. Volba platí jen pro tohle zařízení.
+const synth = window.speechSynthesis;
+let reading = store.get('reading', false);
+let readId = null; // naposledy přečtená otázka
+let unlocked = false;
+const czech = () => synth.getVoices().filter((v) => /^cs/i.test(v.lang));
+const canRead = () => Boolean(synth) && (synth.getVoices().length === 0 || czech().length > 0);
+function say(text) {
+  const u = new SpeechSynthesisUtterance(text.replaceAll('…', '.').replaceAll('n. l.', 'našeho letopočtu'));
+  u.lang = 'cs-CZ';
+  u.rate = .95;
+  const voice = czech().find((v) => v.localService) ?? czech()[0];
+  if (voice) u.voice = voice;
+  synth.speak(u);
+}
+function readQuestion() {
+  if (!reading || !canRead()) return;
+  const asked = state?.phase === 'answer' || state?.phase === 'steal' ? state.question : null;
+  if (!asked) { if (readId !== null) synth.cancel(); readId = null; return; }
+  if (asked.id === readId) return;
+  readId = asked.id;
+  synth.cancel();
+  say(asked.text);
+}
+synth?.addEventListener?.('voiceschanged', () => render());
+
 /* ---------- Obrazovky ---------- */
 const nameField = () => `<label class="field"><span>Vaše jméno</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>`;
 function startView() {
@@ -269,7 +296,8 @@ function panelView(s) {
     if (s.mode === 'solo') return `${title}<p>Správně ${s.right} z ${s.asked} otázek.</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Hrát znovu</button>${leave}`)}`}`;
     return `${title}<p>Všechny tři strany jsou spojené. Stav zápasů: ${s.wins[0]}:${s.wins[1]}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Odveta</button>${leave}`)}`}`;
   }
-  const body = `<h2 class="question">${esc(q.text)}</h2>`;
+  const read = s.phase === 'result' || !canRead() ? '' : `<button class="read" type="button" data-do="read" aria-pressed="${reading}" aria-label="Číst otázky nahlas">${ICON.talk}Číst</button>`;
+  const body = `<div class="ask"><h2 class="question">${esc(q.text)}</h2>${read}</div>`;
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
       <p class="muted">Zdroj: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
@@ -283,6 +311,7 @@ function panelView(s) {
 }
 
 const ICON = {
+  talk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-4 4v-4H4zM8 9v3M12 8v5M16 9v3"/></svg>',
   ok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4.500 4.500L19 7"/></svg>',
   on: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16.500 8.500a5 5 0 010 7M19 6a8.500 8.500 0 010 12"/></svg>',
   off: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM17 9.500l5 5M22 9.500l-5 5"/></svg>',
@@ -328,6 +357,7 @@ function render() {
     if (draftOf === form.dataset.q) form.elements.text.value = draft;
     form.elements.text.focus({ preventScroll: true });
   } else if (key) $(key)?.focus({ preventScroll: true });
+  readQuestion();
   tick();
 }
 
@@ -403,6 +433,12 @@ const ACTIONS = {
   appeal: () => send({ type: 'appeal' }),
   grant: (button) => send({ type: 'grant', player: Number(button.dataset.player) }),
   pass: () => answer(null),
+  read: () => {
+    reading = !reading; store.set('reading', reading);
+    readId = null; unlocked = true;
+    if (reading) readQuestion(); else synth.cancel();
+    render();
+  },
   sound: () => { sound = !sound; store.set('sound', sound); render(); },
   leave: () => {
     if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.stage === 'semi' && state.winner === state.me)) && !confirm('Opravdu chcete odejít z rozehrané hry?')) return;
@@ -423,6 +459,8 @@ const ACTIONS = {
 function activate(target) {
   const el = target.closest('[data-do],[data-go],[data-look],[data-set],[data-yes],.hex.can');
   if (!el) return;
+  // iPhone dovolí mluvit až po prvním klepnutí.
+  if (reading && !unlocked && synth) { unlocked = true; synth.speak(new SpeechSynthesisUtterance('')); }
   const { do: action, go: to, look, set, value, yes, cell } = el.dataset;
   if (to) return go(to);
   if (look) return send({ type: 'look', match: Number(look) });

@@ -162,25 +162,15 @@ function headline(s) {
 }
 
 /* ---------- Obrazovky ---------- */
-const RULES = `<details class="rules"><summary>Pravidla hry</summary><ol>
-      <li>Hráč na tahu vybere pole a dostane otázku. Nápovědou jsou počáteční písmena odpovědi.</li>
-      <li>Za správnou odpověď pole získá. Na diakritice, velikosti písmen ani drobném překlepu nezáleží.</li>
-      <li>Když neodpoví správně nebo nestihne čas, může pole získat soupeř.</li>
-      <li>Když neuhodne nikdo, pole zčerná. Kdo si ho později vybere, dostane otázku ano/ne. Při chybě pole připadne soupeři.</li>
-      <li>V tazích se střídáte. Vyhrává, kdo první souvislou cestou spojí všechny tři strany. Rohové pole patří ke dvěma stranám.</li>
-      <li>Nebyl počítač spravedlivý? Chybnou odpověď vidíte jen vy, ale můžete ji soupeři ukázat a požádat ho o uznání.</li>
-      <li>V tréninku hrajete bez soupeře. Černé pole získáte, až správně odpovíte na otázku ano/ne.</li>
-      <li>V turnaji hrají čtyři hráči. Los je rozdělí do dvou semifinále, která běží současně, a vítězové se utkají ve finále.</li></ol></details>
-    <p class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</p>`;
 const nameField = () => `<label class="field"><span>Vaše jméno</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>`;
 function startView() {
   const err = error ? `<p class="error" role="alert">${esc(error)}</p>` : '';
-  const back = page === 'home' ? '<span></span>' : `<button type="button" data-do="back" aria-label="Zpět">${ICON.back}</button>`;
+  const back = page === 'home' ? '<button class="wide" type="button" data-do="rules" aria-haspopup="dialog">Pravidla hry</button>' : `<button type="button" data-do="back" aria-label="Zpět">${ICON.back}</button>`;
   const bar = `<div class="tools bar">${back}<button type="button" data-do="sound" aria-label="${sound ? 'Vypnout zvuk' : 'Zapnout zvuk'}">${sound ? ICON.on : ICON.off}</button></div>`;
   const wrap = (body, foot = '') => `<div class="start">${bar}<div class="middle">${body}</div>${foot}</div>`;
   if (page === 'home') {
     return wrap(`<h1 class="logo"><b>Bible</b> Bee</h1>${err}
-      <div class="menu"><button class="big-btn" type="button" data-do="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button><button class="big-btn kids" type="button" data-go="kids">Hra pro děti</button></div>`, `<footer>${RULES}</footer>`);
+      <div class="menu"><button class="big-btn" type="button" data-do="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button><button class="big-btn kids" type="button" data-go="kids">Hra pro děti</button></div>`, '<footer class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</footer>');
   }
   const tag = kids ? '<p class="tag">Hra pro děti</p>' : '';
   if (page === 'kids') {
@@ -392,6 +382,7 @@ addEventListener('popstate', () => {
   render();
 });
 const ACTIONS = {
+  rules: () => $('#rules', document).showModal(),
   solo: () => create('solo'),
   create: (button) => create(button.dataset.mode),
   watch: () => enter(true),
@@ -441,6 +432,7 @@ app.addEventListener('click', (e) => activate(e.target));
 app.addEventListener('keydown', (e) => {
   if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.hex.can')) { e.preventDefault(); activate(e.target); }
 });
+$('#rules', document).addEventListener('click', (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }); // klepnutí mimo okno
 app.addEventListener('submit', (e) => {
   e.preventDefault();
   if (e.target.id === 'home') enter(false);

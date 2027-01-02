@@ -56,7 +56,13 @@ input[type=text]:focus { outline: none; border-color: var(--wax); }
 .or { border-top: 2px solid var(--line); padding-top: 1.1rem; }
 .link { background: none; border: 0; padding: .5rem 0; text-decoration: underline; text-underline-offset: .2em; color: var(--wax-hi); justify-self: start; text-align: left; }
 .start footer { width: 100%; max-width: 44rem; margin: 0 auto; padding: .8rem 1rem; border-radius: .7rem; background: var(--deep); }
-.rules ol { padding-left: 1.3rem; margin: .7rem 0; display: grid; gap: .45rem; max-width: 65ch; }
+#rules { width: min(40rem, 100vw - 2rem); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; border: 2px solid var(--line); border-radius: .9rem; background: var(--deep2); color: var(--ink); overscroll-behavior: contain; }
+#rules::backdrop { background: rgb(6 18 16 / .75); }
+#rules .sheet { padding: 1.2rem 1.2rem 0; }
+#rules h2 { margin: 0; font-size: 1.5rem; outline: 0; }
+#rules ol { padding-left: 1.3rem; margin: .9rem 0 .4rem; display: grid; gap: .55rem; }
+#rules form { position: sticky; bottom: 0; padding: .8rem 0 1.2rem; background: var(--deep2); }
+#rules .btn { width: 100%; }
 .rules summary { cursor: pointer; font-weight: 700; padding: .4rem 0; }
 .foot { color: var(--soft); font-size: 1rem; }
 
@@ -103,6 +109,7 @@ legend { font-weight: 700; padding: 0; margin-bottom: .5rem; }
 .p0 { --c: var(--p0); --ci: var(--p0-ink); } .p1 { --c: var(--p1); --ci: var(--p1-ink); }
 .tools { display: flex; gap: .4rem; }
 .tools button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: .5rem; background: linear-gradient(#fff 55%, #cfd2d6); color: #1b2733; }
+.tools .wide { width: auto; padding: 0 1rem; font-weight: 700; }
 .tools svg { display: block; width: 1.5rem; height: 1.5rem; }
 .stage { grid-row: 2; display: grid; grid-template: minmax(7.5rem, var(--bh)) auto / minmax(0, 1fr); gap: .8rem; align-content: start; justify-items: center; }
 .board { grid-area: 1 / 1; height: var(--bh); max-width: 100%; display: block; }

@@ -104,7 +104,7 @@ function playTune(file, fallback) {
   tune.play().catch((err) => { if (fallback && err.name !== 'AbortError') tone(fallback); });
 }
 function effects(a, b) {
-  if (b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null)) playTune('uvitani');
+  if (b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null)) playTune('uvitani2');
   else if (a?.phase !== b.phase && b.phase !== 'over') tune.pause();
   if (!a) return;
   const tries = b.question?.attempts ?? [];

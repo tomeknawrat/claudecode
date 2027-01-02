@@ -101,8 +101,20 @@ const HEX = (() => { // šestiúhelník se zaoblenými rohy
   const mix = (p, q, t) => [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t].map((n) => n.toFixed(1)).join(' ');
   return pts.map((p, i) => `${i ? 'L' : 'M'}${mix(p, pts[(i + 5) % 6], .16)}Q${p.map((n) => n.toFixed(1)).join(' ')} ${mix(p, pts[(i + 1) % 6], .16)}`).join('') + 'Z';
 })();
-const SIGN = ['<circle class="sign" r="13"/>', '<rect class="sign" x="-12" y="-12" width="24" height="24" transform="rotate(45)"/>'];
-const mark = (p) => `<svg class="mark" viewBox="-46 -48 92 96" aria-hidden="true"><path d="${HEX}" fill="var(--p${p})"/>${SIGN[p].replace('class="sign"', 'fill="#fff"')}</svg>`;
+const mark = (p) => `<svg class="mark" viewBox="-46 -48 92 96" aria-hidden="true"><path d="${HEX}" fill="var(--p${p})"/></svg>`;
+const FILLS = `<defs>${[['free', '#fff', '#fff', '#cfd2d6'], ['p0', '#ffc02e', '#fbb01f', '#e58a2c'], ['p1', '#5fb4f5', '#3d97e6', '#2270bd'], ['dark', '#3b424e', '#2f3541', '#1f242d']]
+  .map(([id, a, b, c]) => `<linearGradient id="f-${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".6" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient>`).join('')}</defs>`;
+// Velká plástev s počátečními písmeny; její okraj ukazuje zbývající čas.
+function bigHex(s) {
+  const q = s.question;
+  const text = q.initials ? q.initials.join('\u2009') : String(q.cell + 1);
+  const size = Math.min(36, 92 / Math.max(1, [...text.replaceAll('\u2009', '')].length));
+  const done = s.phase === 'result';
+  const timed = !done && s.settings.time;
+  const cls = ['big', done ? (q.outcome === 'gray' ? 'gray' : `o${q.outcome}`) : `p${q.answering}`, timed && 'clock'].filter(Boolean).join(' ');
+  const label = q.initials ? `Počáteční písmena: ${q.initials.join(', ')}` : `Pole ${q.cell + 1}, otázka ano/ne`;
+  return `<svg class="${cls}" viewBox="-46 -52 92 104" role="img" aria-label="${esc(label)}"><path class="face" d="${HEX}"/>${timed ? `<path class="ring" d="${HEX}" pathLength="1"/><text class="secs" y="31"></text>` : ''}<text class="ini" style="font-size:${size.toFixed(1)}px">${esc(text)}</text></svg>`;
+}
 
 function boardSvg(s, decorative = false) {
   const mine = !decorative && s.phase === 'pick' && s.me === s.turn;
@@ -112,10 +124,10 @@ function boardSvg(s, decorative = false) {
     const can = mine && owner !== 0 && owner !== 1;
     const taken = owner === 0 || owner === 1;
     const cls = ['hex', taken && `o${owner}`, owner === 'gray' && 'gray', can && 'can', s.question?.cell === i && 'now', s.winCells?.includes(i) && 'win'].filter(Boolean).join(' ');
-    const label = `Pole ${i + 1}${taken ? `, má ${s.players?.[owner]?.name ?? ''}` : owner === 'gray' ? ', šedé, otázka ano/ne' : ''}`;
-    cells += `<g class="${cls}" transform="translate(${303 + (c - r / 2) * 84} ${50 + r * 73})"${decorative ? '' : ` data-cell="${i}" aria-label="${esc(label)}"`}${can ? ' role="button" tabindex="0"' : ''}><path d="${HEX}"/>${taken ? SIGN[owner] : `<text>${i + 1}</text>`}</g>`;
+    const label = `Pole ${i + 1}${taken ? `, má ${s.players?.[owner]?.name ?? ''}` : owner === 'gray' ? ', černé, otázka ano/ne' : ''}`;
+    cells += `<g class="${cls}" transform="translate(${303 + (c - r / 2) * 84} ${50 + r * 73})"${decorative ? '' : ` data-cell="${i}" aria-label="${esc(label)}"`}${can ? ' role="button" tabindex="0"' : ''}><path d="${HEX}"/><text>${i + 1}</text></g>`;
   }
-  return `<svg class="${decorative ? 'art' : 'board'}" viewBox="6 0 594 538" ${decorative ? 'aria-hidden="true"' : 'role="group" aria-label="Hrací pole"'}>${cells}</svg>`;
+  return `<svg class="${decorative ? 'art' : 'board'}" viewBox="6 0 594 538" ${decorative ? 'aria-hidden="true"' : 'role="group" aria-label="Hrací pole"'}>${FILLS}${cells}</svg>`;
 }
 const ART = (() => { const b = Array(28).fill(null); [10, 11, 7, 8, 5, 16, 22].forEach((i) => { b[i] = 0; }); [12, 13, 17, 3, 20, 25].forEach((i) => { b[i] = 1; }); b[18] = 'gray'; return b; })();
 
@@ -126,9 +138,9 @@ function headline(s) {
   const my = s.me !== null;
   if (s.phase === 'pick') return s.turn === s.me ? 'Jste na tahu, vyberte pole' : `Pole vybírá ${name(s, s.turn)}`;
   if (s.phase === 'answer') return q.answering === s.me ? 'Odpovídáte vy' : `Odpovídá ${name(s, q.answering)}`;
-  if (s.phase === 'steal') return q.answering === s.me ? 'Teď můžete odpovědět vy' : `Teď může odpovědět ${name(s, q.answering)}`;
+  if (s.phase === 'steal') return q.answering === s.me ? 'Soupeř neuhodl, odpovídáte vy' : `Teď může odpovědět ${name(s, q.answering)}`;
   if (s.phase === 'result') {
-    if (q.outcome === 'gray') return 'Neuhodl nikdo, pole zešedlo';
+    if (q.outcome === 'gray') return 'Neuhodl nikdo, pole zčernalo';
     return q.outcome === s.me ? 'Pole je vaše' : `Pole získává ${name(s, q.outcome)}`;
   }
   if (s.phase === 'over') return my ? (s.winner === s.me ? 'Vyhráli jste!' : `Vyhrává ${name(s, s.winner)}`) : `Vyhrává ${name(s, s.winner)}!`;
@@ -154,7 +166,7 @@ function homeView() {
       <li>Hráč na tahu vybere pole a dostane otázku. Nápovědou jsou počáteční písmena odpovědi.</li>
       <li>Za správnou odpověď pole získá. Na diakritice, velikosti písmen ani drobném překlepu nezáleží.</li>
       <li>Když neodpoví správně nebo nestihne čas, může pole získat soupeř.</li>
-      <li>Když neuhodne nikdo, pole zešedne. Kdo si ho později vybere, dostane otázku ano/ne. Při chybě pole připadne soupeři.</li>
+      <li>Když neuhodne nikdo, pole zčerná. Kdo si ho později vybere, dostane otázku ano/ne. Při chybě pole připadne soupeři.</li>
       <li>V tazích se střídáte. Vyhrává, kdo první souvislou cestou spojí všechny tři strany. Rohové pole patří ke dvěma stranám.</li>
       <li>Nebyl počítač spravedlivý? Chybnou odpověď vidíte jen vy, ale můžete ji soupeři ukázat a požádat ho o uznání.</li></ol></details>
     <p class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</p>
@@ -193,45 +205,43 @@ function panelView(s) {
   const say = `<p class="say">${esc(headline(s))}</p>`;
   if (s.phase === 'pick') {
     const gone = s.players.findIndex((p) => !p?.online);
-    return `${say}${gone >= 0 ? `<p class="muted">${esc(s.players[gone]?.name ?? 'Hráč')} se odpojil. Hra počká, vrátit se může odkazem nebo kódem ${s.code}.</p>` : s.me === s.turn ? '<p class="muted">Spojte všechny tři strany. Za šedé pole je otázka ano/ne.</p>' : ''}`;
+    return `${say}${gone >= 0 ? `<p class="muted">${esc(s.players[gone]?.name ?? 'Hráč')} se odpojil. Hra počká, vrátit se může odkazem nebo kódem ${s.code}.</p>` : s.me === s.turn ? '<p class="muted">Spojte všechny tři strany. Za černé pole je otázka ano/ne.</p>' : ''}`;
   }
   if (s.phase === 'over') {
-    return `<p class="answer">${esc(headline(s))}</p><p>Všechny tři strany jsou spojené. Stav zápasů: ${s.wins[0]} : ${s.wins[1]}</p>
+    return `<p class="answer">${esc(headline(s))}</p><p>Všechny tři strany jsou spojené. Stav zápasů: ${s.wins[0]}:${s.wins[1]}</p>
       ${s.me === null ? '' : `<details class="rules"><summary>Změnit nastavení</summary><div class="settings">${settingsView(s)}</div></details><div class="row"><button class="btn" type="button" data-do="start">Odveta</button><button class="btn plain" type="button" data-do="leave">Odejít</button></div>`}`;
   }
-  const meta = `<p class="meta"><span>Pole ${q.cell + 1}</span><span>${q.yesno ? 'Otázka ano/ne' : esc(q.topic)}</span>${q.level ? `<span>${['', 'lehká', 'střední', 'těžká'][q.level]}</span>` : ''}</p>`;
-  const body = `${meta}<h2 class="question">${esc(q.text)}</h2>`;
+  const body = `<h2 class="question">${esc(q.text)}</h2>`;
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
       <p class="muted">Zdroj: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
       ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">Pokračovat</button>${q.canGrant ? '<button class="btn plain" type="button" data-do="grant">Uznat odpověď soupeře</button>' : ''}${q.canAppeal ? '<button class="btn plain" type="button" data-do="appeal">Požádat soupeře o uznání</button>' : ''}</div>`}`;
   }
   const mine = q.answering === s.me;
-  const clock = s.settings.time ? `<div class="clock p${q.answering}"><i><b></b></i><span></span></div>` : '';
-  const ini = q.initials ? `<div class="initials" aria-label="Počáteční písmena: ${esc(q.initials.join(', '))}">${q.initials.map((i) => `<span aria-hidden="true">${esc(i)}</span>`).join('')}</div>` : '';
   const input = !mine ? '' : q.yesno
     ? '<div class="yesno"><button class="btn" type="button" data-yes="1">Ano</button><button class="btn" type="button" data-yes="0">Ne</button></div>'
-    : '<form id="reply"><div class="reply"><input type="text" name="text" maxlength="80" aria-label="Vaše odpověď" placeholder="Vaše odpověď" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button class="btn">Odeslat</button></div><button class="link" type="button" data-do="pass">Nevím</button></form>';
-  return `${body}${ini}${clock}${triesView(s)}${say}${input}`;
+    : `<form id="reply"><div class="reply"><input type="text" name="text" maxlength="80" aria-label="Vaše odpověď" placeholder="Napište odpověď" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button class="send" aria-label="Odeslat odpověď">${ICON.ok}</button></div><button class="btn" type="button" data-do="pass">Nevím</button></form>`;
+  return `${body}${mine ? '' : triesView(s)}${mine && s.phase === 'answer' ? '' : say}${input}`;
 }
 
 const ICON = {
+  ok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4.500 4.500L19 7"/></svg>',
   on: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16.500 8.500a5 5 0 010 7M19 6a8.500 8.500 0 010 12"/></svg>',
   off: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM17 9.500l5 5M22 9.500l-5 5"/></svg>',
   exit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H5v16h5M14 8l4 4-4 4M18 12H9"/></svg>',
 };
 function gameView(s) {
   const active = s.question && s.phase !== 'result' ? s.question.answering : s.phase === 'pick' ? s.turn : -1;
-  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online ? '' : 'off'}">${mark(p)}<span class="name">${esc(s.players[p]?.name ?? 'volné místo')}</span><span class="wins" aria-label="výhry">${s.wins[p]}</span></div>`;
+  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? 'volné místo')}</span><span class="wins" aria-label="výhry">${s.wins[p]}</span></div>`;
   const asking = ['answer', 'steal', 'result'].includes(s.phase);
-  const typing = asking && s.phase !== 'result' && s.question.answering === s.me && !s.question.yesno;
   return `<div class="game ${s.phase === 'over' ? 'over' : ''}"><header class="top">${player(0)}
       <div class="tools"><button type="button" data-do="sound" aria-label="${sound ? 'Vypnout zvuk' : 'Zapnout zvuk'}">${sound ? ICON.on : ICON.off}</button><button type="button" data-do="leave" aria-label="Odejít ze hry">${ICON.exit}</button></div>${player(1)}</header>
-    <div class="stage ${asking ? 'asking' : ''} ${typing ? 'typing' : ''}">${boardSvg(s)}<section class="panel">${panelView(s)}</section></div></div>`;
+    <div class="stage">${boardSvg(s)}${asking ? bigHex(s) : ''}<section class="panel">${panelView(s)}</section></div></div>`;
 }
 
 let shown = '';
 let screen = '';
+let popped = null;
 function render() {
   const view = !state ? homeView() : state.phase === 'lobby' ? lobbyView(state) : gameView(state);
   if (view === shown) return;
@@ -246,6 +256,8 @@ function render() {
   if (now !== screen) window.scrollTo(0, 0);
   else if (open) $('details')?.setAttribute('open', '');
   screen = now;
+  if (state?.question && state.question.id !== popped) $('.big')?.classList.add('pop');
+  popped = state?.question?.id ?? null;
   const form = $('#reply');
   if (form) {
     form.dataset.q = state.question.id;
@@ -261,8 +273,8 @@ function tick() {
   const clock = $('.clock');
   if (!clock || deadline === null) return;
   const left = Math.max(0, deadline - performance.now());
-  $('b', clock).style.transform = `scaleX(${left / (state.settings.time * 1000)})`;
-  $('span', clock).textContent = Math.ceil(left / 1000);
+  $('.ring', clock).style.strokeDashoffset = 1 - Math.min(1, left / (state.settings.time * 1000));
+  $('.secs', clock).textContent = Math.ceil(left / 1000);
   clock.classList.toggle('low', left < 10_000);
   const turn = `${state.question.id}/${state.phase}`;
   if (left === 0 && expired !== turn && state.question.answering === state.me) {
@@ -272,6 +284,18 @@ function tick() {
   }
 }
 setInterval(tick, 200);
+
+/* ---------- Výška okna bez klávesnice ---------- */
+const vv = window.visualViewport;
+function fit() {
+  if (vv && Math.abs(vv.scale - 1) > .01) return; // přiblížení prsty rozvržení nemění
+  const h = vv?.height ?? innerHeight;
+  document.documentElement.style.setProperty('--h', `${h}px`);
+  document.documentElement.classList.toggle('short', h < 460);
+  if (document.activeElement?.closest?.('#reply') && app.scrollHeight <= h + 1) window.scrollTo(0, 0);
+}
+(vv ?? window).addEventListener('resize', fit);
+fit();
 
 /* ---------- Ovládání ---------- */
 const answer = (value) => send({ type: 'answer', question: state.question.id, value });

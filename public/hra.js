@@ -163,14 +163,17 @@ function headline(s) {
 }
 
 /* ---------- Čtení nahlas ---------- */
-// Používá český hlas zařízení. Volba platí jen pro tohle zařízení.
+// Nahrávka z /hlas/, a kde chybí, český hlas zařízení. Volba platí jen pro tohle zařízení.
 const synth = window.speechSynthesis;
+const track = new Audio(); // jediný prvek: iPhone ho odemkne prvním klepnutím
 let reading = store.get('reading', false);
 let readId = null; // naposledy přečtená otázka
 let unlocked = false;
+let blocked = null; // otázka, kterou prohlížeč před prvním klepnutím nepustil
 const czech = () => synth.getVoices().filter((v) => /^cs/i.test(v.lang));
-const canRead = () => Boolean(synth) && (synth.getVoices().length === 0 || czech().length > 0);
-function say(text) {
+const canSpeak = () => Boolean(synth) && (synth.getVoices().length === 0 || czech().length > 0);
+function speak(text) {
+  if (!canSpeak()) return;
   const u = new SpeechSynthesisUtterance(text.replaceAll('…', '.').replaceAll('n. l.', 'našeho letopočtu'));
   u.lang = 'cs-CZ';
   u.rate = .95;
@@ -178,14 +181,28 @@ function say(text) {
   if (voice) u.voice = voice;
   synth.speak(u);
 }
+function hush() { track.pause(); synth?.cancel(); }
+function unlockVoice() {
+  unlocked = true;
+  if (blocked !== null && blocked === state?.question?.id) { readId = null; return readQuestion(); } // dočte zamlčenou otázku
+  track.src = '/hlas/ticho.mp3';
+  track.play().catch(() => {});
+  synth?.speak(new SpeechSynthesisUtterance(''));
+}
 function readQuestion() {
-  if (!reading || !canRead()) return;
+  if (!reading) return;
   const asked = state?.phase === 'answer' || state?.phase === 'steal' ? state.question : null;
-  if (!asked) { if (readId !== null) synth.cancel(); readId = null; return; }
+  if (!asked) { if (readId !== null) hush(); readId = null; return; }
   if (asked.id === readId) return;
   readId = asked.id;
-  synth.cancel();
-  say(asked.text);
+  hush();
+  if (!asked.voice) return speak(asked.text);
+  track.src = `/hlas/${asked.id}.mp3`;
+  track.play().catch((err) => {
+    if (err.name === 'NotAllowedError') { blocked = asked.id; unlocked = false; }
+    // Přerušení další otázkou není chyba; při výpadku nahrávky zaskočí hlas zařízení.
+    if (err.name !== 'AbortError' && err.name !== 'NotAllowedError' && readId === asked.id) speak(asked.text);
+  });
 }
 synth?.addEventListener?.('voiceschanged', () => render());
 
@@ -296,7 +313,7 @@ function panelView(s) {
     if (s.mode === 'solo') return `${title}<p>Správně ${s.right} z ${s.asked} otázek.</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Hrát znovu</button>${leave}`)}`}`;
     return `${title}<p>Všechny tři strany jsou spojené. Stav zápasů: ${s.wins[0]}:${s.wins[1]}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Odveta</button>${leave}`)}`}`;
   }
-  const read = s.phase === 'result' || !canRead() ? '' : `<button class="read" type="button" data-do="read" aria-pressed="${reading}" aria-label="Číst otázky nahlas">${ICON.talk}Číst</button>`;
+  const read = s.phase === 'result' || !(q.voice || canSpeak()) ? '' : `<button class="read" type="button" data-do="read" aria-pressed="${reading}" aria-label="Číst otázky nahlas">${ICON.talk}Číst</button>`;
   const body = `<div class="ask"><h2 class="question">${esc(q.text)}</h2>${read}</div>`;
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
@@ -436,7 +453,7 @@ const ACTIONS = {
   read: () => {
     reading = !reading; store.set('reading', reading);
     readId = null; unlocked = true;
-    if (reading) readQuestion(); else synth.cancel();
+    if (reading) readQuestion(); else hush();
     render();
   },
   sound: () => { sound = !sound; store.set('sound', sound); render(); },
@@ -460,7 +477,7 @@ function activate(target) {
   const el = target.closest('[data-do],[data-go],[data-look],[data-set],[data-yes],.hex.can');
   if (!el) return;
   // iPhone dovolí mluvit až po prvním klepnutí.
-  if (reading && !unlocked && synth) { unlocked = true; synth.speak(new SpeechSynthesisUtterance('')); }
+  if (reading && !unlocked && target.closest('[data-do=read]') === null) unlockVoice();
   const { do: action, go: to, look, set, value, yes, cell } = el.dataset;
   if (to) return go(to);
   if (look) return send({ type: 'look', match: Number(look) });

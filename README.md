@@ -28,6 +28,10 @@ npm start      # http://localhost:3000
 npm test
 ```
 
+## Čtení nahlas
+
+Nahrávky otázek jsou v `public/hlas/<id>.mp3` (hlas Zazy z ElevenLabs, jen pro nekomerční použití). Otázku bez nahrávky přečte český hlas zařízení. Id závisí na znění: po přepsání otázky test ohlásí osiřelou nahrávku, kterou je potřeba smazat a případně namluvit znovu.
+
 ## Úprava otázek
 
 Dětská hra používá výběr v `otazky/deti.txt`. Jsou v něm přesná znění otázek z ostatních souborů, takže po přepsání otázky je potřeba upravit i tento seznam.

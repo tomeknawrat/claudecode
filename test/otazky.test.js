@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { OPEN, YESNO, TOPICS } from '../server/questions.js';
+import { OPEN, YESNO, TOPICS, VOICED } from '../server/questions.js';
 import { isCorrect, initials, normalize } from '../server/answers.js';
 
 const find = (answer) => OPEN.find((q) => q.answer === answer);
@@ -51,4 +51,9 @@ test('iniciály', () => {
   assert.deepEqual(initials('Jan Křtitel'), ['J', 'K']);
   assert.deepEqual(initials('Ebed-melek'), ['E', 'm']);
   assert.deepEqual(initials('Kázání na hoře'), ['K', 'n', 'h']);
+});
+
+test('nahrávky patří k existujícím otázkám', () => {
+  const ids = new Set([...OPEN, ...YESNO].map((q) => q.id));
+  for (const id of VOICED) assert.ok(ids.has(id), `hlas/${id}.mp3 nemá otázku`);
 });

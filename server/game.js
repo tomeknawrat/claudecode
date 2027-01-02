@@ -1,5 +1,5 @@
 // Pravidla hry. Modul nic neví o síti: room.js mu předává akce hráčů a stará se o časomíru.
-import { OPEN, YESNO, KIDS_OPEN, KIDS_YESNO } from './questions.js';
+import { OPEN, YESNO, KIDS_OPEN, KIDS_YESNO, VOICED } from './questions.js';
 import { isCorrect, initials } from './answers.js';
 import { SIZE, winningGroup } from './board.js';
 
@@ -184,7 +184,7 @@ export class Game {
       question = {
         id: q.id, cell: cur.cell, yesno: cur.yesno, text: q.text, answering: cur.answering,
         attempts: cur.attempts.map((a) => (a.ok || a.shown || a.player === player || a.text === null ? a : { player: a.player, ok: false, hidden: true })),
-        topic: q.topicName ?? null, level: q.level ?? null, initials: cur.yesno ? null : initials(q.answer),
+        voice: VOICED.has(q.id), topic: q.topicName ?? null, level: q.level ?? null, initials: cur.yesno ? null : initials(q.answer),
         ...(done && {
           outcome: cur.outcome, answer: cur.yesno ? (q.yes ? 'ANO' : 'NE') : q.answer, note: q.note ?? '', sources: q.sources,
           grantable: this.grantable(), canGrant: player !== null && this.canGrant(player), canAppeal: player !== null && this.canAppeal(player),

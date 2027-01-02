@@ -8,7 +8,6 @@ const store = {
   set(key, value) { try { localStorage.setItem(`biblebee.${key}`, JSON.stringify(value)); } catch { /* nevadí */ } },
 };
 
-const info = await fetch('/info.json').then((r) => r.json());
 let state = null; // poslední stav ze serveru
 let deadline = null;
 // { code, token, watch, tab }. Každá karta má vlastní relaci, uložená v zařízení slouží k návratu po zavření.
@@ -157,8 +156,8 @@ function homeView() {
       <li>Když neodpoví správně nebo nestihne čas, může pole získat soupeř.</li>
       <li>Když neuhodne nikdo, pole zešedne. Kdo si ho později vybere, dostane otázku ano/ne. Při chybě pole připadne soupeři.</li>
       <li>V tazích se střídáte. Vyhrává, kdo první souvislou cestou spojí všechny tři strany. Rohové pole patří ke dvěma stranám.</li>
-      <li>Nebyl počítač spravedlivý? Soupeř může vaši odpověď uznat.</li></ol></details>
-    <p class="foot">${info.open} otázek a k tomu ${info.yesno} otázek ano/ne. Ověřeno podle Překladu nového světa a stránek <a href="https://www.jw.org/cs/" target="_blank" rel="noopener">jw.org</a>. Soukromý projekt, není to oficiální aplikace svědků Jehovových ani České televize.</p>
+      <li>Nebyl počítač spravedlivý? Chybnou odpověď vidíte jen vy, ale můžete ji soupeři ukázat a požádat ho o uznání.</li></ol></details>
+    <p class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</p>
   </div>`;
 }
 
@@ -186,7 +185,7 @@ function lobbyView(s) {
 }
 
 function triesView(s) {
-  const list = s.question.attempts.map((a) => `<li>${mark(a.player)}<span>${esc(s.players[a.player]?.name)}: ${a.text === null ? '<span class="muted">bez odpovědi</span>' : a.ok ? `<b>${esc(a.text)}</b>${a.granted ? ' <span class="muted">(uznáno soupeřem)</span>' : ''}` : `<s>${esc(a.text)}</s>`}</span></li>`);
+  const list = s.question.attempts.map((a) => `<li>${mark(a.player)}<span>${esc(s.players[a.player]?.name)}: ${a.hidden ? '<span class="muted">špatná odpověď</span>' : a.text === null ? '<span class="muted">bez odpovědi</span>' : a.ok ? `<b>${esc(a.text)}</b>${a.granted ? ' <span class="muted">(uznáno soupeřem)</span>' : ''}` : `<s>${esc(a.text)}</s>`}</span></li>`);
   return list.length ? `<ul class="tries">${list.join('')}</ul>` : '';
 }
 function panelView(s) {
@@ -205,7 +204,7 @@ function panelView(s) {
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
       <p class="muted">Zdroj: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
-      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">Pokračovat</button>${q.canGrant ? '<button class="btn plain" type="button" data-do="grant">Uznat odpověď soupeře</button>' : ''}</div>`}`;
+      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">Pokračovat</button>${q.canGrant ? '<button class="btn plain" type="button" data-do="grant">Uznat odpověď soupeře</button>' : ''}${q.canAppeal ? '<button class="btn plain" type="button" data-do="appeal">Požádat soupeře o uznání</button>' : ''}</div>`}`;
   }
   const mine = q.answering === s.me;
   const clock = s.settings.time ? `<div class="clock p${q.answering}"><i><b></b></i><span></span></div>` : '';
@@ -288,6 +287,7 @@ const ACTIONS = {
   watch: () => enter('join', { watch: true }),
   start: () => send({ type: 'start' }),
   next: () => send({ type: 'next' }),
+  appeal: () => send({ type: 'appeal' }),
   grant: () => send({ type: 'grant' }),
   pass: () => answer(null),
   sound: () => { sound = !sound; store.set('sound', sound); render(); },

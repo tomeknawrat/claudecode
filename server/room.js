@@ -82,6 +82,7 @@ export class Room {
     else if (msg.type === 'start') changed = (isHost || game.phase === 'over') && this.players.every((p) => p?.socket) && game.start();
     else if (msg.type === 'pick') changed = game.pick(me, msg.cell);
     else if (msg.type === 'answer' && msg.question === game.current?.question.id) changed = game.answer(me, msg.value ?? null);
+    else if (msg.type === 'appeal') changed = game.appeal(me);
     else if (msg.type === 'grant') changed = game.grant(me);
     else if (msg.type === 'next') changed = game.next();
     if (changed) {

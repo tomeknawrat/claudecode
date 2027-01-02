@@ -100,11 +100,23 @@ export class Game {
     this.phase = 'result';
   }
 
-  // Hráč může soupeři uznat odpověď, kterou počítač vyhodnotil jako chybnou.
+  // Chybnou odpověď vidí jen její autor. Když chce, aby ji soupeř uznal, musí mu ji ukázat.
+  canAppeal(player) {
+    const cur = this.current;
+    return this.phase === 'result' && !cur.yesno && cur.outcome !== player
+      && cur.attempts.some((a) => a.player === player && !a.ok && a.text && !a.shown);
+  }
+
+  appeal(player) {
+    if (!this.canAppeal(player)) return false;
+    this.current.attempts.find((a) => a.player === player).shown = true;
+    return true;
+  }
+
   canGrant(player) {
     const cur = this.current;
-    return this.phase === 'result' && !cur.yesno && cur.outcome !== 1 - player
-      && cur.attempts.some((a) => a.player === 1 - player && !a.ok && a.text);
+    return this.phase === 'result' && cur.outcome !== 1 - player
+      && cur.attempts.some((a) => a.player === 1 - player && !a.ok && a.shown);
   }
 
   grant(player) {
@@ -141,11 +153,12 @@ export class Game {
       const q = cur.question;
       const done = this.phase === 'result';
       question = {
-        id: q.id, cell: cur.cell, yesno: cur.yesno, text: q.text, answering: cur.answering, attempts: cur.attempts,
+        id: q.id, cell: cur.cell, yesno: cur.yesno, text: q.text, answering: cur.answering,
+        attempts: cur.attempts.map((a) => (a.ok || a.shown || a.player === player || a.text === null ? a : { player: a.player, ok: false, hidden: true })),
         topic: q.topicName ?? null, level: q.level ?? null, initials: cur.yesno ? null : initials(q.answer),
         ...(done && {
           outcome: cur.outcome, answer: cur.yesno ? (q.yes ? 'ANO' : 'NE') : q.answer, note: q.note ?? '', sources: q.sources,
-          canGrant: player !== null && this.canGrant(player),
+          canGrant: player !== null && this.canGrant(player), canAppeal: player !== null && this.canAppeal(player),
         }),
       };
     }

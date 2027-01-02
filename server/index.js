@@ -24,7 +24,6 @@ const server = http.createServer(async (req, res) => {
     const url = new URL(req.url, 'http://localhost');
     if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, 'Nepovolená metoda');
     if (url.pathname === '/zdravi') return send(200, 'ok');
-    if (url.pathname === '/info.json') return send(200, JSON.stringify({ open: OPEN.length, yesno: YESNO.length }), 'application/json');
     if (url.pathname === '/qr.svg') {
       const text = url.searchParams.get('t') ?? '';
       if (!/^https?:\/\/.{1,200}$/.test(text)) return send(400, 'Chybná adresa');

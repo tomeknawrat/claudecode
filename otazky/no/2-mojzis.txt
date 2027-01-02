@@ -85,8 +85,8 @@
 3|Hvem sine bein tok Moses med seg fra Egypt?|Josefs|2:13:19|josef;josefs bein
 2|Hva het stedet med det bitre vannet som Jehova gjorde søtt?|Marah|2:15:23|Mara
 3|Hvor mange palmer var det i Elim?|Sytti|2:15:27|70
-2|Hva smakte mannaen som? Som tynne …|Honningkaker|2:16:31|honning;kaker med honning;honningkake
-3|I hvilken himmelretning lå inngangen til forgården til tabernaklet? Mot …|Øst|2:27:13-16|øst;mot øst
+2|Hva smakte mannaen som?|Tynne honningkaker|2:16:31|som tynne honningkaker;honningkaker;honningkake;tynne kaker med honning;kaker med honning
+3|I hvilken himmelretning lå inngangen til forgården til tabernaklet?|Mot øst|2:27:13-16|øst;østover
 2|Hvor mange lamper var det på lampestaken i tabernaklet?|Sju|2:25:37|7;syv
 3|Hvor mange edelsteiner var det på brystduken til øverstepresten?|Tolv|2:28:21|12
 3|Hvor mange skuebrød lå det på bordet i tabernaklet?|Tolv|3:24:5|12

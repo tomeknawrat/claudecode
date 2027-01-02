@@ -60,15 +60,15 @@
 2|Which world power destroyed Jerusalem in the year 70 C.E.?|Rome|d:1001061229|romans;roman empire
 3|Which Greek ruler conquered Persia in 331 B.C.E.?|Alexander the Great|d:1001061229|alexander
 2|What is the literal meaning of the titles Messiah and Christ?|Anointed One|d:1001061175|anointed;the anointed one
-2|According to Psalm 121, from whom does help come? From …|Jehovah|19:121:2|god
+2|According to Psalm 121, from whom does help come?|Jehovah|19:121:2|from jehovah;god;from god
 2|According to Psalm 42, what animal longs for streams of water?|Deer|19:42:1|hind;doe
 2|According to Psalm 37:11, what will the meek possess?|Earth|19:37:11|the earth
 2|According to Psalm 14, who says in his heart: "There is no Jehovah"?|Foolish one|19:14:1|fool;the fool;foolish;foolish person
-1|According to Proverbs 3:5, with what should we trust in Jehovah? With all our …|Heart|20:3:5|
-2|According to Proverbs, what is a joyful heart? Good …|Medicine|20:17:22|
+1|According to Proverbs 3:5, with what should we trust in Jehovah?|With all our heart|20:3:5|all our heart;with all your heart;all your heart;our whole heart;heart
+2|According to Proverbs, what is a joyful heart?|Good medicine|20:17:22|a good medicine;medicine
 3|Which book says: "There is an appointed time for everything"?|Ecclesiastes|21:3:1|
-2|According to Ecclesiastes, what cannot quickly be torn apart? A threefold …|Cord|21:4:12|rope
-3|What flower of the coastal plain is mentioned in the Song of Solomon? "I am but a …"|Saffron|22:2:1|saffron of the coastal plain;rose
+2|According to Ecclesiastes, what cannot quickly be torn apart?|A threefold cord|21:4:12|threefold cord;three fold cord;a threefold rope;triple cord
+3|What flower of the coastal plain is mentioned in the Song of Solomon?|Saffron|22:2:1|saffron of the coastal plain;rose
 2|According to the book of Job, what does God suspend "upon nothing"?|Earth|18:26:7|the earth
 3|What mighty animal in the book of Job eats grass as a bull does?|Behemoth|18:40:15|hippopotamus;hippo
 2|Which Bible book follows the Gospel of John?|Acts|d:1001061171|acts of the apostles

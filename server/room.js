@@ -15,7 +15,7 @@ export const MAX_ROOMS = 1000;
 const MAX_CLIENTS = 30;
 const SEATS = { solo: 1, local: 2, duel: 2, cup: 4 };
 const CUPS = [4, 8, 16];
-const CUP_MIN = 3;
+const cupMin = (size) => size / 2 + 1; // aspoň jedna dvojice: osmifinále od 9, čtvrtfinále od 5, semifinále od 3 hráčů
 
 const NAMES = { cs: { me: 'Já', player: 'Hráč' }, no: { me: 'Jeg', player: 'Spiller' }, en: { me: 'Me', player: 'Player' }, pl: { me: 'Ja', player: 'Gracz' }, sk: { me: 'Ja', player: 'Hráč' } };
 
@@ -43,7 +43,7 @@ export class Room {
     this.touched = Date.now();
     this.used = new Set();
     this.seen = new Set();
-    this.settings = this.kids ? { difficulty: 'lehka', time: 0 } : { difficulty: 'mix', time: 45 };
+    this.settings = this.kids ? { difficulty: 'lehka', time: 60 } : { difficulty: 'mix', time: 30 };
     this.round = this.mode === 'cup' ? 0 : null; // turnaj: 0 = čekárna, pak počet hráčů v kole: 16 → 8 → 4 → 2
     this.played = []; // všechny zápasy turnaje
     this.losers = []; // poražení semifinalisté
@@ -139,11 +139,10 @@ export class Room {
 
   startCup() {
     const order = this.players.flatMap((p, i) => (p?.socket ? [i] : []));
-    if (this.round || order.length < CUP_MIN) return false;
+    if (this.round || order.length < cupMin(this.players.length)) return false;
     this.players = this.players.map((p) => (p?.socket ? p : null));
     for (let i = order.length - 1; i > 0; i--) { const j = randomInt(i + 1); [order[i], order[j]] = [order[j], order[i]]; }
-    let round = 4;
-    while (round < order.length) round *= 2;
+    const round = this.players.length;
     return this.begin(round, Array.from({ length: round / 2 }, (_, i) => [order[i], order[i + round / 2]].filter((slot) => slot !== undefined)));
   }
 
@@ -199,7 +198,10 @@ export class Room {
       return;
     }
     const slot = this.slotOf(socket);
-    if (msg.type === 'look' && Number.isInteger(msg.match)) { socket.look = msg.match; return this.broadcast(); }
+    if (msg.type === 'look') {
+      if (this.matches[msg.match]) { socket.look = msg.match; this.checkReading(); this.broadcast(); }
+      return;
+    }
     if (slot < 0) return;
     const match = this.matchFor(socket, slot);
     const { game } = match;
@@ -296,7 +298,7 @@ export class Room {
   cupView(match, slot) {
     const name = (s) => this.players[s]?.name ?? '—';
     return {
-      size: this.players.length, round: this.round, match: this.matches.indexOf(match),
+      size: this.players.length, min: cupMin(this.players.length), round: this.round, match: this.matches.indexOf(match),
       matches: this.round ? this.matches.map((m) => ({ names: m.seats.map(name), winner: m.game.winner })) : [],
       canAdvance: this.canAdvance(slot), roundDone: this.roundDone(), canAgain: slot >= 0 && this.cupDone(), canClaim: this.claimant(match, slot) !== null,
       canLook: !(match.seats.includes(slot) && match.game.phase !== 'over'), third: this.thirdState(slot), ranking: this.ranking(name),

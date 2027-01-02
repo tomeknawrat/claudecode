@@ -77,7 +77,7 @@
 2|Hvor mange år skal Satan være bundet?|Tusen|66:20:2|1000;tusen år;1000 år;ett tusen
 2|Hvor mange er det som står sammen med Lammet på Sion-fjellet?|Hundre og førtifire tusen|66:14:1|144000;144 000;144 tusen
 1|Hva skal Gud tørke bort fra menneskenes øyne?|Tårene|66:21:4|tårer;tåre;hver tåre
-2|Hva så ut som ild da disiplene fikk den hellige ånd? Det var noe som lignet …|Tunger|44:2:3|ildtunger;tunger av ild;tunge
+2|Hva ble synlig over disiplene da de fikk den hellige ånd?|Tunger som av ild|44:2:3|tunger av ild;ildtunger;tunger
 3|Hvem helbredet en lam mann ved den tempelporten som ble kalt Den vakre, sammen med Johannes?|Peter|44:3:1-7|
 3|Hvor mange menn ble valgt ut til å dele ut mat til enkene i Jerusalem?|Sju|44:6:1-3|7;syv
 3|Hvem passet på kappene til dem som steinet Stefanus?|Saulus|44:7:58|paulus;saul
@@ -89,12 +89,12 @@
 2|Hvilket spørsmål ble drøftet på møtet i Jerusalem omkring år 49?|Omskjærelse|44:15:1-6|omskjæring;omskjærelsen
 2|Hvilket område kom mannen som i et syn ba Paulus om hjelp, fra?|Makedonia|44:16:9|fra makedonia
 3|Hva het mannen i Tessalonika som ble trukket ut av huset på grunn av Paulus?|Jason|44:17:5-6|
-2|Hvem var et alter i Aten viet til? En ukjent …|Gud|44:17:23|guden
+2|Hvem var et alter i Aten viet til?|En ukjent Gud|44:17:23|ukjent gud;den ukjente gud
 3|Hvilken dommer ved Areopagos ble troende i Aten?|Dionysios|44:17:34|dionysius
 3|Hvilken prokonsul i Akaia ville ikke dømme Paulus?|Gallio|44:18:12-16|gallion
 3|Hvem sine sønner prøvde uten hell å drive ut demoner i Efesos?|Skevas|44:19:13-14|skeva
 2|Hva brente de i Efesos som hadde drevet med magi?|Bøkene sine|44:19:19|bøker;bok;bøkene;sine bøker
-3|Hvor mange jøder hadde sverget på at de ikke ville spise før de hadde drept Paulus? Over …|Førti|44:23:12-13|40
+3|Hvor mange jøder hadde sverget på at de ikke ville spise før de hadde drept Paulus?|Over førti|44:23:12-13|40;førti;over 40;mer enn førti;mer enn 40
 3|Hvem advarte Paulus om sammensvergelsen?|Nevøen hans|44:23:16|nevø;nevøen;søstersønn;søstersønnen;søsterens sønn;sønnen til søsteren
 3|Hva het offiseren som førte Paulus til Roma?|Julius|44:27:1|
 3|Hva het mannen på Malta som var gjestfri mot Paulus?|Publius|44:28:7|
@@ -103,9 +103,9 @@
 2|Hvilken del av åndens frukt nevnes sist i Galaterne?|Selvkontroll|48:5:22-23|selvbeherskelse
 3|Hva er ifølge Romerne 6:23 lønnen som synden betaler?|Døden|45:6:23|død
 2|Hva skal vi ifølge Paulus overvinne det onde med?|Det gode|45:12:21|gode;med det gode;godt
-2|Hvem elsker Gud ifølge 2. Korinter 9:7? En glad …|Giver|47:9:7|giveren
+2|Hvem elsker Gud ifølge 2. Korinter 9:7?|En glad giver|47:9:7|glad giver;den glade giver
 3|Hvilken kristen kvinne tjente i menigheten i Kenkreai?|Føbe|45:16:1|foibe;phoebe;føbe
-3|To menn satte seg ifølge Paulus opp mot Moses. Den ene var Jannes. Hvem var den andre?|Jambres|55:3:8|
+3|Hvilke to menn satte seg ifølge Paulus opp mot Moses?|Jannes og Jambres|55:3:8
 3|Hvem forlot Paulus fordi han elsket den verden som nå er?|Demas|55:4:10|
 2|Hvem er ifølge Hebreerne 3:1 øverstepresten som vi bekjenner oss til?|Jesus|58:3:1|jesus kristus;kristus
 2|Hva er ifølge Hebreerne 11:1 en sikker forventning om det man håper på?|Tro|58:11:1|troen

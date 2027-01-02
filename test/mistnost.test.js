@@ -128,7 +128,7 @@ test('turnaj od osmifinále a od čtvrtfinále: postupují vítězové, pořadí
 });
 
 test('turnaj s volnými místy: kdo nemá soupeře, postoupí; opozdilec hraje až příště', () => {
-  for (const [size, n, round] of [[16, 13, 16], [16, 7, 8], [8, 5, 8], [4, 3, 4], [16, 3, 4]]) {
+  for (const [size, n, round] of [[16, 13, 16], [16, 9, 16], [8, 5, 8], [4, 3, 4]]) {
     const { room, all } = open('cup', n, { size });
     room.handle(all[0], { type: 'start' });
     assert.equal(room.round, round); assert.equal(room.matches.filter((m) => m.seats.length === 1).length, round - n);
@@ -147,7 +147,23 @@ test('turnaj s volnými místy: kdo nemá soupeře, postoupí; opozdilec hraje a
     if (n < size) { assert.ok(late.state.seated); assert.equal(late.state.players[late.state.me].name, 'Pozdě'); }
     room.destroy();
   }
-  const { room, all } = open('cup', 2, { size: 4 }); room.handle(all[0], { type: 'start' }); assert.equal(room.round, 0);
+  for (const [size, n] of [[16, 8], [8, 4], [4, 2]]) {
+    const { room, all } = open('cup', n, { size }); assert.equal(all[0].state.cup.min, n + 1);
+    room.handle(all[0], { type: 'start' }); assert.equal(room.round, 0); room.destroy();
+  }
+});
+
+test('turnaj: kdo nehraje, přepíná mezi zápasy kdykoli, i během otázky a na dohraný', () => {
+  const { room, all } = open('cup', 4); const watcher = client(); room.join(watcher, { watch: true });
+  room.handle(all[0], { type: 'start' });
+  const look = (who, match) => { room.handle(who, { type: 'look', match }); return who.state.cup.match; };
+  const [m1, m2] = room.matches;
+  room.handle(all[m2.seats[m2.game.turn]], { type: 'pick', cell: 0 });
+  assert.equal(look(watcher, 1), 1); assert.equal(watcher.state.phase, 'answer'); assert.equal(look(watcher, 0), 0);
+  assert.equal(look(watcher, 7), 0); assert.equal(look(all[m1.seats[0]], 1), 0); // kdo hraje, zůstává u svého zápasu
+  playOut(room, m2, m2.seats[0]);
+  assert.equal(look(watcher, 1), 1); assert.equal(watcher.state.phase, 'over'); assert.equal(look(all[m2.seats[1]], 0), 0);
+  room.destroy();
 });
 
 test('turnaj: nepřítomný hráč prohraje kontumačně, jen když opravdu chybí', () => {
@@ -169,9 +185,9 @@ test('dříve viděné otázky přijdou na řadu až po nových a v jedné míst
 
 test('dětská hra: jen dětské otázky, čas 60 s nebo bez limitu, obtížnost se nemění', () => {
   const { room, all: [a] } = open('solo', 1, { kids: true, settings: { time: 30, difficulty: 'tezka' } });
-  assert.deepEqual(a.state.settings, { difficulty: 'lehka', time: 0 }); assert.equal(a.state.kids, true);
-  room.handle(a, { type: 'settings', time: 60, difficulty: 'tezka' });
-  assert.deepEqual(a.state.settings, { difficulty: 'lehka', time: 60 });
+  assert.deepEqual(a.state.settings, { difficulty: 'lehka', time: 60 }); assert.equal(a.state.kids, true);
+  room.handle(a, { type: 'settings', time: 0, difficulty: 'tezka' });
+  assert.deepEqual(a.state.settings, { difficulty: 'lehka', time: 0 });
   const { game } = room.matches[0];
   for (let i = 0; i < 300; i++) { const q = game.drawOpen(); assert.ok(q.kids && q.level === 1); }
   room.handle(a, { type: 'pick', cell: 0 });
@@ -191,10 +207,10 @@ test('odpočet začne, až všechna předčítající zařízení dočtou', () =
   const who = pick();
   assert.equal(a.state.remaining, null);
   room.handle(b, { type: 'ready', key: 'jiná/answer' }); assert.equal(a.state.remaining, null);
-  room.handle(b, { type: 'ready', key: key() }); assert.ok(a.state.remaining > 40_000);
+  room.handle(b, { type: 'ready', key: key() }); assert.ok(a.state.remaining > 25_000);
   room.handle(who, { type: 'answer', question: match.game.current.question.id, value: 'omyl' });
   assert.equal(a.state.phase, 'steal'); assert.equal(a.state.remaining, null);
-  room.handle(b, { type: 'reading', on: false }); assert.ok(a.state.remaining > 40_000); // vypnuté čtení nezdržuje
+  room.handle(b, { type: 'reading', on: false }); assert.ok(a.state.remaining > 25_000); // vypnuté čtení nezdržuje
   room.stop();
 });
 

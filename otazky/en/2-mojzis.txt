@@ -53,7 +53,7 @@
 2|Who stole silver, gold, and a beautiful garment in Jericho?|Achan|6:7:20-21|
 3|The inhabitants of which city used trickery to make peace with Joshua?|Gibeon|6:9:3-15|gibeonites
 2|What heavenly body stood still along with the moon during the battle at Gibeon?|Sun|6:10:12-13|the sun
-3|Where could someone flee if he had killed a person unintentionally? To a city of …|Refuge|6:20:2-3|city of refuge;cities of refuge;a city of refuge
+3|Where could someone flee if he had killed a person unintentionally?|City of refuge|6:20:2-3|cities of refuge;a city of refuge;to a city of refuge
 2|What was the name of the prophetess who was judging Israel?|Deborah|7:4:4|
 2|Who led Israel’s army against Sisera at Deborah’s request?|Barak|7:4:6-7|
 2|Which woman killed the army chief Sisera with a tent pin?|Jael|7:4:21|
@@ -76,7 +76,7 @@
 3|What was the name of Naomi’s other daughter-in-law, who returned to Moab?|Orpah|8:1:14|
 2|What was the name of the son of Ruth and Boaz?|Obed|8:4:17|
 3|What was the name of Naomi’s husband?|Elimelech|8:1:2|
-2|What did the mother of baby Moses put him in to hide him on the Nile? A basket made of …|Papyrus|2:2:3|reeds;bulrushes
+2|What was the basket made of in which the mother of baby Moses hid him on the Nile?|Papyrus|2:2:3|reeds;bulrushes
 2|How old was Moses when he spoke to Pharaoh?|Eighty|2:7:7|80;80 years
 1|What was to be splashed on the doorposts so that the tenth plague would pass over the Israelites’ houses?|Blood|2:12:7|lamb’s blood
 2|What kind of bread were the Israelites to eat at the Passover?|Unleavened|2:12:8|unleavened bread
@@ -85,7 +85,7 @@
 3|Whose bones did Moses take with him out of Egypt?|Joseph’s|2:13:19|joseph
 2|What was the name of the place where the water was bitter and Jehovah made it sweet?|Marah|2:15:23|
 3|How many palm trees were there at Elim?|Seventy|2:15:27|70
-2|What did manna taste like? Like flat cakes with …|Honey|2:16:31|
+2|What did manna taste like?|Flat cakes with honey|2:16:31|like flat cakes with honey;cakes with honey;honey cakes;wafers with honey
 3|Which direction did the entrance to the courtyard of the tabernacle face?|East|2:27:13-16|the east;eastward
 2|How many lamps did the lampstand in the tabernacle have?|Seven|2:25:37|7
 3|How many gemstones were on the breastpiece of the high priest?|Twelve|2:28:21|12
@@ -106,17 +106,17 @@
 2|The horns used while marching around Jericho were horns of what animal?|Ram|6:6:4|rams;rams’ horns;ram’s horns
 3|Which city defeated the Israelites before Achan’s sin was exposed?|Ai|6:7:4-5|
 3|In what valley was Achan stoned?|Achor|6:7:24-26|valley of achor
-3|What fell from the sky on the enemies during the battle at Gibeon? Great …|Hailstones|6:10:11|hail;stones
+3|What fell from the sky on the enemies during the battle at Gibeon?|Hailstones|6:10:11|great hailstones;hail;stones
 3|Which city did Caleb receive as an inheritance?|Hebron|6:14:13|
 3|In which city were Joseph’s bones buried?|Shechem|6:24:32|
 2|To what age did Joshua live?|One hundred ten|6:24:29|110;one hundred and ten;a hundred and ten
 3|Who was the first judge, a relative of Caleb?|Othniel|7:3:9|
-3|What implement did Judge Shamgar use to kill 600 Philistines? A cattle …|Goad|7:3:31|oxgoad;cattle goad
+3|What implement did Judge Shamgar use to kill 600 Philistines?|Cattle goad|7:3:31|a cattle goad;oxgoad;ox goad;goad
 3|From what town was Gideon?|Ophrah|7:8:32|
 3|What name was given to Gideon when he tore down the altar of Baal?|Jerubbaal|7:6:32|
 2|What did Gideon’s men have with them besides a horn and a jar?|Torches|7:7:16|torch
 2|How did the men whom Gideon was to set apart lap up the water? Just as what animal does?|Dog|7:7:5|dog laps;dogs
-3|What did a woman from Thebez throw on Abimelech’s head? An upper …|Millstone|7:9:53|stone;mill stone
+3|What did a woman from Thebez throw on Abimelech’s head?|Upper millstone|7:9:53|an upper millstone;millstone;a millstone;mill stone
 3|What word could the Ephraimites not pronounce correctly?|Shibboleth|7:12:6|
 2|To the tails of what animals did Samson tie torches?|Foxes|7:15:4|fox;jackals
 2|How many braids of Samson’s hair did Delilah have shaved off?|Seven|7:16:19|7

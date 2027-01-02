@@ -79,7 +79,7 @@
 3|Jak se jmenoval muž Noemi?|Elimelek|8:1:2|elimelech
 
 # Další otázky
-2|Do čeho uložila matka malého Mojžíše, aby ho ukryla na Nilu? Do košíku z…|Papyru|2:2:3|papyrus;rákosí;z papyru
+2|Z čeho byl košík, ve kterém matka ukryla malého Mojžíše na Nilu?|Z papyru|2:2:3|papyrus;papyru;rákosí;z rákosí
 2|Kolik let bylo Mojžíšovi, když mluvil s faraonem?|Osmdesát|2:7:7|80
 1|Co se mělo natřít na veřeje dveří, aby izraelské domy minula desátá rána?|Krev|2:12:7|beránčí krev;krví
 2|Jaký chléb měli Izraelité jíst při Pesachu?|Nekvašený|2:12:8|nekvašený chléb;nekvašené chleby
@@ -88,8 +88,8 @@
 3|Čí kosti vzal Mojžíš s sebou z Egypta?|Josefovy|2:13:19|josef;josefa
 2|Jak se jmenovalo místo, kde byla hořká voda, kterou Jehova změnil ve sladkou?|Mara|2:15:23|marah
 3|Kolik palem bylo v Elimu?|Sedmdesát|2:15:27|70
-2|Jakou chuť měla mana? Jako koláčky s…|Medem|2:16:31|med
-3|Na kterou světovou stranu byl obrácen vchod do nádvoří svatostánku? Na…|Východ|2:27:13-16|východu;na východ
+2|Jakou chuť měla mana?|Jako koláčky s medem|2:16:31|jako koláče s medem;koláčky s medem;koláče s medem;medové koláčky
+3|Na kterou světovou stranu byl obrácen vchod do nádvoří svatostánku?|Na východ|2:27:13-16|východ;východu
 2|Kolik lamp měl svícen ve svatostánku?|Sedm|2:25:37|7
 3|Kolik drahokamů bylo na náprsníku velekněze?|Dvanáct|2:28:21|12
 3|Kolik chlebů předložení leželo na stole ve svatostánku?|Dvanáct|3:24:5|12
@@ -106,20 +106,20 @@
 2|Kolika let se dožil Mojžíš?|Sto dvacet|5:34:7|120
 3|Jak se jmenoval Jozuův otec?|Nun|6:1:1|nún
 2|Kolik kamenů vzali Izraelité z Jordánu na památku?|Dvanáct|6:4:3|12
-2|Jaké nástroje troubily při pochodu kolem Jericha? Rohy z…|Beranů|6:6:4|beran;beraních rohů;beraní rohy;berana
+2|Z jakých zvířat byly rohy, na které se troubilo při pochodu kolem Jericha?|Z beranů|6:6:4|beranů;berani;beran;beraní;z berana
 3|Které město porazilo Izraelity, než byl odhalen Achanův hřích?|Aj|6:7:4-5|ai;aj město
 3|Ve kterém údolí byl ukamenován Achan?|Achor|6:7:24-26|údolí achor
-3|Co padalo z nebe na nepřátele při bitvě u Gibeonu? Velké…|Kroupy|6:10:11|krupobití;kámen;kameny;krup
+3|Co padalo z nebe na nepřátele při bitvě u Gibeonu?|Kroupy|6:10:11|velké kroupy;krupobití;kameny;kámen
 3|Které město dostal Kaleb jako dědictví?|Hebron|6:14:13|hebrón
 3|V jakém městě pohřbili Josefovy kosti?|Šekem|6:24:32|sichem;šechem
 2|Kolika let se dožil Jozue?|Sto deset|6:24:29|110
 3|Kdo byl první soudce, Kalebův příbuzný?|Otniel|7:3:9|otoniel;otníel
-3|Jaký nástroj použil soudce Šamgar, když zabil 600 Filištínů? Bodec na…|Dobytek|7:3:31|bodec na dobytek;dobytku;bodec
+3|Jaký nástroj použil soudce Šamgar, když zabil 600 Filištínů?|Bodec na dobytek|7:3:31|bodec;bodec na voly
 3|Ze kterého města pocházel Gideon?|Ofra|7:8:32|ofra abiezerovců
 3|Jaké jméno dostal Gideon, když zbořil Baalův oltář?|Jerubbaal|7:6:32|jerubaal;jerobaal
 2|Co drželi Gideonovi muži v ruce kromě rohu a džbánu?|Pochodně|7:7:16|pochodeň;louče
-2|Jakým způsobem pili vodu muži, které si Gideon vybral? Jako…|Pes|7:7:5|psi;psů;chlemtali jako pes
-3|Čím hodila žena z města Tebec na Abimelekovu hlavu? Horním kamenem z…|Mlýna|7:9:53|mlýn;mlýnku;mlýnský kámen;mlýnek
+2|Které zvíře připomínali muži, které si Gideon vybral, když chlemtali vodu jazykem?|Psa|7:7:5|pes;psi;psy
+3|Čím hodila žena z města Tebec na Abimelekovu hlavu?|Mlýnským kamenem|7:9:53|mlýnský kámen;horním kamenem z mlýna;horní kámen z mlýna;horní mlýnský kámen;kamenem z mlýna;kámen z mlýna
 3|Které slovo neuměli Efrajimovci správně vyslovit?|Šibbolet|7:12:6|šibolet;schibboleth
 2|Jakým zvířatům přivázal Samson k ocasům pochodně?|Lišky|7:15:4|lišek;liška;šakali
 2|Kolik copánků vlasů dala Delila Samsonovi oholit?|Sedm|7:16:19|7

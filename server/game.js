@@ -19,7 +19,7 @@ export class Game {
     this.kids = kids;
     this.solo = solo;
     this.open = open;
-    this.settings = settings ?? (kids ? { difficulty: 'lehka', time: 0 } : { difficulty: 'mix', time: 45 });
+    this.settings = settings ?? (kids ? { difficulty: 'lehka', time: 60 } : { difficulty: 'mix', time: 30 });
     this.used = used ?? new Set(); // padlo v této místnosti
     this.seen = seen ?? new Set(); // hráči už znají z dřívějška, použije se, až dojdou nové
     this.wins = [0, 0];

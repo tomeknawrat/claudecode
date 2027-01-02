@@ -76,13 +76,13 @@
 2|V ktorej krajine žil Jób?|Úc|18:1:1|Uc;krajina uc
 3|Ktorý z troch Jóbových spoločníkov prehovoril ako prvý?|Elifaz|18:4:1|elífaz
 3|Ktorý mladý muž sa rozhneval na Jóba aj na jeho troch spoločníkov?|Elíhu|18:32:2-6|Elihu
-1|Čo stvoril Boh prvý deň? „Nech je…“|Svetlo|1:1:3|
+1|Čo stvoril Boh prvý deň?|Svetlo|1:1:3
 2|Na koľko riek sa rozdeľovala rieka, ktorá vytekala z Edenu?|Štyri|1:2:10|4;na štyri
 3|Ako sa volá rieka z 1. Mojžišovej, ktorá obtekala krajinu Chavila, kde je zlato?|Píšon|1:2:11|Pišon
 2|Z akého lístia si prví ľudia zošili bedrové zástery?|Figové|1:3:7|figovník;figového;figa;figové listy
-2|Aké odevy urobil Boh Adamovi a Eve? Dlhé…|Kožené|1:3:21|z kože;koža;kožený
+2|Z čoho urobil Boh Adamovi a Eve dlhé odevy?|Z kože|1:3:21|koža;kože;kožené;kožený
 3|Ako sa volala krajina „na východ od Edenu“, kde sa usadil Kain?|Nód|1:4:16|nod;krajina nód
-2|Koľko podlaží mal mať Noemov koráb? Prvé, druhé a…|Tretie|1:6:16|tri;3
+2|Koľko podlaží mal mať Noemov koráb?|Tri|1:6:16|3
 2|Koľko lakťov na dĺžku mal Noemov koráb?|Tristo|1:6:15|300;tri sto
 2|Koľko ľudí prežilo potopu?|Osem|60:3:20|8
 1|Koľko dní a nocí pršalo pri potope?|Štyridsať|1:7:12|40
@@ -95,7 +95,7 @@
 2|K čomu Boh prirovnal počet Abrahámových potomkov, keď sa mal pozrieť na nebo?|Hviezdy|1:15:5|hviezdam;k hviezdam;hviezda
 3|Kto bol Abrahámov sluha z Damasku, ktorého pokladal za dediča?|Eliezer|1:15:2|
 2|Čo urobila Sára, keď počula, že bude mať syna?|Zasmiala sa|1:18:12|smiala sa;smiech
-3|Pri ktorých veľkých stromoch v Hebrone prišli k Abrahámovi traja muži? Pri stromoch…|Mamre|1:18:1|
+3|Pri ktorých veľkých stromoch v Hebrone prišli k Abrahámovi traja muži?|Mamre|1:18:1|pri stromoch mamre
 2|Koľko spravodlivých by stačilo, aby Boh nezničil Sodomu?|Desať|1:18:32|10
 2|Aké zvieratá napojila Rebeka Abrahámovmu sluhovi?|Ťavy|1:24:19|ťava
 2|Ako sa volal Rebekin brat?|Lában|1:24:29|laban
@@ -110,7 +110,7 @@
 1|Za koľko strieborných predali Jozefa jeho bratia?|Dvadsať|1:37:28|20;dvadsať strieborných;za dvadsať
 2|V krvi akého zvieraťa namočili bratia Jozefovo rúcho?|Cap|1:37:31|capa;koza;kozliatko;kozľa;kozol
 3|Ktorá Júdova nevesta s ním mala dvojčatá?|Támar|1:38:6-27|Tamar
-3|Ako sa volali dvojčatá, ktoré mal Júda s Támar? Perec a…|Zerach|1:38:29-30|zerah;zárach
+3|Ako sa volali dvojčatá, ktoré mal Júda s Támar?|Perec a Zerach|1:38:29-30|perec a zárach;perec a zerah
 3|Ktorému väzňovi predpovedal Jozef, že ho faraón dá popraviť?|Pekár|1:40:16-19|hlavný pekár;pekárovi;vrchný pekár
 2|Koľko rokov hladu predpovedal Jozef?|Sedem|1:41:27|7;sedem rokov
 2|Koľko rokov mal Jozef, keď sa postavil pred faraóna?|Tridsať|1:41:46|30;tridsať rokov

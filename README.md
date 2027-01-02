@@ -2,14 +2,14 @@
 
 Online vědomostní hra ve stylu televizních kvízů se šestiúhelníky. Hráči odpovídají na biblické otázky podle počátečních písmen a snaží se spojit všechny tři strany pole.
 
-- Sám hrajete trénink, dva hráči duel na jednom zařízení nebo po síti, 3 až 16 hráčů turnaj od osmifinále, čtvrtfinále nebo semifinále po finále a zápas o 3. místo. Kdo nemá soupeře, postupuje automaticky, na konci je pořadí všech.
+- Sám hrajete trénink, dva hráči duel na jednom zařízení nebo po síti, 3 až 16 hráčů turnaj od osmifinále (aspoň 9 hráčů), čtvrtfinále (aspoň 5) nebo semifinále (aspoň 3) po finále a zápas o 3. místo. Kdo nemá soupeře, postupuje automaticky, na konci je pořadí všech. Kdo zrovna nehraje, může kdykoli přepínat mezi zápasy kola.
 - Jeden hráč založí hru, ostatní se připojí kódem, odkazem nebo QR kódem. Další zařízení (třeba televize) mohou hru sledovat.
 - 1105 otázek ve třech obtížnostech a osmi tématech, která se ve hře míchají, a 103 otázek ano/ne pro černá pole.
 - Hra pro děti má vlastní výběr 140 lehkých otázek a 54 otázek ano/ne.
 - Hra je česky, anglicky, norsky, polsky a slovensky (přepínač CS/EN/NO/PL/SK vpravo nahoře). Při první návštěvě se řídí jazykem prohlížeče. Hráči v jedné místnosti hrají v jazyce, ve kterém byla založena.
 - Otázky vycházejí z Překladu nového světa a stránek jw.org. U každé odpovědi je odkaz na zdroj.
 
-Soukromý projekt, není to oficiální aplikace svědků Jehovových ani České televize.
+Soukromý projekt, není to oficiální aplikace svědků Jehovových.
 
 ## Nasazení na Render
 

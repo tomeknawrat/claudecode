@@ -60,15 +60,15 @@
 2|Ktorá svetová veľmoc zničila Jeruzalem v roku 70 n. l.?|Rím|d:1001061229|rimania;rímska ríša
 3|Ktorý grécky panovník dobyl Perziu v roku 331 pred n. l.?|Alexander Veľký|d:1001061229|alexander;alexander macedónsky
 2|Čo doslova znamenajú tituly Mesiáš a Kristus?|Pomazaný|d:1001061175|boží pomazaný;pomazanec
-2|Od koho podľa Žalmu 121 prichádza pomoc? Od…|Jehovu|19:121:2|jehova;boha;boh
+2|Od koho podľa Žalmu 121 prichádza pomoc?|Od Jehovu|19:121:2|jehova;jehovu;od boha;boh;boha
 2|Ktoré zviera podľa Žalmu 42 prahne po bystrinách?|Jeleň|19:42:1|laň
 2|Čo podľa Žalmu 37:11 budú vlastniť mierni?|Zem|19:37:11|krajinu
 2|Kto si podľa Žalmu 14 hovorí: „Jehova neexistuje“?|Hlupák|19:14:1|hlupáci;blázon;blázni;hlúpy;pochabý
-1|Čím máme podľa Prísloví 3:5 dôverovať Jehovovi? Celým…|Srdcom|20:3:5|srdce;celým srdcom
-2|Čím je podľa Prísloví radostné srdce? Dobrým…|Liekom|20:17:22|liek;dobrý liek
+1|Čím máme podľa Prísloví 3:5 dôverovať Jehovovi?|Celým srdcom|20:3:5|z celého srdca;srdcom;srdce
+2|Čím je podľa Prísloví radostné srdce?|Dobrým liekom|20:17:22|dobrý liek;liekom;liek
 3|Ktorá múdra kniha hovorí: „Všetko má svoj čas“?|Kazateľ|21:3:1|kniha kazateľ
-2|Čo sa podľa Kazateľa nedá ľahko pretrhnúť? Trojitý…|Povraz|21:4:12|šnúra;trojitý povraz;trojitá šnúra
-3|Ako sama seba opisuje Šulamitka v Šalamúnovej piesni? „Som len poľný…“|Kvet|22:2:1|kvietok;poľný kvet
+2|Čo sa podľa Kazateľa nedá ľahko pretrhnúť?|Trojitý povraz|21:4:12|trojitá šnúra;trojité lano
+3|K čomu sa prirovnáva Šulamitka v Šalamúnovej piesni?|K poľnému kvetu|22:2:1|poľný kvet;poľnému kvetu;poľný kvietok;kvet;kvietok
 2|Čo podľa knihy Jób zavesil Boh „na ničom“?|Zem|18:26:7|zemeguľa;zeme
 3|Ktoré mohutné zviera z knihy Jób žerie trávu ako býk?|Behemot|18:40:15|hroch
 2|Ktorá biblická kniha nasleduje po Jánovom evanjeliu?|Skutky|d:1001061171|skutky apoštolov

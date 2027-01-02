@@ -88,7 +88,37 @@ function inflected(accepted, given, ending) {
   });
 }
 
+// Letopočet slovy, stovky jako jedno slovo: 1976 → tisíc devětset sedmdesát šest. Anglicky a norsky po dvojicích: nineteen seventy-six.
+const YEARS = {
+  cs: ['tisíc', 'dva tisíce', { 8: 'osmset', 9: 'devětset' }, 'jedna dva tři čtyři pět šest sedm osm devět deset jedenáct dvanáct třináct čtrnáct patnáct šestnáct sedmnáct osmnáct devatenáct', 'dvacet třicet čtyřicet padesát šedesát sedmdesát osmdesát devadesát'],
+  sk: ['tisíc', 'dvetisíc', { 8: 'osemsto', 9: 'deväťsto' }, 'jeden dva tri štyri päť šesť sedem osem deväť desať jedenásť dvanásť trinásť štrnásť pätnásť šestnásť sedemnásť osemnásť devätnásť', 'dvadsať tridsať štyridsať päťdesiat šesťdesiat sedemdesiat osemdesiat deväťdesiat'],
+  pl: ['tysiąc', 'dwa tysiące', { 8: 'osiemset', 9: 'dziewięćset' }, 'jeden dwa trzy cztery pięć sześć siedem osiem dziewięć dziesięć jedenaście dwanaście trzynaście czternaście piętnaście szesnaście siedemnaście osiemnaście dziewiętnaście', 'dwadzieścia trzydzieści czterdzieści pięćdziesiąt sześćdziesiąt siedemdziesiąt osiemdziesiąt dziewięćdziesiąt'],
+  en: ['', 'two thousand', { 8: 'eighteen', 9: 'nineteen' }, 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen', 'twenty thirty forty fifty sixty seventy eighty ninety'],
+  no: ['', 'to tusen', { 8: 'atten', 9: 'nitten' }, 'en to tre fire fem seks sju åtte ni ti elleve tolv tretten fjorten femten seksten sytten atten nitten', 'tjue tretti førti femti seksti sytti åtti nitti'],
+};
+export function yearWords(answer, lang = 'cs') {
+  const [, year, tail] = /^(1[89]\d\d|20\d\d)(’s|-årene)?$/.exec(answer) ?? [];
+  if (!year) return null;
+  const [thousand, two, hundreds, small, tens] = YEARS[lang];
+  const n = year % 100;
+  const rest = n < 20 ? [small.split(' ')[n - 1]] : [tens.split(' ')[Math.floor(n / 10) - 2], small.split(' ')[n % 10 - 1]];
+  const words = [...(year < 2000 ? [thousand, hundreds[Math.floor(year / 100) % 10]] : two.split(' ')), ...(lang === 'no' ? [year >= 2000 && n ? 'og' : '', rest.join('')] : rest)].filter(Boolean);
+  if (tail) words[words.length - 1] = lang === 'en' ? words.at(-1).replace(/y$/, 'ies') : `${words.at(-1)}-årene`;
+  return words;
+}
+const squash = (s) => normalize(s).replaceAll(' ', '');
+// Rok napsaný slovy platí jen přesně, aby překlep neudělal z jednoho roku jiný.
+function isYear(question, text) {
+  const lang = question.lang ?? 'cs';
+  const words = yearWords(question.answer, lang);
+  if (!words) return false;
+  const forms = [words.join('')];
+  if (question.answer < '2000' && (lang === 'cs' || lang === 'sk')) forms.push(words.slice(1).join('').replace(/^(osm|dev[ěä][tť])s/, (_, w) => `${w === 'osm' ? 'osmnáct' : lang === 'cs' ? 'devatenáct' : 'devätnásť'}s`));
+  return forms.some((f) => squash(f) === squash(text));
+}
+
 export function isCorrect(question, text) {
+  if (isYear(question, text)) return true;
   if (matches(question, text)) return true;
   const lang = question.lang ?? 'cs';
   const given = normalize(text);
@@ -129,6 +159,8 @@ const SMALL = Object.fromEntries(Object.entries({
   sk: 'a i k ku na nad nado o od odo po pod pre pred pri s so u v vo z za zo do bez medzi cez aby ale alebo než že',
 }).map(([lang, words]) => [lang, new Set(words.split(' '))]));
 export function initials(answer, lang = 'cs') {
+  const year = yearWords(answer, lang);
+  if (year) return initials(year.join(' '), lang); // 1976 → T, D, S, Š
   // Spojovník, pomlčka nebo tečka mezi slovy zůstává i mezi písmeny: Ebed-melek → E, -M.
   const parts = [...answer.matchAll(/([^\s\-–—./&]+)/g)];
   const words = parts.map(([w]) => w);

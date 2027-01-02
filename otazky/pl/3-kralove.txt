@@ -90,7 +90,7 @@
 3|Który kapłan w Nob dał Dawidowi święty chleb?|Achimelech|9:21:1-6|ahimelech
 3|Który Edomita zabił kapłanów z Nob?|Doeg|9:22:18|
 3|Który kapłan uciekł z Nob do Dawida?|Abiatar|9:22:20|ebiatar
-2|Co Dawid odciął Saulowi w jaskini? Kraj…|Płaszcza|9:24:4|płaszcz;szaty;szata;okrycia
+2|Co Dawid odciął Saulowi w jaskini?|Kraj płaszcza|9:24:4|skraj płaszcza;rąbek płaszcza;kawałek płaszcza;kraj szaty
 2|Jak miał na imię nieokrzesany i zły mąż Abigail?|Nabal|9:25:3|
 3|Kto był dowódcą wojska Saula?|Abner|9:14:50|
 3|Który syn Saula był po jego śmierci królem nad Izraelem?|Isz-Boszet|10:2:8-9|iszboszet
@@ -107,16 +107,16 @@
 3|Z jakiego materiału był wielki tron Salomona pokryty złotem?|Kość słoniowa|11:10:18|z kości słoniowej;kości słoniowej
 2|Posągi jakich zwierząt stały przy tronie Salomona?|Lwy|11:10:19-20|lew;lwów
 3|Który prorok rozdarł szatę na 12 części i 10 z nich dał Jeroboamowi?|Achijasz|11:11:29-31|achiasz;ahiasz
-2|Komu w Sarepcie podczas suszy nie zabrakło mąki ani oliwy? Była to uboga…|Wdowa|11:17:9-16|wdowie;wdowa z carefat
-2|Co według sługi Eliasza unosiło się z morza i było jak dłoń? Mała…|Chmurka|11:18:44|chmura;obłok;obłoczek;mała chmurka
+2|Komu w Sarepcie podczas suszy nie zabrakło mąki ani oliwy?|Wdowie|11:17:9-16|wdowa;ubogiej wdowie;uboga wdowa
+2|Co według sługi Eliasza unosiło się z morza i było wielkie tylko jak dłoń?|Chmurka|11:18:44|mała chmurka;chmura;mała chmura;obłok;obłoczek
 2|Co Jehowa zesłał z nieba na ofiarę Eliasza na Karmelu?|Ogień|11:18:38|
-3|Jaki głos usłyszał Eliasz po wietrze, trzęsieniu ziemi i ogniu? Spokojny i…|Cichy|11:19:12|cichy głos;łagodny;spokojny i cichy;przyciszony
+3|Jaki głos usłyszał Eliasz po wietrze, trzęsieniu ziemi i ogniu?|Spokojny i cichy|11:19:12|spokojny i cichy głos;spokojny i łagodny;cichy
 2|Jakimi zwierzętami orał Elizeusz, gdy Eliasz zarzucił na niego swoją szatę?|Byki|11:19:19|bykami;woły;wołami;byk
 3|Który syn Jimli powiedział Achabowi prawdę o bitwie, podczas gdy inni prorocy kłamali?|Michajasz|11:22:8|micheasz;mikajasz
 2|Jakie zwierzęta rozszarpały chłopców, którzy drwili z Elizeusza?|Niedźwiedzice|12:2:24|niedźwiedzie;niedźwiedź;niedźwiedzica
 2|Co cudownie się pomnożyło, żeby wdowa mogła spłacić dług?|Oliwa|12:4:2-7|olej
 3|Z jakiego miasta była kobieta, która przygotowała Elizeuszowi pokoik na dachu?|Szunem|12:4:8-10|sunem
-2|Co sługa Elizeusza zobaczył wokół w górach, gdy Jehowa otworzył mu oczy? Konie i ogniste…|Rydwany|12:6:17|rydwan;rydwany bojowe;wozy
+2|Co sługa Elizeusza zobaczył wokół w górach, gdy Jehowa otworzył mu oczy?|Konie i ogniste rydwany|12:6:17|konie i ogniste rydwany bojowe;konie i rydwany;konie i ogniste wozy;ogniste rydwany
 2|Co się stało ze zmarłym, który dotknął kości Elizeusza?|Ożył|12:13:21|zmartwychwstał;wstał;został wskrzeszony;powstał
 3|Który król Asyrii wyruszył przeciw izraelskiemu królowi Hoszei i oblegał Samarię?|Salmanasar|12:17:3-6|szalmaneser;salmanassar
 2|Który król pokruszył miedzianego węża, którego zrobił Mojżesz?|Ezechiasz|12:18:1-4|hiskiasz

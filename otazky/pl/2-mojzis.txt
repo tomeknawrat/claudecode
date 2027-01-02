@@ -53,7 +53,7 @@
 2|Kto ukradł w Jerychu srebro, złoto i piękną szatę?|Achan|6:7:20-21|
 3|Mieszkańcy jakiego miasta podstępem zawarli pokój z Jozuem?|Gibeon|6:9:3-15|gabaon
 2|Które ciało niebieskie zatrzymało się razem z księżycem podczas bitwy pod Gibeonem?|Słońce|6:10:12-13|
-3|Dokąd mógł uciec ktoś, kto nieumyślnie zabił człowieka? Do…|Miasta schronienia|6:20:2-3|miasto schronienia;miasta ucieczki;miast schronienia
+3|Dokąd mógł uciec ktoś, kto nieumyślnie zabił człowieka?|Do miasta schronienia|6:20:2-3|miasto schronienia;miasta schronienia;miasto ucieczki;miasta ucieczki;do miasta ucieczki
 2|Jak miała na imię prorokini, która sądziła Izraela?|Debora|7:4:4|
 2|Kto na wezwanie Debory poprowadził izraelskie wojsko przeciw Syserze?|Barak|7:4:6-7|
 2|Która kobieta zabiła dowódcę wojska Syserę kołkiem od namiotu?|Jael|7:4:21|
@@ -76,7 +76,7 @@
 3|Jak miała na imię druga synowa Noemi, która wróciła do Moabu?|Orpa|8:1:14|
 2|Jak miał na imię syn Rut i Boaza?|Obed|8:4:17|
 3|Jak miał na imię mąż Noemi?|Elimelech|8:1:2|
-2|W co matka włożyła małego Mojżesza, żeby go ukryć na Nilu? Do koszyka z…|Papirusu|2:2:3|papirus;sitowie;trzcina;z papirusu
+2|Z czego był koszyk, w którym matka ukryła małego Mojżesza na Nilu?|Z papirusu|2:2:3|papirus;papirusu;sitowie;trzcina;z sitowia
 2|Ile lat miał Mojżesz, gdy rozmawiał z faraonem?|Osiemdziesiąt|2:7:7|80;osiemdziesiąt lat
 1|Czym należało pokropić odrzwia, żeby dziesiąta plaga ominęła domy Izraelitów?|Krew|2:12:7|krwią;krwią baranka
 2|Jaki chleb Izraelici mieli jeść podczas Paschy?|Przaśny|2:12:8|niekwaszony;przaśniki;bez zakwasu;chleb przaśny
@@ -85,7 +85,7 @@
 3|Czyje kości Mojżesz zabrał ze sobą z Egiptu?|Józefa|2:13:19|józef
 2|Jak nazywało się miejsce, gdzie była gorzka woda, którą Jehowa zamienił w słodką?|Mara|2:15:23|
 3|Ile palm było w Elim?|Siedemdziesiąt|2:15:27|70
-2|Jaki smak miała manna? Jak placki z…|Miodem|2:16:31|miód;miodu
+2|Jaki smak miała manna?|Jak placki z miodem|2:16:31|placki z miodem;placków z miodem
 3|W którą stronę świata było zwrócone wejście na dziedziniec przybytku?|Wschód|2:27:13-16|na wschód;wschodnia
 2|Ile lamp miał świecznik w przybytku?|Siedem|2:25:37|7
 3|Ile drogocennych kamieni było na napierśniku arcykapłana?|Dwanaście|2:28:21|12
@@ -106,17 +106,17 @@
 2|Z rogów jakich zwierząt zrobione były instrumenty, na których grano podczas marszu wokół Jerycha?|Barany|6:6:4|baran;baranów;baranie;baranich
 3|Jakie miasto pokonało Izraelitów, zanim wyszedł na jaw grzech Achana?|Aj|6:7:4-5|ai
 3|W jakiej dolinie ukamienowano Achana?|Achor|6:7:24-26|dolina achor
-3|Co spadało z nieba na wrogów podczas bitwy pod Gibeonem? Wielkie bryły…|Gradu|6:10:11|grad;kamienie;grady
+3|Co spadało z nieba na wrogów podczas bitwy pod Gibeonem?|Grad|6:10:11|gradu;bryły gradu;wielkie bryły gradu;kamienie
 3|Jakie miasto Kaleb otrzymał w dziedzictwo?|Hebron|6:14:13|
 3|W jakim mieście pochowano kości Józefa?|Szechem|6:24:32|sychem;w szechem
 2|Ilu lat dożył Jozue?|Sto dziesięć|6:24:29|110;stu dziesięciu
 3|Kto był pierwszym sędzią, krewnym Kaleba?|Otniel|7:3:9|otoniel
-3|Jakiego narzędzia użył sędzia Szamgar, gdy zabił 600 Filistynów? Ościenia na…|Bydło|7:3:31|oścień;oścień na bydło;woły
+3|Jakiego narzędzia użył sędzia Szamgar, gdy zabił 600 Filistynów?|Ościenia na bydło|7:3:31|oścień na bydło;oścień;ościenia;oścień na woły
 3|Z jakiej miejscowości pochodził Gedeon?|Ofra|7:8:32|z ofry
 3|Jakie imię otrzymał Gedeon, gdy zburzył ołtarz Baala?|Jerubbaal|7:6:32|jerubaal
 2|Co mieli ludzie Gedeona oprócz rogów i dzbanów?|Pochodnie|7:7:16|pochodnia
-2|Jak pili wodę mężczyźni, których Gedeon miał oddzielić od innych? Chłeptali językiem jak…|Pies|7:7:5|psy;psów
-3|Czym kobieta z miasta Tebec rzuciła Abimelechowi na głowę? Górnym kamieniem…|Młyńskim|7:9:53|młyn;kamień młyński;żarna;od żaren
+2|Jakie zwierzę przypominali mężczyźni, których Gedeon miał oddzielić, gdy chłeptali wodę językiem?|Psa|7:7:5|pies;psy;psów
+3|Czym kobieta z miasta Tebec rzuciła Abimelechowi na głowę?|Kamieniem młyńskim|7:9:53|kamień młyński;górnym kamieniem młyńskim;górny kamień młyński;kamień od żaren;żarna
 3|Jakiego słowa Efraimici nie umieli poprawnie wymówić?|Szibbolet|7:12:6|szibolet
 2|Jakim zwierzętom Samson przywiązał do ogonów pochodnie?|Lisy|7:15:4|lis;lisom
 2|Ile splotów włosów Samsona kazała zgolić Dalila?|Siedem|7:16:19|7

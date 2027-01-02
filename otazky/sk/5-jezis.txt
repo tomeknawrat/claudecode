@@ -89,17 +89,17 @@
 2|Ktorý cézar nariadil súpis ľudu v čase Ježišovho narodenia?|Augustus|42:2:1|cézar augustus;august
 2|Koľký deň po narodení bol Ježiš obrezaný?|Ôsmy|42:2:21|8;osem;ôsmy deň
 3|Na čo napísal Zachariáš meno svojho syna, keď nemohol hovoriť?|Tabuľka|42:1:63|na tabuľku;tabuľku;doštička
-2|Čo máme podľa Ježiša hľadať na prvom mieste? Jeho…|Kráľovstvo|40:6:33|božie kráľovstvo;kráľovstvo a spravodlivosť
+2|Čo máme podľa Ježiša hľadať na prvom mieste?|Božie Kráľovstvo|40:6:33|kráľovstvo;božie kráľovstvo a spravodlivosť;božie kráľovstvo a jeho spravodlivosť
 1|O čo máme podľa Ježišovej vzorovej modlitby žiadať na každý deň?|Chlieb|40:6:11|o chlieb;jedlo
 2|Ktoré kvety podľa Ježiša prekonajú Šalamúnovu slávu?|Ľalie|40:6:28-29|ľalia;poľné ľalie
-2|Aká cesta vedie podľa Ježiša k životu? Široká, alebo…|Úzka|40:7:13-14|tesná;úzka cesta
+2|Aká cesta vedie podľa Ježiša k životu?|Úzka|40:7:13-14|tesná;úzka cesta
 2|Koľko rýb mal chlapec pri nasýtení päťtisíc ľudí?|Dve|43:6:9|2
 3|Koľkými chlebmi nasýtil Ježiš štyritisíc mužov?|Siedmimi|40:15:34-38|sedem;7
-2|Čo utíšil Ježiš, keď bola veľká víchrica a učeníci sa báli? Vietor a…|More|41:4:39|moru;vlny
+2|Čo utíšil Ježiš, keď bola silná búrka a učeníci sa báli?|Vietor a more|41:4:39|vietor a vlny
 3|Aké meno uviedli démoni v mužovi, ktorý býval medzi hrobmi?|Légia|41:5:9|legion;légio
 2|Do ktorých zvierat vošli démoni, ktorých Ježiš vyhnal?|Svine|41:5:12-13|sviňa;prasatá;ošípané;do svíň
 3|Koľko rokov trpela krvácaním žena, ktorá sa dotkla Ježišovho odevu?|Dvanásť|42:8:43-44|12;dvanásť rokov
-2|Ktorých troch apoštolov vzal Ježiš na vrch premenenia? Petra, Jána a…|Jakuba|40:17:1|jakub
+2|Ktorých troch apoštolov vzal Ježiš na vrch premenenia?|Petra, Jakuba a Jána|40:17:1|peter jakub a ján
 3|Kto sa ukázal pri Ježišovom premenení spolu s Mojžišom?|Eliáš|40:17:3|elijáš
 3|V ktorom zvierati našiel Peter mincu na chrámovú daň?|Ryba|40:17:27|v rybe;rybe
 2|Ktorá Lazarova sestra pomazala Ježišovi nohy drahým olejom?|Mária|43:12:3|
@@ -107,18 +107,18 @@
 2|Čo Ježiš preklial, takže to uschlo?|Figovník|40:21:19|figa
 2|Ratolesti z akých stromov držali ľudia, keď vítali Ježiša?|Palmy|43:12:13|palma;paliem;palmové
 2|Koho obraz bol na minci, ktorú Ježišovi ukázali v súvislosti s daňou?|Cisára|40:22:20-21|cisár;cézar;cézara;cisárov
-2|Komu Ježiš v posledný večer umyl nohy? Svojim…|Učeníkom|43:13:5|učeníci;apoštolom
-3|Kde sa konala posledná večera? Vo veľkej hornej…|Miestnosti|42:22:12|miestnosť;izbe;sieni
+2|Komu Ježiš v posledný večer umyl nohy?|Učeníkom|43:13:5|svojim učeníkom;učeníci;apoštolom;apoštoli
+3|V ktorej časti domu sa konala Ježišova posledná večera?|V hornej miestnosti|42:22:12|horná miestnosť;vo veľkej hornej miestnosti;veľká horná miestnosť;v hornej izbe;horná izba
 2|Čo dostali v podobenstve robotníci vo vinici ako mzdu za deň?|Denár|40:20:2|jeden denár
-3|Kam ukryl otrok v podobenstve jediný talent, ktorý dostal? Do…|Zeme|40:25:18|zem;v zemi;zemi
+3|Kam ukryl otrok v podobenstve jediný talent, ktorý dostal?|Do zeme|40:25:18|zem;zeme;zemi;v zemi
 2|Od ktorých zvierat oddeľuje pastier v podobenstve ovce?|Capy|40:25:32|capov;cap;kozy;kozly;kozľatá
 3|Ako sa volal žobrák z Ježišovho podobenstva, ktorý ležal pri bráne bohatého muža?|Lazar|42:16:20|lazár
 3|Ako sa volal Annášov zať, ktorý bol veľkňazom v čase Ježišovej smrti?|Kaifáš|43:18:13|kajfáš
 3|V koľkých jazykoch bol nápis na kole nad Ježišom?|V troch|43:19:20|tri;3;troch
-2|Kto varoval Piláta pre sen o Ježišovi? Jeho…|Manželka|40:27:19|žena
+2|Kto varoval Piláta pre sen o Ježišovi?|Jeho manželka|40:27:19|manželka;jeho žena;žena;pilátova manželka
 2|Akú farbu malo rúcho, do ktorého vojaci obliekli Ježiša?|Purpurová|43:19:2|purpurové;purpur;fialová
 2|Koľko zločincov popravili spolu s Ježišom?|Dvoch|42:23:32|2;dva;dvaja
-3|O čo vojaci losovali po Ježišovej poprave? O jeho…|Odev|43:19:23-24|odevy;šaty;spodný odev
+3|O čo vojaci losovali po Ježišovej poprave?|O jeho odev|43:19:23-24|jeho odev;odev;jeho odevy;odevy;jeho šaty;šaty;spodný odev
 3|Kto priniesol zmes myrhy a aloy na Ježišov pohreb?|Nikodém|43:19:39|nikodem
-3|Koľko rýb chytili učeníci, keď im vzkriesený Ježiš poradil, kam hodiť sieť? Stopäťdesiat…|Tri|43:21:11|153;stopäťdesiattri;sto päťdesiat tri
+3|Koľko rýb chytili učeníci, keď im vzkriesený Ježiš poradil, kam hodiť sieť?|Stopäťdesiattri|43:21:11|153;sto päťdesiat tri;sto päťdesiattri
 2|Koľkokrát sa Ježiš Petra opýtal, či ho miluje?|Trikrát|43:21:15-17|tri;3;tri razy

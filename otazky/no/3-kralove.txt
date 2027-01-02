@@ -90,7 +90,7 @@
 3|Hvilken prest i Nob ga David hellig brød?|Akimelek|9:21:1-6|ahimelek
 3|Hvilken edomitt slo i hjel prestene i Nob?|Doeg|9:22:18|
 3|Hvilken prest slapp unna i Nob og flyktet til David?|Abjatar|9:22:20|abiatar
-2|Hva skar David en flik av da Saul var i hulen? Sauls …|Kappe|9:24:4|kappen;kappen til saul;ermeløse kappe
+2|Hva skar David av da Saul var i hulen?|En flik av kappen|9:24:4|flik av kappen;fliken av kappen;en flik av kappen hans;en flik av sauls kappe;en bit av kappen
 2|Hva het den harde og slemme mannen til Abigajil?|Nabal|9:25:3|
 3|Hvem var hærføreren til Saul?|Abner|9:14:50|
 3|Hvilken sønn av Saul ble konge over Israel etter at Saul var død?|Isjbosjet|10:2:8-9|isjbosjet;isboset;ish-boshet
@@ -107,16 +107,16 @@
 3|Hva slags materiale var den store tronen til Salomo laget av, før den ble kledd med gull?|Elfenben|11:10:18|elfenbein
 2|Hva slags dyr sto det figurer av ved Salomos trone?|Løver|11:10:19-20|løve;løvene
 3|Hvilken profet rev en kappe i tolv stykker og ga ti av dem til Jeroboam?|Akija|11:11:29-31|Ahia;akia;ahija
-2|Hvem i Sarefat gikk verken tom for mel eller olje under tørken? En fattig …|Enke|11:17:9-16|enken;en enke
+2|Hvem i Sarefat gikk verken tom for mel eller olje under tørken?|En enke|11:17:9-16|enke;enken;en fattig enke
 2|Hva så Elias tjener stige opp fra havet, like liten som en hånd?|En sky|11:18:44|sky;skyen;en liten sky
 2|Hva sendte Jehova fra himmelen på offeret til Elia på Karmel?|Ild|11:18:38|ilden;jehovas ild
-3|Hva slags stemme hørte Elia etter vinden, jordskjelvet og ilden? En rolig og …|Dempet|11:19:12|dempet stemme;lav;lav stemme;stille
+3|Hva slags stemme hørte Elia etter vinden, jordskjelvet og ilden?|Rolig og dempet|11:19:12|en rolig og dempet stemme;rolig og lav;stille
 2|Hvilke dyr pløyde Elisja med da Elia kastet kappen sin på ham?|Okser|11:19:19|okse;oksene
 3|Hvilken sønn av Jimla sa sannheten til Akab om slaget, mens de andre profetene løy?|Mikaja|11:22:8|Mika;mikaja;mikas
 2|Hvilke dyr rev i stykker guttene som gjorde narr av Elisja?|Hunnbjørner|12:2:24|bjørner;bjørn;to bjørner;to hunnbjørner;hunnbjørn;binner
 2|Hva ble det mirakuløst mer av, slik at enken kunne betale gjelden sin?|Olje|12:4:2-7|oljen;olivenolje
 3|Hvilken by kom kvinnen som innredet et rom på taket til Elisja, fra?|Sjunem|12:4:8-10|sunem;shunem
-2|Hva så Elisjas tjener fjellet fullt av da Jehova åpnet øynene hans? Hester og … av ild|Stridsvogner|12:6:17|ildvogner;vogner;stridsvogner av ild;stridsvogn
+2|Hva så Elisjas tjener fjellet fullt av da Jehova åpnet øynene hans?|Hester og stridsvogner av ild|12:6:17|hester og ildvogner;hester og stridsvogner;hester og vogner av ild;stridsvogner av ild
 2|Hva skjedde med den døde som kom borti knoklene til Elisja?|Han ble levende|12:13:21|levende;ble levende;han fikk liv;oppstod;han ble oppreist;han våknet til liv
 3|Hvilken assyrisk konge dro opp mot Israels konge Hosea og beleiret Samaria?|Salmanassar|12:17:3-6|sjalmaneser;salmaneser
 2|Hvilken konge knuste kobberslangen som Moses hadde laget?|Hiskia|12:18:1-4|hiskias

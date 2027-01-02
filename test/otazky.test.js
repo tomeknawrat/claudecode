@@ -122,3 +122,18 @@ test('česká odpověď není prozrazená v zadání', () => {
     for (const a of q.accept.map(normalize)) assert.ok(a.length <= 3 || /^bodec/.test(a) || !text.includes(` ${a} `), `${q.text}: ${a}`);
   }
 });
+
+test('otázka nenapovídá kusem odpovědi: nekončí třemi tečkami', () => {
+  for (const { OPEN } of Object.values(QUESTIONS)) assert.deepEqual(OPEN.filter((q) => /…|\.{3}/.test(q.text)).map((q) => q.text), []);
+});
+
+test('letopočet: iniciály i odpověď slovy', () => {
+  const spoken = { cs: [['1976', 'TDSŠ', 'tisíc devět set sedmdesát šest'], ['1914', 'TDČ', 'devatenáct set čtrnáct'], ['2005', 'DTP', 'dva tisíce pět']], sk: [['1931', 'TDTJ', 'tisíc deväťsto tridsať jeden']],
+    pl: [['1976', 'TDSS', 'tysiąc dziewięćset siedemdziesiąt sześć']], en: [['1976', 'NSS', 'nineteen seventy-six'], ['1920’s', 'NT', 'nineteen twenties'], ['2009', 'TTN', 'two thousand nine']], no: [['1976', 'NS', 'nitten syttiseks'], ['2013', 'TToT', 'to tusen og tretten']] };
+  for (const [lang, rows] of Object.entries(spoken)) for (const [answer, letters, words] of rows) {
+    assert.equal(initials(answer, lang).join(''), letters);
+    const q = { lang, answer, accept: [answer] };
+    assert.ok(isCorrect(q, words), words); assert.ok(isCorrect(q, answer)); assert.ok(!isCorrect(q, '1901')); assert.ok(!isCorrect(q, `${words}x`));
+  }
+  for (const [lang, { OPEN }] of Object.entries(QUESTIONS)) for (const q of OPEN) assert.ok(!initials(q.answer, lang).some((x) => /\d/.test(x)), q.answer);
+});

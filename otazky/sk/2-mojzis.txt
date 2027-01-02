@@ -8,7 +8,7 @@
 2|Ako sa volala Mojžišova manželka?|Cipora|2:2:21|Cippora;zipora;sefora
 2|Ako sa volal Mojžišov svokor, kňaz v Madiane?|Jetro|2:3:1|jitro;reuel
 3|Ako sa volal Mojžišov prvorodený syn?|Geršom|2:2:22|geršóm
-2|Do ktorej krajiny Mojžiš utiekol pred faraónom? Do krajiny…|Madian|2:2:15|midian;madianskej;do madianskej krajiny;madianska krajina
+2|Do ktorej krajiny Mojžiš utiekol pred faraónom?|Madian|2:2:15|midian;madianskej;do madianskej krajiny;madianska krajina
 2|Na čo sa premenila Áronova palica pred faraónom?|Veľký had|2:7:10|had;hada;veľkého hada;na hada
 1|Na čo sa premenila voda v Níle pri prvej rane?|Krv|2:7:20|na krv
 1|Ktoré obojživelníky zaplavili Egypt pri druhej rane?|Žaby|2:8:6|žaba
@@ -53,7 +53,7 @@
 2|Kto ukradol v Jerichu striebro, zlato a krásny odev?|Achan|6:7:20-21|achán
 3|Obyvatelia ktorého mesta ľsťou uzavreli mier s Jozuom?|Gibeon|6:9:3-15|gibeón;gabaon
 2|Ktoré nebeské teleso sa zastavilo pri boji pri Gibeone spolu s mesiacom?|Slnko|6:10:12-13|
-3|Kam mohol utiecť ten, kto niekoho neúmyselne zabil? Do…|Útočiskového mesta|6:20:2-3|útočiskové mestá;útočiskové mesto;útočištné mestá;útočištné mesto;útočiskových miest;útočištného mesta
+3|Kam mohol utiecť ten, kto niekoho neúmyselne zabil?|Do útočiskového mesta|6:20:2-3|útočiskové mesto;útočiskové mestá;útočištné mesto;útočištné mestá;do útočištného mesta
 2|Ako sa volala prorokyňa, ktorá súdila Izrael?|Debora|7:4:4|
 2|Kto na Deborinu výzvu viedol izraelské vojsko proti Siserovi?|Barák|7:4:6-7|Barak;bárak
 2|Ktorá žena zabila vojvodcu Siseru stanovým kolíkom?|Jáel|7:4:21|Jael;jáhel
@@ -76,7 +76,7 @@
 3|Ako sa volala druhá nevesta Noemi, ktorá sa vrátila do Moábu?|Orpa|8:1:14|
 2|Ako sa volal syn Rút a Boaza?|Obed|8:4:17|obéd
 3|Ako sa volal manžel Noemi?|Elimelech|8:1:2|
-2|Do čoho uložila matka malého Mojžiša, aby ho ukryla na Níle? Do košíka z…|Papyrusu|2:2:3|papyrus;trstina;trstiny;rákosie
+2|Z čoho bol košík, v ktorom matka ukryla malého Mojžiša na Níle?|Z papyrusu|2:2:3|papyrus;papyrusu;trstina;z trstiny;rákosie
 2|Koľko rokov mal Mojžiš, keď hovoril s faraónom?|Osemdesiat|2:7:7|80;osemdesiat rokov
 1|Čo sa malo natrieť na veraje, aby izraelské domy minula desiata rana?|Krv|2:12:7|krvou;krv baránka
 2|Aký chlieb mali Izraeliti jesť pri Pesachu?|Nekvasený|2:12:8|nekvasený chlieb;nekvasené chleby
@@ -85,8 +85,8 @@
 3|Čie kosti vzal Mojžiš so sebou z Egypta?|Jozefove|2:13:19|jozef;jozefa
 2|Ako sa volalo miesto, kde bola horká voda, ktorú Jehova zmenil na sladkú?|Mara|2:15:23|
 3|Koľko paliem bolo v Elime?|Sedemdesiat|2:15:27|70
-2|Akú chuť mala manna? Ako koláčiky s…|Medom|2:16:31|med
-3|Na ktorú svetovú stranu bol obrátený vchod do nádvoria svätostánku? Na…|Východ|2:27:13-16|na východ
+2|Akú chuť mala manna?|Ako koláčiky s medom|2:16:31|koláčiky s medom;koláče s medom;medové koláčiky
+3|Na ktorú svetovú stranu bol obrátený vchod do nádvoria svätostánku?|Na východ|2:27:13-16|východ
 2|Koľko lámp mal svietnik vo svätostánku?|Sedem|2:25:37|7
 3|Koľko drahokamov bolo na náprsníku veľkňaza?|Dvanásť|2:28:21|12
 3|Koľko chlebov predloženia ležalo na stole vo svätostánku?|Dvanásť|3:24:5|12
@@ -103,20 +103,20 @@
 2|Koľkých rokov sa dožil Mojžiš?|Stodvadsať|5:34:7|120;sto dvadsať
 3|Ako sa volal Jozuov otec?|Nun|6:1:1|nún
 2|Koľko kameňov vzali Izraeliti z Jordána na pamiatku?|Dvanásť|6:4:3|12
-2|Aké nástroje trúbili pri pochode okolo Jericha? Rohy z…|Baranov|6:6:4|baran;baranie rohy;baranie;barana
+2|Z akých zvierat boli rohy, na ktorých sa trúbilo pri pochode okolo Jericha?|Z baranov|6:6:4|baranov;barany;baran;baranie;z barana
 3|Ktoré mesto porazilo Izraelitov, skôr ako bol odhalený Achanov hriech?|Aj|6:7:4-5|ai
 3|V ktorom údolí bol ukameňovaný Achan?|Achor|6:7:24-26|údolie achor
-3|Čo padalo z neba na nepriateľov pri boji pri Gibeone? Veľké…|Krúpy|6:10:11|krupobitie;kamene;ľadovec
+3|Čo padalo z neba na nepriateľov pri boji pri Gibeone?|Krúpy|6:10:11|veľké krúpy;krupobitie;ľadovec;kamene
 3|Ktoré mesto dostal Káleb ako dedičstvo?|Hebron|6:14:13|
 3|V akom meste pochovali Jozefove kosti?|Sichem|6:24:32|Šechem;šekem
 2|Koľkých rokov sa dožil Jozua?|Stodesať|6:24:29|110;sto desať
 3|Kto bol prvý sudca, Kálebov príbuzný?|Otniel|7:3:9|otoniel
-3|Aký nástroj použil sudca Šamgar, keď zabil 600 Filištíncov? Bodec na…|Dobytok|7:3:31|bodec;bodec na dobytok;voly
+3|Aký nástroj použil sudca Šamgar, keď zabil 600 Filištíncov?|Bodec na dobytok|7:3:31|bodec;bodec na voly
 3|Z ktorého mesta pochádzal Gedeon?|Ofra|7:8:32|z ofry
 3|Aké meno dostal Gedeon, keď zbúral Baalov oltár?|Jerubbaal|7:6:32|jerubaal
 2|Čo držali Gedeonovi muži okrem rohu a džbána?|Fakle|7:7:16|fakľa;pochodne
-2|Akým spôsobom pili vodu muži, ktorých mal Gedeon oddeliť? Chlípali jazykom ako…|Pes|7:7:5|psi
-3|Čím hodila žena z mesta Tebec na Abimelechovu hlavu? Vrchným kameňom z…|Mlyna|7:9:53|mlyn;mlynčeka;mlynčeku;mlynský kameň
+2|Aké zviera pripomínali muži, ktorých mal Gedeon oddeliť, keď chlípali vodu jazykom?|Psa|7:7:5|pes;psi;psov
+3|Čím hodila žena z mesta Tebec na Abimelechovu hlavu?|Mlynským kameňom|7:9:53|mlynský kameň;vrchným kameňom z mlyna;vrchný kameň z mlyna;vrchný mlynský kameň;kameň z mlyna
 3|Ktoré slovo nevedeli Efraimovci správne vysloviť?|Šibbolet|7:12:6|šibolet
 2|Akým zvieratám priviazal Samson k chvostom fakle?|Líšky|7:15:4|líška;líškam
 2|Koľko vrkočov dala Delila Samsonovi oholiť?|Sedem|7:16:19|7

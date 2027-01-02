@@ -63,15 +63,15 @@
 2|Co doslova znamenají tituly Mesiáš a Kristus?|Pomazaný|d:1001061175|boží pomazaný;ten pomazaný
 
 # Další otázky
-2|Od koho podle Žalmu 121 přichází pomoc? Od…|Jehovy|19:121:2|jehova;boha
+2|Od koho podle Žalmu 121 přichází pomoc?|Od Jehovy|19:121:2|jehova;jehovy;od boha;bůh;boha
 2|Které zvíře podle Žalmu 42 touží po vodě z potoků?|Laň|19:42:1|jelen
-2|Co podle Žalmu 37:11 získají mírní? Budou vlastnit…|Zemi|19:37:11|země
+2|Co budou podle Žalmu 37:11 vlastnit mírní?|Zemi|19:37:11|země;zem
 2|Kdo si podle Žalmu 14 v srdci říká: „Žádný Jehova není“?|Blázen|19:14:1|blázni;pošetilec;hlupák
-1|Čím máme podle Přísloví 3:5 důvěřovat Jehovovi? Celým…|Srdcem|20:3:5|srdce;celým srdcem
-2|Čím je podle Přísloví radostné srdce? Dobrým…|Lékem|20:17:22|lék;dobrý lék
+1|Čím máme podle Přísloví 3:5 důvěřovat Jehovovi?|Celým srdcem|20:3:5|z celého srdce;srdcem;srdce
+2|Čím je podle Přísloví radostné srdce?|Dobrým lékem|20:17:22|dobrý lék;lékem;lék
 3|Která moudrá kniha říká: „Všechno má svůj čas“?|Kazatel|21:3:1|kniha kazatel
-2|Co podle Kazatele nejde snadno přetrhnout? Trojitou…|Šňůru|21:4:12|šňůra;provaz;trojitá šňůra
-3|Která květina ze Šaronské planiny je zmíněna v Písni písní? „Jsem jenom…“|Šafrán|22:2:1|šafrán z roviny;růže
+2|Co podle Kazatele nejde snadno přetrhnout?|Trojitou šňůru|21:4:12|trojitá šňůra;trojitý provaz
+3|Která květina ze Šaronské planiny je zmíněna v Písni písní?|Šafrán|22:2:1|šafrán z roviny;růže
 2|Co podle knihy Job zavěsil Bůh „na ničem“?|Země|18:26:7|zem;zemi;zeměkoule
 3|Které mohutné zvíře z knihy Job jí trávu jako býk?|Behemot|18:40:15|hroch;behemót
 2|Která biblická kniha následuje po Janově evangeliu?|Skutky|d:1001061171|skutky apoštolů

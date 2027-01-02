@@ -12,7 +12,7 @@
 2|Aké babylonské meno dostal Danielov priateľ Azariah?|Abednego|27:1:7|abed nego;abdenago
 1|Kam dal kráľ hodiť troch Židov, ktorí sa nepoklonili jeho zlatej soche?|Ohnivá pec|27:3:20|pec;do ohnivej pece;do pece;rozpálená pec
 2|Z akého kovu bola hlava sochy v sne babylonského kráľa?|Zlato|27:2:32|zo zlata;zlatá
-2|Z čoho boli v sne babylonského kráľa chodidlá sochy? Zo železa a z…|Hliny|27:2:33|hlina;z hliny;íl;pálená hlina
+2|Z čoho boli v sne babylonského kráľa chodidlá sochy?|Zo železa a z hliny|27:2:33|zo železa a hliny;železo a hlina
 2|Čo v sne rozdrvilo obrovskú sochu?|Kameň|27:2:34|kameňom
 2|Ktorý kráľ žil ako zviera a jedol trávu?|Nabuchodonozor|27:4:33|nebukadnecar;nebukadnesar
 2|Na hostine ktorého kráľa písala ruka na stenu?|Balsazár|27:5:1-5|Belšacar;belšazar;baltazár;belšacara
@@ -80,14 +80,14 @@
 3|Ako sa volal hlavný dvorný úradník, ktorý mal na starosti mladých Židov v Babylone?|Ašpenáz|27:1:3-7|Ašpenaz
 2|Koľko dní trvala obnova jeruzalemských hradieb?|Päťdesiatdva|16:6:15|52;päťdesiat dva
 3|Ktorý ammónsky úradník sa posmieval, že by hradby Židov zbúrala aj líška?|Tobiáš|16:4:3|tobijáš
-3|Čo čítal Ezdráš ľudu na námestí? Knihu Mojžišovho…|Zákona|16:8:1-3|zákon;mojžišov zákon
+3|Čo čítal Ezdráš ľudu na námestí?|Mojžišov zákon|16:8:1-3|knihu mojžišovho zákona;kniha mojžišovho zákona;zákon;boží zákon
 3|Ako sa volal Hámanov otec?|Hammedáta|17:3:1|Hammedata;hamedata
 2|Komu sa Mardochej odmietol pokloniť?|Háman|17:3:5|Haman;hamanovi
-2|Čo kráľ vystrel k Ester, aby mohla predstúpiť? Zlaté…|Žezlo|17:5:2|zlaté žezlo
+2|Čo kráľ vystrel k Ester, aby mohla predstúpiť?|Zlaté žezlo|17:5:2|žezlo
 3|Koľko lakťov bol vysoký kôl, ktorý dal Háman postaviť pre Mardocheja?|Päťdesiat|17:5:14|50
 2|Na čom išiel Mardochej, keď ho Háman musel verejne poctiť?|Kôň|17:6:11|na koni;koni;kráľovský kôň
 3|Koľko provincií mala ríša kráľa Ahasvera?|Stodvadsaťsedem|17:1:1|127;sto dvadsať sedem
-2|Na čo sa vyhováral Jeremiáš, keď ho Jehova povolal? „Som len…“|Chlapec|24:1:6|mladík;dieťa
+2|Na čo sa vyhováral Jeremiáš, keď ho Jehova povolal?|Som len chlapec|24:1:6|že je len chlapec;je len chlapec;som iba chlapec;chlapec
 3|Vetvičku akého stromu videl Jeremiáš v prvom videní?|Mandľovník|24:1:11|mandľa;mandľovníka
 2|Čo videl Jeremiáš v dvoch košoch pred chrámom?|Figy|24:24:1|figa
 3|Do ktorej krajiny odviedli Jeremiáša proti jeho vôli po zničení Jeruzalema?|Egypt|24:43:6-7|do egypta
@@ -98,15 +98,15 @@
 3|Ako sa volá vládca krajiny Magóg, proti ktorému prorokoval Ezechiel?|Góg|26:38:2|gog
 3|Ako sa volal Ozeášov prvorodený syn?|Jezreel|28:1:3-4|jizreel
 3|Ktorý kňaz v Bételi chcel vyhnať proroka Amosa?|Amaciah|30:7:12-13|Amaciáš;amacjáš;amasiáš
-2|Na čo budú podľa Micheáša prekuté kopije? Na vinohradnícke…|Nože|33:4:3|nôž;vinohradnícke nože;nožnice
+2|Na čo budú podľa Micheáša prekuté kopije?|Na vinohradnícke nože|33:4:3|vinohradnícke nože;vinohradnícke nožnice;nože
 3|Ako sa volal otec proroka Sofoniáša?|Kúši|36:1:1|Kuši;chuši
 2|Aký predmet lietal vo videní proroka Zachariáša?|Zvitok|38:5:1|letiaci zvitok
 2|Koľko strieborných navážili podľa Zachariášovho proroctva ako mzdu?|Tridsať|38:11:12|30
 2|Ktorého proroka sľúbil Jehova poslať podľa Malachiáša pred veľkým dňom?|Eliáš|39:4:5|eliáša;elijáš
 2|Čo máme podľa Malachiáša priniesť do skladu, aby Boh otvoril stavidlá nebies?|Desiatky|39:3:10|desiatok;desatinu;celý desiatok;desatiny
-2|Čo podľa Izaiáša nepovie nijaký obyvateľ? „Som…“|Chorý|23:33:24|chorá
+2|Čo podľa Izaiáša nepovie nijaký obyvateľ?|Som chorý|23:33:24|som chorá;že je chorý;je chorý;chorý
 2|Aké zviera bude podľa Izaiáša žrať slamu ako býk?|Lev|23:11:7|levy
 3|Koľko rokov chodil Izaiáš nahý a bosý ako znamenie?|Tri|23:20:3|3;tri roky
 3|Koľko krídel mal každý seraf v Izaiášovom videní?|Šesť|23:6:2|6
 2|Čím sa seraf dotkol Izaiášových pier?|Žeravý uhlík|23:6:6-7|uhlík;žeravým uhlíkom;uhlíkom;uhlie;žeravý uhoľ
-3|Kam bol podľa Izaiáša vedený ten, kto bol ako ovca a mlčal? Na…|Zabitie|23:53:7|na zabitie;porážku;porážka
+3|Kam bol podľa Izaiáša vedený ten, kto bol ako ovca a mlčal?|Na zabitie|23:53:7|zabitie;na porážku;porážka;porážku

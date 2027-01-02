@@ -89,17 +89,17 @@
 2|Który cezar nakazał spis ludności w czasie narodzin Jezusa?|August|42:2:1|cezar august;oktawian august
 2|Którego dnia po narodzeniu Jezus został obrzezany?|Ósmego|42:2:21|ósmy;8;osiem;ósmego dnia
 3|Na czym Zachariasz napisał imię swojego syna, gdy nie mógł mówić?|Tabliczka|42:1:63|na tabliczce;tabliczce;tabliczkę
-2|Czego według Jezusa mamy stale szukać na pierwszym miejscu? Jego…|Królestwa|40:6:33|królestwo;królestwo boże
+2|Czego według Jezusa mamy stale szukać na pierwszym miejscu?|Królestwa Bożego|40:6:33|królestwo boże;królestwa;królestwo;królestwa bożego i prawości
 1|O co mamy według modlitwy wzorcowej Jezusa prosić na każdy dzień?|Chleb|40:6:11|o chleb;chleba;jedzenie
 2|Jakie kwiaty według Jezusa przewyższają pięknem chwałę Salomona?|Lilie|40:6:28-29|lilia;lilie polne
-2|Jaka droga prowadzi według Jezusa do życia? Przestronna czy…|Wąska|40:7:13-14|ciasna;wąska droga
+2|Jaka droga prowadzi według Jezusa do życia?|Wąska|40:7:13-14|ciasna;wąska droga
 2|Ile ryb miał chłopiec, gdy Jezus nakarmił 5000?|Dwie|43:6:9|2
 3|Iloma chlebami Jezus nakarmił 4000 mężczyzn?|Siedmioma|40:15:34-38|siedem;7
-2|Co uciszył Jezus, gdy była wielka wichura, a uczniowie się bali? Wiatr i…|Jezioro|41:4:39|morze;fale;wody
+2|Co uciszył Jezus, gdy była gwałtowna burza, a uczniowie się bali?|Wiatr i jezioro|41:4:39|wiatr i morze;wiatr i fale
 3|Jakie imię podały demony, które opętały mężczyznę mieszkającego wśród grobów?|Legion|41:5:9|
 2|W jakie zwierzęta weszły demony, które wypędził Jezus?|Świnie|41:5:12-13|świnia;w świnie;wieprze
 3|Ile lat cierpiała na krwotok kobieta, która dotknęła szaty Jezusa?|Dwanaście|42:8:43-44|12;dwanaście lat
-2|Których trzech apostołów Jezus zabrał na górę przemienienia? Piotra, Jana i…|Jakuba|40:17:1|jakub
+2|Których trzech apostołów Jezus zabrał na górę przemienienia?|Piotra, Jakuba i Jana|40:17:1|piotr jakub i jan
 3|Kto ukazał się razem z Mojżeszem podczas przemienienia Jezusa?|Eliasz|40:17:3|
 3|W jakim zwierzęciu Piotr znalazł monetę na podatek świątynny?|Ryba|40:17:27|w rybie;rybie
 2|Która siostra Łazarza natarła stopy Jezusa drogim olejkiem?|Maria|43:12:3|
@@ -107,18 +107,18 @@
 2|Co Jezus przeklął, tak że uschło?|Drzewo figowe|40:21:19|figowiec;figa
 2|Gałązki jakich drzew trzymali ludzie, gdy witali Jezusa?|Palmy|43:12:13|palma;palm;palmowe
 2|Czyja podobizna była na monecie, którą pokazano Jezusowi w związku z podatkiem?|Cezara|40:22:20-21|cezar
-2|Komu Jezus umył nogi ostatniego wieczoru? Swoim…|Uczniom|43:13:5|uczniowie;apostołom
-3|Gdzie odbyła się ostatnia wieczerza? W dużym górnym…|Pokoju|42:22:12|pokój;sali;sala;pomieszczeniu
+2|Komu Jezus umył nogi ostatniego wieczoru?|Uczniom|43:13:5|swoim uczniom;uczniowie;apostołom;apostołowie
+3|W jakiej części domu odbyła się ostatnia wieczerza Jezusa?|W górnym pokoju|42:22:12|górny pokój;w dużym górnym pokoju;duży górny pokój;w górnej sali;górna sala;na piętrze
 2|Ile w przypowieści otrzymali robotnicy w winnicy za dzień pracy?|Denar|40:20:2|denara;jeden denar;jednego denara
-3|Gdzie niewolnik w przypowieści ukrył jedyny talent, który dostał? W…|Ziemi|40:25:18|ziemia;ziemię
+3|Gdzie niewolnik w przypowieści ukrył jedyny talent, który dostał?|W ziemi|40:25:18|ziemia;ziemię;ziemi;do ziemi
 2|Od jakich zwierząt pasterz w przypowieści oddziela owce?|Kozły|40:25:32|kozłów;kozioł;kozy;od kozłów
 3|Jak miał na imię żebrak z przypowieści Jezusa, którego kładziono przy bramie bogacza?|Łazarz|42:16:20|
 3|Jak miał na imię zięć Annasza, który był arcykapłanem w czasie śmierci Jezusa?|Kajfasz|43:18:13|
 3|W ilu językach był napis na palu nad Jezusem?|W trzech|43:19:20|trzy;3;trzech
-2|Kto ostrzegł Piłata z powodu snu o Jezusie? Jego…|Żona|40:27:19|
+2|Kto ostrzegł Piłata z powodu snu o Jezusie?|Jego żona|40:27:19|żona;żona piłata
 2|Jakiego koloru była szata, w którą żołnierze ubrali Jezusa?|Purpurowa|43:19:2|purpurowy;purpura;fioletowa;fioletowy
 2|Ilu przestępców stracono razem z Jezusem?|Dwóch|42:23:32|2;dwaj;dwa
-3|O co żołnierze rzucali losy po straceniu Jezusa? O jego…|Szatę|43:19:23-24|szaty;szata;ubranie;spodnią szatę
+3|O co żołnierze rzucali losy po straceniu Jezusa?|O jego szaty|43:19:23-24|jego szaty;szaty;jego szatę;szatę;szata;jego ubranie;ubranie;spodnią szatę
 3|Kto przyniósł mieszaninę mirry i aloesu na pogrzeb Jezusa?|Nikodem|43:19:39|
-3|Ile ryb złowili uczniowie, gdy wskrzeszony Jezus powiedział im, gdzie zarzucić sieć? Sto pięćdziesiąt…|Trzy|43:21:11|153;sto pięćdziesiąt trzy
+3|Ile ryb złowili uczniowie, gdy wskrzeszony Jezus powiedział im, gdzie zarzucić sieć?|Sto pięćdziesiąt trzy|43:21:11|153
 2|Ile razy Jezus zapytał Piotra, czy go kocha?|Trzy|43:21:15-17|3;trzy razy;3 razy

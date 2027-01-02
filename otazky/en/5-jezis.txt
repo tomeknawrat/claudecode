@@ -89,17 +89,17 @@
 2|Which Caesar ordered the people to be registered around the time Jesus was born?|Augustus|42:2:1|caesar augustus
 2|On what day after birth was Jesus circumcised?|Eighth|42:2:21|8;eight;8th;eighth day
 3|On what did Zechariah write his son’s name when he was unable to speak?|Tablet|42:1:63|a tablet;writing tablet
-2|According to Jesus, what should we keep on seeking first? God’s …|Kingdom|40:6:33|the kingdom
+2|According to Jesus, what should we keep on seeking first?|God’s Kingdom|40:6:33|the kingdom;kingdom;the kingdom of god;the kingdom and his righteousness;god’s kingdom and his righteousness
 1|According to Jesus’ model prayer, what should we ask for for each day?|Bread|40:6:11|our bread;food
 2|According to Jesus, what flowers surpass the glory of Solomon?|Lilies|40:6:28-29|lily;lilies of the field
-2|According to Jesus, what kind of road leads off into life? Broad or …|Cramped|40:7:13-14|narrow;cramped road
+2|According to Jesus, what kind of road leads off into life?|Cramped|40:7:13-14|a cramped road;cramped road;narrow;a narrow road
 2|How many fish did a boy have when Jesus fed the 5,000?|Two|43:6:9|2
 3|With how many loaves did Jesus feed 4,000 men?|Seven|40:15:34-38|7
-2|What did Jesus calm when there was a great windstorm and the disciples were afraid? The wind and the …|Sea|41:4:39|the sea;waves
+2|What did Jesus calm when there was a violent storm and the disciples were afraid?|The wind and the sea|41:4:39|wind and sea;the wind and the waves;wind and waves
 3|What name did the demons in the man who lived among the tombs give?|Legion|41:5:9|
 2|Into what animals did the demons that Jesus expelled go?|Pigs|41:5:12-13|swine;pig;herd of swine
 3|For how many years did the woman who touched Jesus’ garment suffer from a flow of blood?|Twelve|42:8:43-44|12;12 years
-2|Which three apostles did Jesus take with him up the mountain where he was transfigured? Peter, John, and …|James|40:17:1|
+2|Which three apostles did Jesus take with him up the mountain where he was transfigured?|Peter, James, and John|40:17:1
 3|Who appeared along with Moses at Jesus’ transfiguration?|Elijah|40:17:3|
 3|In what creature did Peter find a coin for the temple tax?|Fish|40:17:27|in a fish
 2|Which sister of Lazarus poured costly oil on Jesus’ feet?|Mary|43:12:3|
@@ -107,18 +107,18 @@
 2|What did Jesus curse so that it withered?|Fig tree|40:21:19|fig
 2|From what trees did people take branches when they welcomed Jesus?|Palm|43:12:13|palms;palm trees;palm tree
 2|Whose image was on the coin that Jesus was shown in connection with the tax?|Caesar’s|40:22:20-21|caesar
-2|Whose feet did Jesus wash on his last evening? The feet of his …|Disciples|43:13:5|disciples’;apostles
-3|Where was the last supper held? In a large upper …|Room|42:22:12|
+2|Whose feet did Jesus wash on his last evening?|His disciples’|43:13:5|his disciples;disciples;the disciples;the disciples’;apostles;his apostles
+3|In what part of the house was Jesus’ last supper held?|In the upper room|42:22:12|upper room;a large upper room;large upper room;in a large upper room;an upper room;upstairs
 2|In the illustration, what did the workers in the vineyard receive as wages for a day?|Denarius|40:20:2|a denarius;one denarius
-3|Where did a slave in the illustration hide the one talent that he had received? In the …|Ground|40:25:18|earth;soil
+3|Where did a slave in the illustration hide the one talent that he had received?|In the ground|40:25:18|ground;the ground;in the earth;earth;in the soil;underground
 2|In the illustration, from what animals does the shepherd separate the sheep?|Goats|40:25:32|goat
 3|What was the name of the beggar in Jesus’ illustration who used to be put at the gate of a rich man?|Lazarus|42:16:20|
 3|What was the name of Annas’ son-in-law, who was high priest at the time Jesus died?|Caiaphas|43:18:13|
 3|In how many languages was the title above Jesus on the stake written?|Three|43:19:20|3
-2|Who warned Pilate because of a dream about Jesus? His …|Wife|40:27:19|
+2|Who warned Pilate because of a dream about Jesus?|His wife|40:27:19|wife;pilate’s wife
 2|What color was the robe in which the soldiers dressed Jesus?|Purple|43:19:2|
 2|How many criminals were executed along with Jesus?|Two|42:23:32|2
-3|For what did the soldiers cast lots after executing Jesus? For his …|Garment|43:19:23-24|garments;clothes;inner garment;clothing
+3|For what did the soldiers cast lots after executing Jesus?|His garments|43:19:23-24|garments;his garment;garment;his clothes;clothes;his clothing;clothing;inner garment
 3|Who brought a mixture of myrrh and aloes for Jesus’ burial?|Nicodemus|43:19:39|
-3|How many fish did the disciples catch when the resurrected Jesus told them where to cast the net? One hundred fifty- …|Three|43:21:11|153;one hundred fifty three;one hundred and fifty three
+3|How many fish did the disciples catch when the resurrected Jesus told them where to cast the net?|One hundred fifty-three|43:21:11|153;one hundred and fifty three
 2|How many times did Jesus ask Peter if he loved him?|Three|43:21:15-17|three times;3;3 times

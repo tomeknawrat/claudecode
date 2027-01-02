@@ -76,7 +76,7 @@
 2|I hvilket land bodde Job?|Us|18:1:1|uz
 3|Hvem av Jobs tre venner snakket først?|Elifas|18:4:1|
 3|Hvilken ung mann ble sint både på Job og på de tre vennene hans?|Elihu|18:32:2-6|
-1|Hva skapte Gud på den første dagen? «La det bli …»|Lys|1:1:3|
+1|Hva skapte Gud på den første dagen?|Lys|1:1:3|lyset
 2|Hvor mange elver delte elven fra Eden seg i?|Fire|1:2:10|4
 3|Hva heter elven i 1. Mosebok som rant rundt landet Havila, der det er gull?|Pisjon|1:2:11|pison;pishon
 2|Hva slags blader brukte de første menneskene til å lage lendeklær?|Fikenblader|1:3:7|fiken;fikentre;fikenblad
@@ -95,7 +95,7 @@
 2|Hva skulle Abraham prøve å telle da Gud sa hvor mange etterkommere han ville få?|Stjernene|1:15:5|stjerner
 3|Hvem var mannen fra Damaskus som Abraham regnet med ville arve ham?|Elieser|1:15:2|eliezer
 2|Hva gjorde Sara da hun hørte at hun skulle få en sønn?|Hun lo|1:18:12|lo;ler
-3|Ved hvilke store trær i Hebron kom tre sendebud til Abraham? Ved trærne i …|Mamre|1:18:1|
+3|Ved hvilke store trær i Hebron kom tre sendebud til Abraham?|Mamre|1:18:1|trærne i mamre
 2|Hvor mange rettferdige ville det ha vært nok å finne for at Gud ikke skulle ødelegge Sodoma?|Ti|1:18:32|10
 2|Hvilke dyr ga Rebekka vann til for Abrahams tjener?|Kamelene|1:24:19|kameler;kamel
 2|Hva het broren til Rebekka?|Laban|1:24:29|
@@ -110,7 +110,7 @@
 1|Hvor mange sølvstykker ble Josef solgt for av brødrene sine?|Tjue|1:37:28|20;tyve;tjue sølvstykker
 2|Hva slags dyr kom blodet som brødrene dyppet kjortelen til Josef i, fra?|En geit|1:37:31|geit;geitebukk;bukk;geitebukken
 3|Hvilken svigerdatter fikk tvillinger med Juda?|Tamar|1:38:6-27|
-3|Hva het tvillingene som Juda fikk med Tamar? Peres og …|Serah|1:38:29-30|zerah
+3|Hva het tvillingene som Juda fikk med Tamar?|Peres og Serah|1:38:29-30|peres og zerah
 3|Hvilken fange fikk høre av Josef at farao ville henrette ham?|Sjefbakeren|1:40:16-19|baker;bakeren;overbaker;overbakeren
 2|Hvor mange år med hungersnød forutsa Josef?|Sju|1:41:27|7;syv;sju år
 2|Hvor mange år var Josef da han sto framfor farao?|Tretti|1:41:46|30;tredve

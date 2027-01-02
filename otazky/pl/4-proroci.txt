@@ -12,7 +12,7 @@
 2|Jakie babilońskie imię otrzymał przyjaciel Daniela Azariasz?|Abed-Nego|27:1:7|abednego
 1|Gdzie król kazał wrzucić trzech Żydów, którzy nie pokłonili się jego złotemu posągowi?|Piec ognisty|27:3:20|piec;do pieca;ognisty piec;do pieca ognistego;rozpalony piec
 2|Z jakiego metalu była głowa posągu ze snu króla Babilonu?|Złoto|27:2:32|ze złota;złota
-2|Z czego były stopy posągu ze snu króla Babilonu? Częściowo z żelaza, a częściowo z…|Gliny|27:2:33|glina;z gliny;wypalonej gliny
+2|Z czego były stopy posągu ze snu króla Babilonu?|Z żelaza i gliny|27:2:33|żelazo i glina;żelaza i gliny;częściowo z żelaza a częściowo z gliny
 2|Co we śnie zmiażdżyło ogromny posąg?|Kamień|27:2:34|kamieniem;skała
 2|Który król żył jak zwierzę i jadł roślinność?|Nabuchodonozor|27:4:33|Nebukadneccar;nabuchodonozor;nebukadnecar
 2|Na uczcie którego króla ręka pisała na ścianie?|Baltazar|27:5:1-5|Belszaccar;belszacar;baltazar;belszaccara
@@ -80,14 +80,14 @@
 3|Jak miał na imię przełożony dworzan, który odpowiadał za młodych Żydów w Babilonie?|Aszpenaz|27:1:3-7|
 2|Ile dni trwała odbudowa murów Jerozolimy?|Pięćdziesiąt dwa|16:6:15|52
 3|Który Ammonita drwił, że mur Żydów zburzyłby nawet lis?|Tobiasz|16:4:3|
-3|Co Ezdrasz czytał ludowi na placu? Księgę Mojżeszowego…|Prawa|16:8:1-3|prawo;prawo mojżeszowe
+3|Co Ezdrasz czytał ludowi na placu?|Prawo Mojżeszowe|16:8:1-3|księgę prawa mojżeszowego;prawo mojżesza;księgę prawa;prawo
 3|Jak miał na imię ojciec Hamana?|Hammedata|17:3:1|hamedata
 2|Komu Mardocheusz nie chciał oddać pokłonu?|Haman|17:3:5|hamanowi
-2|Co król wyciągnął do Estery, żeby mogła do niego podejść? Złote…|Berło|17:5:2|złote berło
+2|Co król wyciągnął do Estery, żeby mogła do niego podejść?|Złote berło|17:5:2|berło
 3|Ile łokci wysokości miał pal, który Haman kazał postawić dla Mardocheusza?|Pięćdziesiąt|17:5:14|50
 2|Na czym jechał Mardocheusz, gdy Haman musiał okazać mu publicznie szacunek?|Koń|17:6:11|na koniu;koniu;królewski koń
 3|Ile prowincji miało imperium króla Aswerusa?|Sto dwadzieścia siedem|17:1:1|127
-2|Jak wymawiał się Jeremiasz, gdy Jehowa go powołał? „Jestem tylko…”|Chłopcem|24:1:6|chłopiec;dzieckiem;młodzieńcem
+2|Jak wymawiał się Jeremiasz, gdy Jehowa go powołał?|Jestem tylko chłopcem|24:1:6|że jest tylko chłopcem;jest tylko chłopcem;tylko chłopcem;chłopiec
 3|Gałązkę jakiego drzewa zobaczył Jeremiasz w pierwszej wizji?|Migdałowiec|24:1:11|migdałowca;drzewo migdałowe;migdał
 2|Co Jeremiasz zobaczył w dwóch koszach przed świątynią?|Figi|24:24:1|figa
 3|Do jakiego kraju zabrano Jeremiasza wbrew jego woli po zburzeniu Jerozolimy?|Egipt|24:43:6-7|do egiptu
@@ -98,15 +98,15 @@
 3|Jak nazywa się władca ziemi Magog, przeciwko któremu prorokował Ezechiel?|Gog|26:38:2|
 3|Jak miał na imię pierworodny syn Ozeasza?|Jizreel|28:1:3-4|jezreel
 3|Który kapłan w Betel chciał wypędzić proroka Amosa?|Amacjasz|30:7:12-13|amazjasz
-2|Na co według Micheasza zostaną przekute włócznie? Noże…|Ogrodnicze|33:4:3|noże ogrodnicze;sierpy;noże do przycinania
+2|Na co według Micheasza zostaną przekute włócznie?|Na noże ogrodnicze|33:4:3|noże ogrodnicze;noże do przycinania;sierpy;noże
 3|Jak miał na imię ojciec proroka Sofoniasza?|Kuszi|36:1:1|kuszy
 2|Jaki przedmiot unosił się w powietrzu w wizji proroka Zachariasza?|Zwój|38:5:1|lecący zwój;latający zwój
 2|Ile srebrników odważono według proroctwa Zachariasza jako zapłatę?|Trzydzieści|38:11:12|30
 2|Którego proroka według Malachiasza Jehowa obiecał posłać przed wielkim dniem?|Eliasz|39:4:5|eliasza
 2|Co według Malachiasza należy przynieść do spichlerza, żeby Bóg otworzył śluzy niebios?|Dziesięcina|39:3:10|dziesięcinę;dziesięciny;dziesiątą część
-2|Czego według Izajasza nie powie żaden mieszkaniec? „Jestem…”|Chory|23:33:24|chora
+2|Czego według Izajasza nie powie żaden mieszkaniec?|Jestem chory|23:33:24|jestem chora;że jest chory;jest chory;chory
 2|Jakie zwierzę będzie według Izajasza jadło słomę jak byk?|Lew|23:11:7|
 3|Ile lat Izajasz chodził nagi i boso jako znak?|Trzy|23:20:3|3;trzy lata
 3|Ile skrzydeł miał każdy z serafów w wizji Izajasza?|Sześć|23:6:2|6
 2|Czym seraf dotknął ust Izajasza?|Żarzący się węgiel|23:6:6-7|węgiel;węglem;żarzącym się węglem;rozżarzony węgiel;węgielek
-3|Na co według Izajasza prowadzono tego, który milczał i był jak owca? Na…|Rzeź|23:53:7|na rzeź;zabicie
+3|Na co według Izajasza prowadzono tego, który milczał i był jak owca?|Na rzeź|23:53:7|rzeź;na zabicie;zabicie

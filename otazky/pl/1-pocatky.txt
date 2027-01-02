@@ -76,13 +76,13 @@
 2|W jakim kraju mieszkał Hiob?|Uc|18:1:1|ziemia uc;uz
 3|Który z trzech towarzyszy Hioba przemówił jako pierwszy?|Elifaz|18:4:1|elifaz temanita
 3|Który młody mężczyzna rozgniewał się na Hioba i na jego trzech towarzyszy?|Elihu|18:32:2-6|
-1|Co Bóg stworzył pierwszego dnia? „Niech powstanie…”|Światło|1:1:3|światłość
+1|Co Bóg stworzył pierwszego dnia?|Światło|1:1:3|światłość
 2|Na ile rzek rozdzielała się rzeka wypływająca z Edenu?|Cztery|1:2:10|4;na cztery
 3|Jak nazywa się rzeka z Księgi Rodzaju, która opływała ziemię Chawila, gdzie jest złoto?|Piszon|1:2:11|
 2|Z jakich liści pierwsi ludzie spletli przepaski na biodra?|Figowe|1:3:7|liście figowe;figa;figowych;z figowych;figowiec
-2|Jakie szaty Bóg zrobił Adamowi i Ewie? Długie szaty ze…|Skór|1:3:21|skóry;skóra;skórzane
+2|Z czego Bóg zrobił długie szaty dla Adama i Ewy?|Ze skór|1:3:21|skóry;skóra;skór;ze skóry;skórzane
 3|W jakiej krainie „na wschód od Edenu” osiedlił się Kain?|Nod|1:4:16|ziemia nod
-2|Ile pokładów miała mieć arka Noego? Dolny, drugi i…|Trzeci|1:6:16|trzy;3
+2|Ile pokładów miała mieć arka Noego?|Trzy|1:6:16|3
 2|Ile łokci długości miała arka Noego?|Trzysta|1:6:15|300
 2|Ile osób przeżyło potop?|Osiem|60:3:20|8
 1|Ile dni i nocy padał deszcz podczas potopu?|Czterdzieści|1:7:12|40
@@ -110,7 +110,7 @@
 1|Za ile sztuk srebra bracia sprzedali Józefa?|Dwadzieścia|1:37:28|20;dwadzieścia sztuk srebra;za dwadzieścia
 2|We krwi jakiego zwierzęcia bracia zamoczyli szatę Józefa?|Kozioł|1:37:31|kozła;koza;koźlę;kozy
 3|Która synowa Judy miała z nim bliźnięta?|Tamar|1:38:6-27|
-3|Jak mieli na imię bliźniacy, których Juda miał z Tamar? Perec i…|Zerach|1:38:29-30|
+3|Jak mieli na imię bliźniacy, których Juda miał z Tamar?|Perec i Zerach|1:38:29-30
 3|Któremu więźniowi Józef zapowiedział, że faraon każe go stracić?|Piekarz|1:40:16-19|piekarzowi;przełożony piekarzy
 2|Ile lat głodu zapowiedział Józef?|Siedem|1:41:27|7;siedem lat
 2|Ile lat miał Józef, gdy stanął przed faraonem?|Trzydzieści|1:41:46|30;trzydzieści lat

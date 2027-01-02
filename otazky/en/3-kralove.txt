@@ -90,7 +90,7 @@
 3|Which priest at Nob gave David holy bread?|Ahimelech|9:21:1-6|
 3|Which Edomite killed the priests at Nob?|Doeg|9:22:18|
 3|Which priest escaped from Nob and fled to David?|Abiathar|9:22:20|
-2|What did David cut off in the cave? The edge of Saul’s …|Coat|9:24:4|robe;cloak;sleeveless coat;garment
+2|What did David cut off in the cave?|The edge of Saul’s coat|9:24:4|edge of his coat;edge of the coat;edge of saul’s robe;corner of saul’s robe;hem of saul’s robe;piece of saul’s robe;piece of saul’s coat
 2|What was the name of Abigail’s harsh and bad husband?|Nabal|9:25:3|
 3|Who was the chief of Saul’s army?|Abner|9:14:50|
 3|Which son of Saul was made king over Israel after his death?|Ish-bosheth|10:2:8-9|ishbosheth
@@ -107,16 +107,16 @@
 3|Of what material was Solomon’s great throne, which was overlaid with gold?|Ivory|11:10:18|
 2|Statues of what animals stood by Solomon’s throne?|Lions|11:10:19-20|lion
 3|Which prophet tore a garment into 12 pieces and gave 10 of them to Jeroboam?|Ahijah|11:11:29-31|
-2|Whose flour and oil did not run out in Zarephath during the drought? They belonged to a poor …|Widow|11:17:9-16|widow of zarephath
-2|According to Elijah’s attendant, what was ascending out of the sea like a man’s palm? A small …|Cloud|11:18:44|
+2|Whose flour and oil did not run out in Zarephath during the drought?|A widow’s|11:17:9-16|widow;widow’s;a widow;a poor widow;a poor widow’s
+2|According to Elijah’s attendant, what was ascending out of the sea, only as large as a man’s palm?|Cloud|11:18:44|small cloud;a small cloud
 2|What did Jehovah send from heaven on Elijah’s offering on Carmel?|Fire|11:18:38|
-3|What kind of voice did Elijah hear after the wind, the earthquake, and the fire? A calm and …|Low|11:19:12|low voice;calm and low;quiet;soft;gentle
+3|What kind of voice did Elijah hear after the wind, the earthquake, and the fire?|Calm and low|11:19:12|a calm and low voice;calm low voice;calm and quiet;quiet
 2|With what animals was Elisha plowing when Elijah threw his garment on him?|Bulls|11:19:19|oxen;bull;cattle
 3|Which son of Imlah told Ahab the truth about the battle while the other prophets lied?|Micaiah|11:22:8|
 2|What animals tore to pieces the children who jeered Elisha?|Bears|12:2:24|bear;she-bears;female bears
 2|What did a widow miraculously receive more of so that she could pay a debt?|Oil|12:4:2-7|
 3|From what town was the woman who made a room on the roof for Elisha?|Shunem|12:4:8-10|
-2|What did Elisha’s attendant see around him in the mountains when Jehovah opened his eyes? Horses and fiery …|Chariots|12:6:17|war chariots;chariot
+2|What did Elisha’s attendant see around him in the mountains when Jehovah opened his eyes?|Horses and fiery chariots|12:6:17|horses and war chariots of fire;horses and chariots of fire;horses and fiery war chariots;horses and chariots;fiery chariots
 2|What happened to the dead man who touched Elisha’s bones?|He came to life|12:13:21|came to life;resurrected;he was resurrected;came back to life;stood up;lived again
 3|Which king of Assyria came up against King Hoshea of Israel and besieged Samaria?|Shalmaneser|12:17:3-6|
 2|Which king crushed the copper serpent that Moses had made?|Hezekiah|12:18:1-4|

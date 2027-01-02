@@ -93,7 +93,7 @@
 3|Který kněz v Nobu dal Davidovi posvátný chléb?|Achimelek|9:21:1-6|ahimelech;achimelech
 3|Který Edomec pobil kněze v Nobu?|Doeg|9:22:18|doég
 3|Který kněz unikl z Nobu a utekl k Davidovi?|Abjatar|9:22:20|abiatar;ebjatar
-2|Co David uřízl Saulovi v jeskyni? Cíp…|Pláště|9:24:4|plášť;cíp pláště;roucha
+2|Co David uřízl Saulovi v jeskyni?|Cíp pláště|9:24:4|kus pláště;okraj pláště;cíp roucha
 2|Jak se jmenoval hrubý a zlý manžel Abigail?|Nabal|9:25:3|nábal
 3|Kdo byl velitelem Saulova vojska?|Abner|9:14:50|abnér
 3|Který Saulův syn byl po jeho smrti králem nad Izraelem?|Iš-bošet|10:2:8-9|išbošet;isboset
@@ -110,16 +110,16 @@
 3|Z jakého materiálu byl Šalomounův velký trůn, obložený zlatem?|Slonovina|11:10:18|slonoviny;ze slonoviny
 2|Sochy jakých zvířat stály u Šalomounova trůnu?|Lvi|11:10:19-20|lev;lvů
 3|Který prorok roztrhl plášť na dvanáct kusů a dal deset Jeroboamovi?|Achijáš|11:11:29-31|achiáš;ahijáš
-2|Komu v Carefatu za sucha nedošla mouka ani olej? Byla to chudá…|Vdova|11:17:9-16|vdovy;vdova z carefatu
-2|Co podle Elijášova sluhy vystupovalo z moře jako dlaň? Malý…|Oblak|11:18:44|mrak;obláček;malý oblak
+2|Komu v Carefatu za sucha nedošla mouka ani olej?|Vdově|11:17:9-16|vdova;chudé vdově;chudá vdova;vdově z carefatu
+2|Co podle Elijášova sluhy vystupovalo z moře a bylo velké jen jako dlaň?|Oblak|11:18:44|malý oblak;obláček;malý obláček;mrak;mráček
 2|Co seslal Jehova z nebe na Elijášovu oběť na Karmelu?|Oheň|11:18:38|
-3|Jaký hlas uslyšel Elijáš po větru, zemětřesení a ohni? Klidný a…|Tlumený|11:19:12|tlumený hlas;tichý;klidný a tlumený
+3|Jaký hlas uslyšel Elijáš po větru, zemětřesení a ohni?|Klidný a tlumený|11:19:12|klidný a tlumený hlas;klidný a tichý;tichý
 2|S jakými zvířaty oral Eliša, když na něj Elijáš hodil svůj oděv?|Býci|11:19:19|býky;voli;s býky;dobytek;volové
 3|Který Jimlův syn řekl Achabovi pravdu o bitvě, zatímco ostatní proroci lhali?|Mikajáš|11:22:8|micheáš;michajáš
 2|Která zvířata roztrhala chlapce, kteří se posmívali Elišovi?|Medvědice|12:2:24|medvědi;medvěd
 2|Co se vdově zázračně množilo, aby mohla zaplatit dluh?|Olej|12:4:2-7|
 3|Ze kterého města byla žena, která připravila Elišovi pokojík na střeše?|Šunem|12:4:8-10|sunem
-2|Co viděl Elišův sluha kolem hor, když mu Jehova otevřel oči? Koně a ohnivé…|Vozy|12:6:17|válečné vozy;vůz
+2|Co viděl Elišův sluha kolem hor, když mu Jehova otevřel oči?|Koně a ohnivé vozy|12:6:17|koně a ohnivé válečné vozy;koně a vozy;ohnivé vozy;koně a vozy z ohně
 2|Co se stalo s mrtvým, který se dotkl Elišových kostí?|Ožil|12:13:21|vstal;byl vzkříšen;byl oživen
 3|Který asyrský král přitáhl proti izraelskému králi Hošeovi a obléhal Samaří?|Salmanasar|12:17:3-6|šalmaneser;šalmanaser
 2|Který král rozdrtil měděného hada, kterého udělal Mojžíš?|Ezekjáš|12:18:1-4|ezechiáš;ezechjáš

@@ -12,7 +12,7 @@
 2|Hva kalles en reisende eldste som besøker menighetene?|Kretstilsynsmannen|f:menigheter-organisert|kretstilsynsmenn
 3|Omkring hvor mange menigheter utgjør en krets?|Tjue|f:menigheter-organisert|20;tyve
 2|Hva heter misjonærskolen som ble opprettet i 1943?|Gilead|f:misjonsarbeid|vakttårnets bibelskole gilead;gileadskolen;gilead-skolen
-2|Hva kalles den årlige høytiden til minne om Jesu død? Minnehøytiden eller Herrens …|Aftensmåltid|f:herrens-maltid|måltid;nattverd;aftensmåltidet;herrens aftensmåltid
+2|Hva kalles den årlige markeringen av Jesu død?|Minnehøytiden|f:herrens-maltid|minnehøytid;herrens aftensmåltid;aftensmåltidet;herrens nattverd;nattverden
 2|På hvilken dag i måneden nisan blir Jesu død minnet?|Den fjortende|f:herrens-maltid|14;fjortende;14 nisan;fjorten;den 14
 2|Hvilken drikk blir brukt når Jesu død blir minnet?|Rødvin|f:herrens-maltid|vin;rød vin
 2|Hva slags brød blir brukt når Jesu død blir minnet?|Usyret|f:herrens-maltid|usyret brød;uten surdeig;usyrede
@@ -31,7 +31,7 @@
 3|I hvilken amerikansk delstat døde Charles Russell i 1916?|Texas|d:1101993007|
 2|Hva het bibelstudentenes åtte timer lange forestilling med film, lysbilder og lyd?|Skapelsens fotodrama|d:1101993006|fotodrama;fotodramaet;skapelsens foto drama
 2|I hvilket år ble «Skapelsens fotodrama» lansert?|1914|d:1102014246|
-3|Hva het den billigere utgaven av «Skapelsens fotodrama», som var beregnet på mindre byer? …-dramaet|Heureka|d:1102014246|Heureka-dramaet;heureka;heureka drama;eureka;heurekadramaet
+3|Hva het den billigere utgaven av «Skapelsens fotodrama», som var beregnet på mindre byer?|Heureka-dramaet|d:1102014246|heureka;heurekadramaet;heureka drama;eureka;eureka dramaet
 3|Hvor mange deler var «Skapelsens fotodrama» delt opp i?|Fire|d:1101993024|4
 3|Til hvilken del av New York flyttet bibelstudentene hovedkontoret i 1909?|Brooklyn|d:1101993006|
 1|Hva kalles stedet der de som arbeider ved Jehovas vitners avdelingskontorer, bor og tjener?|Betel|d:1102012162|bethel
@@ -59,7 +59,7 @@
 3|Hvem foreslo i 1935 navnet Rikets sal?|Joseph Rutherford|d:1101993023|rutherford;j f rutherford;joseph f rutherford
 3|I hvilken hovedstad ble det i 1935 holdt et foredrag som forklarte hvem den «store skare» er?|Washington|d:1102014244|washington d c;washington dc
 2|Hvilken venn av kong Jehu ble brukt som forbilde på dem som skal få leve på jorden?|Jonadab|d:1101993008|jehonadab
-2|Hvor skal det store flertall av trofaste mennesker ifølge Bibelen leve evig? I et paradis på …|Jorden|d:1102014244|jord;jorda
+2|Hvor skal det store flertall av trofaste mennesker ifølge Bibelen leve evig?|På en paradisisk jord|d:1102014244|i et paradis på jorden;paradis på jorden;på jorden;jorden;en paradisisk jord;paradiset på jorden
 3|I hvilket år feiret Betel-familien i Brooklyn jul for siste gang?|1926|d:1102014249|
 3|Hva var det sammen med korset på emblemet som bibelstudentene brukte som kjennetegn?|En krone|d:1101993016|krone;kronen
 3|Hvilket byggverk ved Giza trodde Charles Russell var Guds steinvitne?|Kheopspyramiden|d:1101993016|pyramiden;pyramide;den store pyramiden;keopspyramiden;kheops pyramiden
@@ -74,38 +74,38 @@
 3|I hvilken by kom over en kvart million mennesker sammen på et stevne i 1958?|New York|d:1101993020|
 3|Hvilket annet stadion i New York ble brukt i 1958 i tillegg til Yankee Stadium, så alle skulle få plass?|Polo Grounds|d:1101993020|
 3|I hvilken tysk by ble det i 1946 holdt et stevne på Hitlers tidligere paradeplass?|Nürnberg|d:1101993020|nurnberg;nuernberg
-2|Hva heter videoen om en familie i Nazi-Tyskland som var lojal mot Jehova? Fiolette …|Trekanter|d:1101993036|trekant;fiolette trekanter
+2|Hva heter videoen om en familie i Nazi-Tyskland som var lojal mot Jehova?|Fiolette trekanter|d:1101993036|de fiolette trekantene;fiolett trekant
 2|Hva nektet Lillian Gobitas på tolv år å hilse på skolen?|Flagget|d:1102014253|flagg;det amerikanske flagget;et flagg
 3|I hvilket år sa Høyesterett i USA at ingen kan tvinges til å hilse flagget?|1943|d:1101993016|
 3|I hvilket land ble Minos Kokkinakis arrestert mange ganger for å forkynne?|Hellas|d:1102014252|
 3|I hvilket afrikansk land ble vitnene forfulgt fordi de ikke ville kjøpe det politiske partiets medlemskort?|Malawi|d:1101993016|
-2|Hva heter den illustrerte boken for barn fra 1978? Min bok med fortellinger …|Fra Bibelen|d:1101993010|bibelen
-3|Hvilken studiebok kom i 1968? Den sannhet som fører til …|Evig liv|d:1101993009|det evige liv
+2|Hva heter den illustrerte boken for barn fra 1978?|Min bok med fortellinger fra Bibelen|d:1101993010|bok med fortellinger fra bibelen;fortellinger fra bibelen
+3|Hvilken studiebok kom i 1968?|Den sannhet som fører til evig liv|d:1101993009|sannhet som fører til evig liv;sannheten som fører til evig liv;sannheten;sannhetsboken
 3|Fram til hvilket år hadde det stort sett vært én bror som førte tilsyn med hver menighet?|1972|d:1102014251|
 2|Hvilke fire bokstaver er navnet på datasystemet for å sette publikasjoner på mange språk?|MEPS|d:1101993010|
-2|Hva heter studieboken som i dag blir brukt for å lære folk grunnleggende bibelske sannheter? Et håp om en lys …|Framtid|d:1102014948|fremtid;framtiden;fremtiden
+2|Hva heter studieboken som i dag blir brukt for å lære folk grunnleggende bibelske sannheter?|Et håp om en lys framtid|d:1102014948|et håp om en lys fremtid;håp om en lys framtid;håp om en lys fremtid;lys framtid
 1|Hva kalles det når familien studerer Bibelen sammen hjemme?|Familiestudium|d:1102012151|familiestudiet;familiestudie;familiestudiekveld
 1|Hva kalles brødrene som hjelper de eldste med praktiske oppgaver i menigheten?|Menighetstjenere|d:1102012157|menighetstjener;menighetstjenerne
 2|Hvilken eldste tar hånd om menighetens opptegnelser?|Sekretæren|d:1102014935|sekretær
 2|Hvilken eldste har ansvaret for menighetens distrikter?|Tjenestetilsynsmannen|d:1102014939|tjenestetilsynsmann
-2|Hva heter møtet som blir holdt midt i uken? Livet og … som kristne|Tjenesten|d:1102014937|tjeneste
+2|Hva heter møtet som blir holdt midt i uken?|Livet og tjenesten som kristne|d:1102014937|livet og tjenesten;liv og tjeneste;liv og tjeneste møtet
 2|Hvor mange kretsstevner er det i året?|To|d:1102014255|2
 2|Hva slags stevne har Jehovas vitner én gang i året, i tillegg til kretsstevnene?|Regionalt|d:1102014255|regionalt stevne;regional;regionale;et regionalt stevne
-1|Hva blir arbeidet til Jehovas vitner finansiert med? Med frivillige …|Bidrag|d:1102012165|gaver;bidragene
+1|Hva blir arbeidet til Jehovas vitner finansiert med?|Frivillige bidrag|d:1102012165|med frivillige bidrag;frivillige gaver;med frivillige gaver;bidrag;gaver
 2|Hva er det Jehovas vitner aldri tar opp på møtene sine?|Kollekt|d:1101993024|kollekter;en kollekt
-2|Hvem er det ifølge Jesus som gir åndelig mat til rett tid? Den trofaste og kloke …|Slave|d:1102012160|slaven;tjener
-1|Hva blir nye Jehovas vitner døpt i? De blir fullstendig dykket under i …|Vann|d:1101993031|vannet
+2|Hvem er det ifølge Jesus som gir åndelig mat til rett tid?|Den trofaste og kloke slave|d:1102012160|trofaste og kloke slave;den trofaste og kloke slaven;den trofaste slave;den tro og kloke slave
+1|Hvordan blir nye Jehovas vitner døpt?|Fullstendig dykket under i vann|d:1101993031|dykket under i vann;ved å bli fullstendig dykket under i vann;ved å bli dykket under i vann;fullstendig neddykking i vann;neddykking i vann;full neddykking
 2|Hva heter utvalgene som hjelper vitner som trenger behandling uten bruk av blod?|Sykehuskontaktutvalg|d:1102014935|sykehuskontaktutvalgene;sykehuskontakt;sykehuskontaktutvalget
 1|Hvilken medisinsk behandling tar Jehovas vitner av bibelske grunner ikke imot?|Blodoverføring|d:1102014250|blodoverføringer;blod;bloddonasjon;blodtransfusjon
 3|Hva slags skrift ble publikasjoner for blinde trykt med?|Blindeskrift|d:1101993036|punktskrift;braille;brailleskrift
 1|Hvor mange deler har møtet Livet og tjenesten som kristne?|Tre|d:1102012148|3
-2|Hva heter den første delen av midtukemøtet? Skatter fra Guds …|Ord|d:1102012148|ordet
-2|Hva heter den delen av midtukemøtet der det er demonstrasjoner? Opplæring i …|Forkynnelsen|d:1102012148|forkynnelse;tjenesten
-2|Hva heter den siste delen av midtukemøtet? Vårt liv som …|Kristne|d:1102012148|kristen
+2|Hva heter den første delen av midtukemøtet?|Skatter fra Guds Ord|d:1102012148
+2|Hva heter den delen av midtukemøtet der det er demonstrasjoner?|Opplæring i forkynnelsen|d:1102012148|opplæring i forkynnelse;opplæring i tjenesten
+2|Hva heter den siste delen av midtukemøtet?|Vårt liv som kristne|d:1102012148|livet som kristne;liv som kristne
 2|Hvor mange minutter varer det offentlige foredraget i helgen?|Tretti|d:1102012148|30;tredve;en halvtime
 2|Hvor lenge varer vakttårnstudiet på møtet?|En time|d:1102012148|time;én time;1 time;60 minutter;1
-1|Hva begynner og slutter Jehovas vitners møter med? Med sang og …|Bønn|d:1101993020|bønnen;en bønn
-2|Hva heter heftet som midtukemøtet er basert på? Arbeidshefte for …|Tjenestemøtet|d:1102012148|tjenestemøte
+1|Hva begynner og slutter Jehovas vitners møter med?|Sang og bønn|d:1101993020|med sang og bønn;en sang og en bønn;bønn og sang
+2|Hva heter heftet som midtukemøtet er basert på?|Arbeidshefte for tjenestemøtet|d:1102012148|arbeidsheftet;arbeidshefte;arbeidsheftet for tjenestemøtet
 1|Hvor mange stevner har Jehovas vitner i året?|Tre|d:1102012152|3
 2|Hvor mange dager varer et regionalt stevne?|Tre|d:1102012152|3;tre dager
 2|Hvor mange dager varer et kretsstevne?|Én|d:1102012152|1;en;en dag;ett
@@ -118,14 +118,14 @@
 3|Hva betyr det hebraiske ordet Gilead?|Vitnerøys|d:1102012155|vitnerøysen;en vitnerøys;røys
 1|Hva kalles kristne som har gått på Gilead og forkynner i et fremmed land?|Misjonærer|d:1102012155|misjonær
 2|Hva kalles den som hilser på dem som kommer til møtet, og hjelper dem å finne plass?|Ordenstjener|d:1102012157|ordenstjenere;ordensvakt;ordenstjeneren
-1|Hvem i menigheten sørger for at renholdet av Rikets sal blir organisert? En eldste eller en …|Menighetstjener|d:1102012167|menighetstjeneren;tjener
-2|Hvor ofte er det hovedrengjøring i Rikets sal? Minst …|Én gang i året|d:1102012167|en gang;en gang i året;1;en gang om året;årlig;en gang i år
-2|Hva er det alle Rikets saler bærer? Guds …|Navn|d:1102012167|navnet;hellige navn
+1|Hvem i menigheten sørger for at renholdet av Rikets sal blir organisert?|En eldste eller en menighetstjener|d:1102012167|en eldste eller menighetstjener;eldste eller menighetstjener;en menighetstjener eller en eldste;en eldste;en menighetstjener
+2|Hvor ofte er det hovedrengjøring i Rikets sal?|Minst én gang i året|d:1102012167|en gang i året;minst en gang;en gang;minst en gang om året;en gang om året;årlig;1
+2|Hva er det alle Rikets saler bærer?|Guds navn|d:1102012167|guds hellige navn;jehovas navn;navnet jehova;navnet
 2|Hva kan du bruke i Rikets sal når du vil finne noe i publikasjonene?|Biblioteket|d:1102012168|bibliotek;et bibliotek
 3|Hva heter dataprogrammet som har en stor samling av Jehovas vitners publikasjoner?|Watchtower Library|d:1102012168|
-2|Hvem har ansvaret for biblioteket i Rikets sal? Tilsynsmannen for …|Tjenestemøtet|d:1102012168|tjenestemøte
+2|Hvem har ansvaret for biblioteket i Rikets sal?|Tilsynsmannen for tjenestemøtet|d:1102012168|tilsynsmann for tjenestemøtet;tjenestemøtets tilsynsmann
 2|Hvilket språk blir teksten i Jehovas vitners publikasjoner først skrevet på?|Engelsk|d:1102012164|
-2|Hvem er det som bygger Rikets saler? Ulønnede …|Frivillige|d:1102012166|frivillig
+2|Hvem er det som bygger Rikets saler?|Ulønnede frivillige|d:1102012166|frivillige;frivillig;ubetalte frivillige
 2|Hvor ofte har Jehovas vitners styrende råd møte?|Hver uke|d:1102012161|ukentlig;en gang i uken;én gang i uken
 3|Hvor mange eldste er det minst i et avdelingskontors utvalg?|Tre|d:1102012163|3
 2|Hva kalles kontoret som fører tilsyn med Jehovas vitners virksomhet i et land?|Avdelingskontor|d:1102012163|avdelingskontoret;betel
@@ -135,7 +135,7 @@
 2|I hvilken by bodde de kristne som i det første århundre sendte hjelp til dem som manglet mat i Judea?|Antiokia|d:1102012159|
 1|I hvem sitt navn ber Jehovas vitner til Gud?|Jesu|d:1102014952|jesus;i jesu navn;jesus kristus;jesu kristi;jesu navn
 1|I hvilket år ble Jesus ifølge Jehovas vitner Konge i himmelen?|1914|d:1102014245|
-2|Fullfør navnet på Joseph Rutherfords kjente foredrag: «Millioner av nålevende mennesker skal …»|Aldri dø|d:1102014246|ikke dø
+2|Hva het Joseph Rutherfords kjente foredrag om dem som ikke skulle oppleve døden?|Millioner av nålevende mennesker skal aldri dø|d:1102014246|millioner av nålevende skal aldri dø;millioner som nå lever skal aldri dø
 3|I hvilket år ble en del av et stevneprogram for første gang sendt over radio?|1923|d:1102014246|
 3|I hvilken bydel i New York sto radiostasjonen WBBR?|Staten Island|d:1102014246|
 3|I hvilket år ble radiostasjonen WBBR lagt ned?|1957|d:1102014246|
@@ -144,7 +144,7 @@
 3|Fra hvilket år har Jehovas vitners organisasjon laget videoer for offentligheten?|1990|d:1102014246|
 3|Fra hvilket år har vitnene forkynt organisert på offentlige steder i store byer?|2011|d:1102014246|
 2|Hva ble prekenene til Charles Russell trykt i, slik at millioner kunne lese dem?|Aviser|d:1102014246|avis;avisene
-3|Omkring hvor mange aviser trykte Charles Russells prekener i 1914? Over …|To tusen|d:1102014246|2000;2 000
+3|Omkring hvor mange aviser trykte Charles Russells prekener i 1914?|Over to tusen|d:1102014246|2000;to tusen;2 000;over 2000;mer enn to tusen;mer enn 2000
 3|I hvilket land mistet bibelstudentenes radiostasjoner konsesjonen i 1928?|Canada|d:1102014246|kanada
 3|Omkring hvor mange år arbeidet bibelstudentene med å lage «Skapelsens fotodrama»?|Tre|d:1102014246|3;tre år
 3|Hvilken person i Bibelen handlet den delen av «Skapelsens fotodrama» om som ble filmet med dyr fra en zoologisk hage?|Noah|d:1102014246|noa
@@ -157,8 +157,8 @@
 3|Hvilken engelsk bibeloversettelse trykte vitnene fra 1942?|King James Version|d:1102014247|king james;king james bible
 3|Hvilken engelsk bibeloversettelse med navnet Jehova begynte vitnene å trykke i 1944?|American Standard Version|d:1102014247|american standard
 3|I hvilket år kom boken Hva er det Bibelen egentlig lærer?|2005|d:1102014247|
-2|Hva heter studieboken fra 2005? Hva er det Bibelen egentlig …|Lærer|d:1102014247|
-3|Hvordan slutter tittelen på læreboken fra 2001? Dra nytte av den teokratiske …|Tjenesteskolen|d:1102014247|tjenesteskole
+2|Hva heter studieboken fra 2005?|Hva er det Bibelen egentlig lærer?|d:1102014247|hva er det bibelen egentlig lærer;hva lærer bibelen egentlig;hva er det bibelen lærer
+3|Hvilken lærebok for forkynnere kom i 2001?|Dra nytte av den teokratiske tjenesteskolen|d:1102014247|dra nytte av den teokratiske tjenesteskole;dra nytte av tjenesteskolen
 3|I hvilket år kom boken Den sannhet som fører til evig liv på norsk?|1969|d:1102014247|
 2|Hva er det Jehovas vitner mener begynte i 1919? Jesus snakket om det i lignelsen om hveten.|Innhøstningen|d:1102014248|innhøstning;høsten;høst;innhøsting
 3|I hvilket år fikk søstrene for første gang melde seg inn på den teokratiske tjenesteskolen?|1959|d:1102014255|
@@ -167,11 +167,11 @@
 3|Hvor mange minutter ble de offentlige foredragene forkortet til i januar 2008?|Tretti|d:1102014255|30;tredve
 3|Fra hvilket år har vi hatt en kveld i uken som er satt av til familiestudium?|2009|d:1102014255|
 3|På hvilken ukedag, i tillegg til søndag, ble det holdt møter i Pittsburgh i 1881?|Onsdag|d:1102014255|onsdager
-3|Hvor mange var til stede på den minnehøytiden i Pittsburgh i 1889 som det ble ført opptegnelser over? To hundre og tjue…|Fem|d:1102014255|225;to hundre og tjuefem;5
+3|Hvor mange var til stede på den minnehøytiden i Pittsburgh i 1889 som det ble ført opptegnelser over?|To hundre og tjuefem|d:1102014255|225;to hundre tjuefem;to hundre og tjue fem
 3|I hvor mange byer ble «Den nye verdens teokratiske stevne» holdt i 1942?|Åttifem|d:1102014255|85;åtti fem;femogåtti
-3|Hva het foredraget i 1942 som forklarte Åpenbaringen kapittel 17? «Freden – blir den …?»|Varig|d:1102014255|varig fred
-3|Hva het stevnet i New York i 1950? «…s økning»|Teokratiet|d:1102014255|teokratiets;teokrati
-3|Hva het det internasjonale stevnet i New York i 1958? «Guds …»|Vilje|d:1102014255|viljen
+3|Hva het foredraget i 1942 som forklarte Åpenbaringen kapittel 17?|Freden – blir den varig?|d:1102014255|freden blir den varig;fred kan den vare;blir freden varig
+3|Hva het stevnet i New York i 1950?|Teokratiets økning|d:1102014255|teokratiets vekst;teokratisk økning
+3|Hva het det internasjonale stevnet i New York i 1958?|Guds vilje|d:1102014255|den guddommelige vilje
 3|Hvor mange land var representert på stevnet i New York i 1958?|Hundre og tjuetre|d:1102014255|123;hundre og treogtyve
 3|I hvilken russisk by ble det i 1992 holdt et internasjonalt stevne?|St. Petersburg|d:1101993031|petersburg;sankt petersburg;st petersburg;leningrad
 3|I hvilken by ble over sju tusen døpt på et stevne i 1993?|Kiev|d:1102014255|kyiv
@@ -180,40 +180,40 @@
 3|I hvilken by ble det i 1900 holdt et stevne der omkring 250 bibelstudenter var til stede?|Chicago|d:1101993009|
 3|På hvilket stadion i London ble stevnet «Ren tilbedelse» holdt i 1951?|Wembley|d:1101993020|wembley stadion
 3|I hvilken sal i London holdt Joseph Rutherford i 1938 foredraget «Se kjensgjerningene i øynene»?|Royal Albert Hall|d:1101993008|albert hall
-3|Hvordan slutter tittelen på foredraget fra Columbus som ble kringkastet i 1931? «Riket – verdens …»|Håp|d:1101993008|håpet
+3|Hva het foredraget fra Columbus som ble kringkastet i 1931?|Riket – verdens håp|d:1101993008|riket verdens håp;guds rike verdens håp
 3|Fra hvilket land kom det i 1932 tjue vitner til Italia med brosjyren Riket – verdens håp?|Sveits|d:1101993028|
 3|I hvilket år stengte de tyske myndighetene Jehovas vitners trykkeri i Magdeburg?|1933|d:1101993036|
-3|Hvordan ble Vakttårnet mangfoldiggjort i hemmelighet i Østerrike? Det ble …|Stensilert|d:1101993036|stensil;stensilering;stensilmaskin
+3|Hvordan ble Vakttårnet mangfoldiggjort i hemmelighet i Østerrike?|Det ble stensilert|d:1101993036|stensilert;stensil;stensilering;stensilmaskin;med stensilmaskin;ved stensilering
 3|I hvilket år opphevet Øst-Tyskland forbudet mot Jehovas vitner?|1990|d:1101993031|
 3|Hvor mange år var Jehovas vitner forbudt i Tsjekkoslovakia?|Førti|d:1101993016|40;førti år
 3|I hvilket land fikk vitnene i august 1985 bruke de største stadionene til fire stevner?|Polen|d:1101993031|
 3|Hvilket land registrerte Jehovas vitner som trossamfunn i 1991, etter mange tiår med forbud?|Russland|d:1102014254|
 3|Hvor ble familier som var Jehovas vitner i Ukraina, forvist til?|Sibir|d:1102014248|til sibir
 3|I hvilken by ble virksomheten til Jehovas vitner forbudt i 2004?|Moskva|d:1102014254|
-3|Hvilken europeisk domstol ga i 2010 vitnene i Moskva medhold? Den europeiske …|Menneskerettighetsdomstol|d:1102014254|menneskerettighetsdomstolen;emd;menneskerettsdomstolen;menneskerettighetsdomstol
-3|Hva het vitnet fra Armenia som i 2011 vant en sak om militærnekting? Vahan …|Bayatyan|d:1102014253|bajatjan;bayatjan;vahan bayatyan
+3|Hvem i Strasbourg ga i 2010 vitnene i Moskva medhold?|Den europeiske menneskerettighetsdomstol|d:1102014254|den europeiske menneskerettighetsdomstolen;europeiske menneskerettighetsdomstol;menneskerettighetsdomstolen;menneskerettsdomstolen;emd
+3|Hva het vitnet fra Armenia som i 2011 vant en sak om militærnekting?|Vahan Bayatyan|d:1102014253|bayatyan;bajatjan;bayatjan;vahan bajatjan
 3|Hva het søsteren til William Gobitas? Hun nektet også å hilse flagget.|Lillian|d:1102014253|lilian;lillian gobitas
 3|Hva het familien som ble arrestert mens de forkynte i Connecticut i april 1938?|Cantwell|d:1102014252|familien cantwell;cantwells
-3|I hvilken amerikansk by ble medlemmer av familien Cantwell arrestert i 1938? New …|Haven|d:1102014252|new haven
+3|I hvilken amerikansk by ble medlemmer av familien Cantwell arrestert i 1938?|New Haven|d:1102014252|newhaven
 3|I hvilken provins i Canada ble vitnene i 1940-årene tiltalt for oppvigleri?|Quebec|d:1102014252|
-3|Hva het faren fra Quebec som sto tiltalt for oppvigleri? Aimé …|Boucher|d:1102014252|aime boucher
-3|Hva het den canadiske advokaten som utkjempet flere hundre rettssaker for Jehovas vitner? W. Glen …|How|d:1102014252|glen how
+3|Hva het faren fra Quebec som sto tiltalt for oppvigleri?|Aimé Boucher|d:1102014252|boucher
+3|Hva het den canadiske advokaten som utkjempet flere hundre rettssaker for Jehovas vitner?|Glen How|d:1102014252|w glen how;how
 3|Hvor mange av 13 saker vant vitnene i Høyesterett i USA den 3. mai 1943?|Tolv|d:1102014252|12
 3|I hvilket afrikansk land ble Jehovas vitner forbudt i 1986? Nå heter landet Kongo.|Zaïre|d:1102014252|zaire
 3|I hvilket afrikansk land ble virksomheten forbudt i 1976, og forbudet ble kringkastet på alle lokale språk?|Benin|d:1102014248|
 3|I hvilket land opphevet Høyesterett i 1943 forbudet mot Jehovas vitner? Det er også en verdensdel.|Australia|d:1102014254|
 2|Hva er det Jehovas vitner nekter å delta i av samvittighetsgrunner?|Militærtjeneste|d:1102014253|militærtjenesten;militæret;krig;militær;verneplikt
 3|Hva het den viktige artikkelen i The Watchtower for 1. november 1939?|Nøytralitet|d:1102014253|nøytral;neutralitet;nøytraliteten
-3|Hva het bokserien som Charles Russell begynte på i 1886? … Daggry|Millenniets|d:1101993006|millenniet;millenniets daggry;millennium
-3|Hva ble bokserien Millenniets Daggry kalt senere? Studier i …|Skriften|d:1101993006|skriftene
-3|Hva het det første bindet av Millenniets Daggry fra 1886? Tidsaldrenes …|Plan|d:1101993036|planen;tidsaldrenes plan
+3|Hva het bokserien som Charles Russell begynte på i 1886?|Millenniets Daggry|d:1101993006|millennial dawn;tusenårsrikets daggry
+3|Hva ble bokserien Millenniets Daggry kalt senere?|Studier i Skriften|d:1101993006|studier i skriftene;studies in the scriptures
+3|Hva het det første bindet av Millenniets Daggry fra 1886?|Tidsaldrenes plan|d:1101993036|den guddommelige tidsaldrenes plan;den guddommelige plan for tidsaldrene
 3|Hvor mange bind i serien Millenniets Daggry skrev Charles Russell selv?|Seks|d:1101993036|6
-3|Hva het det sjuende bindet av Studier i Skriften fra 1917? Den fullbyrdede …|Hemmelighet|d:1101993028|hemmeligheten;hemmelighed
-3|Hva het bladet som Nelson Barbour ga ut, på norsk? … budbærer|Morgenens|d:1101993006|morgenen;herald of the morning;morgen
+3|Hva het det sjuende bindet av Studier i Skriften fra 1917?|Den fullbyrdede hemmelighet|d:1101993028|fullbyrdede hemmelighet;den fullbyrdede hemmeligheten;den fullendte hemmelighet
+3|Hva het bladet som Nelson Barbour ga ut, på norsk?|Morgenens budbærer|d:1101993006|morgenens herold;herald of the morning
 3|I hvilken måned i 1879 kom det første nummeret av Vakttårnet?|Juli|d:1101993006|i juli
 3|Hvor mange forkynnere ønsket Vakttårnet å få i april 1881?|Tusen|d:1101993021|1000;ett tusen;1 000
 3|Hvor mange cent kostet et abonnement på Vakttårnet i 1879?|Femti|d:1101993024|50
-2|Hva kunne de som ikke hadde råd til å betale for Vakttårnet i 1879, gjøre? De kunne få det …|Gratis|d:1101993024|uten betaling
+2|Hva kunne de som ikke hadde råd til å betale for Vakttårnet i 1879, gjøre?|Få det gratis|d:1101993024|de kunne få det gratis;gratis;få bladet gratis;få det uten betaling;be om å få det gratis
 3|Hva het bygningen som bibelstudentene hadde i Pittsburgh?|Bibelhuset|d:1101993036|Huset;hus;bibelhuset;bibelens hus
 3|I hvilket år begynte bibelstudentene å trykke blad i sitt eget trykkeri i Brooklyn?|1920|d:1101993036|
 3|I nærheten av hvilket sted i staten New York bygde Selskapet et stort trykkeri fra 1970-årene?|Wallkill|d:1101993036|
@@ -224,35 +224,35 @@
 3|Hva ble de reisende tilsynsmennene kalt fra 1948, før de ble kalt kretstilsynsmenn?|Områdetjenere|d:1101993018|områdetjener
 3|I hvilket år ble de stevnene som nå kalles kretsstevner, gjeninnført?|1946|d:1101993018|
 3|I hvilket år ble det første kurset ved Rikets tjenesteskole holdt?|1959|d:1102014256|
-3|I hvilken by ble det første kurset ved Rikets tjenesteskole holdt? South …|Lansing|d:1102014256|south lansing
+3|I hvilken by ble det første kurset ved Rikets tjenesteskole holdt?|South Lansing|d:1102014256|lansing
 3|På hvilket sted i staten New York holder Gileadskolen til i dag?|Patterson|d:1102012155|
-3|Hvilken bror var Gileadskolens første sekretær og senere medlem av det styrende råd? Albert …|Schroeder|d:1101993009|albert schroeder;schröder
+3|Hvilken bror var Gileadskolens første sekretær og senere medlem av det styrende råd?|Albert Schroeder|d:1101993009|schroeder;schröder;albert schröder
 3|Til hvilket land ble tolv av de første misjonærene fra Gilead sendt i 1943?|Cuba|d:1101993032|kuba
-3|Hvem kom som misjonær til Tokyo i januar 1949? Don …|Haslett|d:1101993030|don haslett
+3|Hvem kom som misjonær til Tokyo i januar 1949?|Don Haslett|d:1101993030|haslett
 3|I hvilken by ble det holdt et internasjonalt stevne i 1990, like etter at forbudet i Øst-Tyskland var opphevet?|Berlin|d:1101993020|
 3|I hvilket år begynte pionertjenesteskolen?|1977|d:1101993010|
 3|I hvilket år ble tjenesteopplæringsskolen opprettet?|1987|d:1101993021|
 3|I hvilket tiår ble det vanlig å bygge Rikets saler?|1950-årene|d:1101993023|50-årene;femtiårene;1950;50-tallet;1950-tallet;50;1950 årene;femti
-3|Hva het bygningen i London som ble Rikets sal i 1937–1938? London-…|Tabernaklet|d:1101993023|tabernakel;london-tabernaklet
+3|Hva het bygningen i den britiske hovedstaden som ble Rikets sal i 1937–1938?|London-tabernaklet|d:1101993023|london tabernakel;tabernaklet;london tabernacle
 3|Hva slags bygning ble i 1965 pusset opp til den første stevnehallen i USA?|Et teater|d:1101993023|teater;teateret;kino
 3|I hvilken by på Hawaii fikk en sal i 1935 navnet Rikets sal?|Honolulu|d:1101993023|
 3|Hva ble den unge østerrikeren Gerhard Steinacher dømt til fordi han nektet militærtjeneste?|Døden|d:1102014253|død;dødsstraff;til døden
 2|Hva slags leirer ble Jehovas vitner i Nazi-Tyskland sendt til?|Konsentrasjonsleirer|d:1101993015|konsentrasjonsleir;konsentrasjon;konsentrasjonsleirene
-3|Hva betyr Ernste Bibelforscher, som Jehovas vitner ble kalt i Tyskland? Oppriktige …|Bibelforskere|d:1101993028|bibelforsker;bibelstudenter
+3|Hva betyr Ernste Bibelforscher, som Jehovas vitner ble kalt i Tyskland?|Oppriktige bibelforskere|d:1101993028|bibelforskere;oppriktige bibelforsker;oppriktige bibelstudenter;ernste bibelforskere;alvorlige bibelforskere;seriøse bibelforskere
 3|I hvilken måned i 1931 tok bibelstudentene navnet Jehovas vitner i Columbus?|Juli|d:1102014243|i juli
 3|Hvor mange steder på forsiden av Vakttårnet sto navnet Jehova fra mars 1939?|Tre|d:1102014243|3;tre steder
-3|Hva ble den fulle tittelen på Vakttårnet i 1939? Vakttårnet – Forkynner av Jehovas …|Rike|d:1101993012|riket
-3|Hvordan slutter tittelen på oppslagsverket fra omkring 1970? Aid to Bible …|Understanding|d:1102014251|
+3|Hva ble den fulle tittelen på hovedbladet vårt i 1939?|Vakttårnet – Forkynner av Jehovas rike|d:1101993012|vakttårnet forkynner av jehovas rike;vakttårnet forkynner jehovas rike;vakttårnet
+3|Hva heter oppslagsverket fra omkring 1970, på engelsk?|Aid to Bible Understanding|d:1102014251|aid boken
 3|Hvor mange medlemmer fikk det styrende råd da det ble utvidet i 1971?|Elleve|d:1102014251|11
 3|Hva ble den broren som førte tilsyn med forkynnelsen i menigheten, kalt fram til 1936?|Tjenestedirektør|d:1102014251|tjenestedirektøren;arbeidsdirektør
 3|I hvilket år ble det slutt på at menighetene valgte eldste hvert år?|1932|d:1102014251|
 3|I hvilket nordisk land var Kaarlo Harteva med på å gi ut Vakttårnet?|Finland|d:1102014251|
 3|I hvilket år kom læreboken Kursus i teokratisk tjeneste på norsk?|1946|d:1102014247|
-3|Hva het brosjyren fra 1932 som oppfordret familier til å studere Bibelen? Hjem og …|Lykke|d:1102014255|lykken;happiness
+3|Hva het brosjyren fra 1932 som oppfordret familier til å studere Bibelen?|Hjem og lykke|d:1102014255|home and happiness;hjemmet og lykken
 3|I hvilket år ble det satt i gang en verdensomfattende kampanje med offentlige møter?|1945|d:1102014255|
-3|Hva het studiegruppene som brukte Charles Russells bøker fra 1890-årene? …-kretser|Daggry|d:1102014255|daggrykretser;daggry-kretser
+3|Hva het studiegruppene som brukte Charles Russells bøker fra 1890-årene?|Daggry-kretser|d:1102014255|daggrykretser;daggry kretsene;daggrykretsene;dawn circles
 3|Hva het Riksbefalinger senere, før bladet ble Vår tjeneste for Riket?|Budbringer|d:1102014255|budbringeren
-1|Hva kaller Jehovas vitner hverandre? Bror og …|Søster|d:1101993020|søsteren
+1|Hva kaller Jehovas vitner hverandre?|Bror og søster|d:1101993020|brødre og søstre;søster og bror;søsken;bror eller søster
 1|Hva kalles en som går fra dør til dør med det gode budskap sammen med Jehovas vitner?|Forkynner|d:1102014938|en forkynner;forkynner av riket;forkynnere
 2|Hva slags forkynner er en som forkynner sammen med oss, men som ennå ikke er blitt et Jehovas vitne?|Udøpt|d:1102014938|udøpt forkynner;en udøpt forkynner
 1|Hva heter mobilappen til Jehovas vitner med Bibelen og publikasjoner?|JW Library|d:1102014937|
@@ -269,22 +269,22 @@
 3|I hvilket land ble det andre avdelingskontoret opprettet i 1903?|Tyskland|d:1102014258|
 3|I hvilket land ble det tredje avdelingskontoret opprettet i 1904?|Australia|d:1102014258|
 3|I hvilket år oppsto navnet Rikets sal?|1935|d:1102014258|
-3|Hva ble møtelokalet som bibelstudentene bygde i Mount Lookout, kalt? Nytt …-kirken|Lys|d:1102014258|lyset;nytt lys
-3|I hvilken delstat i USA bygde bibelstudentene et av sine første møtelokaler i 1890? Vest-… eller på engelsk West …|Virginia|d:1102014258|west virginia
+3|Hva ble møtelokalet som bibelstudentene bygde i Mount Lookout, kalt?|Nytt lys-kirken|d:1102014258|nytt lys;kirken nytt lys;new light church;nytt lys kirke
+3|I hvilken delstat i USA bygde bibelstudentene et av sine første møtelokaler i 1890?|Vest-Virginia|d:1102014258|west virginia
 3|Hvor mange etasjer hadde trykkeriet som ble bygd i Brooklyn i 1927?|Åtte|d:1102014258|8
 2|Hva slags naturkatastrofe rammet Japan i 2011, slik at frivillige reiste dit for å hjelpe?|En tsunami|d:1102014262|tsunami;flodbølge;jordskjelv
 3|Hvilket gresk ord for tjeneste brukte Paulus også om hjelp til trosfeller?|Diakonia|d:1102014262|
 3|Hvem brakte hjelpen fra Antiokia til de eldste i Jerusalem sammen med Saulus?|Barnabas|d:1102014262|
-1|Hvor mange skal ifølge Jehovas vitner være med i himmelen som konger sammen med Kristus? Hundre og førtifire …|Tusen|d:1101993005|144000;144 000;tusen
+1|Hvor mange skal ifølge Jehovas vitner være med i himmelen som konger sammen med Kristus?|Hundre og førtifire tusen|d:1101993005|144000;144 000;144 tusen;ett hundre og førtifire tusen;hundre førtifire tusen
 2|Hvilken lære om tre personer i én Gud avviser Jehovas vitner?|Treenigheten|d:1101993012|treenighet;treenighetslæren;treenighetsdogmet
 2|Hva heter Guds krig, som Jehovas vitner venter på?|Harmageddon|d:1101993008|armageddon
-1|Hva vil jorden ifølge Jehovas vitner bli under Guds rikes styre? Et …|Paradis|d:1101993005|paradiset
-2|Hva var de første kristne ikke delt inn i? Presteskap og …|Lekfolk|d:1101993004|lekfolket;legfolk;lekmenn
-1|Hvilket standpunkt har Jehovas vitner når det gjelder politikk? De er …|Nøytrale|d:1101993012|nøytral;nøytralitet
-2|Hvor gammel var Charles Russell da han døde? Seksti…|Fire|d:1101993007|64;sekstifire;4
+1|Hva vil jorden ifølge Jehovas vitner bli under Guds rikes styre?|Et paradis|d:1101993005|paradis;paradiset
+2|Hvilke to grupper var de første kristne ikke delt inn i?|Presteskap og lekfolk|d:1101993004|prester og lekfolk;prester og legfolk;presteskap og legfolk;lekfolk og presteskap;geistlige og lekfolk;geistlige og lekmenn
+1|Hvilket standpunkt har Jehovas vitner når det gjelder politikk?|De er nøytrale|d:1101993012|nøytrale;nøytral;nøytralt;nøytralitet
+2|Hvor gammel var Charles Russell da han døde?|Sekstifire|d:1101993007|64;64 år;sekstifire år
 3|I hvilken by ble begravelseshøytideligheten for Charles Russell holdt i Carnegie Hall?|Pittsburgh|d:1101993007|
-2|Hva heter studieboken fra 1982? Du kan få leve evig på en … jord|Paradisisk|d:1101993010|paradis;paradisiske
-3|Hva het boken fra 1958? Fra det tapte paradis til det … paradis|Gjenvunne|d:1101993009|gjenvunnet
+2|Hva heter studieboken fra 1982?|Du kan få leve evig på en paradisisk jord|d:1101993010|du kan leve evig på en paradisisk jord;leve evig på en paradisisk jord;du kan få leve evig
+3|Hva het boken fra 1958?|Fra det tapte paradis til det gjenvunne paradis|d:1101993009|fra det tapte til det gjenvunne paradis;det tapte paradis;det gjenvunne paradis
 3|I hvilket land bodde Martin og Gertrud Pötzinger, som satt i konsentrasjonsleir?|Tyskland|d:1101993029|
 3|I hvilken av de nordligste delstatene i USA forkynte Frank Day i mange år?|Alaska|d:1101993028|
 3|Hva het motorbåten som to vitner brukte da de forkynte langs norskekysten?|Ester|d:1101993028|esther
@@ -293,8 +293,8 @@
 3|Hvor mange sanger var det i sangboken fra 1984?|To hundre og tjuefem|d:1101993019|225;to hundre og femogtyve
 3|I hvilket søramerikansk land ligger Pacaembu stadion, der Jehovas vitner hadde stevne i 1973?|Brasil|d:1102014248|
 1|Hva er det interesserte kan studere sammen med Jehovas vitner?|Bibelen|d:1102012153|bibel
-1|Når i uken holder menighetene det offentlige foredraget? I …|Helgen|d:1102012148|helg;helga
-2|Hvordan forkynte Jesu disipler for folk i deres hjem? De gikk fra hus til …|Hus|d:1102012153|hus;huset
+1|Når i uken holder menighetene det offentlige foredraget?|I helgen|d:1102012148|helgen;helg;helga;i helga;på søndag;søndag
+2|Hvordan forkynte Jesu disipler for folk i deres hjem?|Fra hus til hus|d:1102012153|hus til hus;fra dør til dør;dør til dør;de gikk fra hus til hus
 3|I nærheten av hvilken by i Texas døde Charles Russell på et tog?|Pampa|d:1101993007|
 3|I hvilket år vant Minos Kokkinakis i Den europeiske menneskerettighetsdomstol?|1993|d:1102014252|
 3|På hvilken gresk øy bodde Titos Manoussakis, som leide et rom til møter?|Kreta|d:1102014254|

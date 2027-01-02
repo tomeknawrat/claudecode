@@ -90,10 +90,10 @@ test('celé hry doběhnou a otázky se neopakují, dokud nedojdou', () => {
 test('nastavení obtížnosti a času', () => {
   const g = new Game();
   for (const time of [7, 0, 20, 60]) g.configure({ difficulty: 'lehka', time });
-  assert.deepEqual(g.settings, { difficulty: 'lehka', time: 45 });
+  assert.deepEqual(g.settings, { difficulty: 'lehka', time: 30 });
   g.start(); g.pick(g.turn, 0);
   assert.equal(g.current.question.level, 1);
-  assert.equal(g.configure({ time: 30 }), false);
+  assert.equal(g.configure({ time: 45 }), false);
 });
 
 test('namluvená odpověď: stačí jedna z možností, jak jí zařízení rozumělo', () => {

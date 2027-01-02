@@ -12,7 +12,7 @@
 2|What Babylonian name was given to Daniel’s friend Azariah?|Abednego|27:1:7|
 1|Into what did the king have three Jews thrown because they would not bow down to his golden image?|Fiery furnace|27:3:20|furnace;burning fiery furnace;fire
 2|Of what metal was the head of the image in the dream of the king of Babylon?|Gold|27:2:32|
-2|Of what were the feet of the image in the dream of the king of Babylon? Partly of iron and partly of …|Clay|27:2:33|molded clay
+2|Of what were the feet of the image in the dream of the king of Babylon?|Iron and clay|27:2:33|iron and molded clay;partly of iron and partly of clay;of iron and clay
 2|What crushed the immense image in the dream?|Stone|27:2:34|a stone;rock
 2|Which king lived like an animal and ate vegetation?|Nebuchadnezzar|27:4:33|
 2|At the feast of which king did a hand write on the wall?|Belshazzar|27:5:1-5|
@@ -80,14 +80,14 @@
 3|What was the name of the chief court official in charge of the young Jews in Babylon?|Ashpenaz|27:1:3-7|
 2|How many days did it take to rebuild the walls of Jerusalem?|Fifty-two|16:6:15|52;52 days
 3|Which Ammonite mocked that even a fox would break down the Jews’ wall?|Tobiah|16:4:3|
-3|What did Ezra read aloud to the people in the public square? The book of Moses’ …|Law|16:8:1-3|the law;law of moses
+3|What did Ezra read aloud to the people in the public square?|The Law of Moses|16:8:1-3|law of moses;the book of moses’ law;book of the law;moses’ law;mosaic law;the law;law
 3|What was the name of Haman’s father?|Hammedatha|17:3:1|
 2|To whom did Mordecai refuse to bow down?|Haman|17:3:5|
-2|What did the king hold out to Esther so that she could approach him? The golden …|Scepter|17:5:2|golden scepter;sceptre
+2|What did the king hold out to Esther so that she could approach him?|The golden scepter|17:5:2|golden scepter;a golden scepter;golden sceptre;scepter;sceptre
 3|How many cubits high was the stake that Haman had put up for Mordecai?|Fifty|17:5:14|50
 2|On what did Mordecai ride when Haman had to honor him publicly?|Horse|17:6:11|a horse;king’s horse;royal horse
 3|Over how many provinces did King Ahasuerus rule?|One hundred twenty-seven|17:1:1|127;one hundred and twenty seven;a hundred and twenty seven
-2|What excuse did Jeremiah give when Jehovah called him? "I am just a …"|Boy|24:1:6|child;youth
+2|What excuse did Jeremiah give when Jehovah called him?|I am just a boy|24:1:6|i’m just a boy;i am only a boy;he was just a boy;just a boy;boy
 3|The branch of what tree did Jeremiah see in his first vision?|Almond|24:1:11|almond tree
 2|What did Jeremiah see in the two baskets in front of the temple?|Figs|24:24:1|fig
 3|To what land was Jeremiah taken after the destruction of Jerusalem?|Egypt|24:43:6-7|
@@ -98,15 +98,15 @@
 3|What is the name of the ruler of the land of Magog against whom Ezekiel prophesied?|Gog|26:38:2|
 3|What was the name of Hosea’s first son?|Jezreel|28:1:3-4|
 3|Which priest at Bethel wanted to drive out the prophet Amos?|Amaziah|30:7:12-13|
-2|According to Micah, into what will spears be beaten? Pruning …|Shears|33:4:3|pruning shears;hooks
+2|According to Micah, into what will spears be beaten?|Pruning shears|33:4:3|pruning hooks;shears
 3|What was the name of the prophet Zephaniah’s father?|Cushi|36:1:1|
 2|What object was flying in the prophet Zechariah’s vision?|Scroll|38:5:1|flying scroll
 2|According to Zechariah’s prophecy, how many silver pieces were paid as wages?|Thirty|38:11:12|30;30 pieces of silver
 2|According to Malachi, which prophet did Jehovah promise to send before the great day?|Elijah|39:4:5|
 2|According to Malachi, what should be brought into the storehouse so that God will open the floodgates of the heavens?|Tithe|39:3:10|tithes;entire tithe;tenth part;tenth parts
-2|According to Isaiah, what will no resident say? "I am …"|Sick|23:33:24|ill
+2|According to Isaiah, what will no resident say?|I am sick|23:33:24|i’m sick;i am ill;that he is sick;sick
 2|According to Isaiah, what animal will eat straw like the bull?|Lion|23:11:7|the lion
 3|For how many years did Isaiah walk about naked and barefoot as a sign?|Three|23:20:3|3;three years
 3|How many wings did each seraph in Isaiah’s vision have?|Six|23:6:2|6
 2|With what did the seraph touch Isaiah’s mouth?|Glowing coal|23:6:6-7|coal;burning coal;hot coal;live coal
-3|According to Isaiah, to what was the one who kept silent led like a sheep? To the …|Slaughter|23:53:7|
+3|According to Isaiah, to what was the one who kept silent led like a sheep?|The slaughter|23:53:7|slaughter;to the slaughter;to slaughter

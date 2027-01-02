@@ -79,18 +79,18 @@
 3|Který mladý muž se rozhněval na Joba i na jeho tři společníky?|Elihu|18:32:2-6|elíhu
 
 # Další otázky
-1|Co stvořil Bůh první den? „Ať je…“|Světlo|1:1:3|
+1|Co stvořil Bůh první den?|Světlo|1:1:3
 2|Kolik řek se rozdělovalo z řeky, která vytékala z Edenu?|Čtyři|1:2:10|4
 3|Jak se jmenuje řeka z 1. Mojžíšovy, která obtékala zemi Chavila, kde je zlato?|Pišon|1:2:11|pison;pišón
 2|Z jakých listů si první lidé spletli bederní roušky?|Fíkové|1:3:7|fíkovník;fík;fíkových;fíkové listy
-2|Jaké oděvy udělal Bůh Adamovi a Evě? Dlouhé…|Kožené|1:3:21|z kůže;kůže;kožený
+2|Z čeho udělal Bůh Adamovi a Evě dlouhé oděvy?|Z kůže|1:3:21|kůže;kožené;kožený;z kůží
 3|Ve které zemi „na východ od Edenu“ se usadil Kain?|Nod|1:4:16|země nod
-2|Kolik poschodí měla mít Noemova archa? Spodní, druhé a…|Třetí|1:6:16|tři;3
+2|Kolik poschodí měla mít Noemova archa?|Tři|1:6:16|3
 2|Kolik loktů na délku měla Noemova archa?|Tři sta|1:6:15|300
 2|Kolik lidí přežilo potopu?|Osm|60:3:20|8
 1|Kolik dní a nocí pršelo při potopě?|Čtyřicet|1:7:12|40
 1|Co postavil Noe Jehovovi, když vyšel z archy?|Oltář|1:8:20|
-2|Jakou rostlinu začal Noe pěstovat po potopě? Vysadil…|Vinici|1:9:20|vinice;víno;vinnou révu;réva
+2|Co vysadil Noe po potopě?|Vinici|1:9:20|vinice;vinnou révu;vinná réva;réva;víno
 3|Ve které zemi zemřel Abrahamův otec Terach?|Charan|1:11:32|cháran;v charanu;haran
 2|Kolik let bylo Abrahamovi, když se mu narodil Izák?|Sto|1:21:5|100;sto let
 3|Který elamský král vedl výpravu, při které byl zajat Lot?|Kedorlaomer|1:14:1-12|kedorlaómer;kedarlaomer
@@ -98,7 +98,7 @@
 2|K čemu Bůh přirovnal počet Abrahamových potomků, když se měl podívat na nebe?|Hvězdy|1:15:5|hvězdám;ke hvězdám;hvězda
 3|Kdo byl Abrahamovým sluhou z Damašku, kterého považoval za dědice?|Eliezer|1:15:2|eliezer z damašku
 2|Co udělala Sára, když slyšela, že bude mít syna?|Zasmála se|1:18:12|smála se;smích
-3|U kterých velkých stromů v Hebronu přišli k Abrahamovi tři poslové? U stromů…|Mamre|1:18:1|mamré
+3|U kterých velkých stromů v Hebronu přišli k Abrahamovi tři poslové?|Mamre|1:18:1|mamré;u stromů mamre
 2|Kolik spravedlivých by stačilo, aby Bůh nezničil Sodomu?|Deset|1:18:32|10
 2|Jaká zvířata napojila Rebeka Abrahamovu sluhovi?|Velbloudi|1:24:19|velbloudy;velbloud
 2|Jak se jmenoval Rebečin bratr?|Laban|1:24:29|lában
@@ -113,7 +113,7 @@
 1|Za kolik stříbrných prodali Josefa jeho bratři?|Dvacet|1:37:28|20;dvacet stříbrných
 2|V krvi jakého zvířete namočili bratři Josefovo roucho?|Kozel|1:37:31|kůzle;koza;kozla
 3|Která Judova snacha s ním měla dvojčata?|Tamar|1:38:6-27|támar
-3|Jak se jmenovala dvojčata, která měl Juda s Tamar? Perec a…|Zerach|1:38:29-30|zerah
+3|Jak se jmenovala dvojčata, která měl Juda s Tamar?|Perec a Zerach|1:38:29-30|perec a zerah
 3|Kterému vězni předpověděl Josef, že ho faraon nechá popravit?|Pekař|1:40:16-19|vrchní pekař;pekaři
 2|Kolik let hladu předpověděl Josef?|Sedm|1:41:27|7;sedm let
 2|Kolik let bylo Josefovi, když se postavil před faraona?|Třicet|1:41:46|30

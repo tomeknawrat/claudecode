@@ -77,7 +77,7 @@
 2|For how many years will Satan be bound?|One thousand|66:20:2|1000;thousand;a thousand;thousand years;1000 years
 2|How many are standing with the Lamb on Mount Zion?|One hundred forty-four thousand|66:14:1|144000;144 thousand;one hundred and forty four thousand;a hundred and forty four thousand
 1|What will God wipe out from people’s eyes?|Tears|66:21:4|tear;every tear
-2|What became visible above the disciples when they received holy spirit? As if they were of fire: …|Tongues|44:2:3|tongue;tongues of fire
+2|What became visible above the disciples when they received holy spirit?|Tongues of fire|44:2:3|tongues as if of fire;fiery tongues;tongues
 3|Who, along with John, was at the temple gate called Beautiful when a lame man was healed?|Peter|44:3:1-7|
 3|How many men were selected to distribute food to the widows in Jerusalem?|Seven|44:6:1-3|7
 3|At whose feet did the men who stoned Stephen lay down their garments?|Saul|44:7:58|saul’s;paul
@@ -86,16 +86,16 @@
 3|Which prophet foretold a great famine and Paul’s arrest?|Agabus|44:11:28|
 2|With how many chains was Peter bound in prison?|Two|44:12:6|2
 3|What was the surname of John, whom Paul and Barnabas took with them from Jerusalem?|Mark|44:12:25|john mark
-2|What question was discussed at the meeting in Jerusalem about the year 49? It had to do with …|Circumcision|44:15:1-6|
+2|What question was discussed at the meeting in Jerusalem about the year 49?|Circumcision|44:15:1-6
 2|From what land was the man who in a vision urged Paul to come and help?|Macedonia|44:16:9|macedonian
 3|What was the name of the man in Thessalonica who was dragged out of his house because of Paul?|Jason|44:17:5-6|
-2|To whom was an altar in Athens dedicated? To an Unknown …|God|44:17:23|
+2|To whom was an altar in Athens dedicated?|An Unknown God|44:17:23|unknown god;to an unknown god;the unknown god;to the unknown god
 3|Which judge of the court of the Areopagus became a believer in Athens?|Dionysius|44:17:34|
 3|Which proconsul of Achaia refused to judge Paul?|Gallio|44:18:12-16|
 3|Whose sons tried unsuccessfully to expel demons in Ephesus?|Sceva|44:19:13-14|sceva’s
 2|What did those in Ephesus who had practiced magical arts burn up?|Books|44:19:19|their books;book
-3|How many Jews swore not to eat until they had killed Paul? More than …|Forty|44:23:12-13|40
-3|Who warned Paul about a plot? The son of his …|Sister|44:23:16|
+3|How many Jews swore not to eat until they had killed Paul?|More than forty|44:23:12-13|40;forty;more than 40;over forty;over 40
+3|Who warned Paul about a plot?|His sister’s son|44:23:16|the son of his sister;son of his sister;sister’s son;his nephew;nephew;paul’s nephew
 3|What was the name of the army officer who took Paul to Rome?|Julius|44:27:1|
 3|What was the name of the man on Malta who received Paul hospitably?|Publius|44:28:7|
 2|To which city was Paul brought for judgment before the emperor?|Rome|44:28:16|
@@ -103,9 +103,9 @@
 2|What aspect of the fruitage of the spirit is listed last in Galatians?|Self-control|48:5:22-23|self control
 3|According to Romans 6:23, what are the wages that sin pays?|Death|45:6:23|
 2|According to Paul, with what should we keep conquering the evil?|Good|45:12:21|with good
-2|According to 2 Corinthians 9:7, whom does God love? A cheerful …|Giver|47:9:7|
+2|According to 2 Corinthians 9:7, whom does God love?|A cheerful giver|47:9:7|cheerful giver;the cheerful giver
 3|Which Christian woman was a minister of the congregation in Cenchreae?|Phoebe|45:16:1|
-3|According to Paul, two men opposed Moses. One was Jannes, and the other was …|Jambres|55:3:8|
+3|According to Paul, which two men opposed Moses?|Jannes and Jambres|55:3:8
 3|Who abandoned Paul because he loved the present system of things?|Demas|55:4:10|
 2|According to Hebrews 3:1, who is the high priest whom we acknowledge?|Jesus|58:3:1|jesus christ;christ
 2|According to Hebrews 11:1, what is "the assured expectation of what is hoped for"?|Faith|58:11:1|

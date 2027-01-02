@@ -76,13 +76,13 @@
 2|In what land did Job live?|Uz|18:1:1|land of uz
 3|Which of Job’s three companions was the first to speak?|Eliphaz|18:4:1|eliphaz the temanite
 3|Which young man became angry at Job and at his three companions?|Elihu|18:32:2-6|
-1|What did God create on the first day? "Let there be …"|Light|1:1:3|
+1|What did God create on the first day?|Light|1:1:3
 2|Into how many rivers did the river flowing out of Eden divide?|Four|1:2:10|4
 3|What is the name of the river in Genesis that encircled the land of Havilah, where there is gold?|Pishon|1:2:11|
 2|From what leaves did the first couple sew loin coverings?|Fig|1:3:7|fig leaves;fig tree
-2|What kind of garments did God make for Adam and Eve? Long garments from …|Skins|1:3:21|skin;leather;animal skins
-3|What was the land "to the east of Eden" called where Cain settled? The land of …|Exile|1:4:16|nod;land of exile;the land of exile;land of nod;wandering
-2|How many decks was Noah’s ark to have? Lower, second, and …|Third|1:6:16|three;3
+2|From what did God make long garments for Adam and Eve?|Skins|1:3:21|skin;leather;animal skins
+3|What was the land "to the east of Eden" called where Cain settled?|Exile|1:4:16|nod;land of exile;the land of exile;land of nod;wandering
+2|How many decks was Noah’s ark to have?|Three|1:6:16|3
 2|How many cubits long was Noah’s ark?|Three hundred|1:6:15|300
 2|How many people survived the Flood?|Eight|60:3:20|8
 1|How many days and nights did it rain during the Flood?|Forty|1:7:12|40
@@ -110,7 +110,7 @@
 1|For how many silver pieces did Joseph’s brothers sell him?|Twenty|1:37:28|20;twenty silver pieces;20 silver pieces
 2|In the blood of what animal did the brothers dip Joseph’s robe?|Male goat|1:37:31|goat;he goat;billy goat;kid
 3|Which daughter-in-law of Judah had twins by him?|Tamar|1:38:6-27|
-3|What were the names of the twins that Judah had with Tamar? Perez and …|Zerah|1:38:29-30|
+3|What were the names of the twins that Judah had with Tamar?|Perez and Zerah|1:38:29-30
 3|To which prisoner did Joseph foretell that Pharaoh would have him executed?|Baker|1:40:16-19|chief baker;chief of the bakers
 2|How many years of famine did Joseph foretell?|Seven|1:41:27|7;seven years
 2|How old was Joseph when he stood before Pharaoh?|Thirty|1:41:46|30;30 years

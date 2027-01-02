@@ -63,12 +63,12 @@
 2|Hvem kommer hjelpen fra ifølge Salme 121?|Jehova|19:121:2|fra jehova;gud
 2|Hvilket dyr lengter ifølge Salme 42 etter bekker med vann?|En hjort|19:42:1|Hjorten;hjort;en hjort;hind;hinden
 2|Hva skal de ydmyke ifølge Salme 37:11 eie?|Jorden|19:37:11|jord;jorda
-2|Hvem sier ifølge Salme 14 i sitt hjerte: «Jehova finnes ikke»? De …|Ufornuftige|19:14:1|ufornuftig
-1|Hva skal vi ifølge Ordspråkene 3:5 stole på Jehova med? Av hele ditt …|Hjerte|20:3:5|hjertet
-2|Hva er ifølge Ordspråkene et glad hjerte? God …|Medisin|20:17:22|legedom;legemiddel
+2|Hvem sier ifølge Salme 14 i sitt hjerte: «Jehova finnes ikke»?|De ufornuftige|19:14:1|ufornuftige;den ufornuftige;en ufornuftig;ufornuftig
+1|Hva skal vi ifølge Ordspråkene 3:5 stole på Jehova med?|Hele vårt hjerte|20:3:5|av hele vårt hjerte;av hele ditt hjerte;hele ditt hjerte;hele hjertet;hjertet;hjerte
+2|Hva er ifølge Ordspråkene et glad hjerte?|God medisin|20:17:22|en god medisin;medisin;god legedom;legedom;et godt legemiddel
 3|Hvilken av visdomsbøkene sier: «Alt har sin tid»?|Forkynneren|21:3:1|forkynnerens bok
-2|Hva er det ifølge Forkynneren ikke lett å slite av? En tredobbel …|Tråd|21:4:12|snor;tau;tråden
-3|Hva sier jenta i Høysangen at hun er? «Jeg er bare en … på kystsletten»|Markblomst|22:2:1|blomst;en markblomst
+2|Hva er det ifølge Forkynneren ikke lett å slite av?|En tredobbel tråd|21:4:12|tredobbel tråd;tredobbelt tråd;en tredobbel snor;et tredobbelt tau;den tredoble tråden
+3|Hva sammenligner jenta i Høysangen seg med?|En markblomst|22:2:1|markblomst;en blomst;blomst;en markblomst på kystsletten
 2|Hva lar Gud ifølge Jobs bok henge på ingenting?|Jorden|18:26:7|jord;jorda;jordkloden
 3|Hvilket mektig dyr i Jobs bok spiser gress som en okse?|Behemot|18:40:15|flodhesten;flodhest
 2|Hvilken bok i Bibelen kommer etter Johannes’ evangelium?|Apostlenes gjerninger|d:1001061171|apostelgjerningene;gjerningene

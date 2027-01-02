@@ -89,17 +89,17 @@
 2|Hvilken keiser ga ordre om folketelling på den tiden da Jesus ble født?|Augustus|42:2:1|keiser augustus
 2|Hvor mange dager var det gått da Jesus skulle omskjæres?|Åtte|42:2:21|8;åtte dager;åttende
 3|Hva skrev Sakarja navnet til sønnen sin på da han ikke kunne snakke?|En tavle|42:1:63|tavle;tavlen;en liten tavle;skrivetavle
-2|Hva skal vi ifølge Jesus søke først? Guds …|Rike|40:6:33|riket;rike og rettferdighet
+2|Hva skal vi ifølge Jesus søke først?|Guds rike|40:6:33|riket;guds rike og hans rettferdighet;guds rike og rettferdighet
 1|Hva lærte Jesus oss å be Gud om å få for hver dag?|Mat|40:6:11|brød;maten vi trenger;dagens mat;vårt brød
 2|Hvilke blomster var ifølge Jesus vakrere kledd enn Salomo?|Liljene|40:6:28-29|liljer;lilje;liljene på marken
-2|Hva slags vei fører ifølge Jesus til livet? Ikke den brede, men den …|Smale|40:7:13-14|smal;trange;trang
+2|Hva slags vei fører ifølge Jesus til livet?|En smal vei|40:7:13-14|smal;smale;den smale;den smale veien;trang;en trang vei
 2|Hvor mange fisker hadde gutten da fem tusen ble mettet?|To|43:6:9|2
 3|Hvor mange brød brukte Jesus til å mette fire tusen menn?|Sju|40:15:34-38|7;syv
-2|Hvem snakket Jesus til i den voldsomme stormen? Til vinden og …|Sjøen|41:4:39|havet;sjø;bølgene
+2|Hvem snakket Jesus til i den voldsomme stormen?|Vinden og sjøen|41:4:39|vind og sjø;vinden og havet;vinden og bølgene
 3|Hvilket navn oppga mannen som var besatt av demoner og bodde blant gravene?|Legion|41:5:9|
 2|Hvilke dyr fór demonene som Jesus drev ut, inn i?|Griser|41:5:12-13|gris;svin;grisene;svinene
 3|Hvor mange år hadde kvinnen som tok på kappen til Jesus, hatt blødninger?|Tolv|42:8:43-44|12;tolv år
-2|Hvilke tre apostler tok Jesus med seg opp på et høyt fjell? Peter, Johannes og …|Jakob|40:17:1|
+2|Hvilke tre apostler tok Jesus med seg opp på et høyt fjell?|Peter, Jakob og Johannes|40:17:1
 3|Hvem viste seg sammen med Moses da Jesus ble forvandlet?|Elia|40:17:3|elias
 3|I hvilket dyr fant Peter mynten til tempelskatten?|En fisk|40:17:27|fisk;fisken;i en fisk
 2|Hvilken søster av Lasarus salvet føttene til Jesus med kostbar olje?|Maria|43:12:3|
@@ -107,10 +107,10 @@
 2|Hva forbannet Jesus, slik at det visnet?|Et fikentre|40:21:19|fikentre;fikentreet
 2|Hvilket tre kom greinene som folk tok med da de hilste Jesus velkommen, fra?|Palmer|43:12:13|palme;palmegreiner;palmetre;palmetrær;palmene
 2|Hvem sitt bilde var det på mynten de viste Jesus da de spurte om skatt?|Keiserens|40:22:20-21|keiseren;keiser;keiserens bilde
-2|Hvem vasket Jesus føttene til den siste kvelden? Føttene til …|Disiplene|43:13:5|disipler;disiplene sine;apostlene;apostler
-3|Hvor i huset spiste Jesus det siste måltidet natten før han døde? I et stort rom …|Ovenpå|42:22:12|i overetasjen
+2|Hvem vasket Jesus føttene til den siste kvelden?|Disiplene|43:13:5|disipler;disiplene sine;sine disipler;apostlene;apostler
+3|Hvor i huset spiste Jesus det siste måltidet natten før han døde?|I et rom ovenpå|42:22:12|ovenpå;rom ovenpå;et rom ovenpå;i et stort rom ovenpå;et stort rom ovenpå;i overetasjen
 2|Hvor mye fikk arbeiderne i vingården i lønn for dagen i lignelsen?|En denar|40:20:2|denar;én denar
-3|Hvor gjemte slaven den ene talenten han hadde fått? I …|Jorden|40:25:18|jord;jorda;bakken
+3|Hvor gjemte slaven den ene talenten han hadde fått?|I jorden|40:25:18|jorden;jord;jorda;i jorda;i bakken;bakken
 2|Hva skiller gjeteren sauene fra i lignelsen?|Geitene|40:25:32|geiter;geit;bukkene
 3|Hva het tiggeren i Jesus’ lignelse, han som lå ved porten til en rik mann?|Lasarus|42:16:20|lazarus
 3|Hva het svigersønnen til Annas, som var øversteprest da Jesus døde?|Kaifas|43:18:13|
@@ -120,5 +120,5 @@
 2|Hvor mange forbrytere ble henrettet sammen med Jesus?|To|42:23:32|2
 3|Hva kastet soldatene lodd om etter at de hadde henrettet Jesus?|Klærne hans|43:19:23-24|klær;klærne;kjortelen;kappen;underkjortelen
 3|Hvem kom med en blanding av myrra og aloe til Jesus’ begravelse?|Nikodemus|43:19:39|
-3|Hvor mange fisker fikk disiplene da den oppstandne Jesus hjalp dem? Hundre og femti…|Tre|43:21:11|153;hundre og femtitre;3
+3|Hvor mange fisker fikk disiplene da den oppstandne Jesus hjalp dem?|Hundre og femtitre|43:21:11|153;hundre femtitre;ett hundre og femtitre
 2|Hvor mange ganger spurte Jesus Peter om han var glad i ham?|Tre ganger|43:21:15-17|3;tre;3 ganger

@@ -43,7 +43,7 @@
 2|Ktorý mladík zaspal pri Pavlovej reči a vypadol z okna?|Eutychos|44:20:9|Eutychus;eutych
 2|Pri ktorom ostrove Pavol stroskotal cestou do Ríma?|Malta|44:28:1|pri malte
 2|Čo uhryzlo Pavla na Malte?|Zmija|44:28:3|Vretenica;had
-2|Ku komu sa Pavol odvolal pri súde? K…|Cisárovi|44:25:11|cisár;na cisára;cézar;k cisárovi
+2|Ku komu sa Pavol odvolal pri súde?|K cisárovi|44:25:11|cisárovi;cisár;na cisára;cisára;cézar;k cézarovi
 3|Ktorý miestodržiteľ nechal Pavla dva roky vo väzení, lebo čakal úplatok?|Félix|44:24:26-27|felix
 3|Ktorý kráľ povedal Pavlovi, že by ho o chvíľu presvedčil, aby sa stal kresťanom?|Agrippa|44:26:28|agripa;herodes agrippa
 2|Ktorý lekár napísal knihu Skutky?|Lukáš|51:4:14|
@@ -77,7 +77,7 @@
 2|Na koľko rokov bude spútaný Satan?|Tisíc|66:20:2|1000;tisíc rokov;1000 rokov
 2|Koľko je tých, čo stoja s Baránkom na vrchu Sion?|Stoštyridsaťštyritisíc|66:14:1|144000;144 tisíc;sto štyridsať štyri tisíc;stoštyridsaťštyri tisíc
 1|Čo Boh zotrie ľuďom z očí?|Slzy|66:21:4|slza;každú slzu
-2|Čo sa objavilo nad učeníkmi, keď dostali svätého ducha? Ohnivé…|Jazyky|44:2:3|jazyk
+2|Čo sa objavilo nad učeníkmi, keď dostali svätého ducha?|Ohnivé jazyky|44:2:3|jazyky z ohňa;jazyky ohňa;jazyky
 3|Kto uzdravil chromého muža pri chrámovej bráne nazývanej Krásna? Bol tam s Jánom.|Peter|44:3:1-7|
 3|Koľko mužov bolo vybraných, aby v Jeruzaleme rozdeľovali jedlo vdovám?|Sedem|44:6:1-3|7;siedmich
 3|Kto strážil odevy mužov, ktorí kameňovali Štefana?|Saul|44:7:58|pavol
@@ -86,16 +86,16 @@
 3|Ktorý prorok predpovedal veľký hlad a Pavlovo zatknutie?|Agabos|44:11:28|Agabus
 2|Koľkými reťazami bol Peter spútaný vo väzení?|Dvoma|44:12:6|2;dve;dvomi
 3|Aké ďalšie meno mal Ján, ktorého Pavol a Barnabáš vzali so sebou z Jeruzalema?|Marek|44:12:25|ján marek
-2|Aká otázka sa riešila na schôdzi v Jeruzaleme okolo roku 49? Išlo o…|Obriezku|44:15:1-6|obriezka
+2|Aká otázka sa riešila na schôdzi v Jeruzaleme okolo roku 49?|Obriezka|44:15:1-6|obriezku;otázka obriezky
 2|Z ktorej krajiny bol muž, ktorý vo videní prosil Pavla o pomoc?|Macedónia|44:16:9|z macedónie;macedónčan
 3|Ako sa volal muž v Tesalonike, ktorého kvôli Pavlovi vyvliekli z domu?|Jáson|44:17:5-6|jason
-2|Komu bol zasvätený oltár v Aténach? Neznámemu…|Bohu|44:17:23|boh
+2|Komu bol zasvätený oltár v Aténach?|Neznámemu Bohu|44:17:23|neznámy boh
 3|Ktorý člen Areopágu v Aténach uveril?|Dionýz|44:17:34|dionysios;dionýzios;dionysius
 3|Ktorý prokonzul v Acháji odmietol súdiť Pavla?|Gallio|44:18:12-16|galio
 3|Synovia ktorého hlavného kňaza sa v Efeze neúspešne pokúšali vyháňať démonov?|Skeva|44:19:13-14|skevovi;skevu;sceva
 2|Čo spálili v Efeze ľudia, ktorí predtým praktizovali mágiu?|Knihy|44:19:19|kniha;svoje knihy
-3|Koľko Židov prisahalo, že nebudú jesť, kým nezabijú Pavla? Viac ako…|Štyridsať|44:23:12-13|40
-3|Kto varoval Pavla pred sprisahaním? Syn jeho…|Sestry|44:23:16|sestra
+3|Koľko Židov prisahalo, že nebudú jesť, kým nezabijú Pavla?|Viac ako štyridsať|44:23:12-13|40;štyridsať;viac ako 40;vyše štyridsať;vyše 40
+3|Kto varoval Pavla pred sprisahaním?|Syn jeho sestry|44:23:16|syn sestry;syn pavlovej sestry;jeho synovec;synovec
 3|Ako sa volal stotník, ktorý viedol Pavla do Ríma?|Július|44:27:1|julius
 3|Ako sa volal muž z Malty, ktorý pohostinne prijal Pavla?|Publius|44:28:7|públius
 2|Do ktorého mesta Pavla dopravili na cisársky súd?|Rím|44:28:16|do ríma
@@ -103,9 +103,9 @@
 2|Ktorá zložka ovocia ducha sa v Galaťanom uvádza ako posledná?|Sebaovládanie|48:5:22-23|zdržanlivosť;sebakontrola
 3|Aká je podľa Rimanom 6:23 mzda, ktorú platí hriech?|Smrť|45:6:23|
 2|Čím máme podľa Pavla premáhať zlo?|Dobrom|45:12:21|dobro
-2|Koho podľa 2. Korinťanom 9:7 miluje Boh? Radostného…|Darcu|47:9:7|darca
+2|Koho podľa 2. Korinťanom 9:7 miluje Boh?|Radostného darcu|47:9:7|radostný darca
 3|Ktorá kresťanka slúžila v zbore v Kenchrei?|Foiba|45:16:1|Fébé;febe;féba;foibé
-3|Proti Mojžišovi sa podľa Pavla postavili dvaja muži. Jeden bol Jannes a druhý…|Jambres|55:3:8|
+3|Ktorí dvaja muži sa podľa Pavla postavili proti Mojžišovi?|Jannes a Jambres|55:3:8
 3|Kto opustil Pavla, lebo miloval tento svet?|Démas|55:4:10|Demas
 2|Kto je podľa Hebrejom 3:1 veľkňaz, ktorého verejne uznávame?|Ježiš|58:3:1|ježiš kristus;kristus
 2|Čo je podľa Hebrejom 11:1 pevná istota, že sa splní to, v čo dúfame?|Viera|58:11:1|

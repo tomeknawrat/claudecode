@@ -18,11 +18,11 @@
 2|Jakiego chleba używa się podczas Pamiątki?|Przaśnego|f:wieczerza-panska|przaśny;niekwaszony;chleb przaśny;przaśny chleb;bez zakwasu;niekwaszonego
 2|Kogo Świadkowie Jehowy uważają za założyciela chrystianizmu?|Jezus Chrystus|f:za%C5%82o%C5%BCyciel|jezus;chrystus;jezusa chrystusa;jezusa
 3|W jakim stanie USA w 1884 roku zarejestrowano korporację Watch Tower Society?|Pensylwania|f:towarzystwo-straznica|pennsylvania;w pensylwanii
-3|Który komitet Ciała Kierowniczego odpowiada za zebrania, szkolenia oraz programy audio i wideo? Komitet…|Nauczania|f:cialo-kierownicze-pomocnicy|komitet nauczania;nauczanie
+3|Który komitet Ciała Kierowniczego odpowiada za zebrania, szkolenia oraz programy audio i wideo?|Komitet Nauczania|f:cialo-kierownicze-pomocnicy|nauczania;nauczanie
 3|Który komitet Ciała Kierowniczego troszczy się o członków rodziny Betel?|Personalny|f:cialo-kierownicze-pomocnicy|komitet personalny
 3|Który komitet Ciała Kierowniczego zajmuje się pouczeniami w formie drukowanej i tłumaczeniem?|Redakcyjny|f:cialo-kierownicze-pomocnicy|komitet redakcyjny
 1|Ile razy w tygodniu odbywają się zebrania zborowe?|Dwa|f:%C5%9Bwiadkowie-jehowy-szkoleni-dzia%C5%82alno%C5%9B%C4%87-kaznodziejska|2;dwa razy;dwukrotnie
-1|Jaki sklep prowadził młody Charles Russell ze swoim ojcem? Sprzedawali męską…|Odzież|d:1101993006|odzieżą;ubrania;ubranie
+1|Co młody Charles Russell sprzedawał razem ze swoim ojcem?|Męską odzież|d:1101993006|męska odzież;odzież męską;odzież męska;odzież;ubrania męskie;ubrania;męskie ubrania
 3|W jakiej miejscowości, będącej dziś częścią Pittsburgha, urodził się Charles Russell?|Allegheny|d:1101993006|alegheny
 3|Jak nazywał się wydawca z Rochester, który przekonał Charlesa Russella, że Chrystus jest już niewidzialnie obecny?|Nelson Barbour|d:1101993006|barbour
 3|Jak nazywał się wydawca czasopisma Bible Examiner, który pomógł Charlesowi Russellowi lepiej zrozumieć Biblię?|George Storrs|d:1101993006|storrs
@@ -51,17 +51,17 @@
 2|Jak pierwotnie nazywało się czasopismo znane dziś jako Przebudźcie się!?|Złoty Wiek|d:1101993007|
 3|Jak nazywało się czasopismo, które w 1946 roku zastąpiono Przebudźcie się!?|Pociecha|d:1101993009|pociechę
 3|W jakim amerykańskim mieście Joseph Rutherford wygłosił w kwietniu 1922 roku wykład, którego przez radio wysłuchało około 50 000 osób?|Filadelfia|d:1102014246|philadelphia;w filadelfii
-2|W których latach XX wieku Badacze Pisma Świętego zaczęli wykorzystywać radio do głoszenia dobrej nowiny? W latach…|Dwudziestych|d:1102014246|20;dwudzieste;lata dwudzieste;lata 20
+2|W których latach XX wieku Badacze Pisma Świętego zaczęli wykorzystywać radio do głoszenia dobrej nowiny?|W latach dwudziestych|d:1102014246|lata dwudzieste;dwudziestych;dwudzieste;lata 20;w latach 20
 3|Jakie cztery litery tworzyły nazwę rozgłośni radiowej Badaczy Pisma Świętego w Nowym Jorku?|WBBR|d:1101993008|w b b r
 2|Jakie urządzenie Świadkowie nosili w latach trzydziestych do drzwi, żeby odtwarzać wykład biblijny?|Gramofon|d:1101993035|przenośny gramofon
-3|Co Świadkowie od 1933 roku podawali ludziom przy drzwiach zamiast wstępu? Kartę…|Świadectwa|d:1101993035|świadectwo;kartę świadectwa
+3|Co Świadkowie od 1933 roku podawali ludziom przy drzwiach zamiast wstępu?|Kartę świadectwa|d:1101993035|karta świadectwa;kartę ze świadectwem;kartę
 2|Co Świadkowie nosili na sobie podczas pochodów, którymi zapraszali na wykłady publiczne?|Plakaty|d:1101993020|plakat
 3|Kto w 1935 roku zaproponował nazwę „Sala Królestwa”?|Joseph Rutherford|d:1101993023|rutherford;józef rutherford
 3|W jakiej stolicy wygłoszono w 1935 roku przemówienie, które wyjaśniło, kim jest „wielka rzesza” (wtedy „lud wielki”)?|Waszyngton|d:1102014244|washington;w waszyngtonie
 2|Od imienia jakiej postaci biblijnej, towarzysza króla Jehu, nazywano w latach trzydziestych osoby mające nadzieję na życie na ziemi?|Jonadab|d:1101993008|jehonadab;jonadabów;jonadaba
-2|Jaką nadzieję ma według Biblii „wielka rzesza”? Życie wieczne na…|Ziemi|d:1102014244|ziemia;na ziemi
+2|Jaką nadzieję ma według Biblii „wielka rzesza”?|Życie wieczne na ziemi|d:1102014244|wieczne życie na ziemi;życie na ziemi;żyć wiecznie na ziemi
 3|W którym roku pracownicy Betel w Brooklynie obchodzili Boże Narodzenie po raz ostatni?|1926|d:1102014249|
-3|Jaką odznakę rozpoznawczą nosili Badacze Pisma Świętego? Krzyż i…|Korona|d:1101993016|koronę
+3|Jaką odznakę rozpoznawczą nosili Badacze Pisma Świętego?|Krzyż i koronę|d:1101993016|krzyż i korona;krzyż z koroną;korona i krzyż
 3|Jaką starożytną budowlę w Gizie Charles Russell uważał za kamiennego świadka Bożego?|Wielka Piramida|d:1101993016|piramida;piramida cheopsa
 2|Kto został wybrany na prezesa Towarzystwa w 1942 roku?|Nathan Knorr|d:1101993018|knorr;natan knorr
 3|Kto w 1977 roku został czwartym prezesem Towarzystwa?|Frederick Franz|d:1101993021|franz;fred franz
@@ -74,38 +74,38 @@
 3|W jakim mieście w 1958 roku na zgromadzenie przybyło ponad ćwierć miliona słuchaczy?|Nowy Jork|d:1101993020|new york;w nowym jorku
 3|Jakiego nowojorskiego stadionu użyto w 1958 roku oprócz Yankee Stadium, żeby pomieścić wszystkich obecnych?|Polo Grounds|d:1101993020|polo ground
 3|W jakim niemieckim mieście w 1946 roku odbyło się zgromadzenie w miejscu, gdzie Hitler wcześniej urządzał parady wojskowe?|Norymberga|d:1101993020|w norymberdze;nurnberg
-2|Jak nazywa się film o wierności niemieckiej rodziny Świadków w okresie nazizmu? Fioletowe…|Trójkąty|d:1101993036|fioletowe trójkąty;trójkąt
+2|Jak nazywa się film o wierności niemieckiej rodziny Świadków w okresie nazizmu?|Fioletowe trójkąty|d:1101993036|fioletowy trójkąt
 2|Co 12-letnia Lillian Gobitas odmówiła pozdrawiać w szkole?|Flaga|d:1102014253|flagi;flagę;flagi państwowej;sztandar
 3|W którym roku Sąd Najwyższy USA orzekł, że nikogo nie wolno zmuszać do pozdrawiania flagi?|1943|d:1101993016|
 3|W jakim kraju Minos Kokkinakis był wielokrotnie skazywany za głoszenie?|Grecja|d:1102014252|w grecji
 3|W jakim afrykańskim kraju Świadkowie byli brutalnie prześladowani, bo nie chcieli kupić legitymacji partyjnej?|Malawi|d:1101993016|
-2|Jak nazywa się ilustrowana publikacja dla dzieci z 1978 roku? Mój zbiór opowieści…|Biblijnych|d:1101993010|mój zbiór opowieści biblijnych
-3|Jaką książkę do studium wydano w 1968 roku? Prawda, która prowadzi do…|Życia wiecznego|d:1101993009|życie wieczne;wiecznego życia
+2|Jak nazywa się ilustrowana publikacja dla dzieci z 1978 roku?|Mój zbiór opowieści biblijnych|d:1101993010|zbiór opowieści biblijnych;opowieści biblijne
+3|Jaką książkę do studium wydano w 1968 roku?|Prawda, która prowadzi do życia wiecznego|d:1101993009|prawda;książka prawda
 3|W którym roku nadzór nad każdym zborem przejęło grono starszych zamiast jednego sługi zboru?|1972|d:1102014251|
 2|Jakie cztery litery ma nazwa systemu komputerowego do składania publikacji w wielu językach?|MEPS|d:1101993010|m e p s
-2|Jak nazywa się książka, na podstawie której zainteresowani uczą się dziś podstawowych prawd z Biblii? Już zawsze ciesz się…|Życiem|d:1102014948|życie;już zawsze ciesz się życiem
-1|Jak nazywa się wieczór, gdy rodzina wspólnie studiuje Biblię w domu? Rodzinne…|Wielbienie|d:1102012151|rodzinne wielbienie;wielbienie boga
-1|Jak nazywa się braci, którzy pomagają starszym w praktycznych zadaniach w zborze? Słudzy…|Pomocniczy|d:1102012157|słudzy pomocniczy;sługa pomocniczy
+2|Jak nazywa się książka, na podstawie której zainteresowani uczą się dziś podstawowych prawd z Biblii?|Już zawsze ciesz się życiem!|d:1102014948|już zawsze ciesz się życiem;zawsze ciesz się życiem;ciesz się życiem
+1|Jak nazywa się wieczór, gdy rodzice z dziećmi wspólnie studiują Biblię w domu?|Rodzinne wielbienie|d:1102012151|wieczór rodzinnego wielbienia;wieczór wielbienia rodzinnego;wielbienie rodzinne;rodzinne wielbienie boga
+1|Jak nazywa się braci, którzy pomagają starszym w praktycznych zadaniach w zborze?|Słudzy pomocniczy|d:1102012157|sługa pomocniczy
 2|Który starszy zajmuje się dokumentacją zborową?|Sekretarz|d:1102014935|
-2|Który starszy czuwa nad opracowywaniem terenu zboru? Nadzorca…|Służby|d:1102014939|nadzorca służby;służba
-2|Jak nazywa się zebranie, które odbywa się w tygodniu? Chrześcijańskie życie i…|Służba|d:1102014937|chrześcijańskie życie i służba;służby
+2|Który starszy czuwa nad opracowywaniem terenu zboru?|Nadzorca służby|d:1102014939
+2|Jak nazywa się zebranie, które odbywa się w tygodniu?|Chrześcijańskie życie i służba|d:1102014937|nasze chrześcijańskie życie i służba;życie i służba
 2|Ile zgromadzeń obwodowych odbywa się w ciągu roku?|Dwa|d:1102014255|2
 2|Jak nazywa się kongres, na który Świadkowie Jehowy przybywają raz w roku?|Regionalny|d:1102014255|kongres regionalny
-1|Z czego jest finansowana działalność Świadków Jehowy? Z dobrowolnych…|Datków|d:1102012165|datki;dobrowolne datki;darowizn
-2|Czego nigdy nie organizuje się na zebraniach Świadków Jehowy? Zbiórek…|Pieniędzy|d:1101993024|pieniądze;zbiórek pieniędzy;zbiórki
-2|Kto według przypowieści Jezusa daje pokarm duchowy „we właściwym czasie”? Wierny i roztropny…|Niewolnik|d:1102012160|niewolnik wierny i roztropny;sługa
-1|Jak są chrzczeni nowi Świadkowie Jehowy? Przez całkowite zanurzenie w…|Wodzie|d:1101993031|woda;w wodzie
-2|Jak nazywają się komitety, które pomagają Świadkom potrzebującym leczenia bez krwi? Komitety Łączności ze…|Szpitalami|d:1102014935|szpital;szpitale;komitety łączności ze szpitalami
+1|Z czego jest finansowana działalność Świadków Jehowy?|Z dobrowolnych datków|d:1102012165|dobrowolne datki;dobrowolnych datków;z datków;datki;z dobrowolnych darowizn;dobrowolne darowizny
+2|Czego nigdy nie organizuje się na zebraniach Świadków Jehowy?|Zbiórek pieniędzy|d:1101993024|zbiórki pieniędzy;zbiórka pieniędzy;zbiórek;zbiórki;zbiórka
+2|Kto według przypowieści Jezusa daje pokarm duchowy „we właściwym czasie”?|Niewolnik wierny i roztropny|d:1102012160|wierny i roztropny niewolnik;wierny niewolnik;niewolnik wierny
+1|Jak są chrzczeni nowi Świadkowie Jehowy?|Przez całkowite zanurzenie w wodzie|d:1101993031|całkowite zanurzenie w wodzie;przez zanurzenie w wodzie;zanurzenie w wodzie;całkowite zanurzenie
+2|Jakie grupy braci pomagają Świadkom potrzebującym leczenia bez krwi?|Komitety Łączności ze Szpitalami|d:1102014935|komitet łączności ze szpitalami;łączności ze szpitalami
 1|Jakiego zabiegu medycznego Świadkowie Jehowy nie przyjmują ze względu na Biblię?|Transfuzja krwi|d:1102014250|transfuzji krwi;krew;transfuzja;przetaczanie krwi;transfuzji
 3|Jakim pismem od 1924 roku zaczęły się ukazywać publikacje dla niewidomych?|Brajlem|d:1101993036|brajl;brajla;alfabet braille'a;braille;pismo braille'a
 1|Z ilu części składa się chrześcijańskie życie i służba — zebranie w tygodniu?|Z trzech|d:1102012148|trzy;3;trzech
-2|Jak nazywa się pierwsza część zebrania w tygodniu? Skarby ze Słowa…|Bożego|d:1102012148|skarby ze słowa bożego;boga
-2|Jak nazywa się część zebrania w tygodniu z pokazami, jak rozmawiać z ludźmi o Biblii? Ulepszajmy swoją…|Służbę|d:1102012148|służba;ulepszajmy swoją służbę
-2|Jak nazywa się ostatnia część zebrania w tygodniu? Chrześcijański tryb…|Życia|d:1102012148|życie;chrześcijański tryb życia
+2|Jak nazywa się pierwsza część zebrania w tygodniu?|Skarby ze Słowa Bożego|d:1102012148
+2|Jak nazywa się część zebrania w tygodniu z pokazami, jak rozmawiać z ludźmi o Biblii?|Ulepszajmy swoją służbę|d:1102012148|ulepszajmy swą służbę
+2|Jak nazywa się ostatnia część zebrania w tygodniu?|Chrześcijański tryb życia|d:1102012148
 2|Ile minut trwa wykład publiczny w weekend?|Trzydzieści|d:1102012148|30;trzydzieści minut
 2|Jak długo trwa studium Strażnicy na zebraniu?|Godzinę|d:1102012148|godzina;jedną godzinę;1 godzinę;60 minut
-1|Czym się zaczynają i kończą zebrania Świadków Jehowy? Pieśnią i…|Modlitwą|d:1101993020|modlitwa
-2|Jak nazywa się miesięcznik, na podstawie którego odbywa się zebranie w tygodniu? Chrześcijańskie życie i służba — program…|Zebrań|d:1102012148|zebrania;program zebrań
+1|Czym się zaczynają i kończą zebrania Świadków Jehowy?|Pieśnią i modlitwą|d:1101993020|pieśń i modlitwa;modlitwą i pieśnią;modlitwa i pieśń
+2|Na jakiej publikacji opiera się zebranie w tygodniu?|Program zebrań|d:1102012148|na programie zebrań;programie zebrań;chrześcijańskie życie i służba program zebrań
 1|Ile zgromadzeń i kongresów mają Świadkowie Jehowy każdego roku?|Trzy|d:1102012152|3
 2|Ile dni trwa kongres regionalny?|Trzy|d:1102012152|3;trzy dni
 2|Ile dni trwa zgromadzenie obwodowe?|Jeden|d:1102012152|1;jeden dzień
@@ -115,27 +115,27 @@
 3|Którego towarzysza apostoła Pawła lekcja o nadzorcach obwodu podaje jako przykład podróżującego nadzorcy?|Barnabas|d:1102012158|barnabasa
 3|Ile dni trwa Kurs Służby Pionierskiej?|Sześć|d:1102012155|6;sześć dni
 3|Ile miesięcy trwa Kurs dla Ewangelizatorów Królestwa?|Dwa|d:1102012155|2;dwa miesiące
-3|Co oznacza hebrajskie słowo Gilead? Kopiec…|Świadectwa|d:1102012155|kopiec świadectwa;świadectwo
+3|Co oznacza hebrajskie słowo Gilead?|Kopiec świadectwa|d:1102012155|stos świadectwa;wzgórze świadectwa;kopiec świadka
 1|Jak nazywa się chrześcijan, którzy głoszą za granicą po ukończeniu Szkoły Gilead?|Misjonarze|d:1102012155|misjonarz;misjonarzami
 2|Jak nazywa się osoba, która wita przychodzących na zebranie i pomaga im znaleźć miejsce?|Porządkowy|d:1102012157|porządkowi;porządkowym
-1|Kto sprząta Salę Królestwa? Członkowie…|Zboru|d:1102012167|zbór;miejscowego zboru
-2|Jak często przeprowadza się generalne sprzątanie Sali Królestwa? Co najmniej … w roku|Raz|d:1102012167|jeden;1;jeden raz
-2|Z czym związana jest nazwa każdej Sali Królestwa Świadków Jehowy? Z Bożym…|Imieniem|d:1102012167|imię;imię boże
+1|Kto sprząta Salę Królestwa?|Członkowie zboru|d:1102012167|członkowie miejscowego zboru;zbór
+2|Ile razy w roku przeprowadza się generalne sprzątanie Sali Królestwa?|Co najmniej raz|d:1102012167|raz;1;przynajmniej raz;jeden raz;raz w roku;co najmniej raz w roku
+2|Z czym związana jest nazwa każdej Sali Królestwa Świadków Jehowy?|Z imieniem Bożym|d:1102012167|imię boże;imieniem bożym;z bożym imieniem;boże imię;z imieniem jehowy;imię jehowy;imię jehowa;imię
 2|Z czego możesz skorzystać w Sali Królestwa, jeśli chcesz coś wyszukać w publikacjach?|Biblioteka|d:1102012168|z biblioteki;biblioteki
 3|Jak nazywa się program komputerowy z publikacjami Świadków Jehowy?|Watchtower Library|d:1102012168|watchtower
-2|Kto opiekuje się biblioteką w Sali Królestwa? Nadzorca chrześcijańskiego życia i…|Służby|d:1102012168|służba
+2|Kto opiekuje się biblioteką w Sali Królestwa?|Nadzorca chrześcijańskiego życia i służby|d:1102012168|nadzorca życia i służby;nadzorca zebrania chrześcijańskie życie i służba
 2|W jakim języku powstają oryginalne teksty publikacji Świadków Jehowy?|Angielski|d:1102012164|angielskim;po angielsku
-2|Kto buduje Sale Królestwa? Pracujący nieodpłatnie…|Ochotnicy|d:1102012166|ochotnik;wolontariusze
+2|Kto buduje Sale Królestwa?|Ochotnicy|d:1102012166|wolontariusze;ochotnik;nieopłacani ochotnicy;pracujący nieodpłatnie ochotnicy
 2|Jak często zbiera się Ciało Kierownicze Świadków Jehowy?|Co tydzień|d:1102012161|raz w tygodniu;cotygodniowo;każdego tygodnia
 3|Z ilu co najmniej starszych składa się Komitet Oddziału?|Z trzech|d:1102012163|trzech;trzy;3
-2|Kto nadzoruje prace w Betel w danym kraju? Komitet…|Oddziału|d:1102012163|oddział;komitet oddziału
+2|Kto nadzoruje prace w Betel w danym kraju?|Komitet Oddziału|d:1102012163
 2|W jakim mieście znajdowało się ciało kierownicze w I wieku?|Jerozolima|d:1102012161|w jerozolimie
 2|Kto według Świadków Jehowy jest Głową zboru?|Jezus|d:1102012161|jezus chrystus;chrystus
-2|Jaki komitet koordynuje wsparcie po klęskach żywiołowych? Komitet…|Pomocy|d:1102012159|pomoc;pomocy doraźnej;komitet pomocy;komitet pomocy doraźnej
+2|Jaki zespół koordynuje wsparcie po klęskach żywiołowych?|Komitet Pomocy Doraźnej|d:1102012159|komitet pomocy;komitet do spraw pomocy
 2|Chrześcijanie z jakiego miasta wysłali w I wieku pomoc głodującym w Judei?|Antiochia|d:1102012159|z antiochii;antiochii
-1|W czyim imieniu Świadkowie Jehowy modlą się do Boga? W imieniu…|Jezusa|d:1102014952|jezus;jezusa chrystusa;jezus chrystus
+1|W czyim imieniu Świadkowie Jehowy modlą się do Boga?|W imieniu Jezusa|d:1102014952|jezusa;jezus;jezusa chrystusa;w imieniu jezusa chrystusa;jezus chrystus;w imię jezusa
 1|W którym roku według Świadków Jehowy Jezus został Królem w niebie?|1914|d:1102014245|
-2|Uzupełnij tytuł znanego wykładu Josepha Rutherforda: „Miliony ludzi z obecnie żyjących…”|Nigdy nie umrą|d:1102014246|nie umrą
+2|Jaki tytuł miał znany wykład Josepha Rutherforda o tych, których nie spotka śmierć?|Miliony ludzi z obecnie żyjących nigdy nie umrą|d:1102014246|miliony obecnie żyjących nigdy nie umrą;miliony ludzi obecnie żyjących nigdy nie umrą;miliony z obecnie żyjących nigdy nie umrą
 3|W którym roku po raz pierwszy transmitowano przez radio program zgromadzenia Badaczy Pisma Świętego?|1923|d:1102014246|
 3|Na jakiej nowojorskiej wyspie znajdowała się rozgłośnia radiowa WBBR?|Staten Island|d:1102014246|staten
 3|W którym roku zamknięto rozgłośnię WBBR?|1957|d:1102014246|
@@ -144,9 +144,9 @@
 3|Od którego roku organizacja Świadków wydaje filmy dla ogółu ludzi?|1990|d:1102014246|
 3|Od którego roku Świadkowie głoszą w sposób zorganizowany w miejscach publicznych wielkich miast?|2011|d:1102014246|
 2|Gdzie od 1903 roku drukowano kazania Charlesa Russella?|W gazetach|d:1102014246|gazety;gazetach;prasa;gazeta
-3|W ilu mniej więcej gazetach ukazywały się kazania Charlesa Russella w 1914 roku? W ponad…|Dwóch tysiącach|d:1102014246|2000;dwa tysiące;2 tysiące
+3|W ilu mniej więcej gazetach ukazywały się kazania Charlesa Russella w 1914 roku?|W ponad dwóch tysiącach|d:1102014246|2000;dwa tysiące;dwóch tysiącach;ponad dwa tysiące;ponad dwóch tysiącach;ponad 2000;2 tysiące
 3|W jakim kraju rozgłośnie radiowe Badaczy Pisma Świętego straciły w 1928 roku koncesje?|Kanada|d:1102014246|w kanadzie
-3|Jak długo Badacze Pisma Świętego przygotowywali Fotodramę stworzenia? Mniej więcej…|Trzy lata|d:1102014246|trzy;3;3 lata
+3|Jak długo Badacze Pisma Świętego przygotowywali Fotodramę stworzenia?|Około trzech lat|d:1102014246|trzy lata;trzy;3;3 lata;mniej więcej trzy lata;około 3 lat;trzech lat
 3|O jakiej postaci biblijnej nakręcono w 1913 roku scenę do Fotodramy z udziałem zwierząt z ogrodu zoologicznego?|Noe|d:1102014246|o noem;noem
 3|W którym roku ukazał się pierwszy numer czasopisma Złoty Wiek?|1919|d:1102014247|
 2|Od którego roku czasopismo Przebudźcie się! nosi swój obecny tytuł?|1946|d:1102014247|
@@ -157,21 +157,21 @@
 3|Jaki angielski przekład Biblii Świadkowie drukowali od 1942 roku?|King James Version|d:1102014247|king james;biblia króla jakuba
 3|Jaki angielski przekład z imieniem Jehowa Świadkowie zaczęli drukować w 1944 roku?|American Standard Version|d:1102014247|american standard
 3|W którym roku opublikowano książkę Czego naprawdę uczy Biblia?|2005|d:1102014247|
-2|Jak nazywa się książka do studium z 2005 roku? Czego naprawdę uczy…|Biblia|d:1102014247|czego naprawdę uczy biblia;biblię
-3|Jak brzmi początek tytułu podręcznika z 2001 roku? … z teokratycznej szkoły służby kaznodziejskiej|Odnoś pożytek|d:1102014247|pożytek
+2|Jak nazywa się książka do studium z 2005 roku?|Czego naprawdę uczy Biblia?|d:1102014247|czego naprawdę uczy biblia;czego uczy biblia;czego biblia naprawdę uczy
+3|Jaki podręcznik dla głosicieli ukazał się w 2001 roku?|Odnoś pożytek z teokratycznej szkoły służby kaznodziejskiej|d:1102014247|odnoś pożytek z teokratycznej szkoły;odnoś pożytek z teokratycznej szkoły służby;odnoś pożytek
 3|W którym roku książka Prawda, która prowadzi do życia wiecznego ukazała się po polsku?|1969|d:1102014247|
 2|Co według Świadków Jehowy rozpoczęło się w 1919 roku i przypomina zbieranie plonów?|Żniwo|d:1102014248|żniwa
 3|W którym roku siostry mogły po raz pierwszy zapisać się do teokratycznej szkoły służby kaznodziejskiej?|1959|d:1102014255|
 2|W którym roku wszystkie zbory zaczęły prowadzić teokratyczną szkołę służby kaznodziejskiej?|1943|d:1102014256|
 3|Jak nazywano podróżujących sług, którzy w 1922 roku zalecili studium Strażnicy?|Pielgrzymi|d:1102014255|pielgrzym;pielgrzymami
-3|Do ilu minut skrócono w styczniu 2008 roku wykłady publiczne? Z 45 do…|Trzydziestu|d:1102014255|30;trzydzieści
+3|Do ilu minut skrócono w styczniu 2008 roku wykłady publiczne?|Do trzydziestu|d:1102014255|30;trzydziestu;trzydzieści;do 30;trzydzieści minut;30 minut
 3|Od którego roku jeden wieczór w tygodniu przeznacza się na rodzinne wielbienie zamiast na zebranie?|2009|d:1102014255|
-3|W jakie dni tygodnia odbywały się w 1881 roku zebrania w Pittsburghu? W niedzielę i w…|Środę|d:1102014255|środa
-3|Ile osób było na Pamiątce w Pittsburghu w 1889 roku — to pierwsza odnotowana liczba? Dwieście dwadzieścia…|Pięć|d:1102014255|225;dwieście dwadzieścia pięć
+3|W jakie dwa dni tygodnia odbywały się w 1881 roku zebrania w Pittsburghu?|W niedzielę i w środę|d:1102014255|niedziela i środa;w niedzielę i środę;niedzielę i środę;środa i niedziela;w środę i niedzielę;w środę i w niedzielę
+3|Ile osób było na Pamiątce w Pittsburghu w 1889 roku — to pierwsza odnotowana liczba?|Dwieście dwadzieścia pięć|d:1102014255|225
 3|W ilu miastach w 1942 roku odbyło się Teokratyczne Zgromadzenie Nowego Świata?|W osiemdziesięciu pięciu|d:1102014255|85;osiemdziesiąt pięć;osiemdziesięciu pięciu
-3|Jaki tytuł miał wykład z 1942 roku, który wyjaśnił 17. rozdział Objawienia? „Pokój — czy może być…?”|Trwały|d:1102014255|może być trwały
-3|Jak nazywało się zgromadzenie w Nowym Jorku w 1950 roku? „Rozrost…”|Teokracji|d:1102014255|teokracja
-3|Jak nazywało się międzynarodowe zgromadzenie w Nowym Jorku w 1958 roku? „Wola…”|Boża|d:1102014255|wola boża
+3|Jaki tytuł miał wykład z 1942 roku, który wyjaśnił 17. rozdział Objawienia?|Pokój — czy może być trwały?|d:1102014255|pokój czy może być trwały;czy pokój może być trwały
+3|Jak nazywało się zgromadzenie w Nowym Jorku w 1950 roku?|Rozrost Teokracji|d:1102014255|wzrost teokracji
+3|Jak nazywało się międzynarodowe zgromadzenie w Nowym Jorku w 1958 roku?|Wola Boża|d:1102014255|boża wola
 3|Z ilu krajów przybyli obecni na zgromadzenie w Nowym Jorku w 1958 roku?|Ze stu dwudziestu trzech|d:1102014255|123;sto dwadzieścia trzy;stu dwudziestu trzech
 3|W jakim rosyjskim mieście w 1992 roku odbył się międzynarodowy kongres „Niosący światło”?|Petersburg|d:1101993031|sankt petersburg;st petersburg;w petersburgu
 3|W jakim mieście w 1993 roku ochrzczono na jednym zgromadzeniu ponad 7000 osób?|Kijów|d:1102014255|w kijowie;kiev
@@ -180,88 +180,88 @@
 3|W jakim mieście odbyło się w 1900 roku zgromadzenie Badaczy Pisma Świętego, na którym było około 250 osób?|Chicago|d:1101993009|w chicago
 3|Na jakim londyńskim stadionie odbyło się w 1951 roku zgromadzenie „Czyste wielbienie”?|Wembley|d:1101993020|na wembley
 3|Jak nazywała się londyńska sala, z której Joseph Rutherford wygłosił w 1938 roku wykład „Spojrzyj faktom w oczy”?|Royal Albert Hall|d:1101993008|albert hall;royal albert
-3|Jak kończy się tytuł wykładu z Columbus, transmitowanego przez radio w 1931 roku? „Królestwo — nadzieja…”|Świata|d:1101993008|nadzieja świata;świat
+3|Jaki tytuł miał wykład z Columbus, transmitowany przez radio w 1931 roku?|Królestwo — nadzieja świata|d:1101993008|królestwo nadzieja świata;królestwo nadzieją świata
 3|Z jakiego kraju przybyło w 1932 roku do Włoch 20 Świadków z broszurą Królestwo — nadzieja świata?|Szwajcaria|d:1101993028|ze szwajcarii;szwajcarii
 3|W którym roku w Niemczech zabroniono działalności drukarniom Świadków?|1933|d:1101993036|
 3|Na jakim urządzeniu potajemnie drukowano Strażnicę w okupowanej Austrii?|Powielacz|d:1101993036|na powielaczu;powielaczu
 3|W którym roku Niemiecka Republika Demokratyczna zniosła zakaz działalności Świadków Jehowy?|1990|d:1101993031|
-3|Ile lat trwał zakaz działalności Świadków Jehowy w Czechosłowacji? Około…|Czterdziestu|d:1101993016|40;czterdzieści;czterdzieści lat;czterdziestu lat
+3|Ile lat trwał zakaz działalności Świadków Jehowy w Czechosłowacji?|Około czterdziestu|d:1101993016|40;czterdziestu;czterdzieści;czterdzieści lat;czterdziestu lat;około 40;40 lat
 3|W jakim kraju w sierpniu 1985 roku udostępniono Świadkom największe stadiony na cztery zgromadzenia?|Polska|d:1101993031|w polsce
 3|W jakim kraju w 1992 roku Świadkowie uzyskali uznanie prawne po rozpadzie Związku Radzieckiego?|Rosja|d:1102014254|w rosji;federacja rosyjska
 3|Dokąd deportowano rodziny Świadków z Ukrainy?|Syberia|d:1102014248|na syberię;syberię
 3|W jakim mieście w 2004 roku zakazano działalności osoby prawnej Świadków?|Moskwa|d:1102014254|w moskwie
-3|Jaki europejski trybunał orzekł w 2010 roku na korzyść Świadków w Moskwie? Europejski Trybunał Praw…|Człowieka|d:1102014254|praw człowieka
-3|Jak nazywał się ormiański Świadek, który w 2011 roku wygrał sprawę o odmowę służby wojskowej? Wahan…|Bajatjan|d:1102014253|wahan bajatjan;bayatyan
+3|Kto w Strasburgu orzekł w 2010 roku na korzyść Świadków w Moskwie?|Europejski Trybunał Praw Człowieka|d:1102014254|trybunał praw człowieka;etpc
+3|Jak nazywał się ormiański Świadek, który w 2011 roku wygrał sprawę o odmowę służby wojskowej?|Wahan Bajatjan|d:1102014253|bajatjan;bayatyan;vahan bayatyan
 3|Jak miała na imię siostra Williama Gobitasa, która też odmówiła pozdrawiania flagi?|Lillian|d:1102014253|lilian
 3|Jak nazywała się rodzina pionierów aresztowana w kwietniu 1938 roku podczas głoszenia w Connecticut?|Cantwell|d:1102014252|cantwellowie;cantwellów
-3|W jakim amerykańskim mieście w 1938 roku aresztowano Cantwellów? New…|Haven|d:1102014252|new haven
+3|W jakim amerykańskim mieście w 1938 roku aresztowano Cantwellów?|New Haven|d:1102014252|newhaven
 3|W jakiej prowincji Kanady w latach czterdziestych oskarżano Świadków o działalność wywrotową?|Quebec|d:1102014252|w quebecu;quebeku
-3|Jak nazywał się ojciec rodziny z Quebecu, którego sprawę w 1950 roku rozpatrywał Sąd Najwyższy Kanady? Aimé…|Boucher|d:1102014252|aime boucher
-3|Jak nazywał się kanadyjski prawnik Świadków Jehowy, który wygrał setki spraw? Glen…|How|d:1102014252|glen how;w glen how
+3|Jak nazywał się ojciec rodziny z Quebecu, którego sprawę w 1950 roku rozpatrywał Sąd Najwyższy Kanady?|Aimé Boucher|d:1102014252|boucher
+3|Jak nazywał się kanadyjski prawnik Świadków Jehowy, który wygrał setki spraw?|Glen How|d:1102014252|w glen how;how
 3|Ile z 13 spraw Świadkowie wygrali przed Sądem Najwyższym USA 3 maja 1943 roku?|Dwanaście|d:1102014252|12
 3|W jakim afrykańskim kraju Świadkowie zostali w 1986 roku uznani za nielegalnych? Dziś to Demokratyczna Republika Konga.|Zair|d:1102014252|w zairze
 3|W jakim afrykańskim kraju w 1976 roku zakazano działalności Świadków, a zakaz ogłoszono przez radio we wszystkich językach?|Benin|d:1102014248|w beninie
 3|W jakim kraju Sąd Najwyższy zniósł w 1943 roku zakaz działalności Świadków Jehowy? To zarazem kontynent.|Australia|d:1102014254|w australii
-2|Czego Świadkowie Jehowy odmawiają ze względu na sumienie? Służby…|Wojskowej|d:1102014253|służba wojskowa;służby wojskowej;wojskowa
+2|Czego Świadkowie Jehowy odmawiają ze względu na sumienie, choć państwo wymaga tego od młodych mężczyzn?|Służby wojskowej|d:1102014253|służba wojskowa;wojska
 3|Jaki tytuł miał przełomowy artykuł w angielskiej Strażnicy z 1 listopada 1939 roku?|Neutralność|d:1102014253|
-3|Jak nazywała się seria książek, którą Charles Russell zaczął pisać w 1886 roku? Brzask…|Tysiąclecia|d:1101993006|tysiąclecie;brzask tysiąclecia
-3|Jaki nowy tytuł otrzymała seria Brzask Tysiąclecia? Wykłady Pisma…|Świętego|d:1101993006|wykłady pisma świętego;święte
-3|Jaki tytuł miał pierwszy tom Brzasku Tysiąclecia z 1886 roku? Boski plan…|Wieków|d:1101993036|boski plan wieków;wieki
+3|Jak nazywała się seria książek, którą Charles Russell zaczął pisać w 1886 roku?|Brzask Tysiąclecia|d:1101993006|millennial dawn;świt tysiąclecia
+3|Jaki nowy tytuł otrzymała seria Brzask Tysiąclecia?|Wykłady Pisma Świętego|d:1101993006|wykłady pisma;studies in the scriptures
+3|Jaki tytuł miał pierwszy tom Brzasku Tysiąclecia z 1886 roku?|Boski plan wieków|d:1101993036|boży plan wieków
 3|Ile tomów Brzasku Tysiąclecia napisał osobiście Charles Russell?|Sześć|d:1101993036|6
-3|Jaki tytuł miał siódmy tom Wykładów Pisma Świętego z 1917 roku? Dokonana…|Tajemnica|d:1101993028|dokonana tajemnica
-3|W jakim czasopiśmie, wydawanym przez Nelsona Barboura, pisał też Charles Russell? Zwiastun…|Poranka|d:1101993006|zwiastun poranka;herald of the morning;poranek
+3|Jaki tytuł miał siódmy tom Wykładów Pisma Świętego z 1917 roku?|Dokonana tajemnica|d:1101993028|dokończona tajemnica
+3|W jakim czasopiśmie, wydawanym przez Nelsona Barboura, pisał też Charles Russell?|Zwiastun Poranka|d:1101993006|herald of the morning
 3|W którym miesiącu 1879 roku ukazał się pierwszy numer Strażnicy?|Lipiec|d:1101993006|w lipcu;lipcu;lipca
 3|Ilu głosicieli poszukiwano na łamach Strażnicy w kwietniu 1881 roku?|Tysiąca|d:1101993021|1000;tysiąc
 3|Ile centów amerykańskich kosztowała roczna prenumerata Strażnicy w chwili wydania pierwszego numeru?|Pięćdziesiąt|d:1101993024|50
-2|Kto już w 1879 roku mógł otrzymywać Strażnicę bezpłatnie? Ludzie, którzy byli zbyt…|Biedni|d:1101993024|biedny;ubodzy
-3|Jak nazywał się budynek Badaczy Pisma Świętego w Allegheny? Dom…|Biblijny|d:1101993036|dom biblijny
+2|Kto już w 1879 roku mógł otrzymywać Strażnicę bezpłatnie?|Ludzie biedni|d:1101993024|biedni;biedny;ubodzy;biedni ludzie;ubodzy ludzie;zbyt biedni
+3|Jak nazywał się budynek w Allegheny, gdzie mieściło się nasze biuro główne przed przeprowadzką do Brooklynu?|Dom Biblijny|d:1101993036|bible house
 3|W którym roku Badacze Pisma Świętego uruchomili w Brooklynie własną drukarnię?|1920|d:1101993036|
 3|W jakiej miejscowości w stanie Nowy Jork Towarzystwo zbudowało od lat siedemdziesiątych dużą drukarnię?|Wallkill|d:1101993036|walkill
 3|W jakiej niemieckiej miejscowości w 1984 roku oddano do użytku drugi co do wielkości kompleks drukarski?|Selters|d:1101993023|w selters
 3|W jakim japońskim mieście zbudowano drukarnię trzy razy większą niż w Numazu?|Ebina|d:1101993023|w ebinie
 3|W którym roku oddziałami zaczęły kierować komitety zamiast jednego sługi?|1976|d:1101993018|
 3|W którym roku Ciało Kierownicze zatwierdziło swój podział na komitety?|1975|d:1101993010|
-3|Jak pierwotnie nazywał się nadzorca obwodu, gdy w 1948 roku wprowadzono takie określenie? … obwodu|Sługa|d:1101993018|sługa obwodu
+3|Jak od 1948 roku nazywano podróżującego nadzorcę, który regularnie odwiedzał zbory?|Sługa obwodu|d:1101993018
 3|W którym roku kilka zborów po raz pierwszy zebrało się na specjalne szkolenie, które nazwano zgromadzeniem obwodowym?|1946|d:1101993018|
 3|W którym roku odbył się pierwszy Kurs Służby Królestwa?|1959|d:1102014256|
-3|Jak nazywała się miejscowość, w której początkowo mieściła się Szkoła Gilead? South…|Lansing|d:1102014256|south lansing
+3|Jak nazywała się miejscowość, w której początkowo mieściła się Szkoła Gilead?|South Lansing|d:1102014256|lansing
 3|W jakiej miejscowości w stanie Nowy Jork mieści się dziś Szkoła Gilead?|Patterson|d:1102012155|w patterson
-3|Który brat jako pierwszy kierował Szkołą Gilead, a później był członkiem Ciała Kierowniczego? Albert…|Schroeder|d:1101993009|albert schroeder
+3|Który brat jako pierwszy kierował Szkołą Gilead, a później był członkiem Ciała Kierowniczego?|Albert Schroeder|d:1101993009|schroeder;schröder
 3|Jaki kraj przyjął w 1943 roku pierwszych 12 misjonarzy z Gilead, wśród nich Charlesa Eisenhowera?|Kuba|d:1101993032|na kubę
-3|Kto w styczniu 1949 roku przyjechał do Tokio jako misjonarz? Don…|Haslett|d:1101993030|don haslett
+3|Kto w styczniu 1949 roku przyjechał do Tokio jako misjonarz?|Don Haslett|d:1101993030|haslett
 3|W jakim mieście w 1990 roku odbył się międzynarodowy kongres wkrótce po zniesieniu zakazu w NRD?|Berlin|d:1101993020|w berlinie
 3|W którym roku wprowadzono Kurs Służby Pionierskiej?|1977|d:1101993010|
 3|W którym roku powstał Kurs Usługiwania dla nieżonatych braci?|1987|d:1101993021|
-3|Ilu Świadków wzięło udział w pierwszej szybkiej budowie Sali Królestwa w USA? Nieco ponad…|Pięćdziesięciu|d:1101993023|50;pięćdziesiąt
-3|Jak nazywał się budynek w Londynie, zanim w latach 1937-1938 stał się Salą Królestwa? … Londyński|Przybytek|d:1101993023|przybytek londyński
-3|W jakim budynku urządzono w 1965 roku pierwszą Salę Zgromadzeń w USA? Wcześniej mieścił się tam…|Teatr|d:1101993023|kino;w teatrze
+3|Ilu Świadków wzięło udział w pierwszej szybkiej budowie Sali Królestwa w USA?|Ponad pięćdziesięciu|d:1101993023|50;pięćdziesięciu;pięćdziesiąt;nieco ponad pięćdziesięciu;ponad 50;około pięćdziesięciu;około 50
+3|Jak wcześniej nazywał się budynek w stolicy Wielkiej Brytanii, który w latach 1937-1938 stał się Salą Królestwa?|Przybytek Londyński|d:1101993023|przybytek;london tabernacle;londyński przybytek
+3|W jakim budynku urządzono w 1965 roku pierwszą Salę Zgromadzeń w USA?|W dawnym teatrze|d:1101993023|teatr;dawny teatr;w teatrze;kino;w kinie;dawne kino;w dawnym kinie;były teatr
 3|W jakim mieście na Hawajach w 1935 roku nazwano budynek Salą Królestwa?|Honolulu|d:1101993023|
-3|Na jaką karę skazano w 1939 roku Gerharda Steinachera, gdy odmówił wstąpienia do armii niemieckiej? Na karę…|Śmierci|d:1102014253|śmierć;kara śmierci
+3|Na jaką karę skazano w 1939 roku Gerharda Steinachera, gdy odmówił wstąpienia do armii niemieckiej?|Na karę śmierci|d:1102014253|kara śmierci;karę śmierci;na śmierć;śmierć;śmierci
 2|Do jakich obozów naziści zsyłali Świadków Jehowy?|Koncentracyjnych|d:1101993015|koncentracyjne;obozy koncentracyjne;koncentracyjny
 3|Co oznaczała niemiecka nazwa Bibelforscher, zakazana w Niemczech?|Badacze Pisma Świętego|d:1101993028|badacze biblii;badacz pisma świętego;badacze
 3|W którym miesiącu 1931 roku Świadkowie przyjęli w Columbus swoją nazwę?|Lipiec|d:1102014243|w lipcu;lipcu;lipca
 3|Ile razy imię Jehowa pojawiało się na stronie tytułowej angielskiej Strażnicy od marca 1939 roku?|Trzy|d:1102014243|3;trzy razy;trzykrotnie
-3|Jaki tytuł otrzymała Strażnica w 1939 roku? Strażnica Zwiastująca … Jehowy|Królestwo|d:1101993012|królestwo jehowy
-3|Jak brzmiałby po polsku tytuł leksykonu Aid to Bible Understanding z około 1970 roku? Pomoc do zrozumienia…|Biblii|d:1102014251|biblia
+3|Jaki pełny tytuł otrzymało w 1939 roku nasze główne czasopismo?|Strażnica Zwiastująca Królestwo Jehowy|d:1101993012|strażnica zwiastująca królestwo;strażnica zwiastująca królestwo boże;strażnica
+3|Jak brzmiałby po polsku tytuł leksykonu z około 1970 roku, pierwszej encyklopedii wydanej przez Świadków?|Pomoc do zrozumienia Biblii|d:1102014251|aid to bible understanding;pomoc w zrozumieniu biblii;pomoc do zrozumienia pisma świętego
 3|Ilu członków liczyło Ciało Kierownicze po powiększeniu w 1971 roku?|Jedenastu|d:1102014251|11;jedenaście
-3|Jak w latach 1919-1936 nazywano brata, który w zborze odpowiadał za głoszenie? … służby|Kierownik|d:1102014251|kierownik służby
+3|Jak w latach 1919-1936 nazywano brata, który w zborze odpowiadał za głoszenie?|Kierownik służby|d:1102014251|service director
 3|W którym roku skończyły się coroczne wybory starszych w zborach?|1932|d:1102014251|
 3|W jakim nordyckim kraju Strażnicę wydawał Kaarlo Harteva?|Finlandia|d:1102014251|w finlandii
 3|W którym roku w języku angielskim wydano Kurs Służby Teokratycznej?|1943|d:1102014247|
-3|Jaki tytuł nosiła broszura z 1932 roku zachęcająca rodziny do studiowania Biblii? Dom i…|Szczęście|d:1102014255|dom i szczęście
+3|Jaki tytuł nosiła broszura z 1932 roku zachęcająca rodziny do studiowania Biblii?|Dom i szczęście|d:1102014255|home and happiness
 3|W którym roku na całym świecie rozpoczęto kampanię zebrań publicznych?|1945|d:1102014255|
-3|Jak nazywano od 1895 roku grupowe studium prowadzone na podstawie książek Russella? Kółka…|Brzasku|d:1102014255|kółka brzasku;brzask
+3|Jak nazywano od 1895 roku grupowe studium prowadzone na podstawie książek Russella?|Kółka Brzasku|d:1102014255|kółko brzasku;dawn circles
 3|Jak później nazywał się biuletyn Instruktor, zanim powstała z niego Nasza Służba Królestwa?|Informator|d:1102014255|
-1|Jak Świadkowie Jehowy zwracają się do siebie nawzajem? Bracie i…|Siostro|d:1101993020|siostra
+1|Jak Świadkowie Jehowy zwracają się do siebie nawzajem?|Bracie i siostro|d:1101993020|brat i siostra;bracia i siostry;bracie siostro;siostro i bracie
 1|Jak nazywa się osobę, która głosi dobrą nowinę razem ze Świadkami Jehowy?|Głosiciel|d:1102014938|głosicielem;głosiciel królestwa
-2|Jak nazywa się osobę, która już głosi ze Świadkami, ale nie przyjęła jeszcze chrztu? … głosiciel|Nieochrzczony|d:1102014938|nieochrzczony głosiciel
+2|Jak nazywa się osobę, która już bierze udział w służbie ze Świadkami, ale nie przyjęła jeszcze chrztu?|Nieochrzczony głosiciel|d:1102014938|głosiciel nieochrzczony
 1|Jak nazywa się aplikacja mobilna Świadków Jehowy z Biblią i publikacjami?|JW Library|d:1102014937|jwlibrary;library
 1|Jak nazywa się telewizja internetowa Świadków Jehowy?|JW Broadcasting|d:1102012151|broadcasting;jwbroadcasting
 2|Jak nazywa się dziesiątą część dochodów, której w zborach Świadków Jehowy się nie pobiera?|Dziesięcina|d:1102012165|dziesięciny;dziesięcinę
 1|Jakie zimowe święto Badacze Pisma Świętego przestali obchodzić po 1926 roku?|Boże Narodzenie|d:1102014249|bożego narodzenia
 2|Jakie coroczne święto osobiste obchodzili w Biblii tylko faraon i Herod, a Świadkowie go nie obchodzą?|Urodziny|d:1102014249|urodzin
 2|Jakie święto Złoty Wiek nazwał pogańskim świętem wszczepionym do kościoła? Obchodzi się je na wiosnę.|Wielkanoc|d:1102014249|
-2|Jak nazywa się lutowe święto, o którym Złoty Wiek napisał, że jego pochodzenie wcale nie jest święte? Dzień Świętego…|Walentego|d:1102014249|walentynki;walenty
+2|Jak nazywa się lutowe święto, którego pochodzenie według Złotego Wieku nie ma nic wspólnego ze świętością?|Dzień Świętego Walentego|d:1102014249|walentynki;święto świętego walentego;świętego walentego
 2|Na czym według Świadków Jehowy umarł Jezus?|Pal|d:1102014249|na palu;palu;pal męki
 3|Jakie greckie słowo wiele Biblii tłumaczy jako krzyż?|Stauros|d:1102014249|staurós
 3|W jakim mieście odbyło się w 1928 roku zgromadzenie, na którym wykazano, że symbol krzyża i korony jest niestosowny?|Detroit|d:1102014249|w detroit
@@ -269,22 +269,22 @@
 3|W jakim kraju w 1903 roku otwarto drugie zagraniczne biuro oddziału?|Niemcy|d:1102014258|w niemczech
 3|W jakim kraju w 1904 roku otwarto trzecie zagraniczne biuro oddziału?|Australia|d:1102014258|w australii
 3|W którym roku powstała nazwa Sala Królestwa?|1935|d:1102014258|
-3|Jak nazywano budynek wzniesiony przez Badaczy Pisma Świętego w Mount Lookout? Kościół „Nowego…”|Światła|d:1102014258|światło;nowego światła
-3|W jakim stanie USA Badacze Pisma Świętego zbudowali w 1890 roku jeden z pierwszych budynków? Wirginia…|Zachodnia|d:1102014258|wirginia zachodnia;zachodniej
+3|Jak nazywano budynek wzniesiony przez Badaczy Pisma Świętego w Mount Lookout?|Kościół Nowego Światła|d:1102014258|nowe światło;new light church
+3|W jakim stanie USA Badacze Pisma Świętego zbudowali w 1890 roku jeden z pierwszych budynków?|Wirginia Zachodnia|d:1102014258|zachodnia wirginia;w wirginii zachodniej;west virginia
 3|Ile pięter miała drukarnia zbudowana w Brooklynie w 1927 roku?|Osiem|d:1102014258|8
 2|Jaka katastrofa dotknęła w 2011 roku Japonię, dokąd potem pojechali z pomocą ochotnicy?|Tsunami|d:1102014262|
 3|Jakiego greckiego słowa oznaczającego służbę Paweł użył też na określenie pomocy współwyznawcom?|Diakonia|d:1102014262|
 3|Kto razem z Saulem dostarczył pomoc z Antiochii starszym w Jerozolimie?|Barnabas|d:1102014262|
-1|Ile osób według Świadków Jehowy pójdzie do nieba, żeby panować z Chrystusem? Sto czterdzieści cztery…|Tysiące|d:1101993005|144000;tysięcy;tysiąc
+1|Ile osób według Świadków Jehowy pójdzie do nieba, żeby panować z Chrystusem?|Sto czterdzieści cztery tysiące|d:1101993005|144000;144 000;144 tysiące;144 tysięcy
 2|Jaką naukę o trzech osobach boskich odrzucają Świadkowie Jehowy?|Trójca|d:1101993012|o trójcy;trójcy;trójcę;nauka o trójcy
 2|Jak nazywa się Boża wojna, której oczekują Świadkowie Jehowy?|Armagedon|d:1101993008|armageddon;har magedon
 1|W co według Świadków Jehowy zmieni się ziemia pod rządami Królestwa Bożego?|Raj|d:1101993005|w raj
-2|Jakiego podziału nie było wśród chrześcijan w I wieku? Na duchownych i…|Laików|d:1101993004|laicy;laik;świeckich
+2|Na jakie dwie grupy nie dzielili się chrześcijanie w I wieku?|Na duchownych i laików|d:1101993004|duchowni i laicy;duchownych i laików;duchownych i świeckich;na duchownych i świeckich;laików i duchownych
 1|Jakie stanowisko zajmują Świadkowie Jehowy wobec polityki?|Neutralne|d:1101993012|neutralność;neutralni;neutralnie
-2|Ile lat miał Charles Russell w chwili śmierci? Sześćdziesiąt…|Cztery|d:1101993007|64;sześćdziesiąt cztery
+2|Ile lat miał Charles Russell w chwili śmierci?|Sześćdziesiąt cztery|d:1101993007|64;64 lata;sześćdziesiąt cztery lata
 3|W jakim mieście w Carnegie Hall odbyła się uroczystość pogrzebowa Charlesa Russella?|Pittsburgh|d:1101993007|pittsburg;w pittsburghu
-2|Jaka książka do studium z 1982 roku mówi o życiu na odnowionej ziemi? Będziesz mógł żyć wiecznie w … na ziemi|Raju|d:1101993010|raj
-3|Jaki tytuł miała książka z 1958 roku? Od raju utraconego do raju…|Odzyskanego|d:1101993009|odzyskany;raju odzyskanego
+2|Jaki tytuł ma książka do studium z 1982 roku mówiąca o przyszłości człowieka?|Będziesz mógł żyć wiecznie w raju na ziemi|d:1101993010|możesz żyć wiecznie w raju na ziemi;żyć wiecznie w raju na ziemi;będziesz mógł żyć wiecznie
+3|Jaki tytuł miała książka z 1958 roku?|Od raju utraconego do raju odzyskanego|d:1101993009|raj utracony;od utraconego do odzyskanego raju;raj odzyskany
 3|W jakim kraju mieszkał Świadek Martin Pötzinger, więziony w Dachau i Mauthausen?|Niemcy|d:1101993029|w niemczech
 3|Do jakiego najbardziej na północ wysuniętego stanu USA brat Day przez ponad 12 lat jeździł głosić?|Alaska|d:1101993028|na alaskę;alaskę
 3|Jak nazywała się łódź motorowa, z której Świadkowie głosili wzdłuż wybrzeży Norwegii?|Esther|d:1101993028|ester;estera
@@ -293,8 +293,8 @@
 3|Ile pieśni zawierał angielski śpiewnik z 1984 roku?|Dwieście dwadzieścia pięć|d:1101993019|225
 3|W jakim kraju Ameryki Południowej znajduje się stadion Pacaembu, gdzie w 1973 roku odbył się kongres Świadków?|Brazylia|d:1102014248|w brazylii
 1|Co zainteresowani mogą studiować ze Świadkami Jehowy?|Biblia|d:1102012153|biblię;pismo święte
-1|Kiedy w zborze wygłaszany jest wykład publiczny? W…|Weekend|d:1102012148|w weekend;niedzielę
-2|Jak nazywa się metodę głoszenia, podczas której Świadkowie pukają do ludzi? Od domu do…|Domu|d:1102012153|dom;od domu do domu;drzwi
+1|Kiedy w zborze wygłaszany jest wykład publiczny?|W weekend|d:1102012148|weekend;w weekendy;w niedzielę;niedziela;niedzielę
+2|Jak nazywa się metodę głoszenia, podczas której Świadkowie pukają do ludzi?|Od domu do domu|d:1102012153|głoszenie od domu do domu;służba od domu do domu;od drzwi do drzwi
 3|W pobliżu jakiego miasta w Teksasie Charles Russell zmarł w pociągu?|Pampa|d:1101993007|pampy
 3|W którym roku Minos Kokkinakis wygrał sprawę przed Europejskim Trybunałem Praw Człowieka?|1993|d:1102014252|
 3|Na jakiej greckiej wyspie mieszkał Świadek Manoussakis, który wynajął salę na zebrania?|Kreta|d:1102014254|na krecie

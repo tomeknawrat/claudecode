@@ -38,10 +38,10 @@ const saveSession = () => { tabStore.set(session); store.set('session', session)
 let session = tabStore.get() ?? store.get('session', null);
 if (session) session.tab = Boolean(tabStore.get());
 let error = '';
-let page = new URLSearchParams(location.search).get('hra') ? 'more' : 'home'; // home → more → kind → local / invite → cup
-let prefs = store.get('prefs', { difficulty: 'mix', time: 45 });
-if (![30, 45].includes(prefs.time)) prefs.time = 45; // dříve uložené volby
-let kidsPrefs = store.get('kidsPrefs', { time: 0 });
+let page = new URLSearchParams(location.search).get('hra') ? 'more' : 'home'; // home → solo / kids / watch / more → kind → local / invite → cup
+let prefs = store.get('settings', { difficulty: store.get('prefs', {}).difficulty ?? 'mix', time: 30 }); // „prefs“ mělo jiný výchozí čas
+let kidsPrefs = store.get('kidsSettings', { time: 60 });
+let folded = false; // sbalené výsledky
 let kids = false; // zakládá se dětská hra
 let sound = store.get('sound', true);
 
@@ -87,13 +87,14 @@ function receive(msg) {
   session = { code: msg.code, token: msg.token, watch: !msg.seated, tab: true };
   saveSession();
   if (msg.host || msg.mode === 'solo' || msg.mode === 'local') {
-    if (msg.kids) { kidsPrefs = { time: msg.settings.time }; store.set('kidsPrefs', kidsPrefs); } else { prefs = msg.settings; store.set('prefs', prefs); }
+    if (msg.kids) { kidsPrefs = { time: msg.settings.time }; store.set('kidsSettings', kidsPrefs); } else { prefs = msg.settings; store.set('settings', prefs); }
   }
   const path = gamePath(msg.code, msg.lang);
   if (location.search !== path) history.replaceState(history.state, '', path);
   if (msg.question && msg.question.id !== before?.question?.id) {
     store.set('seen', [...store.get('seen', []).filter((id) => id !== msg.question.id), msg.question.id].slice(-900));
   }
+  if (msg.phase !== 'over') folded = false;
   effects(before, msg);
   render();
 }
@@ -128,6 +129,8 @@ function playTune(file, fallback) {
   tune.play().catch((err) => { if (fallback && err.name !== 'AbortError') tone(fallback); });
 }
 function effects(a, b) {
+  // Přepnutí na jiný zápas není událost ve hře, jen umlkne ten předchozí.
+  if (a?.cup && b.cup && a.code === b.code && a.cup.round === b.cup.round && a.cup.match !== b.cup.match) { hush(); tune.pause(); $('#live').textContent = headline(b); return; }
   // V turnaji zní znělka jen na začátku prvního kola.
   const fresh = b.cup ? a?.phase === 'lobby' && b.phase !== 'lobby' : b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null);
   if (fresh) playTune(t.sounds.intro);
@@ -394,12 +397,17 @@ function startView() {
   const wrap = (body, foot = '') => `<div class="start">${bar}<div class="middle">${body}</div>${foot}</div>`;
   if (page === 'home') {
     return wrap(`<h1 class="logo"><b>Bible</b> Bee</h1>${err}
-      <div class="menu"><button class="big-btn" type="button" data-go="solo">${t.alone}</button><button class="big-btn" type="button" data-go="more">${t.together}</button><button class="big-btn kids" type="button" data-go="kids">${t.kids}</button></div>`, `<footer class="foot">${t.disclaimer}</footer>`);
+      <div class="menu"><button class="big-btn" type="button" data-go="solo">${t.training}</button><button class="big-btn" type="button" data-go="more">${t.together}</button><button class="big-btn kids" type="button" data-go="kids">${t.kids}</button><button class="big-btn dark" type="button" data-go="watch">${t.watch}</button></div>`, `<footer class="foot">${t.disclaimer}</footer>`);
   }
   const tag = kids ? `<p class="tag">${t.kids}</p>` : '';
   if (page === 'kids') {
     return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1>${tag}${err}
-      <div class="menu"><button class="big-btn" type="button" data-go="solo">${t.alone}</button><button class="big-btn" type="button" data-go="more">${t.together}</button></div>`);
+      <div class="menu"><button class="big-btn" type="button" data-go="solo">${t.training}</button><button class="big-btn" type="button" data-go="more">${t.together}</button></div>`);
+  }
+  const codeField = (code = '') => `<label class="field"><span>${t.gameCode}</span><input type="text" name="code" maxlength="4" value="${esc(code)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>`;
+  if (page === 'watch') {
+    return wrap(`<h1 class="say">${t.watch}</h1><form id="home" class="card join" autocomplete="off">${err}${codeField()}
+      <button class="btn" type="submit">${t.watch}</button></form>`);
   }
   if (page === 'solo') {
     return wrap(`${tag}<h1 class="say">${t.training}</h1>${err}<div class="card">
@@ -413,8 +421,8 @@ function startView() {
   }
   if (page === 'invite') {
     return wrap(`${tag}<h1 class="say">${t.what}</h1>${err}<div class="menu">
-      <button class="big-btn" type="button" data-go="cup">${t.cup}</button>
-      <button class="big-btn" type="button" data-do="create" data-mode="duel">${t.duo}<small>${t.ownDevice}</small></button></div>`);
+      <button class="big-btn" type="button" data-do="create" data-mode="duel">${t.duo}<small>${t.ownDevice}</small></button>
+      <button class="big-btn" type="button" data-go="cup">${t.many}<small>${t.cup}</small></button></div>`);
   }
   if (page === 'cup') {
     return wrap(`${tag}<h1 class="say">${t.cup}</h1>${err}<div class="menu">
@@ -431,9 +439,9 @@ function startView() {
   return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1>${tag}<form id="home" class="card" autocomplete="off">${err}${nameField()}
       ${invited ? '' : `<button class="btn" type="button" data-go="kind">${t.newGame}</button>`}
       <div class="join ${invited ? '' : 'or'}">
-        <label class="field"><span>${t.gameCode}</span><input type="text" name="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>
+        ${codeField(invited)}
         <button class="btn" type="submit">${t.join}</button>
-        <button class="btn plain" type="button" data-do="watch">${t.watch}</button></div>
+        ${invited ? `<button class="btn plain" type="button" data-do="watch">${t.watch}</button>` : ''}</div>
       ${invited ? `<button class="link" type="button" data-go="kind">${t.newGameInstead}</button>` : ''}</form>`);
 }
 
@@ -447,8 +455,8 @@ function lobbyView(s) {
   const link = `${location.origin}/${gamePath(s.code, s.lang)}`;
   const cup = s.mode === 'cup';
   const full = s.players.every((p) => p?.online);
-  const ready = cup ? s.players.filter((p) => p?.online).length >= 3 : full;
-  const status = s.me === null ? t.lobbyWatch : cup && !full ? t.lobbyCup : !ready ? t.lobbySecond : s.host ? '' : t.lobbyHost;
+  const ready = cup ? s.players.filter((p) => p?.online).length >= s.cup.min : full;
+  const status = s.me === null ? t.lobbyWatch : cup && !full ? t.lobbyCup(s.cup.min) : !ready ? t.lobbySecond : s.host ? '' : t.lobbyHost;
   return `<div class="lobby"><section>${s.kids ? `<p class="tag">${t.kids}</p>` : ''}
       <p class="muted">${t.gameCode}</p><p class="code">${s.code}</p>
       <div class="invite"><img class="qr" src="/qr.svg?t=${encodeURIComponent(link)}" alt="${t.qr}" width="176" height="176">
@@ -472,12 +480,20 @@ function matchList(s) {
   const list = c.matches.map((m, i) => `<li><span>${c.matches.length > 1 ? `<span class="muted">${roundName(c, i)}</span> ` : ''}${m.names.map((n, k) => (m.winner === k ? `<b>${esc(n)}</b>` : esc(n))).join(' – ')}${m.names.length < 2 ? ` – <span class="muted">${t.bye}</span>` : ''}</span>${m.winner !== null ? '' : c.canLook && i !== c.match ? `<button class="btn plain" type="button" data-look="${i}" aria-label="${esc(`${t.look}: ${m.names.join(' – ')}`)}">${t.look}</button>` : `<span class="muted">${t.playing}</span>`}</li>`);
   return `<ul class="bracket">${list.join('')}</ul>`;
 }
-const rankingView = (rows) => `<ol class="ranking">${rows.map((x) => `<li><b class="num">${x.place}.</b>${x.playing ? `<span class="muted">${t.thirdMatch}: ${t.playing}</span>` : `<span>${esc(x.name)}</span><span class="muted">${x.right}/${x.asked}</span>`}</li>`).join('')}</ol><p class="muted">${t.rankNote}</p>`;
+// Přepínač zápasů kola: kdo zrovna nehraje, může se kdykoli podívat na kterýkoli, i na dohraný.
+function switcher(s) {
+  const c = s.cup;
+  const list = c?.canLook ? c.matches.map((m, i) => [m, i]).filter(([m]) => m.names.length > 1) : [];
+  if (!list.some(([, i]) => i !== c.match)) return '';
+  return `<div class="switch" role="group" aria-label="${t.otherMatches}">${list.map(([m, i]) => `<button type="button" data-look="${i}" aria-pressed="${i === c.match}"><small>${roundName(c, i)}${m.winner === null ? ` · ${t.playing}` : ''}</small>${m.names.map((n, k) => (m.winner === k ? `<b>${esc(n)}</b>` : esc(n))).join(' – ')}</button>`).join('')}</div>`;
+}
+const rankingView = (rows) => `<ol class="ranking">${rows.map((x) => `<li><b class="num">${x.place}.</b>${x.playing ? `<span class="muted">${t.thirdMatch}: ${t.playing}</span>${state.cup.canLook && state.cup.match !== 1 ? `<button class="btn plain" type="button" data-look="1">${t.look}</button>` : ''}` : `<span>${esc(x.name)}</span><span class="muted">${x.right}/${x.asked}</span>`}</li>`).join('')}</ol><p class="muted">${t.rankNote}</p>`;
 function cupButtons(s) {
   const c = s.cup;
   if (!c) return '';
   return `${c.third === 'can' ? `<button class="btn" type="button" data-do="third">${t.playThird}</button>` : ''}${c.canClaim ? `<button class="btn plain" type="button" data-do="claim">${t.claim}</button>` : ''}`;
 }
+const advance = (c) => `<button class="btn" type="button" data-do="advance">${t.advance[`r${c.round / 2}`]}</button>`;
 function panelView(s) {
   const q = s.question;
   const say = `<p class="say">${esc(headline(s))}</p>`;
@@ -490,17 +506,16 @@ function panelView(s) {
       : gone >= 0 ? `<p class="muted">${esc(t.gone(s.players[gone]?.name ?? t.player, s.code))}</p>`
       : s.cup ? `<p class="muted">${roundName(s.cup, s.cup.match)}: ${s.players.map((p) => esc(p?.name)).join(' – ')}</p>`
       : '';
-    const c = s.cup;
-    const others = c?.canLook && c.matches.some((m, i) => m.winner === null && i !== c.match) ? `<details class="rules"><summary>${t.otherMatches}</summary>${matchList(s)}</details>` : '';
-    return `${say}${hint}${c?.third === 'wait' ? `<p class="muted">${t.thirdWait}</p>` : ''}${others}${row(cupButtons(s))}`;
+    return `${say}${hint}${s.cup?.third === 'wait' ? `<p class="muted">${t.thirdWait}</p>` : ''}${row(cupButtons(s))}`;
   }
   if (s.phase === 'over') {
-    const title = `<p class="answer">${esc(headline(s))}</p>`;
+    const title = `<div class="title"><p class="answer">${esc(headline(s))}</p><button type="button" data-do="fold" aria-expanded="${!folded}" aria-label="${folded ? t.unfold : t.fold}">${ICON.fold}</button></div>`;
+    if (folded) return `${title}${row(`${s.cup?.canAdvance ? advance(s.cup) : ''}${cupButtons(s)}`)}`;
     if (s.cup) {
       const c = s.cup;
       const next = `r${c.round / 2}`;
       const wait = c.round === 2 || c.canAdvance ? '' : c.roundDone ? t.waitAdvance[next] : t.waitRound;
-      return `${title}${c.ranking ? rankingView(c.ranking) : matchList(s)}${[wait, c.third === 'wait' ? t.thirdWait : ''].filter(Boolean).map((x) => `<p class="muted">${x}</p>`).join('')}${row(`${c.canAdvance ? `<button class="btn" type="button" data-do="advance">${t.advance[next]}</button>` : ''}${c.canAgain ? `<button class="btn" type="button" data-do="again">${t.newCup}</button>` : ''}${cupButtons(s)}${leave}`)}`;
+      return `${title}${c.ranking ? rankingView(c.ranking) : matchList(s)}${[wait, c.third === 'wait' ? t.thirdWait : ''].filter(Boolean).map((x) => `<p class="muted">${x}</p>`).join('')}${row(`${c.canAdvance ? advance(c) : ''}${c.canAgain ? `<button class="btn" type="button" data-do="again">${t.newCup}</button>` : ''}${cupButtons(s)}${leave}`)}`;
     }
     if (s.mode === 'solo') return `${title}<p>${t.score(s.right, s.asked)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.again}</button>${leave}`)}`}`;
     return `${title}<p>${t.matches(...s.wins)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.rematch}</button>${leave}`)}`}`;
@@ -525,15 +540,16 @@ const ICON = {
   on: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16.500 8.500a5 5 0 010 7M19 6a8.500 8.500 0 010 12"/></svg>',
   off: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM17 9.500l5 5M22 9.500l-5 5"/></svg>',
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>',
+  fold: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>',
   exit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H5v16h5M14 8l4 4-4 4M18 12H9"/></svg>',
 };
 function gameView(s) {
   const active = s.question && s.phase !== 'result' ? s.question.answering : s.phase === 'pick' ? s.turn : -1;
-  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online || p >= s.players.length ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? (s.cup ? t.bye : t.free))}</span>${s.mode === 'solo' || s.cup ? '' : `<span class="wins" aria-label="${t.wins}">${s.wins[p]}</span>`}</div>`;
+  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p && s.mode !== 'solo' ? 'on' : ''} ${s.players[p]?.online || p >= s.players.length ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? (s.cup ? t.bye : t.free))}</span>${s.mode === 'solo' || s.cup ? '' : `<span class="wins" aria-label="${t.wins}">${s.wins[p]}</span>`}</div>`;
   const asking = ['answer', 'steal', 'result'].includes(s.phase);
   return `<div class="game ${s.phase === 'over' ? 'over' : ''}"><header class="top ${s.mode === 'solo' ? 'solo' : ''}">${player(0)}
       <div class="tools"><button type="button" data-do="sound" aria-label="${sound ? t.soundOff : t.soundOn}">${sound ? ICON.on : ICON.off}</button><button type="button" data-do="leave" aria-label="${t.leaveGame}">${ICON.exit}</button></div>${s.mode === 'solo' ? '' : player(1)}</header>
-    <div class="stage">${boardSvg(s)}${asking ? bigHex(s) : ''}<section class="panel">${panelView(s)}</section></div></div>`;
+    <div class="stage">${boardSvg(s)}${asking ? bigHex(s) : ''}<section class="panel">${switcher(s)}${panelView(s)}</section></div></div>`;
 }
 
 let shown = '';
@@ -549,13 +565,15 @@ function render() {
   const draftOf = $('#reply')?.dataset.q;
   const open = $('details[open]');
   const focus = document.activeElement?.dataset;
-  const key = focus?.set ? `[data-set="${focus.set}"][data-value="${focus.value}"]` : focus?.cell ? `[data-cell="${focus.cell}"]` : null;
+  const strip = $('.switch')?.scrollLeft;
+  const key = focus?.set ? `[data-set="${focus.set}"][data-value="${focus.value}"]` : focus?.look ? `[data-look="${focus.look}"]` : focus?.do === 'fold' ? '[data-do="fold"]' : focus?.cell ? `[data-cell="${focus.cell}"]` : null;
   app.innerHTML = view;
   shown = view;
   shownPage = page;
+  if (strip) { const now = $('.switch'); if (now) now.scrollLeft = strip; }
   const fields = $('#home, #local')?.elements;
   if (fields) for (const [key, value] of typed) fields[key].value = value;
-  const now = `${page}/${state?.code}/${state?.phase}/${state?.question?.id}`;
+  const now = `${page}/${state?.code}/${state?.phase}/${state?.question?.id}/${state?.cup?.match}`;
   if (now !== screen) window.scrollTo(0, 0);
   else if (open) $('details')?.setAttribute('open', '');
   screen = now;
@@ -639,6 +657,7 @@ addEventListener('popstate', () => {
   render();
 });
 const ACTIONS = {
+  fold: () => { folded = !folded; render(); },
   rules: () => $('#rules', document).showModal(),
   solo: () => create('solo'),
   create: (button) => create(button.dataset.mode, { size: Number(button.dataset.size) }),
@@ -698,8 +717,8 @@ function activate(target) {
   if (look) return send({ type: 'look', match: Number(look) });
   if (action) ACTIONS[action](el);
   else if (yes) answer(yes === '1');
-  else if (set && !state && kids) { kidsPrefs = { time: Number(value) }; store.set('kidsPrefs', kidsPrefs); render(); }
-  else if (set && !state) { prefs = { ...prefs, [set]: set === 'time' ? Number(value) : value }; store.set('prefs', prefs); render(); }
+  else if (set && !state && kids) { kidsPrefs = { time: Number(value) }; store.set('kidsSettings', kidsPrefs); render(); }
+  else if (set && !state) { prefs = { ...prefs, [set]: set === 'time' ? Number(value) : value }; store.set('settings', prefs); render(); }
   else if (set) send({ type: 'settings', [set]: set === 'time' ? Number(value) : value });
   else if (cell) send({ type: 'pick', cell: Number(cell) });
 }
@@ -722,7 +741,7 @@ for (const type of ['input', 'pointerdown']) app.addEventListener(type, (e) => {
 $('#rules', document).addEventListener('click', (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }); // klepnutí mimo okno
 app.addEventListener('submit', (e) => {
   e.preventDefault();
-  if (e.target.id === 'home') enter(false);
+  if (e.target.id === 'home') enter(page === 'watch');
   else if (e.target.id === 'local') { saveNames(); create('local', { name2: store.get('name2', '') }); }
   else if (e.target.id === 'reply') {
     submitAnswer();

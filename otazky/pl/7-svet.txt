@@ -60,15 +60,15 @@
 2|Jakie mocarstwo światowe zburzyło Jerozolimę w 70 roku n.e.?|Rzym|d:1001061229|rzymianie;imperium rzymskie;cesarstwo rzymskie
 3|Który władca grecki podbił Persję w 331 roku p.n.e.?|Aleksander Wielki|d:1001061229|aleksander;aleksander macedoński
 2|Co dosłownie znaczą tytuły Mesjasz i Chrystus?|Pomazaniec|d:1001061175|namaszczony;pomazany;boży pomazaniec
-2|Od kogo według Psalmu 121 przychodzi pomoc? Od…|Jehowy|19:121:2|jehowa;boga;bóg
+2|Od kogo według Psalmu 121 przychodzi pomoc?|Od Jehowy|19:121:2|jehowa;jehowy;od boga;boga;bóg
 2|Jakie zwierzę według Psalmu 42 pragnie strumieni wody?|Łania|19:42:1|jeleń;sarna
 2|Co według Psalmu 37:11 posiądą potulni?|Ziemię|19:37:11|ziemia
 2|Kto według Psalmu 14 mówi w sercu: „Nie ma Jehowy”?|Głupi|19:14:1|głupiec;nierozumny;głupcy
-1|Czym według Przysłów 3:5 mamy ufać Jehowie? Całym…|Sercem|20:3:5|serce;całym sercem
-2|Czym według Księgi Przysłów jest radosne serce? Dobrym…|Lekarstwem|20:17:22|lekarstwo;lek;lekiem
+1|Czym według Przysłów 3:5 mamy ufać Jehowie?|Całym sercem|20:3:5|z całego serca;sercem;serce
+2|Czym według Księgi Przysłów jest radosne serce?|Dobrym lekarstwem|20:17:22|dobre lekarstwo;lekarstwem;lekarstwo;dobrym lekiem;dobry lek;lek
 3|Która księga mówi: „Wszystko ma swój czas”?|Kaznodziei|21:3:1|księga kaznodziei;kaznodzieja;kohelet;koheleta;eklezjastesa
-2|Czego według Księgi Kaznodziei nie da się szybko rozerwać? Potrójnego…|Sznura|21:4:12|sznur;powrozu;powróz;sznurka;liny
-3|Jak opisuje siebie Szulamitka w Pieśni nad Pieśniami? „Jestem tylko polnym…”|Kwiatkiem|22:2:1|kwiatek;kwiat;kwiatem;polnym kwiatkiem
+2|Czego według Księgi Kaznodziei nie da się szybko rozerwać?|Potrójnego sznura|21:4:12|potrójny sznur;potrójnego powrozu;potrójny powróz;potrójnej liny
+3|Do czego przyrównuje się Szulamitka w Pieśni nad Pieśniami?|Do polnego kwiatka|22:2:1|polny kwiatek;polny kwiat;do polnego kwiatu;polnym kwiatkiem;kwiatek;kwiat
 2|Co według Księgi Hioba Bóg zawiesza „na niczym”?|Ziemia|18:26:7|ziemię
 3|Jakie potężne zwierzę z Księgi Hioba je trawę jak byk?|Behemot|18:40:15|hipopotam
 2|Która księga biblijna następuje po Ewangelii według Jana?|Dzieje Apostolskie|d:1001061171|dzieje

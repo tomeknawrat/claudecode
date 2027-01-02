@@ -194,10 +194,10 @@ function startView() {
   const invited = new URLSearchParams(location.search).get('hra')?.toUpperCase().slice(0, 4) ?? '';
   return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1><form id="home" class="card" autocomplete="off">${err}${nameField()}
       ${invited ? '' : '<button class="btn" type="button" data-go="kind">Založit novou hru</button>'}
-      <div class="${invited ? '' : 'or'}"><div class="join">
+      <div class="join ${invited ? '' : 'or'}">
         <label class="field"><span>Kód hry</span><input type="text" name="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>
-        <button class="btn ${invited ? '' : 'plain'}" type="submit">Připojit se</button></div></div>
-      <button class="link" type="button" data-do="watch">Jen sledovat hru s tímto kódem, třeba na televizi</button>
+        <button class="btn ${invited ? '' : 'plain'}" type="submit">Připojit se do hry</button>
+        <button class="btn plain" type="button" data-do="watch">Sledovat hru</button></div>
       ${invited ? '<button class="link" type="button" data-go="kind">Založit raději novou hru</button>' : ''}</form>`);
 }
 

@@ -48,7 +48,7 @@ input[type=text]:focus { outline: none; border-color: var(--wax); }
 .big-btn small { display: block; margin-top: .2rem; font-size: 1rem; font-weight: 400; }
 .middle .error { padding: .6rem .9rem; border-radius: .6rem; background: #4a1622; }
 .card { display: grid; gap: 1.1rem; width: 100%; padding: 1.25rem; border-radius: .9rem; background: var(--deep2); }
-.join { display: grid; grid-template-columns: 1fr auto; gap: .6rem; align-items: end; }
+.join { display: grid; gap: 1.1rem; }
 .join input { text-transform: uppercase; letter-spacing: .25em; font-weight: 900; }
 .or { border-top: 2px solid var(--line); padding-top: 1.1rem; }
 .link { background: none; border: 0; padding: .5rem 0; text-decoration: underline; text-underline-offset: .2em; color: var(--wax-hi); justify-self: start; text-align: left; }

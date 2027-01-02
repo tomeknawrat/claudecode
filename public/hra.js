@@ -77,7 +77,7 @@ function receive(msg) {
 /* ---------- Zvuky ---------- */
 let audio;
 function tone(notes) {
-  if (!sound) return;
+  if (!sound || rec) return; // do mikrofonu se nepípá
   try {
     audio ??= new AudioContext();
     audio.resume();
@@ -104,13 +104,13 @@ function playTune(file, fallback) {
   tune.play().catch((err) => { if (fallback && err.name !== 'AbortError') tone(fallback); });
 }
 function effects(a, b) {
-  if (b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null)) playTune('znelka');
+  if (b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null)) playTune('uvod');
   else if (a?.phase !== b.phase && b.phase !== 'over') tune.pause();
   if (!a) return;
   const tries = b.question?.attempts ?? [];
   const last = tries.at(-1);
   const judged = a.question && a.question.id === b.question?.id && tries.length > a.question.attempts.length && last.text !== null;
-  if (sound && judged && (b.lines || canSpeak())) { sayVerdict(last.ok); $('#live').textContent = headline(b); return; }
+  if (sound && judged) { sayVerdict(last.ok); $('#live').textContent = headline(b); return; }
   if (a.phase !== b.phase) {
     if (b.phase === 'answer') tone([[440, 0, .15], [587, .1, .2]]);
     if (b.phase === 'steal') tone([[220, 0, .3]]);
@@ -180,8 +180,7 @@ function headline(s) {
 }
 
 /* ---------- Čtení nahlas ---------- */
-// Nahrávka z /hlas/, a kde chybí, český hlas zařízení. Volba platí jen pro tohle zařízení.
-const synth = window.speechSynthesis;
+// Nahrávky z /hlas/; otázka bez nahrávky se nečte. Volba platí jen pro tohle zařízení.
 const track = new Audio(); // jediný prvek: iPhone ho odemkne prvním klepnutím
 let reading = store.get('reading', false);
 let readId = null; // naposledy přečtená otázka
@@ -199,43 +198,29 @@ function tellReady() {
   send({ type: 'ready', key });
 }
 let blocked = null; // otázka, kterou prohlížeč před prvním klepnutím nepustil
-const czech = () => synth.getVoices().filter((v) => /^cs/i.test(v.lang));
-const canSpeak = () => Boolean(synth) && (synth.getVoices().length === 0 || czech().length > 0);
-function speak(text) {
-  const run = readRun;
-  if (!canSpeak()) return readDone(run);
-  const u = new SpeechSynthesisUtterance(text.replaceAll('…', '.').replaceAll('n. l.', 'našeho letopočtu'));
-  u.lang = 'cs-CZ';
-  u.rate = .95;
-  const voice = czech().find((v) => v.localService) ?? czech()[0];
-  if (voice) u.voice = voice;
-  u.onend = u.onerror = () => readDone(run);
-  synth.speak(u);
-  setTimeout(() => readDone(run), 4000 + text.length * 110); // některé telefony konec řeči neohlásí
-}
 let verdict = false; // zní hláška o správnosti
-function hush() { readRun++; busy = false; verdict = false; track.pause(); synth?.cancel(); }
+function hush() { readRun++; busy = false; verdict = false; track.pause(); }
 function unlockVoice() {
   unlocked = true;
   if (blocked !== null && blocked === state?.question?.id) { readId = null; return readQuestion(); } // dočte zamlčenou otázku
   track.src = '/hlas/ticho.mp3';
   track.play().catch(() => {});
-  synth?.speak(new SpeechSynthesisUtterance(''));
 }
-// Hláška moderátora; dokud není namluvená v /zvuky/, řekne ji hlas zařízení.
-const LINES = { ano: 'Ano, správně!', ne: 'Ne, tohle není správná odpověď.' };
+// Hláška moderátora; po „Ano, správná odpověď.“ odpověď zopakuje, pokud je namluvená.
 function sayVerdict(ok) {
-  const line = ok ? 'ano' : 'ne';
   hush();
   busy = verdict = true;
   const run = readRun;
-  if (!state.lines) return speak(LINES[line]);
-  track.onended = () => readDone(run);
-  track.src = `/zvuky/${line}.mp3`;
-  track.play().catch((err) => {
+  const files = [`/zvuky/${ok ? 'spravne' : 'spatne'}.mp3`];
+  if (ok && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
+  const play = () => {
     if (run !== readRun) return;
-    if (err.name === 'NotSupportedError') speak(LINES[line]); else readDone(run);
-  });
+    if (!files.length) return readDone(run);
+    track.src = files.shift();
+    track.play().catch(() => readDone(run));
+  };
+  track.onended = play;
+  play();
 }
 function readQuestion() {
   if (!reading) return;
@@ -244,24 +229,23 @@ function readQuestion() {
   if (asked.id === readId) return;
   readId = asked.id;
   hush();
+  if (!asked.voice) return;
   busy = true;
   const run = readRun;
   track.onended = () => readDone(run);
-  if (!asked.voice) return speak(asked.text);
   track.src = `/hlas/${asked.id}.mp3`;
   track.play().catch((err) => {
-    if (err.name === 'NotAllowedError') { blocked = asked.id; unlocked = false; readDone(run); }
-    // Přerušení další otázkou není chyba; při výpadku nahrávky zaskočí hlas zařízení.
-    if (err.name !== 'AbortError' && err.name !== 'NotAllowedError' && readId === asked.id) speak(asked.text);
+    if (err.name === 'NotAllowedError') { blocked = asked.id; unlocked = false; }
+    readDone(run); // přerušení další otázkou už má jiné pořadí
   });
 }
-synth?.addEventListener?.('voiceschanged', () => render());
 
 /* ---------- Odpověď hlasem ---------- */
-// Řeč rozpoznává prohlížeč. Po zapnutí se mikrofon otevře sám, jakmile je hráč na řadě a otázka je dočtená.
+// Řeč rozpoznává prohlížeč. Po zapnutí se mikrofon otevře sám, jakmile je hráč na řadě a nahrávka dohrála,
+// a poslouchá, dokud neodpoví: když ho prohlížeč po chvíli ticha vypne, hned se pustí znovu.
 const Recognition = window.SpeechRecognition ?? window.webkitSpeechRecognition;
 let talking = store.get('talking', false);
-let rec = null;
+let rec = null; // { key, engine, ready, text, fails }
 let turnKey = null;
 let note = '';
 let heard = null; // { text, others } čekající na odeslání
@@ -272,11 +256,11 @@ function paintMic() {
   const button = $('.mic');
   if (!button) return;
   button.setAttribute('aria-pressed', String(Boolean(rec)));
-  $('span', button).textContent = rec ? 'Poslouchám…' : 'Odpovědět hlasem';
+  $('span', button).textContent = rec ? (rec.ready ? 'Poslouchám…' : 'Zapínám mikrofon…') : 'Odpovědět hlasem';
   $('.note').textContent = note;
 }
 function dropHeard() { clearTimeout(sendTimer); heard = null; }
-function stopListening() { const r = rec; rec = null; r?.abort(); }
+function stopListening() { const s = rec; rec = null; s?.engine?.abort(); }
 function voiceTurn() {
   const key = myTurn();
   if (key !== turnKey) {
@@ -290,62 +274,77 @@ function voiceTurn() {
 function autoListen() { if (talking && Recognition && myTurn() && !rec && !heard) listen(); }
 function listen() {
   hush(); tellReady(); tune.pause(); ticking.pause(); dropHeard(); stopListening();
+  audio?.suspend(); // iPhone jinak mikrofonu zvuk nepustí
   note = '';
-  const r = new Recognition();
-  const key = myTurn();
-  let last = '';
-  let done = false;
-  r.lang = 'cs-CZ'; r.interimResults = true; r.maxAlternatives = 5; r.continuous = false;
+  rec = { key: myTurn(), engine: null, ready: false, text: '', fails: 0 };
+  startEngine(rec);
+  paintMic();
+}
+function startEngine(s) {
+  if (rec !== s) return;
+  const r = s.engine = new Recognition();
+  const began = performance.now();
+  let fatal = '';
+  const current = () => rec === s && s.engine === r && s.key === myTurn();
+  r.lang = 'cs-CZ'; r.interimResults = true; r.maxAlternatives = 5; r.continuous = true;
+  r.onstart = r.onaudiostart = () => { if (current() && !s.ready) { s.ready = true; paintMic(); } };
   r.onresult = (e) => {
-    if (rec !== r || key !== myTurn()) return;
+    if (!current()) return;
     const results = [...e.results];
-    last = results.map((x) => x[0].transcript).join(' ').trim();
-    const input = $('#reply input');
-    if (input) input.value = clean(last);
-    if (results.every((x) => x.isFinal) && last) {
-      done = true;
-      stopListening();
-      understood(last, results.length === 1 ? [...results[0]].map((a) => a.transcript) : []);
-    }
+    // Android v dalším výsledku opakuje i předchozí slova, ostatní jen přidávají.
+    const text = results.map((x) => x[0].transcript.trim()).filter(Boolean)
+      .reduce((all, t) => (t.toLowerCase().startsWith(all.toLowerCase()) ? t : `${all} ${t}`), '');
+    if (!text) return;
+    understood(text, results.length === 1 ? [...results[0]].map((a) => a.transcript) : [], text !== s.text);
+    s.text = text;
   };
   r.onerror = (e) => {
-    if (rec !== r) return;
-    if (e.error === 'not-allowed') note = 'Mikrofon není povolený. Klepněte znovu a povolte ho, nebo odpověď napište.';
-    else if (e.error === 'service-not-allowed' || e.error === 'language-not-supported') note = KEYBOARD;
-    else if (e.error === 'network') note = 'Rozpoznávání řeči se nepřipojilo. Zkuste to znovu, nebo odpověď napište.';
+    if (e.error === 'not-allowed') fatal = 'Mikrofon není povolený. Klepněte znovu a povolte ho, nebo odpověď napište.';
+    else if (e.error === 'service-not-allowed' || e.error === 'language-not-supported') fatal = KEYBOARD;
+    else if (e.error === 'audio-capture') fatal = 'Mikrofon se nepodařilo zapnout. Klepněte a zkuste to znovu.';
+    else if (e.error === 'network') fatal = 'Rozpoznávání řeči se nepřipojilo. Zkuste to znovu, nebo odpověď napište.';
   };
   r.onend = () => {
-    if (rec !== r || done) return;
-    rec = null;
-    if (last && key === myTurn()) understood(last, []);
-    else note ||= 'Nic jsem neslyšel. Klepněte a zkuste to znovu.';
+    if (!current()) return;
+    if (performance.now() - began < 500) s.fails++; else s.fails = 0;
+    if (!fatal && s.fails > 3) fatal = 'Mikrofon se nepodařilo zapnout. Klepněte a zkuste to znovu.';
+    if (fatal) { rec = null; note = fatal; return paintMic(); }
+    if (heard) return; // odpověď je v poli a za okamžik odejde
+    s.ready = false; s.text = '';
+    setTimeout(startEngine, 100 + s.fails * 200, s);
     paintMic();
   };
-  rec = r;
   try { r.start(); } catch { rec = null; note = KEYBOARD; }
-  paintMic();
 }
 // „Byl to Noe.“ → „Noe“
 const clean = (text) => text.replace(/[.,!?]+$/, '').replace(/^(?:(?:myslím,? )?že )?(?:(?:je|byl[aoiy]?|jsou) to|to (?:je|byl[aoiy]?|jsou)|jmenoval[ao]? se) (?=\S)/i, '').trim();
-function understood(raw, others) {
+// Co je slyšet, se hned píše do pole; odešle se to, až se text chvíli nemění.
+function understood(raw, others, changed) {
   const text = clean(raw);
-  if (/^(ne ?v[ií]m|pas|dál)$/i.test(text)) return answer(null);
-  if (state.question.yesno) {
+  if (!text) return;
+  const input = $('#reply input');
+  if (input) input.value = text;
+  let wait = 1500;
+  let act = submitAnswer;
+  note = 'Odešlu, jakmile domluvíte. Klepnutím do pole odpověď opravíte.';
+  if (/^(ne ?v[ií]m|pas|dál)$/i.test(text)) { wait = 800; act = () => answer(null); }
+  else if (state.question.yesno) {
     const words = text.toLowerCase().split(/[\s,.]+/);
     const yes = words.some((w) => ['ano', 'jo', 'jasně'].includes(w));
     const no = words.includes('ne');
-    if (yes !== no) return answer(yes);
-    note = `Slyšel jsem „${text}“. Řekněte ano, nebo ne.`;
-    return paintMic();
+    wait = 800; // „ne“ může být začátek „nevím“
+    note = `Slyším: ${text}`;
+    act = yes !== no ? () => answer(yes) : () => { listen(); note = `Slyšel jsem „${text}“. Řekněte ano, nebo ne.`; paintMic(); };
   }
-  const input = $('#reply input');
-  if (input) input.value = text;
   heard = { text, others: others.map(clean) };
-  note = 'Odesílám… Klepnutím do pole odpověď opravíte.';
-  sendTimer = setTimeout(submitAnswer, 1500);
+  if (changed) {
+    clearTimeout(sendTimer);
+    sendTimer = setTimeout(() => { if (act !== submitAnswer) dropHeard(); stopListening(); act(); paintMic(); }, wait);
+  }
   paintMic();
 }
 function submitAnswer() {
+  stopListening();
   const text = $('#reply input')?.value.trim();
   const others = heard?.text === text ? heard.others : undefined;
   dropHeard();
@@ -354,10 +353,11 @@ function submitAnswer() {
 
 /* ---------- Obrazovky ---------- */
 const nameField = () => `<label class="field"><span>Vaše jméno</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>`;
+const LANGS = ['CS']; // další jazykové verze přibudou sem
 function startView() {
   const err = error ? `<p class="error" role="alert">${esc(error)}</p>` : '';
   const back = page === 'home' ? '<button class="wide" type="button" data-do="rules" aria-haspopup="dialog">Pravidla hry</button>' : `<button type="button" data-do="back" aria-label="Zpět">${ICON.back}</button>`;
-  const bar = `<div class="tools bar">${back}<button type="button" data-do="sound" aria-label="${sound ? 'Vypnout zvuk' : 'Zapnout zvuk'}">${sound ? ICON.on : ICON.off}</button></div>`;
+  const bar = `<div class="tools bar">${back}<select class="lang" aria-label="Jazyk">${LANGS.map((l) => `<option>${l}</option>`).join('')}</select></div>`;
   const wrap = (body, foot = '') => `<div class="start">${bar}<div class="middle">${body}</div>${foot}</div>`;
   if (page === 'home') {
     return wrap(`<h1 class="logo"><b>Bible</b> Bee</h1>${err}
@@ -464,7 +464,7 @@ function panelView(s) {
     if (s.mode === 'solo') return `${title}<p>Správně ${s.right} z ${s.asked} otázek.</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Hrát znovu</button>${leave}`)}`}`;
     return `${title}<p>Všechny tři strany jsou spojené. Stav zápasů: ${s.wins[0]}:${s.wins[1]}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Odveta</button>${leave}`)}`}`;
   }
-  const read = s.phase === 'result' || !(q.voice || canSpeak()) ? '' : `<button class="read" type="button" data-do="read" aria-pressed="${reading}" aria-label="Číst otázky nahlas">${ICON.talk}Číst</button>`;
+  const read = s.phase === 'result' || !q.voice ? '' : `<button class="read" type="button" data-do="read" aria-pressed="${reading}" aria-label="Číst otázky nahlas">${ICON.talk}Číst</button>`;
   const body = `<div class="ask"><h2 class="question">${esc(q.text)}</h2>${read}</div>`;
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
@@ -574,7 +574,7 @@ function fit() {
 fit();
 
 /* ---------- Ovládání ---------- */
-const answer = (value) => send({ type: 'answer', question: state.question.id, value });
+const answer = (value) => { stopListening(); send({ type: 'answer', question: state.question.id, value }); };
 const saveNames = () => {
   for (const key of ['name', 'name2']) { const field = $('#home, #local')?.elements[key]; if (field) store.set(key, field.value.trim()); }
 };
@@ -649,7 +649,7 @@ function activate(target) {
   const el = target.closest('[data-do],[data-go],[data-look],[data-set],[data-yes],.hex.can');
   if (!el) return;
   // iPhone dovolí mluvit až po prvním klepnutí.
-  if (reading && !unlocked && target.closest('[data-do=read]') === null) unlockVoice();
+  if ((reading || sound) && !unlocked && target.closest('[data-do=read]') === null) unlockVoice();
   if (sound && !tuneReady) { tuneReady = true; for (const el of [tune, ticking]) { el.src = '/hlas/ticho.mp3'; el.play().catch(() => {}); } }
   const { do: action, go: to, look, set, value, yes, cell } = el.dataset;
   if (to) return go(to);

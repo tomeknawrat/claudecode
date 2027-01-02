@@ -111,6 +111,7 @@ legend { font-weight: 700; padding: 0; margin-bottom: .5rem; }
 .tools button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: .5rem; background: linear-gradient(#fff 55%, #cfd2d6); color: #1b2733; }
 .tools .wide { width: auto; padding: 0 1rem; font-weight: 700; }
 .tools svg { display: block; width: 1.5rem; height: 1.5rem; }
+.lang { height: 2.75rem; padding: 0 .7rem; border: 0; border-radius: .5rem; background: linear-gradient(#fff 55%, #cfd2d6); color: #1b2733; font: inherit; font-weight: 700; }
 .stage { grid-row: 2; display: grid; grid-template: minmax(7.5rem, var(--bh)) auto / minmax(0, 1fr); gap: .8rem; align-content: start; justify-items: center; }
 .board { grid-area: 1 / 1; height: var(--bh); max-width: 100%; display: block; }
 .hex path { fill: url(#f-free); stroke: #aeb4ba; stroke-width: 2.5; }

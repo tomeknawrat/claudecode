@@ -2,7 +2,6 @@
 // Režimy: solo (trénink), local (dva na jednom zařízení), duel (dva po síti), cup (čtyři hráči, dvě semifinále a finále).
 import { randomUUID, randomInt } from 'node:crypto';
 import { Game } from './game.js';
-import { LINES_RECORDED } from './questions.js';
 
 const LETTERS = 'ABCDEFGHJKLMNPRSTUVXYZ'; // bez snadno zaměnitelných znaků
 const READING = 20_000; // nejdéle tak dlouho se s odpočtem čeká na dočtení otázky
@@ -242,7 +241,7 @@ export class Room {
       const inMatch = match.seats.indexOf(slot);
       const me = lobby ? (slot < 0 ? null : slot) : inMatch < 0 ? null : inMatch;
       socket.send(JSON.stringify({
-        type: 'state', mode: this.mode, kids: this.kids, lines: LINES_RECORDED, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
+        type: 'state', mode: this.mode, kids: this.kids, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
         players: lobby ? this.players.map(person) : match.seats.map((s) => person(this.players[s])),
         host: slot >= 0 && slot === host, watchers: this.watchers.size,
         remaining: match.deadline ? Math.max(0, match.deadline - Date.now()) : null,

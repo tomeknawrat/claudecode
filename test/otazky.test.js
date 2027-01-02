@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { OPEN, YESNO, TOPICS, VOICED } from '../server/questions.js';
+import { OPEN, YESNO, TOPICS, VOICED, ANSWERS_VOICED, hash } from '../server/questions.js';
 import { isCorrect, initials, normalize } from '../server/answers.js';
 
 const find = (answer) => OPEN.find((q) => q.answer === answer);
@@ -62,4 +62,9 @@ test('číslo napsané číslicí', () => {
   const q = (answer) => ({ accept: [answer] });
   for (const [a, g] of [['Tři', '3'], ['Třikrát', '3krát'], ['Třikrát', '3 x'], ['Tisíc', '1000'], ['Dvě', '2']]) assert.ok(isCorrect(q(a), g), `${a} ${g}`);
   assert.equal(isCorrect(q('Tři'), '4'), false); assert.equal(isCorrect(q('Třikrát'), '3'), false);
+});
+
+test('každá namluvená odpověď patří k nějaké otázce', () => {
+  const known = new Set(OPEN.map((q) => hash(q.answer)));
+  for (const id of ANSWERS_VOICED) assert.ok(known.has(id), `odpovedi/${id}.mp3 nemá otázku`);
 });

@@ -30,11 +30,11 @@ npm test
 
 ## Čtení nahlas
 
-Nahrávky otázek jsou v `public/hlas/<id>.mp3` (hlas Zazy z ElevenLabs, jen pro nekomerční použití). Otázku bez nahrávky přečte český hlas zařízení. Id závisí na znění: po přepsání otázky test ohlásí osiřelou nahrávku, kterou je potřeba smazat a případně namluvit znovu.
+Nahrávky otázek jsou v `public/hlas/<id>.mp3` (hlas Zazy z ElevenLabs, jen pro nekomerční použití). Otázka bez nahrávky se nečte a tlačítko Číst u ní není. Id závisí na znění: po přepsání otázky test ohlásí osiřelou nahrávku, kterou je potřeba smazat a případně namluvit znovu.
 
 ## Zvuky a hlas
 
-Znělky a tikání v `public/zvuky/` jsou vlastní. Hlášky „Ano, správně!“ a „Ne, tohle není správná odpověď.“ se přehrají z `ano.mp3` a `ne.mp3`, a dokud tam nejsou, řekne je hlas zařízení. Když některé zařízení otázku předčítá, server spustí odpočet až po dočtení (nejpozději po 20 s). Odpovědi hlasem rozpoznává prohlížeč.
+Znělky a tikání v `public/zvuky/` jsou vlastní, uvítání v `uvod.mp3` a hlášky `spravne.mp3` a `spatne.mp3` mluví Zazy. Po správné odpovědi zazní i ta odpověď, pokud je v `public/odpovedi/`. Zvuky prohlížeč drží den v paměti, změněný soubor proto přejmenujte. Když některé zařízení otázku předčítá, server spustí odpočet až po dočtení (nejpozději po 20 s). Odpovědi hlasem rozpoznává prohlížeč.
 
 ## Úprava otázek
 

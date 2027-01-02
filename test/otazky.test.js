@@ -53,7 +53,7 @@ test('toleruje diakritiku a překlepy, ne jiné jméno', () => {
 test('iniciály', () => {
   assert.deepEqual(initials('Chilkijáš'), ['Ch']);
   assert.deepEqual(initials('Jan Křtitel'), ['J', 'K']);
-  assert.deepEqual(initials('Ebed-melek'), ['E', 'M']);
+  assert.deepEqual(initials('Ebed-melek'), ['E', '-M']);
   assert.deepEqual(initials('Kázání na hoře'), ['K', 'n', 'H']);
 });
 
@@ -101,5 +101,6 @@ test('norské odpovědi: æ, ø, å, překlepy a čísla', () => {
   for (const [a, g] of [['Seksten', 'sytten'], ['Tre ganger', 'to ganger'], ['Førti', '50'], ['Førti', 'femti']]) assert.equal(isCorrect(q(a), g), false, `${a} ${g}`);
   assert.ok(isCorrect(norsk('Moses'), 'mosés'));
   assert.deepEqual(initials('Christian', 'no'), ['C']); assert.deepEqual(initials('Og', 'no'), ['O']);
+  assert.deepEqual(initials('Jw.org'), ['J', '.O']); assert.deepEqual(initials('St. Petersburg', 'en'), ['S', 'P']); assert.deepEqual(initials('Slovo – dar'), ['S', '–D']);
   assert.deepEqual(initials('Rudé moře'), ['R', 'M']); assert.deepEqual(initials('Ve vlaku'), ['v', 'V']); assert.deepEqual(initials('Ark of the covenant', 'en'), ['A', 'o', 't', 'C']); assert.deepEqual(initials('The Watchtower', 'en'), ['T', 'W']);
 });

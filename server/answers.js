@@ -101,10 +101,14 @@ const SMALL = Object.fromEntries(Object.entries({
   sk: 'a i k ku na nad nado o od odo po pod pre pred pri s so u v vo z za zo do bez medzi cez aby ale alebo než že',
 }).map(([lang, words]) => [lang, new Set(words.split(' '))]));
 export function initials(answer, lang = 'cs') {
-  const words = answer.split(/[\s\-.]+/).filter(Boolean);
+  // Spojovník, pomlčka nebo tečka mezi slovy zůstává i mezi písmeny: Ebed-melek → E, -M.
+  const parts = [...answer.matchAll(/([^\s\-–—./&]+)/g)];
+  const words = parts.map(([w]) => w);
   return words.map((w, i) => {
+    const gap = i ? answer.slice(parts[i - 1].index + words[i - 1].length, parts[i].index) : '';
+    const sign = gap === '. ' ? '' : gap.replace(/\s/g, '');
     const first = ['cs', 'sk'].includes(lang) && /^ch/i.test(w) ? 2 : 1;
-    if (words.length > 1 && SMALL[lang].has(w.toLowerCase()) && !(i === 0 && lang === 'en' && /^(?:the|an?)$/i.test(w))) return w[0].toLowerCase();
-    return w[0].toUpperCase() + w.slice(1, first).toLowerCase();
+    if (words.length > 1 && SMALL[lang].has(w.toLowerCase()) && !(i === 0 && lang === 'en' && /^(?:the|an?)$/i.test(w))) return sign + w[0].toLowerCase();
+    return sign + w[0].toUpperCase() + w.slice(1, first).toLowerCase();
   });
 }

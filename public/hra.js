@@ -128,7 +128,9 @@ function playTune(file, fallback) {
   tune.play().catch((err) => { if (fallback && err.name !== 'AbortError') tone(fallback); });
 }
 function effects(a, b) {
-  if (b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null)) playTune(t.sounds.intro);
+  // V turnaji zní znělka jen na začátku prvního kola.
+  const fresh = b.cup ? a?.phase === 'lobby' && b.phase !== 'lobby' : b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null);
+  if (fresh) playTune(t.sounds.intro);
   else if (a?.phase !== b.phase && b.phase !== 'over') tune.pause();
   if (!a) return;
   const tries = b.question?.attempts ?? [];
@@ -139,7 +141,7 @@ function effects(a, b) {
     if (b.phase === 'answer') tone([[440, 0, .15], [587, .1, .2]]);
     if (b.phase === 'steal') tone([[220, 0, .3]]);
     if (b.phase === 'result') tone(b.question.outcome === 'gray' ? [[220, 0, .25], [165, .18, .4]] : [[523, 0, .15], [659, .1, .15], [784, .2, .35]]);
-    if (b.phase === 'over') playTune('vyhra', [[523, 0, .2], [659, .15, .2], [784, .3, .2], [1047, .45, .7]]);
+    if (b.phase === 'over' && !fresh) playTune('vyhra', [[523, 0, .2], [659, .15, .2], [784, .3, .2], [1047, .45, .7]]);
     $('#live').textContent = headline(b);
   }
 }

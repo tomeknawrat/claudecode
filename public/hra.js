@@ -195,7 +195,7 @@ function startView() {
       ${invited ? '' : '<button class="btn" type="button" data-go="kind">Založit novou hru</button>'}
       <div class="join ${invited ? '' : 'or'}">
         <label class="field"><span>Kód hry</span><input type="text" name="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>
-        <button class="btn ${invited ? '' : 'plain'}" type="submit">Připojit se do hry</button>
+        <button class="btn" type="submit">Připojit se do hry</button>
         <button class="btn plain" type="button" data-do="watch">Sledovat hru</button></div>
       ${invited ? '<button class="link" type="button" data-go="kind">Založit raději novou hru</button>' : ''}</form>`);
 }

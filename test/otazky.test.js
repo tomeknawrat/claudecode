@@ -57,3 +57,9 @@ test('nahrávky patří k existujícím otázkám', () => {
   const ids = new Set([...OPEN, ...YESNO].map((q) => q.id));
   for (const id of VOICED) assert.ok(ids.has(id), `hlas/${id}.mp3 nemá otázku`);
 });
+
+test('číslo napsané číslicí', () => {
+  const q = (answer) => ({ accept: [answer] });
+  for (const [a, g] of [['Tři', '3'], ['Třikrát', '3krát'], ['Třikrát', '3 x'], ['Tisíc', '1000'], ['Dvě', '2']]) assert.ok(isCorrect(q(a), g), `${a} ${g}`);
+  assert.equal(isCorrect(q('Tři'), '4'), false); assert.equal(isCorrect(q('Třikrát'), '3'), false);
+});

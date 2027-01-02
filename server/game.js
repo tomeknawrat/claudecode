@@ -84,7 +84,8 @@ export class Game {
   }
 
   // value: text u otevřené otázky, true/false u ANO/NE, null = nevím nebo vypršel čas
-  answer(player, value) {
+  // heard: další možnosti, jak zařízení rozumělo namluvené odpovědi; stačí, když sedí jedna
+  answer(player, value, heard) {
     const cur = this.current;
     if ((this.phase !== 'answer' && this.phase !== 'steal') || player !== cur.answering) return false;
     if (cur.yesno) {
@@ -96,9 +97,12 @@ export class Game {
       return true;
     }
     if (value !== null && typeof value !== 'string') return false;
-    const text = value === null ? null : value.trim().slice(0, 80) || null;
-    const ok = text !== null && isCorrect(cur.question, text);
-    cur.attempts.push({ player, text, ok, ...(this.open && { shown: true }) });
+    let text = value === null ? null : value.trim().slice(0, 80) || null;
+    const options = text === null ? [] : [text, ...(Array.isArray(heard) ? heard.slice(0, 5).map((h) => String(h).trim().slice(0, 80)) : [])];
+    const match = options.find((o) => isCorrect(cur.question, o));
+    const ok = match !== undefined;
+    if (ok) text = match;
+    cur.attempts.push({ player, text, ok });
     if (ok) {
       this.right++;
       this.finish(player);
@@ -115,24 +119,11 @@ export class Game {
     this.phase = 'result';
   }
 
-  // Chybnou odpověď vidí jen její autor. Když chce, aby ji soupeř uznal, musí mu ji ukázat.
-  canAppeal(player) {
-    const cur = this.current;
-    return this.phase === 'result' && !cur.yesno && cur.outcome !== player
-      && cur.attempts.some((a) => a.player === player && !a.ok && a.text && !a.shown);
-  }
-
-  appeal(player) {
-    if (!this.canAppeal(player)) return false;
-    this.current.attempts.find((a) => a.player === player).shown = true;
-    return true;
-  }
-
   canGrant(player) {
     const cur = this.current;
     if (this.open) return false; // u jednoho zařízení se uznává přes grantable
-    return this.phase === 'result' && cur.outcome !== 1 - player
-      && cur.attempts.some((a) => a.player === 1 - player && !a.ok && a.shown);
+    return this.phase === 'result' && !cur.yesno && cur.outcome !== 1 - player
+      && cur.attempts.some((a) => a.player === 1 - player && !a.ok && a.text);
   }
 
   // Na jednom zařízení se dá uznat odpověď kohokoli, jehož pokus počítač neuznal.
@@ -183,11 +174,11 @@ export class Game {
       const done = this.phase === 'result';
       question = {
         id: q.id, cell: cur.cell, yesno: cur.yesno, text: q.text, answering: cur.answering,
-        attempts: cur.attempts.map((a) => (a.ok || a.shown || a.player === player || a.text === null ? a : { player: a.player, ok: false, hidden: true })),
+        attempts: cur.attempts,
         voice: VOICED.has(q.id), topic: q.topicName ?? null, level: q.level ?? null, initials: cur.yesno ? null : initials(q.answer),
         ...(done && {
           outcome: cur.outcome, answer: cur.yesno ? (q.yes ? 'ANO' : 'NE') : q.answer, note: q.note ?? '', sources: q.sources,
-          grantable: this.grantable(), canGrant: player !== null && this.canGrant(player), canAppeal: player !== null && this.canAppeal(player),
+          grantable: this.grantable(), canGrant: player !== null && this.canGrant(player),
         }),
       };
     }

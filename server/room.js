@@ -2,8 +2,10 @@
 // Režimy: solo (trénink), local (dva na jednom zařízení), duel (dva po síti), cup (čtyři hráči, dvě semifinále a finále).
 import { randomUUID, randomInt } from 'node:crypto';
 import { Game } from './game.js';
+import { LINES_RECORDED } from './questions.js';
 
 const LETTERS = 'ABCDEFGHJKLMNPRSTUVXYZ'; // bez snadno zaměnitelných znaků
+const READING = 20_000; // nejdéle tak dlouho se s odpočtem čeká na dočtení otázky
 const GRACE = 1200; // klient při vypršení času odešle rozepsanou odpověď
 const TAKEOVER = 60_000; // po této době může odpojeného hráče nahradit někdo jiný
 const MAX_ROOMS = 1000;
@@ -48,7 +50,7 @@ export class Room {
 
   match(seats) {
     const game = new Game(Math.random, { kids: this.kids, solo: this.mode === 'solo', open: this.single, settings: this.settings, used: this.used, seen: this.seen });
-    return { game, seats, timer: null, deadline: null };
+    return { game, seats, timer: null, deadline: null, waiting: null };
   }
 
   join(socket, { name, token, seen, watch, tab }) {
@@ -79,6 +81,7 @@ export class Room {
     this.watchers.delete(socket);
     socket.room = null;
     socket.look = undefined;
+    this.checkReading();
     if (slot >= 0) {
       const player = this.players[slot];
       player.socket = null;
@@ -138,6 +141,12 @@ export class Room {
   }
 
   handle(socket, msg) {
+    if (msg.type === 'reading' || msg.type === 'ready') {
+      if (msg.type === 'reading') socket.reading = msg.on === true;
+      else socket.ready = String(msg.key);
+      if (this.checkReading()) this.broadcast();
+      return;
+    }
     const slot = this.slotOf(socket);
     if (msg.type === 'look' && Number.isInteger(msg.match)) { socket.look = msg.match; return this.broadcast(); }
     if (slot < 0) return;
@@ -162,8 +171,7 @@ export class Room {
       if (winner !== null) { game.win(winner); changed = true; }
     } else if (me < 0) return;
     else if (msg.type === 'pick') changed = game.pick(me, msg.cell);
-    else if (msg.type === 'answer' && msg.question === game.current?.question.id) changed = game.answer(me, msg.value ?? null);
-    else if (msg.type === 'appeal') changed = game.appeal(me);
+    else if (msg.type === 'answer' && msg.question === game.current?.question.id) changed = game.answer(me, msg.value ?? null, msg.heard);
     else if (msg.type === 'grant') changed = game.grant(me, this.single ? msg.player : undefined);
     else if (msg.type === 'next') changed = game.next();
     if (changed) {
@@ -175,8 +183,33 @@ export class Room {
   schedule(match) {
     clearTimeout(match.timer);
     match.deadline = null;
+    match.waiting = null;
     const { game } = match;
     if (!game.settings.time || (game.phase !== 'answer' && game.phase !== 'steal')) return;
+    // Dokud některé zařízení otázku předčítá, čas neběží.
+    match.waiting = `${game.current.question.id}/${game.phase}`;
+    for (const s of this.sockets()) if (s.ready === match.waiting) s.ready = null; // tatáž otázka z minulé hry
+    if (this.stillReading(match)) {
+      match.timer = setTimeout(() => { this.countdown(match); this.broadcast(); }, READING);
+      match.timer.unref?.();
+    } else this.countdown(match);
+  }
+
+  stillReading(match) {
+    return this.sockets().some((s) => s.reading && s.ready !== match.waiting && this.matchFor(s, this.slotOf(s)) === match);
+  }
+
+  // Zařízení dočetlo, přestalo číst nebo odešlo.
+  checkReading() {
+    let started = false;
+    for (const match of this.matches) if (match.waiting && !this.stillReading(match)) { this.countdown(match); started = true; }
+    return started;
+  }
+
+  countdown(match) {
+    clearTimeout(match.timer);
+    match.waiting = null;
+    const { game } = match;
     const ms = game.settings.time * 1000;
     match.deadline = Date.now() + ms;
     match.timer = setTimeout(() => {
@@ -209,7 +242,7 @@ export class Room {
       const inMatch = match.seats.indexOf(slot);
       const me = lobby ? (slot < 0 ? null : slot) : inMatch < 0 ? null : inMatch;
       socket.send(JSON.stringify({
-        type: 'state', mode: this.mode, kids: this.kids, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
+        type: 'state', mode: this.mode, kids: this.kids, lines: LINES_RECORDED, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
         players: lobby ? this.players.map(person) : match.seats.map((s) => person(this.players[s])),
         host: slot >= 0 && slot === host, watchers: this.watchers.size,
         remaining: match.deadline ? Math.max(0, match.deadline - Date.now()) : null,

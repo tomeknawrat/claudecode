@@ -32,6 +32,10 @@ npm test
 
 Nahrávky otázek jsou v `public/hlas/<id>.mp3` (hlas Zazy z ElevenLabs, jen pro nekomerční použití). Otázku bez nahrávky přečte český hlas zařízení. Id závisí na znění: po přepsání otázky test ohlásí osiřelou nahrávku, kterou je potřeba smazat a případně namluvit znovu.
 
+## Zvuky a hlas
+
+Znělky a tikání v `public/zvuky/` jsou vlastní. Hlášky „Ano, správně!“ a „Ne, tohle není správná odpověď.“ se přehrají z `ano.mp3` a `ne.mp3`, a dokud tam nejsou, řekne je hlas zařízení. Když některé zařízení otázku předčítá, server spustí odpočet až po dočtení (nejpozději po 20 s). Odpovědi hlasem rozpoznává prohlížeč.
+
 ## Úprava otázek
 
 Dětská hra používá výběr v `otazky/deti.txt`. Jsou v něm přesná znění otázek z ostatních souborů, takže po přepsání otázky je potřeba upravit i tento seznam.

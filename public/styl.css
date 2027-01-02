@@ -144,6 +144,11 @@ legend { font-weight: 700; padding: 0; margin-bottom: .5rem; }
 .panel > .say:first-child { text-align: center; }
 .panel > .say:first-child + .muted { text-align: center; }
 .question { font-size: 1.3rem; line-height: 1.3; font-weight: 700; }
+.mic { display: flex; align-items: center; justify-content: center; gap: .5rem; }
+.mic svg { width: 1.4rem; height: 1.4rem; flex: none; }
+.panel .mic[aria-pressed=true], .panel .mic[aria-pressed=true]:hover { background: #b3152d; }
+.note { order: 3; flex-basis: 100%; margin: 0; color: var(--soft); text-align: center; }
+.note:empty { display: none; }
 #reply { display: grid; gap: .8rem; }
 .reply { position: relative; }
 .panel input[type=text] { background: #fff; padding-right: 3.75rem; min-height: 3.25rem; }

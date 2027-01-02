@@ -5,7 +5,7 @@
 //
 // Zdroj: kniha:kapitola:verš (např. 1:3:20), d:číslo dokumentu na wol.jw.org,
 //        f:název stránky v Častých otázkách na jw.org, u:cesta na jw.org
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 
 const DIR = new URL('../otazky/', import.meta.url);
 
@@ -156,3 +156,6 @@ export const KIDS_YESNO = YESNO.filter((q) => q.kids);
 // Namluvené otázky: public/hlas/<id>.mp3. Id závisí na znění, takže přepsaná otázka nahrávku ztratí.
 const VOICE_DIR = new URL('../public/hlas/', import.meta.url);
 export const VOICED = new Set(readdirSync(VOICE_DIR).filter((f) => f.endsWith('.mp3') && f !== 'ticho.mp3').map((f) => f.slice(0, -4)));
+
+// Hlášky „Ano, správně!“ a „Ne, tohle není správná odpověď.“; bez nahrávky je řekne hlas zařízení.
+export const LINES_RECORDED = ['ano', 'ne'].every((f) => existsSync(new URL(`../public/zvuky/${f}.mp3`, import.meta.url)));

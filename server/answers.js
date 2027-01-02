@@ -29,6 +29,14 @@ const NUMBERS = ['nula', 'jeden', 'jedna', 'dva', 'dve', 'tri', 'ctyri', 'pet', 
   'sedmkrat', 'osmkrat', 'desetkrat'];
 for (const n of NUMBERS) KNOWN.add(n);
 
+// Rozpoznávání řeči píše čísla číslicemi: „3“ i „3krát“ znamená totéž co slovo.
+const DIGITS = { 1: ['jeden', 'jedna', 'jedno'], 2: ['dva', 'dve', 'dvema'], 3: ['tri', 'treti'], 4: ['ctyri', 'ctvrty'], 5: ['pet', 'paty'], 6: ['sest', 'sesty'], 7: ['sedm', 'sedmy'], 8: ['osm', 'osmy'], 9: ['devet'], 10: ['deset'], 12: ['dvanact'], 1000: ['tisic'] };
+const TIMES = { 1: 'jednou', 2: 'dvakrat', 3: 'trikrat', 4: 'ctyrikrat', 5: 'petkrat', 7: 'sedmkrat', 10: 'desetkrat' };
+function spelled(given) {
+  const [, n, times] = /^(\d+) ?(krat|x)?$/.exec(given) ?? [];
+  return n === undefined ? [] : times ? [TIMES[n]] : DIGITS[n] ?? [];
+}
+
 const sorted = (s) => s.split(' ').sort().join(' ');
 
 export function isCorrect(question, text) {
@@ -36,6 +44,7 @@ export function isCorrect(question, text) {
   if (!given) return false;
   const accepted = question.accept.map(normalize);
   if (accepted.some((a) => a === given || sorted(a) === sorted(given))) return true;
+  if (spelled(given).some((w) => accepted.includes(w))) return true;
   if (/\d/.test(given) || KNOWN.has(given)) return false;
   return accepted.some((a) => {
     if (/\d/.test(a)) return false;

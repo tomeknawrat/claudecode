@@ -57,9 +57,6 @@ test('po chybě odpovídá soupeř, po druhé chybě pole zešedne a hraje se AN
 test('soupeř může uznat odpověď', () => {
   const g = started(); const p = g.turn;
   g.pick(p, 5); g.answer(p, 'skoro správně'); g.answer(1 - p, null);
-  assert.equal(g.grant(1 - p), false); // nejdřív musí autor odpověď ukázat
-  assert.ok(g.view(p).question.canAppeal);
-  assert.ok(g.appeal(p));
   assert.equal(g.view(1 - p).question.attempts[0].text, 'skoro správně');
   assert.equal(g.grant(p), false);
   assert.ok(g.view(1 - p).question.canGrant);
@@ -68,16 +65,10 @@ test('soupeř může uznat odpověď', () => {
   assert.equal(g.grant(1 - p), false);
 });
 
-test('chybnou odpověď vidí jen její autor', () => {
+test('chybnou odpověď vidí i soupeř a diváci', () => {
   const g = started(); const p = g.turn;
-  g.pick(p, 5); g.answer(p, 'tajný omyl');
-  const check = () => {
-    for (const who of [1 - p, null]) assert.ok(!JSON.stringify(g.view(who)).includes('tajný omyl'));
-    assert.equal(g.view(p).question.attempts[0].text, 'tajný omyl');
-  };
-  check();
-  g.answer(1 - p, null);
-  check();
+  g.pick(p, 5); g.answer(p, 'omyl');
+  for (const who of [p, 1 - p, null]) assert.equal(g.view(who).question.attempts[0].text, 'omyl');
 });
 
 test('celé hry doběhnou a otázky se neopakují, dokud nedojdou', () => {
@@ -102,4 +93,11 @@ test('nastavení obtížnosti a času', () => {
   g.start(); g.pick(g.turn, 0);
   assert.equal(g.current.question.level, 1);
   assert.equal(g.configure({ time: 30 }), false);
+});
+
+test('namluvená odpověď: stačí jedna z možností, jak jí zařízení rozumělo', () => {
+  const g = started(); const p = g.turn;
+  g.pick(p, 5); const good = right(g);
+  assert.ok(g.answer(p, 'přeslech', ['jiný přeslech', good]));
+  assert.equal(g.board[5], p); assert.equal(g.view(1 - p).question.attempts[0].text, good);
 });

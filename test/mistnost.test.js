@@ -124,3 +124,20 @@ test('dětská hra: jen dětské otázky, čas 60 s nebo bez limitu, obtížnost
   assert.ok(game.current.yesno && game.current.question.kids);
   room.handle(a, { type: 'answer', question: game.current.question.id, value: null });
 });
+
+test('odpočet začne, až všechna předčítající zařízení dočtou', () => {
+  const { room, all: [a, b] } = open('duel', 2, {});
+  const match = room.matches[0];
+  room.handle(a, { type: 'start' });
+  room.handle(b, { type: 'reading', on: true });
+  const pick = () => { const who = [a, b][match.game.turn]; room.handle(who, { type: 'pick', cell: match.game.board.indexOf(null) }); return who; };
+  const key = () => `${match.game.current.question.id}/${match.game.phase}`;
+  const who = pick();
+  assert.equal(a.state.remaining, null);
+  room.handle(b, { type: 'ready', key: 'jiná/answer' }); assert.equal(a.state.remaining, null);
+  room.handle(b, { type: 'ready', key: key() }); assert.ok(a.state.remaining > 40_000);
+  room.handle(who, { type: 'answer', question: match.game.current.question.id, value: 'omyl' });
+  assert.equal(a.state.phase, 'steal'); assert.equal(a.state.remaining, null);
+  room.handle(b, { type: 'reading', on: false }); assert.ok(a.state.remaining > 40_000); // vypnuté čtení nezdržuje
+  room.stop();
+});

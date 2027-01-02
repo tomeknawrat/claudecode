@@ -32,6 +32,7 @@ function connect() {
   socket = new WebSocket(`${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`);
   socket.onopen = () => {
     retry = 0;
+    readySent = null;
     $('#offline').hidden = true;
     if (session) send({ type: 'join', ...session, name: store.get('name', ''), seen: store.get('seen', []) });
     while (queue.length) send(queue.shift());
@@ -59,6 +60,7 @@ function receive(msg) {
   state = msg;
   error = '';
   deadline = msg.remaining === null ? null : performance.now() + msg.remaining;
+  if (!before) send({ type: 'reading', on: reading });
   session = { code: msg.code, token: msg.token, watch: !msg.seated, tab: true };
   saveSession();
   if (msg.host || msg.mode === 'solo' || msg.mode === 'local') {
@@ -92,13 +94,28 @@ function tone(notes) {
     });
   } catch { /* zvuk není nutný */ }
 }
+// Znělky hraje <audio>: na rozdíl od tónů je slyšet i na ztlumeném iPhonu.
+const tune = new Audio();
+const ticking = new Audio(); // minuta tikání, která končí zrychlením; hraje se od místa podle zbývajícího času
+let tuneReady = false;
+function playTune(file, fallback) {
+  if (!sound) return;
+  tune.src = `/zvuky/${file}.mp3`;
+  tune.play().catch((err) => { if (fallback && err.name !== 'AbortError') tone(fallback); });
+}
 function effects(a, b) {
+  if (b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null)) playTune('znelka');
+  else if (a?.phase !== b.phase && b.phase !== 'over') tune.pause();
   if (!a) return;
+  const tries = b.question?.attempts ?? [];
+  const last = tries.at(-1);
+  const judged = a.question && a.question.id === b.question?.id && tries.length > a.question.attempts.length && last.text !== null;
+  if (sound && judged && (b.lines || canSpeak())) { sayVerdict(last.ok); $('#live').textContent = headline(b); return; }
   if (a.phase !== b.phase) {
     if (b.phase === 'answer') tone([[440, 0, .15], [587, .1, .2]]);
     if (b.phase === 'steal') tone([[220, 0, .3]]);
     if (b.phase === 'result') tone(b.question.outcome === 'gray' ? [[220, 0, .25], [165, .18, .4]] : [[523, 0, .15], [659, .1, .15], [784, .2, .35]]);
-    if (b.phase === 'over') tone([[523, 0, .2], [659, .15, .2], [784, .3, .2], [1047, .45, .7]]);
+    if (b.phase === 'over') playTune('vyhra', [[523, 0, .2], [659, .15, .2], [784, .3, .2], [1047, .45, .7]]);
     $('#live').textContent = headline(b);
   }
 }
@@ -169,19 +186,35 @@ const track = new Audio(); // jediný prvek: iPhone ho odemkne prvním klepnutí
 let reading = store.get('reading', false);
 let readId = null; // naposledy přečtená otázka
 let unlocked = false;
+let readRun = 0; // pořadí čtení, ať konec starého nespustí poslech
+let busy = false; // právě se čte
+const readDone = (run) => { if (run === readRun && busy) { busy = verdict = false; tellReady(); autoListen(); } };
+let readySent = null;
+// Server spustí odpočet, až všechna předčítající zařízení dočtou.
+function tellReady() {
+  if (!['answer', 'steal'].includes(state?.phase)) { readySent = null; return; }
+  const key = `${state.question.id}/${state.phase}`;
+  if (!reading || busy || readySent === key) return;
+  readySent = key;
+  send({ type: 'ready', key });
+}
 let blocked = null; // otázka, kterou prohlížeč před prvním klepnutím nepustil
 const czech = () => synth.getVoices().filter((v) => /^cs/i.test(v.lang));
 const canSpeak = () => Boolean(synth) && (synth.getVoices().length === 0 || czech().length > 0);
 function speak(text) {
-  if (!canSpeak()) return;
+  const run = readRun;
+  if (!canSpeak()) return readDone(run);
   const u = new SpeechSynthesisUtterance(text.replaceAll('…', '.').replaceAll('n. l.', 'našeho letopočtu'));
   u.lang = 'cs-CZ';
   u.rate = .95;
   const voice = czech().find((v) => v.localService) ?? czech()[0];
   if (voice) u.voice = voice;
+  u.onend = u.onerror = () => readDone(run);
   synth.speak(u);
+  setTimeout(() => readDone(run), 4000 + text.length * 110); // některé telefony konec řeči neohlásí
 }
-function hush() { track.pause(); synth?.cancel(); }
+let verdict = false; // zní hláška o správnosti
+function hush() { readRun++; busy = false; verdict = false; track.pause(); synth?.cancel(); }
 function unlockVoice() {
   unlocked = true;
   if (blocked !== null && blocked === state?.question?.id) { readId = null; return readQuestion(); } // dočte zamlčenou otázku
@@ -189,22 +222,135 @@ function unlockVoice() {
   track.play().catch(() => {});
   synth?.speak(new SpeechSynthesisUtterance(''));
 }
+// Hláška moderátora; dokud není namluvená v /zvuky/, řekne ji hlas zařízení.
+const LINES = { ano: 'Ano, správně!', ne: 'Ne, tohle není správná odpověď.' };
+function sayVerdict(ok) {
+  const line = ok ? 'ano' : 'ne';
+  hush();
+  busy = verdict = true;
+  const run = readRun;
+  if (!state.lines) return speak(LINES[line]);
+  track.onended = () => readDone(run);
+  track.src = `/zvuky/${line}.mp3`;
+  track.play().catch((err) => {
+    if (run !== readRun) return;
+    if (err.name === 'NotSupportedError') speak(LINES[line]); else readDone(run);
+  });
+}
 function readQuestion() {
   if (!reading) return;
   const asked = state?.phase === 'answer' || state?.phase === 'steal' ? state.question : null;
-  if (!asked) { if (readId !== null) hush(); readId = null; return; }
+  if (!asked) { if (readId !== null && !verdict) hush(); readId = null; return; }
   if (asked.id === readId) return;
   readId = asked.id;
   hush();
+  busy = true;
+  const run = readRun;
+  track.onended = () => readDone(run);
   if (!asked.voice) return speak(asked.text);
   track.src = `/hlas/${asked.id}.mp3`;
   track.play().catch((err) => {
-    if (err.name === 'NotAllowedError') { blocked = asked.id; unlocked = false; }
+    if (err.name === 'NotAllowedError') { blocked = asked.id; unlocked = false; readDone(run); }
     // Přerušení další otázkou není chyba; při výpadku nahrávky zaskočí hlas zařízení.
     if (err.name !== 'AbortError' && err.name !== 'NotAllowedError' && readId === asked.id) speak(asked.text);
   });
 }
 synth?.addEventListener?.('voiceschanged', () => render());
+
+/* ---------- Odpověď hlasem ---------- */
+// Řeč rozpoznává prohlížeč. Po zapnutí se mikrofon otevře sám, jakmile je hráč na řadě a otázka je dočtená.
+const Recognition = window.SpeechRecognition ?? window.webkitSpeechRecognition;
+let talking = store.get('talking', false);
+let rec = null;
+let turnKey = null;
+let note = '';
+let heard = null; // { text, others } čekající na odeslání
+let sendTimer = null;
+const KEYBOARD = 'Tady rozpoznávání řeči nejde. Klepněte do pole a použijte mikrofon na klávesnici, nebo hru otevřete v Safari či Chromu.';
+const myTurn = () => (state && (state.phase === 'answer' || state.phase === 'steal') && plays(state, state.question.answering) ? `${state.question.id}/${state.question.answering}` : null);
+function paintMic() {
+  const button = $('.mic');
+  if (!button) return;
+  button.setAttribute('aria-pressed', String(Boolean(rec)));
+  $('span', button).textContent = rec ? 'Poslouchám…' : 'Odpovědět hlasem';
+  $('.note').textContent = note;
+}
+function dropHeard() { clearTimeout(sendTimer); heard = null; }
+function stopListening() { const r = rec; rec = null; r?.abort(); }
+function voiceTurn() {
+  const key = myTurn();
+  if (key !== turnKey) {
+    turnKey = key; note = '';
+    dropHeard(); stopListening();
+    if (key && !busy) autoListen();
+  }
+  tellReady();
+  paintMic();
+}
+function autoListen() { if (talking && Recognition && myTurn() && !rec && !heard) listen(); }
+function listen() {
+  hush(); tellReady(); tune.pause(); ticking.pause(); dropHeard(); stopListening();
+  note = '';
+  const r = new Recognition();
+  const key = myTurn();
+  let last = '';
+  let done = false;
+  r.lang = 'cs-CZ'; r.interimResults = true; r.maxAlternatives = 5; r.continuous = false;
+  r.onresult = (e) => {
+    if (rec !== r || key !== myTurn()) return;
+    const results = [...e.results];
+    last = results.map((x) => x[0].transcript).join(' ').trim();
+    const input = $('#reply input');
+    if (input) input.value = clean(last);
+    if (results.every((x) => x.isFinal) && last) {
+      done = true;
+      stopListening();
+      understood(last, results.length === 1 ? [...results[0]].map((a) => a.transcript) : []);
+    }
+  };
+  r.onerror = (e) => {
+    if (rec !== r) return;
+    if (e.error === 'not-allowed') note = 'Mikrofon není povolený. Klepněte znovu a povolte ho, nebo odpověď napište.';
+    else if (e.error === 'service-not-allowed' || e.error === 'language-not-supported') note = KEYBOARD;
+    else if (e.error === 'network') note = 'Rozpoznávání řeči se nepřipojilo. Zkuste to znovu, nebo odpověď napište.';
+  };
+  r.onend = () => {
+    if (rec !== r || done) return;
+    rec = null;
+    if (last && key === myTurn()) understood(last, []);
+    else note ||= 'Nic jsem neslyšel. Klepněte a zkuste to znovu.';
+    paintMic();
+  };
+  rec = r;
+  try { r.start(); } catch { rec = null; note = KEYBOARD; }
+  paintMic();
+}
+// „Byl to Noe.“ → „Noe“
+const clean = (text) => text.replace(/[.,!?]+$/, '').replace(/^(?:(?:myslím,? )?že )?(?:(?:je|byl[aoiy]?|jsou) to|to (?:je|byl[aoiy]?|jsou)|jmenoval[ao]? se) (?=\S)/i, '').trim();
+function understood(raw, others) {
+  const text = clean(raw);
+  if (/^(ne ?v[ií]m|pas|dál)$/i.test(text)) return answer(null);
+  if (state.question.yesno) {
+    const words = text.toLowerCase().split(/[\s,.]+/);
+    const yes = words.some((w) => ['ano', 'jo', 'jasně'].includes(w));
+    const no = words.includes('ne');
+    if (yes !== no) return answer(yes);
+    note = `Slyšel jsem „${text}“. Řekněte ano, nebo ne.`;
+    return paintMic();
+  }
+  const input = $('#reply input');
+  if (input) input.value = text;
+  heard = { text, others: others.map(clean) };
+  note = 'Odesílám… Klepnutím do pole odpověď opravíte.';
+  sendTimer = setTimeout(submitAnswer, 1500);
+  paintMic();
+}
+function submitAnswer() {
+  const text = $('#reply input')?.value.trim();
+  const others = heard?.text === text ? heard.others : undefined;
+  dropHeard();
+  if (text) send({ type: 'answer', question: state.question.id, value: text, heard: others });
+}
 
 /* ---------- Obrazovky ---------- */
 const nameField = () => `<label class="field"><span>Vaše jméno</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>`;
@@ -215,12 +361,17 @@ function startView() {
   const wrap = (body, foot = '') => `<div class="start">${bar}<div class="middle">${body}</div>${foot}</div>`;
   if (page === 'home') {
     return wrap(`<h1 class="logo"><b>Bible</b> Bee</h1>${err}
-      <div class="menu"><button class="big-btn" type="button" data-do="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button><button class="big-btn kids" type="button" data-go="kids">Hra pro děti</button></div>`, '<footer class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</footer>');
+      <div class="menu"><button class="big-btn" type="button" data-go="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button><button class="big-btn kids" type="button" data-go="kids">Hra pro děti</button></div>`, '<footer class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</footer>');
   }
   const tag = kids ? '<p class="tag">Hra pro děti</p>' : '';
   if (page === 'kids') {
     return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1>${tag}${err}
-      <div class="menu"><button class="big-btn" type="button" data-do="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button></div>`);
+      <div class="menu"><button class="big-btn" type="button" data-go="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button></div>`);
+  }
+  if (page === 'solo') {
+    return wrap(`${tag}<h1 class="say">Trénink</h1>${err}<div class="card">
+      ${settingsView({ host: true, kids, settings: kids ? kidsPrefs : prefs })}
+      <button class="btn" type="button" data-do="solo">Začít hru</button></div>`);
   }
   if (page === 'kind') {
     return wrap(`${tag}<h1 class="say">Jak budete hrát?</h1>${err}<div class="menu">
@@ -275,7 +426,7 @@ function lobbyView(s) {
 }
 
 function triesView(s) {
-  const list = s.question.attempts.map((a) => `<li>${mark(a.player)}<span>${esc(s.players[a.player]?.name)}: ${a.hidden ? '<span class="muted">špatná odpověď</span>' : a.text === null ? '<span class="muted">bez odpovědi</span>' : a.ok ? `<b>${esc(a.text)}</b>${a.granted ? ' <span class="muted">(uznáno soupeřem)</span>' : ''}` : `<s>${esc(a.text)}</s>`}</span></li>`);
+  const list = s.question.attempts.map((a) => `<li>${mark(a.player)}<span>${esc(s.players[a.player]?.name)}: ${a.text === null ? '<span class="muted">bez odpovědi</span>' : a.ok ? `<b>${esc(a.text)}</b>${a.granted ? ' <span class="muted">(uznáno soupeřem)</span>' : ''}` : `<s>${esc(a.text)}</s>`}</span></li>`);
   return list.length ? `<ul class="tries">${list.join('')}</ul>` : '';
 }
 const SEMI = (i) => `${i + 1}. semifinále`;
@@ -297,10 +448,10 @@ function panelView(s) {
   const leave = '<button class="btn plain" type="button" data-do="leave">Odejít</button>';
   if (s.phase === 'pick') {
     const gone = s.players.findIndex((p) => !p?.online);
-    const hint = s.mode === 'solo' ? `<p class="muted">Spojte všechny tři strany.${s.asked ? ` Zatím správně ${s.right} z ${s.asked}.` : ''}</p>${s.me === null ? '' : change}`
+    const hint = s.mode === 'solo' ? ''
       : gone >= 0 ? `<p class="muted">${esc(s.players[gone]?.name ?? 'Hráč')} se odpojil. Hra počká, vrátit se může odkazem nebo kódem ${s.code}.</p>`
       : s.cup ? `<p class="muted">${s.cup.stage === 'final' ? 'Finále' : SEMI(s.cup.match)}: ${s.players.map((p) => esc(p?.name)).join(' – ')}</p>`
-      : plays(s, s.turn) ? '<p class="muted">Spojte všechny tři strany. Za černé pole je otázka ano/ne.</p>' : '';
+      : '';
     return `${say}${hint}${row(cupButtons(s))}`;
   }
   if (s.phase === 'over') {
@@ -318,16 +469,18 @@ function panelView(s) {
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
       <p class="muted">Zdroj: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
-      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">Pokračovat</button>${q.grantable.map((p) => `<button class="btn plain" type="button" data-do="grant" data-player="${p}">${s.mode === 'solo' ? 'Uznat mou odpověď' : `Uznat: ${esc(name(s, p))}`}</button>`).join('')}${q.canGrant ? '<button class="btn plain" type="button" data-do="grant">Uznat odpověď soupeře</button>' : ''}${q.canAppeal ? '<button class="btn plain" type="button" data-do="appeal">Požádat soupeře o uznání</button>' : ''}</div>`}`;
+      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">Pokračovat</button>${q.grantable.map((p) => `<button class="btn plain" type="button" data-do="grant" data-player="${p}">${s.mode === 'solo' ? 'Uznat mou odpověď' : `Uznat: ${esc(name(s, p))}`}</button>`).join('')}${q.canGrant ? '<button class="btn plain" type="button" data-do="grant">Uznat odpověď soupeře</button>' : ''}</div>`}`;
   }
   const mine = plays(s, q.answering);
+  const mic = `<button class="btn mic" type="button" data-do="mic" aria-pressed="false">${ICON.mic}<span>Odpovědět hlasem</span></button><p class="note" role="status"></p>`;
   const input = !mine ? '' : q.yesno
-    ? '<div class="yesno"><button class="btn" type="button" data-yes="1">Ano</button><button class="btn" type="button" data-yes="0">Ne</button></div>'
-    : `<form id="reply"><div class="reply"><input type="text" name="text" maxlength="80" aria-label="Vaše odpověď" placeholder="Napište odpověď" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button class="send" aria-label="Odeslat odpověď">${ICON.ok}</button></div><button class="btn" type="button" data-do="pass">Nevím</button></form>`;
-  return `${body}${mine && s.mode !== 'local' ? '' : triesView(s)}${mine && s.mode !== 'local' && s.phase === 'answer' ? '' : say}${input}`;
+    ? '<div class="yesno"><button class="btn" type="button" data-yes="1">Ano</button><button class="btn" type="button" data-yes="0">Ne</button></div>' + mic
+    : `<form id="reply"><div class="reply"><input type="text" name="text" maxlength="80" aria-label="Vaše odpověď" placeholder="Napište odpověď" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button class="send" aria-label="Odeslat odpověď">${ICON.ok}</button></div><div class="row">${mic}<button class="btn" type="button" data-do="pass">Nevím</button></div></form>`;
+  return `${body}${triesView(s)}${mine && s.mode !== 'local' && s.phase === 'answer' ? '' : say}${input}`;
 }
 
 const ICON = {
+  mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 013 3v5a3 3 0 01-6 0V6a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4"/></svg>',
   talk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-4 4v-4H4zM8 9v3M12 8v5M16 9v3"/></svg>',
   ok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4.500 4.500L19 7"/></svg>',
   on: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16.500 8.500a5 5 0 010 7M19 6a8.500 8.500 0 010 12"/></svg>',
@@ -372,26 +525,38 @@ function render() {
   if (form) {
     form.dataset.q = `${state.question.id}/${state.question.answering}`;
     if (draftOf === form.dataset.q) form.elements.text.value = draft;
-    form.elements.text.focus({ preventScroll: true });
+    if (!(talking && Recognition)) form.elements.text.focus({ preventScroll: true }); // při odpovídání hlasem nevyskakuje klávesnice
   } else if (key) $(key)?.focus({ preventScroll: true });
   readQuestion();
+  voiceTurn();
   tick();
 }
 
 /* ---------- Časomíra ---------- */
 let expired = null;
+function tickSound(left) {
+  if (!sound || rec || heard || left <= 0) return ticking.pause(); // do mikrofonu netiká
+  if (!ticking.src.endsWith('tikani.mp3')) ticking.src = '/zvuky/tikani.mp3';
+  const at = Math.max(0, 60 - left);
+  if (ticking.readyState > 0 && Math.abs(ticking.currentTime - at) > .7) ticking.currentTime = at;
+  if (ticking.paused) ticking.play().catch(() => {});
+}
 function tick() {
   const clock = $('.clock');
-  if (!clock || deadline === null) return;
+  if (!clock || deadline === null) {
+    if (clock) $('.secs', clock).textContent = state.settings.time; // čeká se na dočtení
+    ticking.pause();
+    return;
+  }
   const left = Math.max(0, deadline - performance.now());
+  tickSound(left / 1000);
   $('.ring', clock).style.strokeDashoffset = 1 - Math.min(1, left / (state.settings.time * 1000));
   $('.secs', clock).textContent = Math.ceil(left / 1000);
   clock.classList.toggle('low', left < 10_000);
   const turn = `${state.question.id}/${state.phase}`;
   if (left === 0 && expired !== turn && plays(state, state.question.answering)) {
     expired = turn;
-    const text = $('#reply input')?.value.trim();
-    answer(text || null); // rozepsaná odpověď se ještě počítá
+    if ($('#reply input')?.value.trim()) submitAnswer(); else answer(null); // rozepsaná odpověď se ještě počítá
   }
 }
 setInterval(tick, 200);
@@ -447,16 +612,23 @@ const ACTIONS = {
   claim: () => send({ type: 'claim' }),
   start: () => send({ type: 'start' }),
   next: () => send({ type: 'next' }),
-  appeal: () => send({ type: 'appeal' }),
   grant: (button) => send({ type: 'grant', player: Number(button.dataset.player) }),
   pass: () => answer(null),
+  mic: () => {
+    unlocked = true;
+    if (!Recognition) { note = KEYBOARD; paintMic(); $('#reply input')?.focus(); return; }
+    if (rec) { talking = false; stopListening(); note = ''; paintMic(); }
+    else { talking = true; listen(); }
+    store.set('talking', talking);
+  },
   read: () => {
     reading = !reading; store.set('reading', reading);
+    send({ type: 'reading', on: reading });
     readId = null; unlocked = true;
     if (reading) readQuestion(); else hush();
     render();
   },
-  sound: () => { sound = !sound; store.set('sound', sound); render(); },
+  sound: () => { sound = !sound; if (!sound) tune.pause(); store.set('sound', sound); render(); },
   leave: () => {
     if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.stage === 'semi' && state.winner === state.me)) && !confirm('Opravdu chcete odejít z rozehrané hry?')) return;
     send({ type: 'leave' });
@@ -478,6 +650,7 @@ function activate(target) {
   if (!el) return;
   // iPhone dovolí mluvit až po prvním klepnutí.
   if (reading && !unlocked && target.closest('[data-do=read]') === null) unlockVoice();
+  if (sound && !tuneReady) { tuneReady = true; for (const el of [tune, ticking]) { el.src = '/hlas/ticho.mp3'; el.play().catch(() => {}); } }
   const { do: action, go: to, look, set, value, yes, cell } = el.dataset;
   if (to) return go(to);
   if (look) return send({ type: 'look', match: Number(look) });
@@ -492,14 +665,18 @@ app.addEventListener('click', (e) => activate(e.target));
 app.addEventListener('keydown', (e) => {
   if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.hex.can')) { e.preventDefault(); activate(e.target); }
 });
+// Kdo sáhne do pole, opravuje sám: nic se neodešle bez něj.
+for (const type of ['input', 'pointerdown']) app.addEventListener(type, (e) => {
+  if (!e.target.closest('#reply input')) return;
+  dropHeard(); stopListening(); note = ''; paintMic();
+});
 $('#rules', document).addEventListener('click', (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }); // klepnutí mimo okno
 app.addEventListener('submit', (e) => {
   e.preventDefault();
   if (e.target.id === 'home') enter(false);
   else if (e.target.id === 'local') { saveNames(); create('local', { name2: store.get('name2', '') }); }
   else if (e.target.id === 'reply') {
-    const text = e.target.elements.text.value.trim();
-    if (text) answer(text);
+    submitAnswer();
   }
 });
 

@@ -53,6 +53,7 @@ const cs = {
     lang: 'cs-CZ', pass: /^(ne ?v[ií]m|pas|dál)$/i, yes: ['ano', 'jo', 'jasně'], no: ['ne'],
     filler: /^(?:(?:myslím,? )?že )?(?:(?:je|byl[aoiy]?|jsou) to|to (?:je|byl[aoiy]?|jsou)|jmenoval[ao]? se) (?=\S)/i, // „Byl to Noe.“ → „Noe“
   },
+  graySolo: { wrong: 'Špatná odpověď, pole zčernalo', pass: 'Pole zčernalo' }, grayAgain: { wrong: 'Špatná odpověď, pole zůstává černé', pass: 'Pole zůstává černé' },
   answerIs: 'Správná odpověď:',
   sounds: { intro: 'uvitani3', right: 'spravne', wrong: 'spatne', answer: 'spravna-odpoved' },
 };
@@ -111,6 +112,7 @@ const no = {
     lang: 'nb-NO', pass: /^(?:(?:jeg )?vet (?:jeg )?ikke|pass|neste)$/i, yes: ['ja', 'jo', 'jada'], no: ['nei', 'neida'],
     filler: /^(?:(?:jeg tror|kanskje)(?: at)? )?(?:(?:det|han|hun|den|de) (?:er|var|het|heter)|(?:er|var) det) (?=\S)/i, // «Det var Noah.» → «Noah»
   },
+  graySolo: { wrong: 'Feil svar, feltet ble svart', pass: 'Feltet ble svart' }, grayAgain: { wrong: 'Feil svar, feltet forblir svart', pass: 'Feltet forblir svart' },
   answerIs: 'Riktig svar:',
   sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne', answer: '' },
 };
@@ -168,6 +170,7 @@ const en = {
     lang: 'en-US', pass: /^(?:i (?:don.?t|do not) know|pass|skip)$/i, yes: ['yes', 'yeah', 'yep'], no: ['no', 'nope'],
     filler: /^(?:(?:i think|maybe)(?: that)? )?(?:(?:it|he|she|they|that) (?:is|was|were|are)|(?:it|that|he|she).s|(?:his|her) name (?:is|was)) (?=\S)/i, // “It was Noah.” → “Noah”
   },
+  graySolo: { wrong: 'Wrong answer, the field turned black', pass: 'The field turned black' }, grayAgain: { wrong: 'Wrong answer, the field stays black', pass: 'The field stays black' },
   answerIs: 'Correct answer:',
   sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne', answer: '' },
 };
@@ -225,6 +228,7 @@ const pl = {
     lang: 'pl-PL', pass: /^(?:nie wiem|pas|dalej)$/i, yes: ['tak', 'no tak'], no: ['nie'],
     filler: /^(?:(?:myślę|chyba),? (?:że )?)?(?:(?:to|jest|był[aoy]?|byli|są) (?:to|jest|był[aoy]?|byli|są)|(?:to|nazywał[ao]? się|ma na imię|miał[ao]? na imię)) (?=\S)/i, // „To był Noe.” → „Noe”
   },
+  graySolo: { wrong: 'Zła odpowiedź, pole stało się czarne', pass: 'Pole stało się czarne' }, grayAgain: { wrong: 'Zła odpowiedź, pole pozostaje czarne', pass: 'Pole pozostaje czarne' },
   answerIs: 'Poprawna odpowiedź:',
   sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne', answer: '' },
 };
@@ -282,6 +286,7 @@ const sk = {
     lang: 'sk-SK', pass: /^(?:neviem|pas|ďalej)$/i, yes: ['áno', 'hej', 'jasné'], no: ['nie'],
     filler: /^(?:(?:myslím,? )?že )?(?:(?:je|bol[aoi]?|sú) to|to (?:je|bol[aoi]?|sú)|volal[ao]? sa) (?=\S)/i, // „Bol to Noe.“ → „Noe“
   },
+  graySolo: { wrong: 'Nesprávna odpoveď, pole sčernelo', pass: 'Pole sčernelo' }, grayAgain: { wrong: 'Nesprávna odpoveď, pole zostáva čierne', pass: 'Pole zostáva čierne' },
   answerIs: 'Správna odpoveď:',
   sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne', answer: '' },
 };

@@ -136,14 +136,13 @@ function effects(a, b) {
   const tries = b.question?.attempts ?? [];
   const last = tries.at(-1);
   const judged = a.question && a.question.id === b.question?.id && tries.length > a.question.attempts.length;
-  const live = headline(b) || (b.question ? `${t.answerIs} ${b.question.answer}` : '');
-  if (sound && judged && sayVerdict(last)) { $('#live').textContent = live; return; }
+  if (sound && judged && sayVerdict(last)) { $('#live').textContent = headline(b); return; }
   if (a.phase !== b.phase) {
     if (b.phase === 'answer') tone([[440, 0, .15], [587, .1, .2]]);
     if (b.phase === 'steal') tone([[220, 0, .3]]);
     if (b.phase === 'result') tone(b.question.outcome === 'gray' ? [[220, 0, .25], [165, .18, .4]] : [[523, 0, .15], [659, .1, .15], [784, .2, .35]]);
     if (b.phase === 'over' && !fresh) playTune('vyhra', [[523, 0, .2], [659, .15, .2], [784, .3, .2], [1047, .45, .7]]);
-    $('#live').textContent = live;
+    $('#live').textContent = headline(b);
   }
 }
 
@@ -194,7 +193,10 @@ function headline(s) {
   if (s.phase === 'answer') return of(q.answering, t.answerMine, t.answerOf);
   if (s.phase === 'steal') return of(q.answering, t.stealMine, t.stealOf);
   if (s.phase === 'result') {
-    if (q.outcome === 'gray') return s.mode === 'solo' ? '' : t.gray;
+    if (q.outcome === 'gray') {
+      if (s.mode !== 'solo') return t.gray;
+      return (q.yesno ? t.grayAgain : t.graySolo)[q.attempts.at(-1).text === null ? 'pass' : 'wrong'];
+    }
     return of(q.outcome, t.cellMine, t.cellOf);
   }
   if (s.phase === 'over') {
@@ -478,8 +480,7 @@ function cupButtons(s) {
 }
 function panelView(s) {
   const q = s.question;
-  const line = headline(s);
-  const say = line && `<p class="say">${esc(line)}</p>`;
+  const say = `<p class="say">${esc(headline(s))}</p>`;
   const row = (html) => (html ? `<div class="row">${html}</div>` : '');
   const change = `<details class="rules"><summary>${t.change}</summary><div class="settings">${settingsView(s)}</div></details>`;
   const leave = `<button class="btn plain" type="button" data-do="leave">${t.leave}</button>`;

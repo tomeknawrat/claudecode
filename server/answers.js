@@ -50,7 +50,8 @@ export function isCorrect(question, text) {
   });
 }
 
+// Velikost písmen zůstává jako v odpovědi: Kázání na hoře → K, n, h.
 export function initials(answer) {
   return answer.split(/[\s\-.]+/).filter(Boolean)
-    .map((w) => (/^ch/i.test(w) ? 'Ch' : w[0].toLocaleUpperCase('cs')));
+    .map((w) => (/^ch/i.test(w) ? w.slice(0, 2) : w[0]));
 }

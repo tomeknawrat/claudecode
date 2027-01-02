@@ -3,7 +3,7 @@ import { OPEN, YESNO, KIDS_OPEN, KIDS_YESNO } from './questions.js';
 import { isCorrect, initials } from './answers.js';
 import { SIZE, winningGroup } from './board.js';
 
-export const TIMES = [0, 20, 30, 45, 60];
+export const TIMES = [30, 45];
 export const KIDS_TIMES = [0, 60];
 export const DIFFICULTIES = ['lehka', 'mix', 'tezka'];
 const TIERS = { lehka: [[1], [2], [3]], mix: [[1, 2, 3]], tezka: [[3], [2], [1]] };

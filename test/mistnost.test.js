@@ -29,9 +29,9 @@ function playOut(room, match, slot) {
 }
 
 test('trénink: hraje jediný hráč, chyba pole začerní a dá se opakovat', () => {
-  const { room, all: [a] } = open('solo', 1, { settings: { difficulty: 'lehka', time: 0 } });
+  const { room, all: [a] } = open('solo', 1, { settings: { difficulty: 'lehka', time: 30 } });
   const { game } = room.matches[0];
-  assert.equal(a.state.phase, 'pick'); assert.equal(a.state.players.length, 1); assert.equal(a.state.players[0].name, 'Já'); assert.equal(a.state.settings.time, 0);
+  assert.equal(a.state.phase, 'pick'); assert.equal(a.state.players.length, 1); assert.equal(a.state.players[0].name, 'Já'); assert.equal(a.state.settings.time, 30);
   room.handle(a, { type: 'pick', cell: 0 });
   room.handle(a, { type: 'answer', question: game.current.question.id, value: 'nesmysl' });
   assert.equal(a.state.phase, 'result'); assert.equal(a.state.board[0], 'gray'); assert.deepEqual(a.state.question.grantable, [0]);
@@ -68,12 +68,12 @@ test('turnaj: dvě semifinále, finále a nový turnaj', () => {
   const { room, all } = open('cup', 4);
   assert.equal(all[0].state.players.length, 4); assert.equal(all[3].state.phase, 'lobby');
   room.handle(all[1], { type: 'start' }); assert.equal(room.stage, 'lobby'); // spouští jen zakladatel
-  room.handle(all[0], { type: 'settings', time: 20 });
+  room.handle(all[0], { type: 'settings', time: 30 });
   room.handle(all[0], { type: 'start' });
   assert.equal(room.stage, 'semi');
   const [m1, m2] = room.matches;
   assert.deepEqual([...m1.seats, ...m2.seats].sort(), [0, 1, 2, 3]);
-  assert.equal(m1.game.settings.time, 20);
+  assert.equal(m1.game.settings.time, 30);
   const [w1, l1] = m1.seats; const [w2, l2] = m2.seats;
   playOut(room, m1, w1);
   room.handle(all[w1], { type: 'final' }); assert.equal(room.stage, 'semi'); // druhé semifinále ještě běží

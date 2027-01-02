@@ -18,6 +18,7 @@ if (session) session.tab = Boolean(tabStore.get());
 let error = '';
 let page = new URLSearchParams(location.search).get('hra') ? 'more' : 'home'; // home → more → kind → local
 let prefs = store.get('prefs', { difficulty: 'mix', time: 45 });
+if (![30, 45].includes(prefs.time)) prefs.time = 45; // dříve uložené volby
 let kidsPrefs = store.get('kidsPrefs', { time: 0 });
 let kids = false; // zakládá se dětská hra
 let sound = store.get('sound', true);
@@ -114,8 +115,8 @@ const FILLS = `<defs>${[['free', '#fff', '#fff', '#cfd2d6'], ['p0', '#ffc02e', '
 // Velká plástev s počátečními písmeny; její okraj ukazuje zbývající čas.
 function bigHex(s) {
   const q = s.question;
-  const text = q.initials ? q.initials.join('\u2009') : String(q.cell + 1);
-  const size = Math.min(36, 92 / Math.max(1, [...text.replaceAll('\u2009', '')].length));
+  const text = q.initials ? q.initials.join('') : String(q.cell + 1);
+  const size = Math.min(36, 92 / Math.max(1, [...text].length));
   const done = s.phase === 'result';
   const timed = !done && s.settings.time;
   const cls = ['big', done ? (q.outcome === 'gray' ? 'gray' : `o${q.outcome}`) : `p${q.answering}`, timed && 'clock'].filter(Boolean).join(' ');
@@ -180,8 +181,12 @@ function startView() {
   if (page === 'kind') {
     return wrap(`${tag}<h1 class="say">Jak budete hrát?</h1>${err}<div class="menu">
       <button class="big-btn" type="button" data-go="local">Dva na jednom zařízení</button>
-      <button class="big-btn" type="button" data-do="create" data-mode="duel">Pozvat soupeře</button>
-      <button class="big-btn" type="button" data-do="create" data-mode="cup">Semifinále a finále<small>čtyři hráči, každý na svém zařízení</small></button></div>`);
+      <button class="big-btn" type="button" data-go="invite">Pozvat soupeře</button></div>`);
+  }
+  if (page === 'invite') {
+    return wrap(`${tag}<h1 class="say">Co si zahrajete?</h1>${err}<div class="menu">
+      <button class="big-btn" type="button" data-do="create" data-mode="cup">Semifinále<small>čtyři hráči, každý na svém zařízení</small></button>
+      <button class="big-btn" type="button" data-do="create" data-mode="duel">Finále<small>dva hráči, každý na svém zařízení</small></button></div>`);
   }
   if (page === 'local') {
     return wrap(`${tag}<h1 class="say">Dva na jednom zařízení</h1>${err}<form id="local" class="card" autocomplete="off">
@@ -200,12 +205,12 @@ function startView() {
       ${invited ? '<button class="link" type="button" data-go="kind">Založit raději novou hru</button>' : ''}</form>`);
 }
 
-const DIFF = { lehka: 'Lehká', mix: 'Smíšená', tezka: 'Těžká' };
+const DIFF = { lehka: 'Lehká', tezka: 'Těžká', mix: 'Mix' };
 function settingsView(s) {
   const dis = s.host ? '' : 'disabled';
   const chip = (key, value, label, on) => `<button class="chip" type="button" data-set="${key}" data-value="${value}" aria-pressed="${on}" ${dis}>${label}</button>`;
   return `${s.kids ? '' : `<fieldset><legend>Obtížnost</legend><div class="chips">${Object.entries(DIFF).map(([v, l]) => chip('difficulty', v, l, s.settings.difficulty === v)).join('')}</div></fieldset>`}
-    <fieldset><legend>Čas na odpověď</legend><div class="chips">${(s.kids ? [60, 0] : [20, 30, 45, 60, 0]).map((v) => chip('time', v, v ? `${v} s` : 'Bez limitu', s.settings.time === v)).join('')}</div></fieldset>`;
+    <fieldset><legend>Čas na odpověď</legend><div class="chips">${(s.kids ? [60, 0] : [30, 45]).map((v) => chip('time', v, v ? `${v} s` : 'Bez limitu', s.settings.time === v)).join('')}</div></fieldset>`;
 }
 function lobbyView(s) {
   const link = `${location.origin}/?hra=${s.code}`;

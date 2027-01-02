@@ -97,9 +97,9 @@ test('celé hry doběhnou a otázky se neopakují, dokud nedojdou', () => {
 
 test('nastavení obtížnosti a času', () => {
   const g = new Game();
-  g.configure({ difficulty: 'lehka', time: 7 });
+  for (const time of [7, 0, 20, 60]) g.configure({ difficulty: 'lehka', time });
   assert.deepEqual(g.settings, { difficulty: 'lehka', time: 45 });
   g.start(); g.pick(g.turn, 0);
   assert.equal(g.current.question.level, 1);
-  assert.equal(g.configure({ time: 20 }), false);
+  assert.equal(g.configure({ time: 30 }), false);
 });

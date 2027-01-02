@@ -49,5 +49,6 @@ test('odpověď na jednu otázku se neuzná u otázky s jinou odpovědí', () =>
 test('iniciály', () => {
   assert.deepEqual(initials('Chilkijáš'), ['Ch']);
   assert.deepEqual(initials('Jan Křtitel'), ['J', 'K']);
-  assert.deepEqual(initials('Ebed-melek'), ['E', 'M']);
+  assert.deepEqual(initials('Ebed-melek'), ['E', 'm']);
+  assert.deepEqual(initials('Kázání na hoře'), ['K', 'n', 'h']);
 });

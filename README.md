@@ -31,7 +31,7 @@ npm test
 
 ## Čtení nahlas
 
-České otázky a odpovědi jsou namluvené, zatím kromě 7 přeformulovaných otázek (hlas Zazy z ElevenLabs, jen pro nekomerční použití): otázky v `public/hlas/<id>.mp3`, odpovědi v `public/odpovedi/<hash odpovědi>.mp3`. Čtou se samy, dokud hráč ikonou reproduktoru neztlumí všechny zvuky. Otázka bez nahrávky se nečte. Id závisí na znění: po přepsání otázky nebo odpovědi test ohlásí osiřelou nahrávku, kterou je potřeba smazat a případně namluvit znovu.
+Všechny české otázky a odpovědi jsou namluvené (hlas Zazy z ElevenLabs, jen pro nekomerční použití): otázky v `public/hlas/<id>.mp3`, odpovědi v `public/odpovedi/<hash odpovědi>.mp3`. Čtou se samy, dokud hráč ikonou reproduktoru neztlumí všechny zvuky. Otázka bez nahrávky se nečte. Id závisí na znění: po přepsání otázky nebo odpovědi test ohlásí osiřelou nahrávku, kterou je potřeba smazat a případně namluvit znovu.
 
 ## Zvuky a hlas
 

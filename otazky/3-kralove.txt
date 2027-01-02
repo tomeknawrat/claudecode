@@ -78,3 +78,52 @@
 2|Který judský král se modlil o pomoc a zpěváci pak šli před vojskem?|Jehošafat|14:20:20-21|jošafat;jóšafat
 3|Který judský král porazil obrovské vojsko Etiopana Zeracha?|Asa|14:14:9-12|ása
 3|Který král Izraele založil město Samaří?|Omri|11:16:23-24|omrí
+
+# Další otázky
+2|Co přinášela Hana Samuelovi každý rok?|Plášť|9:2:19|malý plášť;kabát;oblečení
+3|Jaké jméno dostal Eliho vnuk, když byla ukořistěna truhla?|Ikabod|9:4:21|íkabod;ichabod
+3|V jakém městě spadla socha boha Dagona před truhlou smlouvy?|Ašdod|9:5:1-4|ašdód
+3|Jak Samuel pojmenoval kámen, který znamená „kámen pomoci“?|Ebenezer|9:7:12|eben ezer;ebenezér
+2|Kterého amalekitského krále nechal Saul naživu?|Agag|9:15:8|agág
+1|Co je podle Samuela lepší než oběť?|Poslušnost|9:15:22|poslouchat;poslechnout;uposlechnout
+3|Jak se jmenoval Davidův nejstarší bratr?|Eliab|9:17:28|eliáb
+2|Kolik oblých kamenů si David vybral proti Goliášovi?|Pět|9:17:40|5
+2|Ze kterého zvířete kromě lva zachránil David ovce?|Medvěd|9:17:34-36|medvěda
+2|Jakou zbraň hodil král Saul po Davidovi?|Kopí|9:18:10-11|oštěp
+3|Který kněz v Nobu dal David posvátný chléb?|Achimelek|9:21:1-6|ahimelech;achimelech
+3|Který Edomec pobil kněze v Nobu?|Doeg|9:22:18|doég
+3|Který kněz unikl z Nobu a utekl k Davidovi?|Abjatar|9:22:20|abiatar;ebjatar
+2|Co David uřízl Saulovi v jeskyni? Cíp…|Pláště|9:24:4|plášť;cíp pláště;roucha
+2|Jak se jmenoval hrubý a zlý manžel Abigail?|Nabal|9:25:3|nábal
+3|Kdo byl velitelem Saulova vojska?|Abner|9:14:50|abnér
+3|Který Saulův syn byl po jeho smrti králem nad Izraelem?|Iš-bošet|10:2:8-9|išbošet;isboset
+2|Kolik let celkem vládl král David?|Čtyřicet|10:5:4|40
+3|Do čího domu dal David na tři měsíce truhlu smlouvy?|Obed-edom|10:6:11|obededom
+3|Která Davidova dcera byla sestrou Absaloma?|Tamar|10:13:1|támar
+3|Koho dal Absalom zabít kvůli své sestře?|Amnon|10:13:28-29|amnón
+3|Který muž z Saulova rodu proklínal Davida a házel po něm kameny?|Šimei|10:16:5-6|šimí;simei
+3|Který bohatý Gileáďan podporoval Davida jídlem? Bylo mu 80 let.|Barzillai|10:19:32|barzilai;barzilaj
+2|Kolik synů Jišai představil Samuelovi, než přišel na řadu David?|Sedm|9:16:10|7
+3|Který kněz pomazal Šalomouna za krále?|Cadok|11:1:39|sadok;sádok
+2|Čím chtěl Šalomoun rozdělit živé dítě dvou žen?|Mečem|11:3:24-25|meč
+2|Kolik manželek, které byly kněžny, měl Šalomoun?|Sedm set|11:11:3|700
+3|Z jakého materiálu byl Šalomounův velký trůn, obložený zlatem?|Slonovina|11:10:18|slonoviny;ze slonoviny
+2|Sochy jakých zvířat stály u Šalomounova trůnu?|Lvi|11:10:19-20|lev;lvů
+3|Který prorok roztrhl plášť na dvanáct kusů a dal deset Jeroboamovi?|Achijáš|11:11:29-31|achiáš;ahijáš
+2|Komu v Carefatu za sucha nedošla mouka ani olej? Byla to chudá…|Vdova|11:17:9-16|vdovy;vdova z carefatu
+2|Co podle Elijášova sluhy vystupovalo z moře jako dlaň? Malý…|Oblak|11:18:44|mrak;obláček;malý oblak
+2|Co seslal Jehova z nebe na Elijášovu oběť na Karmelu?|Oheň|11:18:38|
+3|Jaký hlas uslyšel Elijáš po větru, zemětřesení a ohni? Klidný a…|Tlumený|11:19:12|tlumený hlas;tichý;klidný a tlumený
+2|S jakými zvířaty oral Eliša, když na něj Elijáš hodil svůj oděv?|Býci|11:19:19|býky;voli;s býky;dobytek;volové
+3|Který Jimlův syn řekl Achabovi pravdu o bitvě, zatímco ostatní proroci lhali?|Mikajáš|11:22:8|micheáš;michajáš
+2|Která zvířata roztrhala chlapce, kteří se posmívali Elišovi?|Medvědice|12:2:24|medvědi;medvěd
+2|Co se vdově zázračně množilo, aby mohla zaplatit dluh?|Olej|12:4:2-7|
+3|Ze kterého města byla žena, která připravila Elišovi pokojík na střeše?|Šunem|12:4:8-10|sunem
+2|Co viděl Elišův sluha kolem hor, když mu Jehova otevřel oči? Koně a ohnivé…|Vozy|12:6:17|válečné vozy;vůz
+2|Co se stalo s mrtvým, který se dotkl Elišových kostí?|Ožil|12:13:21|vstal;byl vzkříšen;byl oživen
+3|Který asyrský král přitáhl proti izraelskému králi Hošeovi a obléhal Samaří?|Salmanasar|12:17:3-6|šalmaneser;šalmanaser
+2|Který král rozdrtil měděného hada, kterého udělal Mojžíš?|Ezekjáš|12:18:1-4|ezechiáš;ezechjáš
+3|O kolik stupňů se vrátil stín na schodišti jako znamení pro Ezekjáše?|Deset|12:20:11|10
+3|Ve kterém městě byl smrtelně zraněn král Josijáš?|Megiddo|12:23:29|megido
+3|Který král Juda byl 37 let ve vyhnanství, než ho propustili z vězení?|Jehojakin|12:25:27|jojakin;jojachin
+3|Kterého správce ustanovil Nebukadnecar nad zbytkem lidu v Judsku?|Gedaljáš|12:25:22|gedalijáš;gedaliáš

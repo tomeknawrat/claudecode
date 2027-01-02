@@ -101,3 +101,205 @@
 2|Jak se nazývají výbory, které pomáhají svědkům, když potřebují léčbu bez krve? Výbory pro styk s…|Nemocnicemi|d:1102014935|nemocnice;nemocnicí;výbory pro styk s nemocnicemi
 1|Jakou léčbu svědkové Jehovovi na základě Bible odmítají? Transfuzi…|Krve|d:1102014250|krev;transfuze krve;transfuzi krve
 3|V jakém písmu začaly od roku 1924 vycházet publikace pro nevidomé?|Braillovo|d:1101993036|braillovo písmo;braillově;brailovo;v braillově písmu
+
+# Další otázky
+1|Kolik částí má shromáždění Náš křesťanský život a služba?|Tři|d:1102012148|3
+2|Jak se jmenuje první část shromáždění v týdnu? Poklady z Božího…|Slova|d:1102012148|slovo;poklady z božího slova
+2|Jak se jmenuje část shromáždění v týdnu, kde jsou scénky, jak mluvit s lidmi o Bibli? Kazatelská…|Služba|d:1102012148|kazatelská služba
+2|Jak se jmenuje poslední část shromáždění v týdnu? Život…|Křesťana|d:1102012148|křesťan;život křesťana
+2|Kolik minut trvá víkendová veřejná přednáška?|Třicet|d:1102012148|30;30 minut;třicet minut
+2|Jak dlouho trvá studium Strážné věže na shromáždění?|Hodinu|d:1102012148|hodina;jednu hodinu;60 minut;1 hodinu
+1|Čím se shromáždění svědků Jehovových zahajují a zakončují? Písní a…|Modlitbou|d:1101993020|modlitba;písní a modlitbou
+2|Jak se jmenuje sešit, podle kterého probíhá shromáždění v týdnu? Pracovní…|Sešit|d:1102012148|pracovní sešit
+1|Kolik sjezdů mají svědkové Jehovovi každý rok?|Tři|d:1102012152|3
+2|Kolik dnů trvá regionální sjezd?|Tři|d:1102012152|3;tři dny
+2|Kolik dnů trvá krajský sjezd?|Jeden|d:1102012152|1;jeden den
+2|Co se na regionálních sjezdech předvádí v dobových kostýmech? Biblické…|Dramatizace|d:1102012152|drama;dramata;dramatizaci
+2|Kolikrát ročně navštíví krajský dozorce každý sbor?|Dvakrát|d:1102012158|2;2x
+2|Jak dlouho zůstává krajský dozorce při návštěvě v jednom sboru?|Týden|d:1102012158|jeden týden;7 dní
+3|Kterého společníka apoštola Pavla uvádí lekce o krajských dozorcích jako příklad cestujícího dozorce?|Barnabáš|d:1102012158|barnabas
+3|Kolik dnů trvá průkopnická škola?|Šest|d:1102012155|6;šest dní
+3|Kolik měsíců trvá Škola pro zvěstovatele Království?|Dva|d:1102012155|2;dva měsíce
+3|Co znamená hebrejské slovo Gilead? Hromada…|Svědectví|d:1102012155|na svědectví;hromada svědectví
+1|Jak se říká křesťanům, kteří kážou v cizí zemi a prošli školou Gilead?|Misionáři|d:1102012155|misionář
+2|Jak se říká tomu, kdo na shromáždění vítá příchozí a pomáhá jim najít místo?|Pořadatel|d:1102012157|pořadatelé;uvaděč
+1|Kdo uklízí sál Království? Členové…|Sboru|d:1102012167|sbor;místního sboru
+2|Kolikrát do roka se v sále Království dělá generální úklid? Nejméně…|Jednou|d:1102012167|1;1x;jedenkrát
+2|Co obsahuje nápis na každém sále Království? Boží…|Jméno|d:1102012167|boží jméno;jméno jehova
+2|Co najdete v sále Království, když si chcete vyhledat něco v publikacích?|Knihovna|d:1102012168|knihovnu
+3|Jak se jmenuje počítačový program s publikacemi svědků Jehovových?|Watchtower Library|d:1102012168|watchtower;watch tower library
+2|Kdo má na starosti knihovnu v sále Království? Dozorce shromáždění Život a…|Služba|d:1102012168|službu;život a služba
+2|V jakém jazyce vznikají původní texty publikací svědků Jehovových?|Angličtina|d:1102012164|v angličtině;anglicky;anglický
+2|Kdo staví sály Království? Neplacení…|Dobrovolníci|d:1102012166|dobrovolník;neplacení dobrovolníci
+2|Jak často se schází vedoucí sbor svědků Jehovových?|Každý týden|d:1102012161|týdně;jednou týdně;jedenkrát týdně
+3|Kolik starších nejméně tvoří výbor pobočky?|Tři|d:1102012163|3
+2|Kdo dohlíží na činnost betelu v dané zemi? Výbor…|Pobočky|d:1102012163|pobočka;výbor pobočky
+2|Ve kterém městě bylo sídlo vedoucího sboru v prvním století?|Jeruzalém|d:1102012161|v jeruzalémě
+2|Kdo je podle svědků Jehovových Hlavou sboru?|Ježíš|d:1102012161|ježíš kristus;kristus
+2|Která skupina mužů rozdává pokyny při pomoci po katastrofách? Výbor pro humanitární…|Pomoc|d:1102012159|humanitární pomoc
+2|Křesťané ze kterého města poslali v 1. století pomoc hladovějícím v Judeji?|Antiochie|d:1102012159|z antiochie
+1|V čím jménu se svědkové Jehovovi modlí k Bohu? Ve jménu…|Ježíše|d:1102014952|ježíš;ježíše krista;ježíš kristus
+1|Ve kterém roce se podle svědků Jehovových stal Ježíš nebeským králem?|1914|d:1102014245
+2|Doplňte název známé přednášky Josepha Rutherforda: „Milióny nyní žijících…“|Nikdy nezemřou|d:1102014246|nezemřou;nikdy nezemřou
+3|Ve kterém roce se poprvé vysílal rozhlasem program sjezdu badatelů Bible?|1923|d:1102014246
+3|Na kterém newyorském ostrově stála rozhlasová stanice WBBR?|Staten Island|d:1102014246|staten;stejten ajlend
+3|Ve kterém roce byla uzavřena stanice WBBR?|1957|d:1102014246
+3|Ve kterém roce začala organizace svědků Jehovových využívat internet?|1997|d:1102014246
+3|Od kterého roku používali svědkové auta se zvukovou aparaturou?|1933|d:1102014246
+3|Od kterého roku vydává organizace svědků videa pro veřejnost?|1990|d:1102014246
+3|Od kterého roku kážou svědkové organizovaně na veřejných místech velkých měst?|2011|d:1102014246
+2|V čem se od roku 1903 otiskovala kázání Charlese Russella?|Noviny|d:1102014246|v novinách;novinách
+3|V kolika novinách asi vycházela kázání Charlese Russella v roce 1914? Ve více než…|Dva tisíce|d:1102014246|2000;dvou tisících;2 000
+3|V jaké zemi přišly rozhlasové stanice badatelů Bible roku 1928 o licenci?|Kanada|d:1102014246|v kanadě
+3|Jak dlouho připravovali badatelé Bible Fotodrama stvoření? Přibližně…|Tři roky|d:1102014246|3 roky;tři
+3|O které biblické postavě se natáčel příběh Fotodramatu v roce 1913 se zvířaty ze zoologické zahrady?|Noe|d:1102014246|noema;o noemovi
+3|Ve kterém roce vyšlo první číslo časopisu Zlatý věk?|1919|d:1102014247
+2|Od kterého roku se jmenuje časopis Probuďte se! tak jako dnes?|1946|d:1102014247
+3|Ve kterém roce vyšel celý Překlad nového světa v jednom svazku?|1961|d:1102014247
+3|Ve kterém roce vyšla revidovaná anglická verze Překladu nového světa v šedé vazbě?|2013|d:1102014247
+3|Které slovo přibylo roku 1896 do názvu korporace Watch Tower?|Bible|d:1102014247|bibli
+3|Kdo přeložil Emphatic Diaglott, který Společnost vytiskla v roce 1926?|Benjamin Wilson|d:1102014247|wilson;b wilson
+3|Který anglický překlad Bible tiskli svědkové od roku 1942?|King James Version|d:1102014247|king james;king james bible;bible krále jakuba
+3|Který anglický překlad se jménem Jehova začali svědkové tisknout roku 1944?|American Standard Version|d:1102014247|american standard
+3|Ve kterém roce vyšla kniha Co Bible doopravdy říká?|2005|d:1102014247
+2|Jak se jmenuje studijní kniha z roku 2005? Co Bible doopravdy…|Říká|d:1102014247|co bible doopravdy říká;učí
+3|Jak končí název učebnice z roku 2001? Využívej vzdělávání v teokratické…|Škole|d:1102014247|škola;službě
+3|Ve kterém roce vyšla kniha Pravda, která vede k věčnému životu v češtině?|1970|d:1102014247
+2|Co podle svědků Jehovových začalo v roce 1919 a podobá se sklizni?|Žeň|d:1102014248|žně;žní
+3|Ve kterém roce se do teokratické školy mohly poprvé přihlásit sestry?|1959|d:1102014255
+2|Ve kterém roce začaly všechny sbory pořádat teokratickou školu?|1943|d:1102014256
+3|Kteří cestující služebníci doporučili roku 1922 studium Strážné věže?|Poutníci|d:1102014255|poutník
+3|Na kolik minut se v lednu 2008 zkrátily veřejné přednášky? Ze čtyřiceti pěti na…|Třicet|d:1102014255|30
+3|Od kterého roku připadá jeden večer v týdnu místo shromáždění na rodinné uctívání?|2009|d:1102014255
+3|Ve kterých dnech v týdnu se v roce 1881 konala shromáždění v Pittsburghu? V neděli a ve…|Středu|d:1102014255|středa
+3|Kolik lidí se zúčastnilo první zaznamenané Památné slavnosti v Pittsburghu v roce 1889? Dvě stě dvacet…|Pět|d:1102014255|225;dvě stě dvacet pět
+3|V kolika městech se konal „Teokratický sjezd nového světa“ v roce 1942?|Osmdesát pět|d:1102014255|85
+3|Jak se jmenovala přednáška z roku 1942, která vysvětlila 17. kapitolu Zjevení? „Mír – může být…“|Trvalý|d:1102014255|trvalý;může být trvalý
+3|Jak se jmenoval sjezd v New Yorku v roce 1950? „Růst…“|Teokracie|d:1102014255|teokracie
+3|Jak se jmenoval mezinárodní sjezd v New Yorku v roce 1958? „Božská…“|Vůle|d:1102014255|božská vůle
+3|Kolik zemí bylo zastoupeno na sjezdu v New Yorku v roce 1958?|Sto dvacet tři|d:1102014255|123
+3|Ve kterém ruském městě se v roce 1992 konal mezinárodní sjezd „Nositelé světla“?|Petrohrad|d:1101993031|sankt petěrburg;petěrburg;sankt petersburg;v petrohradě
+3|Ve kterém městě bylo roku 1993 pokřtěno přes sedm tisíc lidí při jednom sjezdu?|Kyjev|d:1102014255|kijev;v kyjevě
+3|Ve kterém státě leží Cedar Point, místo sjezdů v letech 1919 a 1922?|Ohio|d:1102014245|v ohiu
+3|Jak se jmenovalo jezero, u kterého leží Cedar Point?|Erie|d:1101993020|erijské;jezero erie
+3|Ve kterém městě se roku 1900 konal sjezd badatelů Bible, kam přišlo asi 250 lidí?|Chicago|d:1101993009|v chicagu;čikago
+3|Na kterém londýnském stadionu se roku 1951 konal sjezd „Čisté uctívání“?|Wembley|d:1101993020|vembley;ve wembley
+3|Jak se jmenovala londýnská síň, odkud Joseph Rutherford roku 1938 přednášel „Hleďte skutečnostem v tvář“?|Royal Albert Hall|d:1101993008|albert hall;royal albert
+3|Jak končí název přednášky z Columbusu, kterou roku 1931 přenášel rozhlas? „Království, naděje…“|Světa|d:1101993008|naděje světa;svět
+3|Ze které země přišlo roku 1932 do Itálie dvacet svědků s brožurou Království, naděje světa?|Švýcarsko|d:1101993028|ze švýcarska
+3|Ve kterém roce bylo v Německu zakázáno tiskárnám svědků pracovat?|1933|d:1101993036
+3|Jakým rozmnožovacím strojem se tajně tiskla Strážná věž v okupovaném Rakousku? Na…|Cyklostylu|d:1101993036|cyklostyl
+3|Ve kterém roce zrušila Německá demokratická republika zákaz svědků Jehovových?|1990|d:1101993031
+3|Kolik let trval zákaz svědků Jehovových v Československu? Asi…|Čtyřicet|d:1101993016|40;čtyřicet let
+3|Ve které zemi dostali svědkové v srpnu 1985 k dispozici největší stadiony na čtyři sjezdy?|Polsko|d:1101993031|v polsku
+3|Ve které zemi byli svědkové v roce 1992 zákonně uznáni po rozpadu Sovětského svazu?|Rusko|d:1102014254|ruská federace;v rusku
+3|Kam byly rodiny svědků z Ukrajiny násilně vysídlovány?|Sibiř|d:1102014248|na sibiř
+3|Ve kterém městě byla v roce 2004 zakázána činnost právního subjektu svědků?|Moskva|d:1102014254|v moskvě
+3|Který evropský soud rozhodl v roce 2010 ve prospěch svědků v Moskvě? Evropský soud pro lidská…|Práva|d:1102014254|lidská práva
+3|Jak se jmenoval arménský svědek, který v roce 2011 vyhrál spor o odmítnutí vojenské služby? Vahan…|Bajatjan|d:1102014253|bayatyan;vahan bajatjan;bajatyan
+3|Jaké dítě... Jak se jmenovala sestra Williama Gobitase, který také odmítl zdravit vlajku?|Lillian|d:1102014253|lilian;lillian gobitasová
+3|Jak se jmenovala sestra Williama Gobitase, která také odmítla zdravit vlajku?|Cantwellovi|d:1102014252|cantwell;cantwellová
+3|Ve kterém americkém městě byli Cantwellovi zatčeni v roce 1938? New…|Haven|d:1102014252|new haven
+3|Ve které kanadské provincii byli svědkové ve 40. letech obviňováni z pobuřování?|Québec|d:1102014252|quebec;kvebek;v quebecu
+3|Kdo byl otec rodiny z Québeku, jehož případ projednával Nejvyšší soud Kanady roku 1950? Aimé…|Boucher|d:1102014252|bouchera;aimé boucher;buše
+3|Jak se jmenoval kanadský advokát svědků Jehovových, který vyhrál stovky případů? Glen…|How|d:1102014252|glen how;w glen how
+3|Kolik případů ze 13 vyhráli svědkové před Nejvyšším soudem USA 3. května 1943?|Dvanáct|d:1102014252|12
+3|Ve kterém africkém státě byli svědkové v roce 1986 prohlášeni za nelegální? Dnes je to Konžská demokratická republika.|Zair|d:1102014252|v zairu;konžská demokratická republika
+3|Ve které africké zemi byla činnost svědků v roce 1976 zakázána a zákaz se vysílal ve všech místních jazycích?|Benin|d:1102014248|v beninu
+3|V jaké zemi roku 1943 Nejvyšší soud zrušil zákaz svědků Jehovových? Je to zároveň kontinent.|Austrálie|d:1102014254|v austrálii
+2|Co odmítají svědkové Jehovovi z důvodu svědomí? Vojenskou…|Službu|d:1102014253|služba;vojenská služba
+3|Jak se jmenoval klíčový článek ve Strážné věži z 1. listopadu 1939?|Neutralita|d:1102014253
+3|Jak se jmenovala série knih, kterou Charles Russell začal psát v roce 1886? Úsvit…|Milénia|d:1101993006|millennial dawn;tisíciletí;milenia
+3|Jaký nový název dostala série Úsvit milénia? Studie…|Písem|d:1101993006|písma;studies in the scriptures;studie písem
+3|Jaký název měl první svazek Úsvitu milénia z roku 1886? Božský plán…|Věků|d:1101993036|věk;božský plán věků
+3|Kolik svazků Úsvitu milénia napsal osobně Charles Russell?|Šest|d:1101993036|6
+3|Jak se jmenoval sedmý svazek Studií Písem z roku 1917? Ukončené…|Tajemství|d:1101993028|dokonané tajemství;ukončené tajemství
+3|Ve kterém časopise, který vydával Nelson Barbour, psal i Charles Russell? Posel…|Jitra|d:1101993006|herald of the morning;posel jitra
+3|V jakém měsíci roku 1879 vyšlo první číslo Strážné věže?|Červenec|d:1101993006|v červenci;července
+3|Kolik kazatelů hledala Strážná věž v dubnu 1881?|Tisíc|d:1101993021|1000;1 000
+3|Kolik amerických centů stálo roční předplatné prvního čísla Strážné věže?|Padesát|d:1101993024|50
+2|Kdo mohl dostat Strážnou věž zdarma už v roce 1879? Lidé příliš…|Chudí|d:1101993024|chudý
+3|Jak se jmenovala budova badatelů Bible v Pittsburghu? Biblický…|Dům|d:1101993036|biblický dům
+3|Ve kterém roce byla v Brooklynu badateli Bible zřízena vlastní tiskárna?|1920|d:1101993036
+3|Ve kterém městě ve státě New York postavila Společnost od 70. let velkou tiskárnu?|Wallkill|d:1101993036|walkill;wallkil;wolkil
+3|Ve kterém německém městě byl roku 1984 otevřen druhý největší tiskárenský komplex?|Selters|d:1101993023|v seltersu
+3|Ve kterém japonském městě se stavěla tiskárna třikrát větší než v Numazu?|Ebina|d:1101993023|ebině;v ebině
+3|Ve kterém roce začaly odbočky řídit výbory místo jednoho služebníka?|1976|d:1101993018
+3|Ve kterém roce schválil vedoucí sbor své rozdělení do výborů?|1975|d:1101993010
+3|Jak se dřív jmenoval krajský dozorce, když název vznikl v roce 1948? Krajský…|Služebník|d:1101993018|krajský služebník
+3|V jakém roce se sešlo několik sborů na zvláštním školení, kterému se začalo říkat krajský sjezd?|1946|d:1101993018
+3|Ve kterém roce se konala první škola služby Království?|1959|d:1102014256
+3|Jak se jmenovalo městečko, kde sídlila škola Gilead na začátku? South…|Lansing|d:1102014256|south lansing
+3|Ve kterém městě státu New York sídlí škola Gilead dnes?|Patterson|d:1102012155|v pattersonu;paterson
+3|Který bratr řídil školu Gilead jako první a byl později členem vedoucího sboru? Albert…|Schroeder|d:1101993009|albert schroeder;schröder
+3|Která země přijala roku 1943 dvanáct prvních misionářů z Gileadu s Charlesem Eisenhowerem?|Kuba|d:1101993032|na kubu
+3|Kdo jako misionář přijel v lednu 1949 do Tokia? Don…|Haslett|d:1101993030|don haslett;haslet
+3|Ve kterém městě se v roce 1990 konal mezinárodní sjezd krátce po zrušení zákazu v NDR?|Berlín|d:1101993020|v berlíně
+3|Ve kterém roce byla zavedena škola průkopnické služby?|1977|d:1101993010
+3|Ve kterém roce vznikla škola služebního vzdělávání pro svobodné bratry?|1987|d:1101993021
+3|Kolik svědků se sešlo na první rychlostavbě sálu Království v USA? Něco přes…|Padesát|d:1101993023|50
+3|Jak se dřív jmenovala budova v Londýně, než se v letech 1937–1938 stala sálem Království? Londýnský…|Svatostánek|d:1101993023|tabernacle;londýnský svatostánek
+3|V jaké budově vznikl roku 1965 první sjezdový sál v USA? Dřív to bylo…|Kino|d:1101993023|divadlo;v kině
+3|V jakém městě na Havaji dostala budova v roce 1935 název sál Království?|Honolulu|d:1101993023|honolulu
+3|K čemu byl v roce 1939 odsouzen Gerhard Steinacher, když odmítl vstoupit do německé armády? K trestu…|Smrti|d:1102014253|smrt;trest smrti;k smrti
+2|Do jakých táborů posílali nacisté svědky Jehovovy? Do…|Koncentračních|d:1101993015|koncentrační;koncentračního
+3|Koho znamená německý název Ernste Bibelforscher, zakázaný v Německu? Vážné…|Badatele Bible|d:1101993028|badatelé bible;badatele
+3|Ve kterém měsíci roku 1931 přijali svědkové v Columbusu své jméno?|Červenec|d:1102014243|v červenci;července
+3|Kolikrát se od března 1939 objevovalo jméno Jehova na titulní straně Strážné věže?|Třikrát|d:1102014243|3;3x
+3|Jaký název získala Strážná věž roku 1939? Strážná věž hlásající Jehovovo…|Království|d:1101993012|jehovovo království
+3|Jak se česky jmenovala encyklopedie, kterou připravili bratři kolem roku 1970? Pomůcka k porozumění…|Bibli|d:1102014251|bible;aid to bible understanding
+3|Kolik členů měl vedoucí sbor po rozšíření v roce 1971?|Jedenáct|d:1102014251|11
+3|Jak se říkalo v letech 1919 až 1936 bratrovi, který měl ve sboru na starosti kázání? Ředitel…|Služby|d:1102014251|ředitel služby;službu
+3|Ve kterém roce skončily každoroční volby starších ve sborech?|1932|d:1102014251
+3|Ve které severské zemi vydával Strážnou věž Kaarlo Harteva?|Finsko|d:1102014251|ve finsku
+3|Ve kterém roce vyšla učebnice Kurs v theokratické službě?|1943|d:1102014247
+3|Jak se jmenovala brožura z roku 1932, která rodiny vybízela ke studiu Bible? Domov a…|Štěstí|d:1102014255|domov a štěstí
+3|V jakém roce začala série veřejných shromáždění po celém světě?|1945|d:1102014255
+3|Jak se jmenovala skupinová studia, která se od roku 1895 konala podle Russellových knih? Kroužky…|Úsvitu|d:1102014255|úsvit;kroužky úsvitu
+3|Jak se jmenoval věstník Instrukce později, než se z něj stala Naše služba Království?|Informátor|d:1102014255
+1|Jak si svědkové Jehovovi navzájem říkají? Bratře a…|Sestro|d:1101993020|sestra
+1|Jak se říká člověku, který se svědky Jehovovými káže dobrou zprávu? Zvěstovatel…|Království|d:1101993008
+2|Jak se říká člověku, který už káže se svědky, ale ještě se nedal pokřtít? Nepokřtěný…|Zvěstovatel|d:1102014938|nepokřtěný zvěstovatel
+1|Jak se jmenuje mobilní aplikace svědků Jehovových s Biblí a publikacemi?|JW Library|d:1102014937|jwlibrary;library
+1|Jak se jmenuje internetová televize svědků Jehovových?|JW Broadcasting|d:1102012151|broadcasting;jwbroadcasting;jw brodcasting
+2|Jak se říká desetině příjmu, kterou svědkové Jehovovi ve sborech nevybírají?|Desátky|d:1102012165|desátek
+1|Který zimní svátek přestali badatelé Bible slavit po roce 1926?|Vánoce|d:1102014249
+2|Kterou každoroční osobní oslavu měli v Bibli jen faraon a Herodes, a svědkové ji neslaví?|Narozeniny|d:1102014249
+2|Který svátek označil Zlatý věk za pohanský svátek naroubovaný na církev? Slaví se na jaře.|Velikonoce|d:1102014249
+2|Jak se jmenuje únorový svátek, o kterém Zlatý věk psal, že na něm není nic svatého? Den svatého…|Valentýna|d:1102014249|valentýn;valentina
+2|Na čem podle svědků Jehovových zemřel Ježíš?|Kůl|d:1102014249|kůlu;na kůlu;mučednický kůl
+3|Jak zní řecké slovo, které mnohé Bible překládají jako kříž?|Stauros|d:1102014249
+3|Ve kterém městě se konal sjezd roku 1928, kde zaznělo, že symbol kříže a koruny je nežádoucí?|Detroit|d:1102014249|v detroitu
+3|Ve které zemi byla v roce 1900 zřízena první zahraniční odbočka?|Británie|d:1102014258|velká británie;anglie;v británii
+3|Ve které zemi byla v roce 1903 zřízena druhá odbočka?|Německo|d:1102014258|v německu
+3|Ve které zemi byla v roce 1904 zřízena třetí odbočka?|Austrálie|d:1102014258|v austrálii
+3|Ve kterém roce vznikl název sál Království?|1935|d:1102014258
+3|Jak se říkalo budově, kterou badatelé Bible postavili v Mount Lookout? Kostel nového…|Světla|d:1102014258|světlo
+3|Ve kterém státě USA stavěli badatelé Bible v roce 1890 jednu z prvních budov? Západní…|Virginie|d:1102014258|virginia;západní virginie
+3|Kolik podlaží měla tiskárna postavená v Brooklynu roku 1927?|Osm|d:1102014258|8
+2|Jaká katastrofa zasáhla v roce 2011 Japonsko, kam pak odjeli pomáhat dobrovolníci?|Tsunami|d:1102014262|cunami;vlna tsunami
+3|Jak zní řecké slovo pro službu, kterým Pavel označil i pomoc spoluvěřícím?|Diakonia|d:1102014262|diakonie;diakonía
+3|Kdo spolu se Saulem doručil pomoc z Antiochie starším v Jeruzalémě?|Barnabáš|d:1102014262|barnabas
+1|Kolik lidí půjde podle svědků Jehovových do nebe, aby vládli s Kristem? Sto čtyřicet čtyři…|Tisíc|d:1101993005|144000;144 000
+2|Kterou nauku o třech božských osobách svědkové Jehovovi odmítají?|Trojice|d:1101993012|o trojici;nauka o trojici;trojici
+2|Jak se jmenuje Boží válka, kterou svědkové Jehovovi očekávají?|Armagedon|d:1101993008|harmagedon
+1|V co se podle svědků Jehovových promění země pod vládou Božího království?|Ráj|d:1101993005|v ráj
+2|Co křesťané v 1. století mezi sebou neměli? Dělení na duchovní a…|Laiky|d:1101993004|laici;laik
+1|Jaký postoj mají svědkové Jehovovi k politice?|Neutrální|d:1101993012|neutralita;neutrálně
+2|Kolik měl Charles Russell let, když zemřel? Šedesát…|Čtyři|d:1101993007|64;šedesát čtyři
+3|Ve kterém městě měl Charles Russell pohřební obřad v Carnegie Hall?|Pittsburgh|d:1101993007|v pittsburghu
+2|Jaká učebnice z roku 1982 se věnuje životu v ráji? Můžeš žít navždy v pozemském…|Ráji|d:1101993010|ráj
+3|Jak se jmenovala kniha z roku 1958? Od ráje ztraceného k ráji znovu…|Získanému|d:1101993009|získaný;nalezenému
+3|Ve které zemi bydlel svědek Martin Pötzinger, vězněný v Dachau a Mauthausenu?|Německo|d:1101993029|v německu
+3|Na jaký nejsevernější stát USA jezdil bratr Day víc než 12 let kázat?|Aljaška|d:1101993028|na aljašku
+3|Jak se jmenoval motorový člun, na kterém svědkové kázali podél norského pobřeží?|Esther|d:1101993028|ester
+3|Ve které africké zemi začali roku 1931 kázat dva svědkové z Jižní Afriky?|Keňa|d:1101993025|v keni
+1|Ve kterém jazyce pro neslyšící najdete na jw.org videa? Ve…|Znakovém|d:1102012169|znakový;znakový jazyk;ve znakovém jazyce
+3|Kolik písní měl zpěvník Chvalte Jehovu zpěvem z roku 1984?|Dvě stě dvacet pět|d:1101993019|225
+3|V jaké jihoamerické zemi je stadion Pacaembu, kde se v roce 1973 konal sjezd svědků?|Brazílie|d:1102014248|v brazílii
+1|Co mohou zájemci se svědky Jehovovými studovat?|Bible|d:1102012153|bibli;studium bible
+1|Kdy se ve sboru koná veřejná přednáška? O…|Víkendu|d:1102012148|víkend;o víkendu
+2|Jak se říká způsobu kázání, při kterém svědkové zvoní u lidí? Služba dům od…|Domu|d:1102012153|dům
+3|U kterého texaského města zemřel ve vlaku Charles Russell?|Pampa|d:1101993007|u pampy
+3|Ve kterém roce vyhrál Minos Kokkinakis u Evropského soudu pro lidská práva?|1993|d:1102014252
+3|Na kterém řeckém ostrově žil svědek Manoussakis, který si pronajal místnost pro shromáždění?|Kréta|d:1102014254|na krétě

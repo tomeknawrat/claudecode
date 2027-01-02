@@ -66,3 +66,50 @@
 2|Která kniha je poslední v Hebrejských písmech?|Malachiáš|d:1001061171|malachi
 3|Kdo spolu s prorokem Zecharjášem povzbuzoval Židy k obnově chrámu?|Ageus|15:5:1|aggeus;haggaj
 2|Na jakém zvířeti měl podle Zecharjáše přijet pokorný král?|Osel|38:9:9|na oslu;oslátko;oslík;oslice
+
+# Další otázky
+3|Kolik dnů do zničení oznámil Jonáš obyvatelům Ninive?|Čtyřicet|32:3:4|40
+2|Co si na znamení lítosti oblékli Ninivané?|Pytlovina|32:3:5|pytlovinu;žíně;pytel
+2|Co jedli Daniel a jeho přátelé místo královských lahůdek?|Zelenina|27:1:12|zeleninu;luštěniny
+3|Kolik dnů trvala zkouška, při které Daniel jedl jen jednoduchou stravu?|Deset|27:1:12|10
+2|Kolik osob viděl král chodit v ohnivé peci?|Čtyři|27:3:25|4
+2|Kolikrát denně se Daniel modlil?|Třikrát|27:6:10|3;3x;tři
+3|Z jakého kovu byla hruď sochy ve snu babylonského krále?|Stříbro|27:2:32|ze stříbra
+2|Z jakého kovu byly nohy sochy ve snu babylonského krále?|Železo|27:2:33|ze železa
+3|Na které pláni v Babylonii dal král postavit zlatou sochu?|Dura|27:3:1|pláň dura
+3|Kolik loktů byla vysoká zlatá socha, kterou postavil Nebukadnecar?|Šedesát|27:3:1|60
+2|Kolik divokých zvířat viděl Daniel vystupovat z moře?|Čtyři|27:7:3|4
+3|Které zvíře se čtyřmi křídly a čtyřmi hlavami viděl Daniel?|Levhart|27:7:6|leopard
+3|Jak se jmenoval vrchní dvorní úředník, který měl na starosti mladé Židy v Babylonu?|Ašpenaz|27:1:3-7|aspenaz;ašpenáz
+2|Kolik dnů trvala obnova jeruzalémských hradeb?|Padesát dva|16:6:15|52
+3|Který Ammonita se posmíval, že by hradby Židů zbořila liška?|Tobiáš|16:4:3|tobijáš
+3|Co četl Ezra lidu na náměstí? Knihu Mojžíšova…|Zákona|16:8:1-3|zákon;mojžíšův zákon
+3|Jak se jmenoval Hamanův otec?|Hammedata|17:3:1|hamedata;hamedáta
+2|Komu odmítl Mordekai padnout k nohám?|Haman|17:3:5|hamanovi
+2|Co král natáhl k Ester, aby mohla předstoupit? Zlaté…|Žezlo|17:5:2|zlaté žezlo
+3|Kolik loktů byl vysoký kůl, který dal Haman postavit pro Mordekaie?|Padesát|17:5:14|50
+2|Na čem jel Mordekai, když ho Haman musel veřejně poctít?|Kůň|17:6:11|na koni;koni;královský kůň
+3|Kolik provincií měla říše krále Ahasvera?|Sto dvacet sedm|17:1:1|127
+2|Čím se Jeremjáš vymlouval, když ho Jehova povolal? „Jsem jenom…“|Chlapec|24:1:6|kluk;mladík;dítě
+3|Větvičku jakého stromu viděl Jeremjáš v prvním vidění?|Mandloň|24:1:11|mandlovník;mandloně
+2|Co viděl Jeremjáš ve dvou koších před chrámem?|Fíky|24:24:1|fík
+3|Do které země odvedli Jeremjáše proti jeho vůli po zničení Jeruzaléma?|Egypt|24:43:6-7|do egypta
+3|Které zvíře podle Jeremjáše nedokáže změnit své skvrny?|Levhart|24:13:23|leopard
+2|Co snědl Ezekiel ve vidění? Bylo sladké jako med.|Svitek|26:3:1-3|knihu;kniha;svitky
+3|Kolik tváří měla každá z bytostí v Ezekielově vidění?|Čtyři|26:1:6|4
+3|Na kterém boku ležel Ezekiel 390 dní?|Levém|26:4:4-5|levý;na levém
+3|Jak se jmenuje vládce země Magog, proti kterému prorokoval Ezekiel?|Gog|26:38:2|góg
+3|Jak se jmenoval prvorozený Ozeášův syn?|Jezreel|28:1:3-4|jizreel
+3|Který kněz v Betelu chtěl vyhnat proroka Amose?|Amacjáš|30:7:12-13|amasjáš;amaciáš
+2|Co se podle Micheáše stane z kopí? Vinařské…|Nože|33:4:3|nůž;vinařské nože
+3|Jak se jmenoval otec proroka Sofonjáše?|Kuši|36:1:1|kúší
+2|Jaký předmět létal ve vidění proroka Zecharjáše?|Svitek|38:5:1|letící svitek
+2|Kolik stříbrných navážili podle Zecharjášova proroctví jako mzdu?|Třicet|38:11:12|30
+2|Kterého proroka slíbil Jehova poslat podle Malachiáše před velkým dnem?|Elijáš|39:4:5|eliáš;elijáše
+2|Co máme podle Malachiáše přinést do skladiště, aby Bůh otevřel stavidla nebes?|Desátky|39:3:10|desátek;celý desátek
+2|Co podle Izajáše nebude říkat žádný obyvatel země? „Jsem…“|Nemocný|23:33:24|nemocen
+2|Jaké zvíře bude podle Izajáše žrát slámu jako býk?|Lev|23:11:7|lvi
+3|Kolik let chodil Izajáš nahý a bosý jako znamení?|Tři|23:20:3|3;tři roky
+3|Kolik křídel měl každý seraf v Izajášově vidění?|Šest|23:6:2|6
+2|Čím se seraf dotkl Izajášových rtů?|Žhavý uhel|23:6:6-7|uhlík;žhavým uhlem;žhavý uhlík;uhel;uhlím
+3|Kam byl podle Izajáše veden ten, kdo byl jako beran a mlčel? Na…|Porážku|23:53:7|porážka

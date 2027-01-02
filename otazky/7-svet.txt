@@ -61,3 +61,21 @@
 2|Která světová velmoc zničila Jeruzalém v roce 70 n. l.?|Řím|d:1001061229|římané;římská říše
 3|Který řecký panovník dobyl Persii v roce 331 př. n. l.?|Alexandr Veliký|d:1001061229|alexandr makedonský;alexandr
 2|Co doslova znamenají tituly Mesiáš a Kristus?|Pomazaný|d:1001061175|boží pomazaný;ten pomazaný
+
+# Další otázky
+2|Od koho podle Žalmu 121 přichází pomoc? Od…|Jehovy|19:121:2|jehova;boha
+2|Které zvíře podle Žalmu 42 touží po vodě z potoků?|Laň|19:42:1|jelen
+2|Co podle Žalmu 37:11 získají mírní? Budou vlastnit…|Zemi|19:37:11|země
+2|Kdo si podle Žalmu 14 v srdci říká: „Žádný Jehova není“?|Blázen|19:14:1|blázni;pošetilec;hlupák
+1|Čím máme podle Přísloví 3:5 důvěřovat Jehovovi? Celým…|Srdcem|20:3:5|srdce;celým srdcem
+2|Čím je podle Přísloví radostné srdce? Dobrým…|Lékem|20:17:22|lék;dobrý lék
+3|Která moudrá kniha říká: „Všechno má svůj čas“?|Kazatel|21:3:1|kniha kazatel
+2|Co podle Kazatele nejde snadno přetrhnout? Trojitou…|Šňůru|21:4:12|šňůra;provaz;trojitá šňůra
+3|Která květina ze Šaronské planiny je zmíněna v Písni písní? „Jsem jenom…“|Šafrán|22:2:1|šafrán z roviny;růže
+2|Co podle knihy Job zavěsil Bůh „na ničem“?|Země|18:26:7|zem;zemi;zeměkoule
+3|Které mohutné zvíře z knihy Job jí trávu jako býk?|Behemot|18:40:15|hroch;behemót
+2|Která biblická kniha následuje po Janově evangeliu?|Skutky|d:1001061171|skutky apoštolů
+3|Která biblická kniha má jedinou kapitolu a je adresována Gaiovi?|Třetí Jana|64:1:1|3 jana;3. jana
+2|Která kniha Hebrejských písem obsahuje milostnou píseň o Šulamitce?|Píseň písní|22:1:1|píseň šalomounova
+2|Ve kterém dalším jazyce kromě hebrejštiny byly napsány části Hebrejských písem?|Aramejština|d:1001061203|aramejsky
+2|Kterým jazykem byla napsána evangelia a dopisy křesťanům?|Řečtina|d:1001061203|řecky

@@ -74,6 +74,8 @@ input[type=text]:focus { outline: none; border-color: var(--wax); }
 .invite > div { display: grid; gap: .7rem; justify-items: start; }
 .roster { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; gap: .5rem; }
 .roster li { display: flex; align-items: center; gap: .7rem; font-size: 1.25rem; font-weight: 700; }
+.roster.many { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem .8rem; }
+.roster.many li { gap: .5rem; font-size: 1rem; overflow-wrap: anywhere; }
 .roster .empty { color: var(--soft); font-weight: 400; }
 .num { display: grid; place-items: center; width: 1.9rem; height: 1.9rem; flex: none; border-radius: 50%; background: #fff; color: #1b2733; }
 .lobby > section { padding: 1.25rem; border-radius: .9rem; background: var(--deep2); align-self: start; }
@@ -98,7 +100,13 @@ legend { font-weight: 700; padding: 0; margin-bottom: .5rem; }
 .short .panel #reply { gap: .5rem; }
 .top { display: grid; grid-template-columns: 1fr auto 1fr; gap: .5rem; align-items: center; width: 100%; max-width: 72rem; margin: 0 auto; }
 .top.solo { grid-template-columns: 1fr auto; }
-.bracket { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.bracket, .podium { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.bracket li { display: flex; align-items: center; justify-content: space-between; gap: .7rem; }
+.bracket .btn { flex: none; min-height: 2.5rem; padding: .3rem .8rem; font-size: 1rem; }
+.podium li { display: flex; align-items: center; gap: .7rem; font-size: 1.15rem; font-weight: 700; }
+.podium .num { width: auto; min-width: 2.2rem; height: 2.2rem; padding: 0 .55rem; border-radius: 1.1rem; background: #d9dde0; }
+.podium li:first-child { font-size: 1.4rem; }
+.podium li:first-child .num { background: var(--wax); }
 .player { justify-self: start; display: flex; align-items: center; justify-content: center; gap: .5rem; min-width: min(100%, 8rem); max-width: 100%; min-height: 3.1rem; padding: .3rem 1.25rem; font-weight: 700; color: #cfdcd8; background: #2a4f48; clip-path: polygon(1rem 0, calc(100% - 1rem) 0, 100% 50%, calc(100% - 1rem) 100%, 1rem 100%, 0 50%); }
 .player.right { justify-self: end; }
 .player .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

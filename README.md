@@ -2,7 +2,7 @@
 
 Online vědomostní hra ve stylu televizních kvízů se šestiúhelníky. Hráči odpovídají na biblické otázky podle počátečních písmen a snaží se spojit všechny tři strany pole.
 
-- Sám hrajete trénink, dva hráči duel na jednom zařízení nebo po síti, čtyři hráči turnaj: dvě souběžná semifinále a finále.
+- Sám hrajete trénink, dva hráči duel na jednom zařízení nebo po síti, 4, 8 nebo 16 hráčů turnaj od osmifinále, čtvrtfinále nebo semifinále po finále a zápas o 3. místo.
 - Jeden hráč založí hru, ostatní se připojí kódem, odkazem nebo QR kódem. Další zařízení (třeba televize) mohou hru sledovat.
 - 1105 otázek ve třech obtížnostech a osmi tématech, která se ve hře míchají, a 103 otázek ano/ne pro černá pole.
 - Hra pro děti má vlastní výběr 140 lehkých otázek a 54 otázek ano/ne.
@@ -35,7 +35,7 @@ Všechny české otázky a odpovědi jsou namluvené (hlas Zazy z ElevenLabs, je
 
 ## Zvuky a hlas
 
-Znělky a tikání v `public/zvuky/` jsou vlastní, uvítání v `uvitani3.mp3` a hlášky `spravne.mp3` a `spatne.mp3` mluví Zazy. Po správné odpovědi zazní i ta odpověď, u otázek ano/ne zazní s vysvětlením vždy. Zvuky prohlížeč drží den v paměti, změněný soubor proto přejmenujte. Když některé zařízení otázku předčítá, server spustí odpočet až po dočtení (nejpozději po 20 s). Odpovědi hlasem rozpoznává prohlížeč.
+Znělky a tikání v `public/zvuky/` jsou vlastní, uvítání v `uvitani3.mp3` a hlášky `spravne.mp3` a `spatne.mp3` mluví Zazy. Po správné odpovědi zazní i ta odpověď, u otázek ano/ne jen hláška. Zvuky prohlížeč drží den v paměti, změněný soubor proto přejmenujte. Když některé zařízení otázku předčítá, server spustí odpočet až po dočtení (nejpozději po 20 s). Odpovědi hlasem rozpoznává prohlížeč.
 
 ## Jazykové verze
 

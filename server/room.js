@@ -1,5 +1,5 @@
 // Herní místnost: připojení hráčů a diváků, časomíra a rozesílání stavu.
-// Režimy: solo (trénink), local (dva na jednom zařízení), duel (dva po síti), cup (čtyři hráči, dvě semifinále a finále).
+// Režimy: solo (trénink), local (dva na jednom zařízení), duel (dva po síti), cup (turnaj pro 4, 8 nebo 16 hráčů).
 import { randomUUID, randomInt } from 'node:crypto';
 import { Game } from './game.js';
 import { QUESTIONS } from './questions.js';
@@ -11,6 +11,7 @@ const TAKEOVER = 60_000; // po této době může odpojeného hráče nahradit n
 const MAX_ROOMS = 1000;
 const MAX_CLIENTS = 30;
 const SEATS = { solo: 1, local: 2, duel: 2, cup: 4 };
+const CUPS = [4, 8, 16];
 
 const NAMES = { cs: { me: 'Já', player: 'Hráč' }, no: { me: 'Jeg', player: 'Spiller' }, en: { me: 'Me', player: 'Player' }, pl: { me: 'Ja', player: 'Gracz' }, sk: { me: 'Ja', player: 'Hráč' } };
 
@@ -28,19 +29,20 @@ export class Room {
     return room;
   }
 
-  constructor(code, { mode, kids, lang, name2, settings } = {}) {
+  constructor(code, { mode, size, kids, lang, name2, settings } = {}) {
     this.code = code;
     this.mode = Object.hasOwn(SEATS, mode) ? mode : 'duel';
     this.kids = kids === true;
     this.lang = Object.hasOwn(QUESTIONS, lang) ? lang : 'cs';
-    this.players = Array(SEATS[this.mode]).fill(null); // { name, token, socket, leftAt }
+    this.players = Array(this.mode === 'cup' && CUPS.includes(size) ? size : SEATS[this.mode]).fill(null); // { name, token, socket, leftAt }
     this.watchers = new Set();
     this.touched = Date.now();
     this.used = new Set();
     this.seen = new Set();
     this.settings = this.kids ? { difficulty: 'lehka', time: 0 } : { difficulty: 'mix', time: 45 };
-    this.stage = this.mode === 'cup' ? 'lobby' : null; // turnaj: lobby → semi → final
-    this.semis = [];
+    this.round = this.mode === 'cup' ? 0 : null; // turnaj: 0 = čekárna, pak počet hráčů v kole: 16 → 8 → 4 → 2
+    this.losers = []; // poražení semifinalisté
+    this.third = new Set(); // kdo z nich chce hrát o 3. místo
     this.matches = [this.match(this.mode === 'solo' ? [0] : [0, 1])];
     if (this.single) {
       this.matches[0].game.configure(settings ?? {});
@@ -75,6 +77,7 @@ export class Room {
       if (Array.isArray(seen)) for (const id of seen.slice(-1000)) if (typeof id === 'string' && id.length < 10) this.seen.add(id);
     } else this.watchers.add(socket);
     socket.room = this;
+    this.startThird();
     this.broadcast();
     return null;
   }
@@ -105,32 +108,59 @@ export class Room {
   /* ---------- Turnaj ---------- */
   winnerSlot(match) { return match.game.phase === 'over' ? match.seats[match.game.winner] : null; }
   isOut(slot) { // vyřazený hráč, jehož místo už nemá smysl obsazovat
-    if (this.mode !== 'cup' || this.stage === 'lobby') return false;
+    if (this.mode !== 'cup' || !this.round) return false;
     return !this.matches.some((m) => m.seats.includes(slot) && (m.game.phase !== 'over' || this.winnerSlot(m) === slot));
   }
 
-  begin(stage, pairs) {
+  begin(round, seats) {
     this.stop();
-    this.stage = stage;
-    this.matches = pairs.map((seats) => this.match(seats));
-    if (stage === 'semi') this.semis = this.matches;
-    if (stage !== 'lobby') for (const m of this.matches) m.game.start();
+    this.round = round;
+    this.matches = [];
+    for (let i = 0; i < seats.length; i += 2) this.matches.push(this.match(seats.slice(i, i + 2)));
+    if (round) for (const m of this.matches) m.game.start();
+    if (round !== 2) { this.losers = []; this.third.clear(); }
     for (const socket of this.sockets()) socket.look = undefined;
     return true;
   }
 
   startCup() {
-    if (this.stage !== 'lobby' || !this.players.every((p) => p?.socket)) return false;
-    const order = [0, 1, 2, 3];
-    for (let i = 3; i > 0; i--) { const j = randomInt(i + 1); [order[i], order[j]] = [order[j], order[i]]; }
-    return this.begin('semi', [order.slice(0, 2), order.slice(2)]);
+    if (this.round || !this.players.every((p) => p?.socket)) return false;
+    const order = this.players.map((_, i) => i);
+    for (let i = order.length - 1; i > 0; i--) { const j = randomInt(i + 1); [order[i], order[j]] = [order[j], order[i]]; }
+    return this.begin(order.length, order);
   }
 
-  finalReady() { return this.stage === 'semi' && this.matches.every((m) => m.game.phase === 'over'); }
+  roundDone() { return this.round > 2 && this.matches.every((m) => m.game.phase === 'over'); }
+  canAdvance(slot) { return slot >= 0 && this.roundDone() && (slot === this.hostSlot() || this.matches.some((m) => this.winnerSlot(m) === slot)); }
+
+  advance() {
+    const winners = this.matches.map((m) => this.winnerSlot(m));
+    if (this.round === 4) this.losers = this.matches.map((m, i) => m.seats.find((s) => s !== winners[i]));
+    this.begin(this.round / 2, winners);
+    this.startThird();
+    return true;
+  }
+
+  // Zápas o 3. místo běží vedle finále, jakmile o něj stojí oba poražení semifinalisté.
+  thirdState(slot) {
+    const match = this.round === 4 && this.matches.find((m) => m.seats.includes(slot));
+    const lost = this.round === 2 ? this.losers.includes(slot) && !this.matches[1] : match && match.game.phase === 'over' && this.winnerSlot(match) !== slot;
+    return lost ? (this.third.has(slot) ? 'wait' : 'can') : null;
+  }
+
+  startThird() {
+    if (this.round !== 2 || this.matches[1] || !this.losers.every((s) => this.third.has(s) && this.players[s]?.socket)) return;
+    const match = this.match(this.losers);
+    this.matches.push(match);
+    match.game.start();
+    for (const s of this.losers) this.players[s].socket.look = undefined;
+  }
+
+  cupDone() { return this.round === 2 && this.matches.every((m) => m.game.phase === 'over'); }
 
   // Kdo smí uzavřít zápas bez dohrání: soupeř nepřítomného, a když chybí oba, kdokoli z hráčů.
   claimant(match, slot) {
-    if (this.mode !== 'cup' || this.stage === 'lobby' || match.game.phase === 'over' || slot < 0) return null;
+    if (this.mode !== 'cup' || !this.round || match.game.phase === 'over' || slot < 0) return null;
     const away = match.seats.map((s) => this.gone(s));
     if (away[0] && away[1]) return randomInt(2);
     const mine = match.seats.indexOf(slot);
@@ -159,15 +189,16 @@ export class Room {
     let me = match.seats.indexOf(slot);
     if (this.mode === 'local') me = game.current?.answering ?? game.turn;
     let changed = false;
-    if (msg.type === 'settings') changed = isHost && game.configure(msg) && (this.mode !== 'cup' || this.stage === 'lobby');
+    if (msg.type === 'settings') changed = isHost && game.configure(msg) && (this.mode !== 'cup' || !this.round);
     else if (msg.type === 'start') {
       if (this.mode === 'cup') changed = isHost && this.startCup();
       else changed = (isHost || game.phase === 'over') && (this.single || this.players.every((p) => p?.socket)) && game.start();
-    } else if (msg.type === 'final') {
-      changed = this.finalReady() && (isHost || this.matches.some((m) => this.winnerSlot(m) === slot))
-        && this.begin('final', [this.matches.map((m) => this.winnerSlot(m))]);
+    } else if (msg.type === 'advance') changed = this.canAdvance(slot) && this.advance();
+    else if (msg.type === 'third') {
+      changed = this.thirdState(slot) === 'can';
+      if (changed) { this.third.add(slot); this.startThird(); }
     } else if (msg.type === 'again') {
-      changed = this.stage === 'final' && game.phase === 'over' && this.begin('lobby', [[0, 1]]);
+      changed = this.cupDone() && this.begin(0, [0, 1]);
       if (changed) this.players = this.players.map((p, i) => (this.gone(i) ? null : p));
     } else if (msg.type === 'claim') {
       const winner = this.claimant(match, slot);
@@ -224,14 +255,21 @@ export class Room {
   }
 
   cupView(match, slot) {
-    const row = (m) => ({ names: m.seats.map((s) => this.players[s]?.name ?? '—'), winner: m.game.winner });
+    const name = (s) => this.players[s]?.name ?? '—';
     return {
-      stage: this.stage, match: this.matches.indexOf(match), semis: this.stage === 'lobby' ? [] : this.semis.map(row),
-      final: this.stage === 'final' ? row(this.matches[0]) : null,
-      canFinal: this.finalReady() && slot >= 0 && (slot === this.hostSlot() || this.matches.some((m) => this.winnerSlot(m) === slot)),
-      finalReady: this.finalReady(), canClaim: this.claimant(match, slot) !== null,
-      canLook: this.stage === 'semi' && !(match.seats.includes(slot) && match.game.phase !== 'over'),
+      size: this.players.length, round: this.round, match: this.matches.indexOf(match),
+      matches: this.round ? this.matches.map((m) => ({ names: m.seats.map(name), winner: m.game.winner })) : [],
+      canAdvance: this.canAdvance(slot), roundDone: this.roundDone(), canAgain: slot >= 0 && this.cupDone(), canClaim: this.claimant(match, slot) !== null,
+      canLook: !(match.seats.includes(slot) && match.game.phase !== 'over'), third: this.thirdState(slot), podium: this.podium(name),
     };
+  }
+
+  // Pořadí po finále; bez zápasu o 3. místo se o něj poražení semifinalisté dělí.
+  podium(name) {
+    const [final, third] = this.round === 2 ? this.matches : [];
+    if (final?.game.phase !== 'over') return null;
+    const pair = ({ game, seats }) => [game.winner, 1 - game.winner].map((i) => [name(seats[i])]);
+    return [...pair(final), ...(!third ? [this.losers.map(name)] : third.game.phase === 'over' ? pair(third) : [[]])];
   }
 
   broadcast() {
@@ -241,7 +279,7 @@ export class Room {
     for (const socket of this.sockets()) {
       const slot = this.slotOf(socket);
       const match = this.matchFor(socket, slot);
-      const lobby = this.stage === 'lobby';
+      const lobby = this.round === 0;
       const inMatch = match.seats.indexOf(slot);
       const me = lobby ? (slot < 0 ? null : slot) : inMatch < 0 ? null : inMatch;
       socket.send(JSON.stringify({

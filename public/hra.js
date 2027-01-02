@@ -38,7 +38,7 @@ const saveSession = () => { tabStore.set(session); store.set('session', session)
 let session = tabStore.get() ?? store.get('session', null);
 if (session) session.tab = Boolean(tabStore.get());
 let error = '';
-let page = new URLSearchParams(location.search).get('hra') ? 'more' : 'home'; // home → more → kind → local
+let page = new URLSearchParams(location.search).get('hra') ? 'more' : 'home'; // home → more → kind → local / invite → cup
 let prefs = store.get('prefs', { difficulty: 'mix', time: 45 });
 if (![30, 45].includes(prefs.time)) prefs.time = 45; // dříve uložené volby
 let kidsPrefs = store.get('kidsPrefs', { time: 0 });
@@ -196,7 +196,8 @@ function headline(s) {
   }
   if (s.phase === 'over') {
     if (s.mode === 'solo') return t.done;
-    if (s.cup?.stage === 'semi') return of(s.winner, t.toFinal, t.toFinalOf);
+    if (s.cup?.round > 2) return of(s.winner, t.advanced[`r${s.cup.round / 2}`], (who) => t.advancedOf(who, `r${s.cup.round / 2}`));
+    if (s.cup?.match === 1) return of(s.winner, t.thirdWon, t.thirdWonOf);
     if (s.cup) return of(s.winner, t.cupWon, t.cupWonOf);
     return of(s.winner, t.won, t.wonOf);
   }
@@ -229,13 +230,13 @@ function unlockVoice() {
   track.src = '/hlas/ticho.mp3';
   track.play().catch(() => {});
 }
-// Hláška moderátora; po „Ano, správná odpověď.“ odpověď zopakuje, pokud je namluvená. U ano/ne ji řekne i po chybě.
+// Hláška moderátora; po „Ano, správná odpověď.“ odpověď zopakuje, pokud je namluvená.
 function sayVerdict(ok) {
   hush();
   busy = verdict = true;
   const run = readRun;
   const files = [`/zvuky/${ok ? t.sounds.right : t.sounds.wrong}.mp3`];
-  if ((ok || state.question.yesno) && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
+  if (ok && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
   const play = () => {
     if (run !== readRun) return;
     if (!files.length) return readDone(run);
@@ -400,8 +401,12 @@ function startView() {
   }
   if (page === 'invite') {
     return wrap(`${tag}<h1 class="say">${t.what}</h1>${err}<div class="menu">
-      <button class="big-btn" type="button" data-do="create" data-mode="cup">${t.semifinal}<small>${t.semiHint}</small></button>
-      <button class="big-btn" type="button" data-do="create" data-mode="duel">${t.final}<small>${t.finalHint}</small></button></div>`);
+      <button class="big-btn" type="button" data-go="cup">${t.cup}</button>
+      <button class="big-btn" type="button" data-do="create" data-mode="duel">${t.duo}<small>${t.ownDevice}</small></button></div>`);
+  }
+  if (page === 'cup') {
+    return wrap(`${tag}<h1 class="say">${t.cup}</h1>${err}<div class="menu">
+      ${[16, 8, 4].map((n) => `<button class="big-btn" type="button" data-do="create" data-mode="cup" data-size="${n}">${t.rounds[`r${n}`]}<small>${t.cupHint(n)}</small></button>`).join('')}</div>`);
   }
   if (page === 'local') {
     return wrap(`${tag}<h1 class="say">${t.oneDevice}</h1>${err}<form id="local" class="card" autocomplete="off">
@@ -437,7 +442,7 @@ function lobbyView(s) {
       <div class="invite"><img class="qr" src="/qr.svg?t=${encodeURIComponent(link)}" alt="${t.qr}" width="176" height="176">
         <div><p>${t.scan(cup)}</p><button class="btn plain" type="button" data-do="share">${t.share}</button></div></div>
     </section><section class="settings">
-      <div><h2 class="say">${cup ? t.cupPlayers : t.players}</h2>${cup ? `<p class="muted">${t.drawn}</p>` : ''}<ul class="roster">${s.players.map((_, p) => `<li class="${s.players[p] ? '' : 'empty'}">${cup ? `<span class="num">${p + 1}</span>` : mark(p)}${s.players[p] ? esc(s.players[p].name) + (p === s.me ? t.you : '') + (s.players[p].online ? '' : t.away) : t.free}</li>`).join('')}</ul></div>
+      <div><h2 class="say">${cup ? t.cupPlayers(s.players.length) : t.players}</h2>${cup ? `<p class="muted">${t.drawn}</p>` : ''}<ul class="roster ${s.players.length > 4 ? 'many' : ''}">${s.players.map((_, p) => `<li class="${s.players[p] ? '' : 'empty'}">${cup ? `<span class="num">${p + 1}</span>` : mark(p)}${s.players[p] ? esc(s.players[p].name) + (p === s.me ? t.you : '') + (s.players[p].online ? '' : t.away) : t.free}</li>`).join('')}</ul></div>
       ${settingsView(s)}
       ${status ? `<p class="muted">${status}</p>` : ''}
       <div class="row">${s.host && s.me !== null ? `<button class="btn" type="button" data-do="start" ${ready ? '' : 'disabled'}>${cup ? t.drawStart : t.start}</button>` : ''}<button class="btn plain" type="button" data-do="leave">${t.leave}</button></div>
@@ -448,15 +453,21 @@ function triesView(s) {
   const list = s.question.attempts.map((a) => `<li>${mark(a.player)}<span>${esc(s.players[a.player]?.name)}: ${a.text === null ? `<span class="muted">${t.noAnswer}</span>` : a.ok ? `<b>${esc(a.text)}</b>${a.granted ? ` <span class="muted">${t.granted}</span>` : ''}` : `<s>${esc(a.text)}</s>`}</span></li>`);
   return list.length ? `<ul class="tries">${list.join('')}</ul>` : '';
 }
-function bracketView(s) {
-  const row = (label, m, now) => `<li><span class="muted">${label}</span> <span>${m.names.map((n, i) => (m.winner === i ? `<b>${esc(n)}</b>` : esc(n))).join(' – ')}</span>${m.winner === null ? ` <span class="muted">${now}</span>` : ''}</li>`;
-  const { semis, final } = s.cup;
-  return `<ul class="bracket">${semis.map((m, i) => row(t.semiN(i + 1), m, t.playing)).join('')}${final ? row(t.final, final, t.playing) : ''}</ul>`;
+const roundName = (c, i) => (c.round > 2 ? t.matchN(i + 1, `r${c.round}`) : i ? t.thirdMatch : t.rounds.r2);
+// Zápasy právě hraného kola; kdo nehraje, může se na rozehrané podívat.
+function matchList(s) {
+  const c = s.cup;
+  const list = c.matches.map((m, i) => `<li><span>${c.matches.length > 1 ? `<span class="muted">${roundName(c, i)}</span> ` : ''}${m.names.map((n, k) => (m.winner === k ? `<b>${esc(n)}</b>` : esc(n))).join(' – ')}</span>${m.winner !== null ? '' : c.canLook && i !== c.match ? `<button class="btn plain" type="button" data-look="${i}" aria-label="${esc(`${t.look}: ${m.names.join(' – ')}`)}">${t.look}</button>` : `<span class="muted">${t.playing}</span>`}</li>`);
+  return `<ul class="bracket">${list.join('')}</ul>`;
+}
+function podiumView(podium) {
+  const shared = podium.length === 3 && podium[2].length === 2;
+  return `<ol class="podium">${podium.map((names, i) => `<li><b class="num">${i + 1}.${shared && i === 2 ? '–4.' : ''}</b><span>${names.length ? names.map(esc).join(', ') : `<span class="muted">${t.thirdMatch}: ${t.playing}</span>`}</span></li>`).join('')}</ol>`;
 }
 function cupButtons(s) {
   const c = s.cup;
   if (!c) return '';
-  return `${c.canClaim ? `<button class="btn plain" type="button" data-do="claim">${t.claim}</button>` : ''}${c.canLook ? `<button class="btn plain" type="button" data-look="${1 - c.match}">${t.watchMatch(t.semiN(2 - c.match))}</button>` : ''}`;
+  return `${c.third === 'can' ? `<button class="btn" type="button" data-do="third">${t.playThird}</button>` : ''}${c.canClaim ? `<button class="btn plain" type="button" data-do="claim">${t.claim}</button>` : ''}`;
 }
 function panelView(s) {
   const q = s.question;
@@ -468,16 +479,19 @@ function panelView(s) {
     const gone = s.players.findIndex((p) => !p?.online);
     const hint = s.mode === 'solo' ? ''
       : gone >= 0 ? `<p class="muted">${esc(t.gone(s.players[gone]?.name ?? t.player, s.code))}</p>`
-      : s.cup ? `<p class="muted">${s.cup.stage === 'final' ? t.final : t.semiN(s.cup.match + 1)}: ${s.players.map((p) => esc(p?.name)).join(' – ')}</p>`
+      : s.cup ? `<p class="muted">${roundName(s.cup, s.cup.match)}: ${s.players.map((p) => esc(p?.name)).join(' – ')}</p>`
       : '';
-    return `${say}${hint}${row(cupButtons(s))}`;
+    const c = s.cup;
+    const others = c?.canLook && c.matches.some((m, i) => m.winner === null && i !== c.match) ? `<details class="rules"><summary>${t.otherMatches}</summary>${matchList(s)}</details>` : '';
+    return `${say}${hint}${c?.third === 'wait' ? `<p class="muted">${t.thirdWait}</p>` : ''}${others}${row(cupButtons(s))}`;
   }
   if (s.phase === 'over') {
     const title = `<p class="answer">${esc(headline(s))}</p>`;
     if (s.cup) {
       const c = s.cup;
-      const wait = c.stage === 'semi' ? (c.canFinal ? '' : c.finalReady ? t.waitFinal : t.waitSemi) : '';
-      return `${title}${bracketView(s)}${wait ? `<p class="muted">${wait}</p>` : ''}${row(`${c.canFinal ? `<button class="btn" type="button" data-do="final">${t.startFinal}</button>` : ''}${c.stage === 'final' && s.seated ? `<button class="btn" type="button" data-do="again">${t.newCup}</button>` : ''}${cupButtons(s)}${leave}`)}`;
+      const next = `r${c.round / 2}`;
+      const wait = c.round === 2 || c.canAdvance ? '' : c.roundDone ? t.waitAdvance[next] : t.waitRound;
+      return `${title}${c.podium ? podiumView(c.podium) : matchList(s)}${[wait, c.third === 'wait' ? t.thirdWait : ''].filter(Boolean).map((x) => `<p class="muted">${x}</p>`).join('')}${row(`${c.canAdvance ? `<button class="btn" type="button" data-do="advance">${t.advance[next]}</button>` : ''}${c.canAgain ? `<button class="btn" type="button" data-do="again">${t.newCup}</button>` : ''}${cupButtons(s)}${leave}`)}`;
     }
     if (s.mode === 'solo') return `${title}<p>${t.score(s.right, s.asked)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.again}</button>${leave}`)}`}`;
     return `${title}<p>${t.matches(...s.wins)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.rematch}</button>${leave}`)}`}`;
@@ -618,13 +632,14 @@ addEventListener('popstate', () => {
 const ACTIONS = {
   rules: () => $('#rules', document).showModal(),
   solo: () => create('solo'),
-  create: (button) => create(button.dataset.mode),
+  create: (button) => create(button.dataset.mode, { size: Number(button.dataset.size) }),
   watch: () => enter(true),
   back: () => {
     if (history.state?.inner) return history.back();
     page = 'home'; kids = false; history.replaceState(null, '', '/'); return render();
   },
-  final: () => send({ type: 'final' }),
+  advance: () => send({ type: 'advance' }),
+  third: () => send({ type: 'third' }),
   again: () => send({ type: 'again' }),
   claim: () => send({ type: 'claim' }),
   start: () => send({ type: 'start' }),
@@ -648,7 +663,7 @@ const ACTIONS = {
     if (!sound && !rec) autoListen();
   },
   leave: () => {
-    if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.stage === 'semi' && state.winner === state.me)) && !confirm(t.leaveSure)) return;
+    if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.round > 2 && state.winner === state.me)) && !confirm(t.leaveSure)) return;
     send({ type: 'leave' });
     session = null; state = null; saveSession();
     page = 'home'; kids = false;

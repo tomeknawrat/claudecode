@@ -64,34 +64,65 @@ test('dva na jednom zařízení: jedno spojení hraje za oba', () => {
   assert.equal(a.state.turn, 1 - first);
 });
 
-test('turnaj: dvě semifinále, finále a nový turnaj', () => {
+test('turnaj: dvě semifinále, finále, zápas o 3. místo a nový turnaj', () => {
   const { room, all } = open('cup', 4);
   assert.equal(all[0].state.players.length, 4); assert.equal(all[3].state.phase, 'lobby');
-  room.handle(all[1], { type: 'start' }); assert.equal(room.stage, 'lobby'); // spouští jen zakladatel
+  room.handle(all[1], { type: 'start' }); assert.equal(room.round, 0); // spouští jen zakladatel
   room.handle(all[0], { type: 'settings', time: 30 });
   room.handle(all[0], { type: 'start' });
-  assert.equal(room.stage, 'semi');
+  assert.equal(room.round, 4);
   const [m1, m2] = room.matches;
   assert.deepEqual([...m1.seats, ...m2.seats].sort(), [0, 1, 2, 3]);
   assert.equal(m1.game.settings.time, 30);
   const [w1, l1] = m1.seats; const [w2, l2] = m2.seats;
+  const names = (...slots) => slots.map((i) => `H${i + 1}`);
   playOut(room, m1, w1);
-  room.handle(all[w1], { type: 'final' }); assert.equal(room.stage, 'semi'); // druhé semifinále ještě běží
+  room.handle(all[w1], { type: 'advance' }); assert.equal(room.round, 4); // druhé semifinále ještě běží
   assert.ok(all[w1].state.cup.canLook); assert.ok(!all[w2].state.cup.canLook);
+  assert.equal(all[w1].state.cup.third, null); assert.equal(all[l1].state.cup.third, 'can'); assert.equal(all[l2].state.cup.third, null);
   room.handle(all[l1], { type: 'look', match: 1 });
   assert.equal(all[l1].state.cup.match, 1); assert.equal(all[l1].state.me, null);
   const before = m2.game.phase; room.handle(all[l1], { type: 'pick', cell: 0 }); assert.equal(m2.game.phase, before); // divák nehraje
+  room.handle(all[l1], { type: 'third' }); room.handle(all[w1], { type: 'third' }); assert.equal(all[l1].state.cup.third, 'wait');
   playOut(room, m2, w2);
-  assert.ok(all[w2].state.cup.canFinal);
-  room.handle(all[w2], { type: 'final' });
-  assert.equal(room.stage, 'final');
+  assert.ok(all[w2].state.cup.canAdvance);
+  room.handle(all[w2], { type: 'advance' });
+  assert.equal(room.round, 2); assert.equal(room.matches.length, 1); // druhý poražený o 3. místo zatím nestojí
   assert.deepEqual(room.matches[0].seats, [w1, w2]);
-  assert.equal(all[l2].state.me, null); assert.ok(all[l2].state.seated);
+  assert.equal(all[l2].state.me, null); assert.ok(all[l2].state.seated); assert.equal(all[l2].state.cup.third, 'can');
+  room.handle(all[l2], { type: 'third' });
+  assert.deepEqual(room.matches[1].seats, [l1, l2]); assert.equal(all[l1].state.cup.match, 1); assert.notEqual(all[l1].state.me, null);
   playOut(room, room.matches[0], w2);
-  assert.equal(all[l1].state.cup.final.winner, 1);
+  assert.deepEqual(all[w1].state.cup.podium, [names(w2), names(w1), []]); assert.ok(!all[w1].state.cup.canAgain);
+  room.handle(all[w1], { type: 'again' }); assert.equal(room.round, 2); // o 3. místo se ještě hraje
+  playOut(room, room.matches[1], l1);
+  assert.deepEqual(all[w1].state.cup.podium, [names(w2), names(w1), names(l1), names(l2)]);
   room.handle(all[l1], { type: 'again' });
-  assert.equal(room.stage, 'lobby'); assert.equal(all[2].state.players.length, 4);
-  room.handle(all[0], { type: 'start' }); assert.equal(room.stage, 'semi');
+  assert.equal(room.round, 0); assert.equal(all[2].state.players.length, 4);
+  room.handle(all[0], { type: 'start' }); assert.equal(room.round, 4); assert.equal(room.third.size, 0);
+});
+
+test('turnaj od osmifinále a od čtvrtfinále: postupují vítězové, bez zápasu o 3. místo se o něj dělí', () => {
+  for (const size of [16, 8]) {
+    const { room, all } = open('cup', size, { size });
+    assert.equal(all[0].state.players.length, size);
+    room.handle(all[0], { type: 'start' });
+    let players = all.map((_, i) => i); let losers;
+    for (let round = size; round > 1; round /= 2) {
+      assert.equal(room.round, round); assert.equal(room.matches.length, round / 2);
+      assert.deepEqual(room.matches.flatMap((m) => m.seats).sort((x, y) => x - y), [...players].sort((x, y) => x - y));
+      const matches = [...room.matches]; const winners = matches.map((m) => m.seats[1]);
+      losers = round > 2 ? matches.map((m) => m.seats[0]) : losers;
+      matches.forEach((m, i) => playOut(room, m, winners[i]));
+      players = winners;
+      if (round > 4) assert.equal(all[losers[0]].state.cup.third, null);
+      if (round > 2) { assert.ok(!all[losers.find((x) => x !== 0)].state.cup.canAdvance); room.handle(all[winners[0]], { type: 'advance' }); }
+    }
+    assert.deepEqual(all[3].state.cup.podium.map((x) => x.length), [1, 1, 2]);
+    assert.deepEqual(all[3].state.cup.podium[2], losers.map((i) => `H${i + 1}`)); assert.ok(all[3].state.cup.canAgain);
+    room.destroy();
+  }
+  assert.equal(Room.create({ mode: 'cup', size: 5 }).players.length, 4); assert.equal(Room.create({ mode: 'duel', size: 16 }).players.length, 2);
 });
 
 test('turnaj: nepřítomný hráč prohraje kontumačně, jen když opravdu chybí', () => {

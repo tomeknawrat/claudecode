@@ -133,9 +133,7 @@ export const QUESTIONS = Object.fromEntries(Object.keys(LANGS).map((lang) => [la
 const VOICE_DIR = new URL('../public/hlas/', import.meta.url);
 export const VOICED = new Set(readdirSync(VOICE_DIR).filter((f) => f.endsWith('.mp3') && f !== 'ticho.mp3').map((f) => f.slice(0, -4)));
 
-// Namluvené odpovědi: public/odpovedi/<hash odpovědi>.mp3, stejná odpověď má jednu nahrávku.
+// Namluvené odpovědi: public/odpovedi/<hash odpovědi>.mp3, stejná odpověď má jednu nahrávku. U ano/ne stačí hláška.
 export const ANSWERS_VOICED = new Set(readdirSync(new URL('../public/odpovedi/', import.meta.url)).map((f) => f.slice(0, -4)));
-// U ano/ne se čte i upřesnění: „Ne. Kain se narodil první.“
-export const spokenAnswer = (q) => q.answer ?? `${q.yes ? 'Ano.' : 'Ne.'}${q.note ? ` ${q.note}` : ''}`;
-export const answerVoice = (q) => { const id = hash(spokenAnswer(q)); return q.lang === 'cs' && ANSWERS_VOICED.has(id) ? id : null; };
+export const answerVoice = (q) => { const id = q.lang === 'cs' && q.answer ? hash(q.answer) : null; return ANSWERS_VOICED.has(id) ? id : null; };
 export { hash };

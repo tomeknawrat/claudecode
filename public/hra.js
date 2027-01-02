@@ -18,6 +18,8 @@ if (session) session.tab = Boolean(tabStore.get());
 let error = '';
 let page = new URLSearchParams(location.search).get('hra') ? 'more' : 'home'; // home → more → kind → local
 let prefs = store.get('prefs', { difficulty: 'mix', time: 45 });
+let kidsPrefs = store.get('kidsPrefs', { time: 0 });
+let kids = false; // zakládá se dětská hra
 let sound = store.get('sound', true);
 
 /* ---------- Spojení ---------- */
@@ -58,7 +60,9 @@ function receive(msg) {
   deadline = msg.remaining === null ? null : performance.now() + msg.remaining;
   session = { code: msg.code, token: msg.token, watch: !msg.seated, tab: true };
   saveSession();
-  if (msg.host || msg.mode === 'solo' || msg.mode === 'local') { prefs = msg.settings; store.set('prefs', prefs); }
+  if (msg.host || msg.mode === 'solo' || msg.mode === 'local') {
+    if (msg.kids) { kidsPrefs = { time: msg.settings.time }; store.set('kidsPrefs', kidsPrefs); } else { prefs = msg.settings; store.set('prefs', prefs); }
+  }
   if (location.search !== `?hra=${msg.code}`) history.replaceState(history.state, '', `?hra=${msg.code}`);
   if (msg.question && msg.question.id !== before?.question?.id) {
     store.set('seen', [...store.get('seen', []).filter((id) => id !== msg.question.id), msg.question.id].slice(-900));
@@ -176,23 +180,28 @@ function startView() {
   const wrap = (body, foot = '') => `<div class="start">${bar}<div class="middle">${body}</div>${foot}</div>`;
   if (page === 'home') {
     return wrap(`<h1 class="logo"><b>Bible</b> Bee</h1>${err}
-      <div class="menu"><button class="big-btn" type="button" data-do="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button></div>`, `<footer>${RULES}</footer>`);
+      <div class="menu"><button class="big-btn" type="button" data-do="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button><button class="big-btn kids" type="button" data-go="kids">Hra pro děti</button></div>`, `<footer>${RULES}</footer>`);
+  }
+  const tag = kids ? '<p class="tag">Hra pro děti</p>' : '';
+  if (page === 'kids') {
+    return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1>${tag}${err}
+      <div class="menu"><button class="big-btn" type="button" data-do="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button></div>`);
   }
   if (page === 'kind') {
-    return wrap(`<h1 class="say">Jak budete hrát?</h1>${err}<div class="menu">
+    return wrap(`${tag}<h1 class="say">Jak budete hrát?</h1>${err}<div class="menu">
       <button class="big-btn" type="button" data-go="local">Dva na jednom zařízení</button>
       <button class="big-btn" type="button" data-do="create" data-mode="duel">Pozvat soupeře</button>
       <button class="big-btn" type="button" data-do="create" data-mode="cup">Semifinále a finále<small>čtyři hráči, každý na svém zařízení</small></button></div>`);
   }
   if (page === 'local') {
-    return wrap(`<h1 class="say">Dva na jednom zařízení</h1>${err}<form id="local" class="card" autocomplete="off">
+    return wrap(`${tag}<h1 class="say">Dva na jednom zařízení</h1>${err}<form id="local" class="card" autocomplete="off">
       <label class="field"><span>První hráč</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" placeholder="Hráč 1" autocapitalize="words" enterkeyhint="next"></label>
       <label class="field"><span>Druhý hráč</span><input type="text" name="name2" maxlength="16" value="${esc(store.get('name2', ''))}" placeholder="Hráč 2" autocapitalize="words" enterkeyhint="go"></label>
-      ${settingsView({ host: true, settings: prefs })}
+      ${settingsView({ host: true, kids, settings: kids ? kidsPrefs : prefs })}
       <button class="btn" type="submit">Začít hru</button></form>`);
   }
   const invited = new URLSearchParams(location.search).get('hra')?.toUpperCase().slice(0, 4) ?? '';
-  return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1><form id="home" class="card" autocomplete="off">${err}${nameField()}
+  return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1>${tag}<form id="home" class="card" autocomplete="off">${err}${nameField()}
       ${invited ? '' : '<button class="btn" type="button" data-go="kind">Založit novou hru</button>'}
       <div class="join ${invited ? '' : 'or'}">
         <label class="field"><span>Kód hry</span><input type="text" name="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>
@@ -205,8 +214,8 @@ const DIFF = { lehka: 'Lehká', mix: 'Smíšená', tezka: 'Těžká' };
 function settingsView(s) {
   const dis = s.host ? '' : 'disabled';
   const chip = (key, value, label, on) => `<button class="chip" type="button" data-set="${key}" data-value="${value}" aria-pressed="${on}" ${dis}>${label}</button>`;
-  return `<fieldset><legend>Obtížnost</legend><div class="chips">${Object.entries(DIFF).map(([v, l]) => chip('difficulty', v, l, s.settings.difficulty === v)).join('')}</div></fieldset>
-    <fieldset><legend>Čas na odpověď</legend><div class="chips">${[20, 30, 45, 60, 0].map((v) => chip('time', v, v ? `${v} s` : 'Bez limitu', s.settings.time === v)).join('')}</div></fieldset>`;
+  return `${s.kids ? '' : `<fieldset><legend>Obtížnost</legend><div class="chips">${Object.entries(DIFF).map(([v, l]) => chip('difficulty', v, l, s.settings.difficulty === v)).join('')}</div></fieldset>`}
+    <fieldset><legend>Čas na odpověď</legend><div class="chips">${(s.kids ? [60, 0] : [20, 30, 45, 60, 0]).map((v) => chip('time', v, v ? `${v} s` : 'Bez limitu', s.settings.time === v)).join('')}</div></fieldset>`;
 }
 function lobbyView(s) {
   const link = `${location.origin}/?hra=${s.code}`;
@@ -214,7 +223,7 @@ function lobbyView(s) {
   const cup = s.mode === 'cup';
   const missing = s.players.filter((p) => !p?.online).length;
   const status = s.me === null ? 'Sledujete hru. Začne, až ji zakladatel spustí.' : !ready ? (cup ? `Čeká se na ${missing === 1 ? 'posledního hráče' : `další ${missing} hráče`}.` : 'Čeká se na druhého hráče.') : s.host ? '' : 'Čeká se, až zakladatel hru spustí.';
-  return `<div class="lobby"><section>
+  return `<div class="lobby"><section>${s.kids ? '<p class="tag">Hra pro děti</p>' : ''}
       <p class="muted">Kód hry</p><p class="code">${s.code}</p>
       <div class="invite"><img class="qr" src="/qr.svg?t=${encodeURIComponent(link)}" alt="QR kód s odkazem do hry" width="176" height="176">
         <div><p>Naskenujte kód ${cup ? 'dalšími zařízeními' : 'druhým zařízením'},<br>nebo pošlete odkaz.</p><button class="btn plain" type="button" data-do="share">Poslat odkaz</button></div></div>
@@ -362,7 +371,7 @@ const answer = (value) => send({ type: 'answer', question: state.question.id, va
 const saveNames = () => {
   for (const key of ['name', 'name2']) { const field = $('#home, #local')?.elements[key]; if (field) store.set(key, field.value.trim()); }
 };
-const create = (mode, extra) => send({ type: 'create', mode, name: store.get('name', ''), seen: store.get('seen', []), settings: prefs, ...extra });
+const create = (mode, extra) => send({ type: 'create', mode, name: store.get('name', ''), seen: store.get('seen', []), kids, settings: kids ? kidsPrefs : prefs, ...extra });
 function enter(watch) {
   saveNames();
   const code = $('#home').elements.code.value.trim().toUpperCase();
@@ -372,13 +381,14 @@ function enter(watch) {
 function go(to) {
   saveNames();
   page = to; error = '';
-  history.pushState({ page, inner: true }, '', '/');
+  if (to === 'kids') kids = true;
+  history.pushState({ page, kids, inner: true }, '', '/');
   render();
 }
 addEventListener('popstate', () => {
   if (state) return;
   saveNames();
-  page = history.state?.page ?? 'home'; error = '';
+  page = history.state?.page ?? 'home'; kids = history.state?.kids ?? false; error = '';
   render();
 });
 const ACTIONS = {
@@ -387,7 +397,7 @@ const ACTIONS = {
   watch: () => enter(true),
   back: () => {
     if (history.state?.inner) return history.back();
-    page = 'home'; history.replaceState(null, '', '/'); return render();
+    page = 'home'; kids = false; history.replaceState(null, '', '/'); return render();
   },
   final: () => send({ type: 'final' }),
   again: () => send({ type: 'again' }),
@@ -402,7 +412,7 @@ const ACTIONS = {
     if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.stage === 'semi' && state.winner === state.me)) && !confirm('Opravdu chcete odejít z rozehrané hry?')) return;
     send({ type: 'leave' });
     session = null; state = null; saveSession();
-    page = 'home';
+    page = 'home'; kids = false;
     history.replaceState(null, '', '/');
     render();
   },
@@ -422,6 +432,7 @@ function activate(target) {
   if (look) return send({ type: 'look', match: Number(look) });
   if (action) ACTIONS[action](el);
   else if (yes) answer(yes === '1');
+  else if (set && !state && kids) { kidsPrefs = { time: Number(value) }; store.set('kidsPrefs', kidsPrefs); render(); }
   else if (set && !state) { prefs = { ...prefs, [set]: set === 'time' ? Number(value) : value }; store.set('prefs', prefs); render(); }
   else if (set) send({ type: 'settings', [set]: set === 'time' ? Number(value) : value });
   else if (cell) send({ type: 'pick', cell: Number(cell) });

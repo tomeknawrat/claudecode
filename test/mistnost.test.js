@@ -110,3 +110,17 @@ test('dříve viděné otázky přijdou na řadu až po nových a v jedné míst
   const first = g.drawOpen(); const h = new Game(() => 0, { seen: new Set([first.id]) }); h.configure({ difficulty: 'lehka' });
   assert.notEqual(h.drawOpen().id, first.id);
 });
+
+test('dětská hra: jen dětské otázky, čas 60 s nebo bez limitu, obtížnost se nemění', () => {
+  const { room, all: [a] } = open('solo', 1, { kids: true, settings: { time: 30, difficulty: 'tezka' } });
+  assert.deepEqual(a.state.settings, { difficulty: 'lehka', time: 0 }); assert.equal(a.state.kids, true);
+  room.handle(a, { type: 'settings', time: 60, difficulty: 'tezka' });
+  assert.deepEqual(a.state.settings, { difficulty: 'lehka', time: 60 });
+  const { game } = room.matches[0];
+  for (let i = 0; i < 300; i++) { const q = game.drawOpen(); assert.ok(q.kids && q.level === 1); }
+  room.handle(a, { type: 'pick', cell: 0 });
+  room.handle(a, { type: 'answer', question: game.current.question.id, value: null });
+  room.handle(a, { type: 'next' }); room.handle(a, { type: 'pick', cell: 0 });
+  assert.ok(game.current.yesno && game.current.question.kids);
+  room.handle(a, { type: 'answer', question: game.current.question.id, value: null });
+});

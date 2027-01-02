@@ -45,6 +45,9 @@ input[type=text]:focus { outline: none; border-color: var(--wax); }
 .menu { display: grid; gap: 1.1rem; width: 100%; max-width: 21rem; }
 .big-btn { min-height: 4.2rem; padding: .6rem 1rem; border: 3px solid #fff; border-radius: .7rem; background: linear-gradient(#fff 60%, #c9cdd2); color: #1b2733; font-size: 1.45rem; font-weight: 700; line-height: 1.15; }
 .big-btn:hover { background: linear-gradient(#fff 75%, #dfe2e5); }
+.big-btn.kids { border-color: var(--p0); background: var(--p0); }
+.big-btn.kids:hover { background: #ffc24a; }
+.tag { justify-self: center; width: fit-content; padding: .15rem .9rem; border-radius: .5rem; background: var(--p0); color: var(--p0-ink); font-weight: 700; }
 .big-btn small { display: block; margin-top: .2rem; font-size: 1rem; font-weight: 400; }
 .middle .error { padding: .6rem .9rem; border-radius: .6rem; background: #4a1622; }
 .card { display: grid; gap: 1.1rem; width: 100%; padding: 1.25rem; border-radius: .9rem; background: var(--deep2); }

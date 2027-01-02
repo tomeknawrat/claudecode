@@ -5,6 +5,7 @@ Online vědomostní hra ve stylu televizních kvízů se šestiúhelníky. Hrá�
 - Sám hrajete trénink, dva hráči duel na jednom zařízení nebo po síti, čtyři hráči turnaj: dvě souběžná semifinále a finále.
 - Jeden hráč založí hru, ostatní se připojí kódem, odkazem nebo QR kódem. Další zařízení (třeba televize) mohou hru sledovat.
 - 1105 otázek ve třech obtížnostech a osmi tématech, která se ve hře míchají, a 103 otázek ano/ne pro černá pole.
+- Hra pro děti má vlastní výběr 140 lehkých otázek a 54 otázek ano/ne.
 - Otázky vycházejí z Překladu nového světa a stránek jw.org. U každé odpovědi je odkaz na zdroj.
 
 Soukromý projekt, není to oficiální aplikace svědků Jehovových ani České televize.
@@ -28,6 +29,8 @@ npm test
 ```
 
 ## Úprava otázek
+
+Dětská hra používá výběr v `otazky/deti.txt`. Jsou v něm přesná znění otázek z ostatních souborů, takže po přepsání otázky je potřeba upravit i tento seznam.
 
 Otázky jsou v textových souborech ve složce `otazky/`, na každém řádku jedna:
 

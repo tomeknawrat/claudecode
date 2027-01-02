@@ -143,3 +143,12 @@ export const YESNO = lines('ano-ne.txt').map((line) => {
   if (!/^[AN]$/.test(value) || !text || !ref) throw new Error(`ano-ne.txt: chybný řádek „${line}“`);
   return { id: hash(text), text, yes: value === 'A', note, sources: parseSource(ref) };
 });
+
+// Dětská hra: výběr z lehkých otázek.
+const byText = new Map([...OPEN, ...YESNO].map((q) => [q.text, q]));
+for (const text of lines('deti.txt')) {
+  if (!byText.has(text)) throw new Error(`deti.txt: neznámá otázka „${text}“`);
+  byText.get(text).kids = true;
+}
+export const KIDS_OPEN = OPEN.filter((q) => q.kids);
+export const KIDS_YESNO = YESNO.filter((q) => q.kids);

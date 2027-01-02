@@ -24,15 +24,16 @@ export class Room {
     return room;
   }
 
-  constructor(code, { mode, name2, settings } = {}) {
+  constructor(code, { mode, kids, name2, settings } = {}) {
     this.code = code;
     this.mode = Object.hasOwn(SEATS, mode) ? mode : 'duel';
+    this.kids = kids === true;
     this.players = Array(SEATS[this.mode]).fill(null); // { name, token, socket, leftAt }
     this.watchers = new Set();
     this.touched = Date.now();
     this.used = new Set();
     this.seen = new Set();
-    this.settings = { difficulty: 'mix', time: 45 };
+    this.settings = this.kids ? { difficulty: 'lehka', time: 0 } : { difficulty: 'mix', time: 45 };
     this.stage = this.mode === 'cup' ? 'lobby' : null; // turnaj: lobby → semi → final
     this.semis = [];
     this.matches = [this.match(this.mode === 'solo' ? [0] : [0, 1])];
@@ -46,7 +47,7 @@ export class Room {
   get single() { return this.mode === 'solo' || this.mode === 'local'; }
 
   match(seats) {
-    const game = new Game(Math.random, { solo: this.mode === 'solo', open: this.single, settings: this.settings, used: this.used, seen: this.seen });
+    const game = new Game(Math.random, { kids: this.kids, solo: this.mode === 'solo', open: this.single, settings: this.settings, used: this.used, seen: this.seen });
     return { game, seats, timer: null, deadline: null };
   }
 
@@ -208,7 +209,7 @@ export class Room {
       const inMatch = match.seats.indexOf(slot);
       const me = lobby ? (slot < 0 ? null : slot) : inMatch < 0 ? null : inMatch;
       socket.send(JSON.stringify({
-        type: 'state', mode: this.mode, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
+        type: 'state', mode: this.mode, kids: this.kids, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
         players: lobby ? this.players.map(person) : match.seats.map((s) => person(this.players[s])),
         host: slot >= 0 && slot === host, watchers: this.watchers.size,
         remaining: match.deadline ? Math.max(0, match.deadline - Date.now()) : null,

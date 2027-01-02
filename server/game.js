@@ -1,19 +1,22 @@
 // Pravidla hry. Modul nic neví o síti: room.js mu předává akce hráčů a stará se o časomíru.
-import { OPEN, YESNO } from './questions.js';
+import { OPEN, YESNO, KIDS_OPEN, KIDS_YESNO } from './questions.js';
 import { isCorrect, initials } from './answers.js';
 import { SIZE, winningGroup } from './board.js';
 
 export const TIMES = [0, 20, 30, 45, 60];
+export const KIDS_TIMES = [0, 60];
 export const DIFFICULTIES = ['lehka', 'mix', 'tezka'];
 const TIERS = { lehka: [[1], [2], [3]], mix: [[1, 2, 3]], tezka: [[3], [2], [1]] };
 
 export class Game {
+  // kids: jen dětský výběr otázek, obtížnost se nevolí
   // solo: trénink jednoho hráče; open: oba hrají na jednom zařízení, odpovědi se neskrývají
-  constructor(random = Math.random, { solo = false, open = solo, settings, used, seen } = {}) {
+  constructor(random = Math.random, { kids = false, solo = false, open = solo, settings, used, seen } = {}) {
     this.random = random;
+    this.kids = kids;
     this.solo = solo;
     this.open = open;
-    this.settings = settings ?? { difficulty: 'mix', time: 45 };
+    this.settings = settings ?? (kids ? { difficulty: 'lehka', time: 0 } : { difficulty: 'mix', time: 45 });
     this.used = used ?? new Set(); // padlo v této místnosti
     this.seen = seen ?? new Set(); // hráči už znají z dřívějška, použije se, až dojdou nové
     this.wins = [0, 0];
@@ -33,8 +36,8 @@ export class Game {
 
   configure({ difficulty, time }) {
     if (this.phase !== 'lobby' && this.phase !== 'over' && !(this.solo && this.phase === 'pick')) return false;
-    if (DIFFICULTIES.includes(difficulty)) this.settings.difficulty = difficulty;
-    if (TIMES.includes(time)) this.settings.time = time;
+    if (!this.kids && DIFFICULTIES.includes(difficulty)) this.settings.difficulty = difficulty;
+    if ((this.kids ? KIDS_TIMES : TIMES).includes(time)) this.settings.time = time;
     return true;
   }
 
@@ -65,6 +68,7 @@ export class Game {
   }
 
   drawOpen() {
+    if (this.kids) return this.draw([KIDS_OPEN]);
     return this.draw(TIERS[this.settings.difficulty].map((levels) => OPEN.filter((q) => levels.includes(q.level))));
   }
 
@@ -73,7 +77,7 @@ export class Game {
     const owner = this.board[cell];
     if (owner === 0 || owner === 1) return false;
     const yesno = owner === 'gray';
-    this.current = { cell, yesno, question: yesno ? this.draw([YESNO]) : this.drawOpen(), answering: player, attempts: [], outcome: null };
+    this.current = { cell, yesno, question: yesno ? this.draw([this.kids ? KIDS_YESNO : YESNO]) : this.drawOpen(), answering: player, attempts: [], outcome: null };
     this.phase = 'answer';
     this.asked++;
     return true;

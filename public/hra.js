@@ -135,14 +135,15 @@ function effects(a, b) {
   if (!a) return;
   const tries = b.question?.attempts ?? [];
   const last = tries.at(-1);
-  const judged = a.question && a.question.id === b.question?.id && tries.length > a.question.attempts.length && last.text !== null;
-  if (sound && judged) { sayVerdict(last.ok); $('#live').textContent = headline(b); return; }
+  const judged = a.question && a.question.id === b.question?.id && tries.length > a.question.attempts.length;
+  const live = headline(b) || (b.question ? `${t.answerIs} ${b.question.answer}` : '');
+  if (sound && judged && sayVerdict(last)) { $('#live').textContent = live; return; }
   if (a.phase !== b.phase) {
     if (b.phase === 'answer') tone([[440, 0, .15], [587, .1, .2]]);
     if (b.phase === 'steal') tone([[220, 0, .3]]);
     if (b.phase === 'result') tone(b.question.outcome === 'gray' ? [[220, 0, .25], [165, .18, .4]] : [[523, 0, .15], [659, .1, .15], [784, .2, .35]]);
     if (b.phase === 'over' && !fresh) playTune('vyhra', [[523, 0, .2], [659, .15, .2], [784, .3, .2], [1047, .45, .7]]);
-    $('#live').textContent = headline(b);
+    $('#live').textContent = live;
   }
 }
 
@@ -193,7 +194,7 @@ function headline(s) {
   if (s.phase === 'answer') return of(q.answering, t.answerMine, t.answerOf);
   if (s.phase === 'steal') return of(q.answering, t.stealMine, t.stealOf);
   if (s.phase === 'result') {
-    if (q.outcome === 'gray') return s.mode !== 'solo' ? t.gray : q.yesno ? t.grayAgain : t.graySolo;
+    if (q.outcome === 'gray') return s.mode === 'solo' ? '' : t.gray;
     return of(q.outcome, t.cellMine, t.cellOf);
   }
   if (s.phase === 'over') {
@@ -232,13 +233,19 @@ function unlockVoice() {
   track.src = '/hlas/ticho.mp3';
   track.play().catch(() => {});
 }
-// Hláška moderátora; po „Ano, správná odpověď.“ odpověď zopakuje, pokud je namluvená. U ano/ne přečte vysvětlení, i po chybě.
-function sayVerdict(ok) {
+// Hláška moderátora a po ní namluvená správná odpověď; když ji neuhodl nikdo, uvede ji slovy „Správná odpověď:“.
+// Dokud může odpovědět soupeř, odpověď se neprozradí. U ano/ne se čte jen vysvětlení.
+function sayVerdict({ ok, text }) {
+  const { yesno, answerVoice } = state.question; // answerVoice posílá server až s výsledkem
+  const files = text === null ? [] : [`/zvuky/${ok ? t.sounds.right : t.sounds.wrong}.mp3`];
+  if (answerVoice) {
+    if (!ok && !yesno && t.sounds.answer) files.push(`/zvuky/${t.sounds.answer}.mp3`);
+    files.push(`/odpovedi/${answerVoice}.mp3`);
+  }
+  if (!files.length) return false;
   hush();
   busy = verdict = true;
   const run = readRun;
-  const files = [`/zvuky/${ok ? t.sounds.right : t.sounds.wrong}.mp3`];
-  if ((ok || state.question.yesno) && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
   const play = () => {
     if (run !== readRun) return;
     if (!files.length) return readDone(run);
@@ -247,6 +254,7 @@ function sayVerdict(ok) {
   };
   track.onended = play;
   play();
+  return true;
 }
 function readQuestion() {
   if (!sound) return;
@@ -470,7 +478,8 @@ function cupButtons(s) {
 }
 function panelView(s) {
   const q = s.question;
-  const say = `<p class="say">${esc(headline(s))}</p>`;
+  const line = headline(s);
+  const say = line && `<p class="say">${esc(line)}</p>`;
   const row = (html) => (html ? `<div class="row">${html}</div>` : '');
   const change = `<details class="rules"><summary>${t.change}</summary><div class="settings">${settingsView(s)}</div></details>`;
   const leave = `<button class="btn plain" type="button" data-do="leave">${t.leave}</button>`;
@@ -497,7 +506,7 @@ function panelView(s) {
   }
   const body = `<h2 class="question">${esc(q.text)}</h2>`;
   if (s.phase === 'result') {
-    return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
+    return `${body}<p class="answer"><span>${t.answerIs}</span> ${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
       <p class="muted">${t.source}: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
       ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next" ${s.waived ? 'disabled' : ''}>${s.waived ? t.waitGrant : t.next}</button>${q.grantable.map((p) => `<button class="btn plain" type="button" data-do="grant" data-player="${p}">${esc(s.mode === 'solo' ? t.grantMine : t.grantOf(name(s, p)))}</button>`).join('')}${q.canGrant ? `<button class="btn plain" type="button" data-do="grant">${t.grant}</button>` : ''}</div>`}`;
   }

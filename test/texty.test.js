@@ -14,7 +14,7 @@ test('texty: všechny jazyky mají stejné klíče a žádný nechybí', () => {
 });
 
 test('zvuky všech jazyků existují', () => {
-  for (const { sounds } of Object.values(TEXTS)) for (const file of Object.values(sounds)) assert.ok(existsSync(new URL(`../public/zvuky/${file}.mp3`, import.meta.url)), file);
+  for (const { sounds } of Object.values(TEXTS)) for (const file of Object.values(sounds).filter(Boolean)) assert.ok(existsSync(new URL(`../public/zvuky/${file}.mp3`, import.meta.url)), file);
 });
 
 test('norské rozpoznávání řeči', () => {

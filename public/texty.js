@@ -42,7 +42,7 @@ const cs = {
   wins: 'výhry', soundOff: 'Vypnout zvuk', soundOn: 'Zapnout zvuk', leaveGame: 'Odejít ze hry', leaveSure: 'Opravdu chcete odejít z rozehrané hry?',
   board: 'Hrací pole', cell: (n) => `Pole ${n}`, has: (name) => `, má ${name}`, black: ', černé, otázka ano/ne', initials: (list) => `Počáteční písmena: ${list}`, cellYesno: (n) => `Pole ${n}, otázka ano/ne`,
   opponent: 'soupeř', pickSolo: 'Vyberte pole', pickMine: 'Jste na tahu, vyberte pole', pickOf: (name) => `Pole vybírá ${name}`, answerMine: 'Odpovídáte vy', answerOf: (name) => `Odpovídá ${name}`,
-  stealMine: 'Soupeř neuhodl, odpovídáte vy', stealOf: (name) => `Teď může odpovědět ${name}`, grayAgain: 'Tentokrát ne, pole zůstává černé', graySolo: 'Tentokrát ne, pole zčernalo', gray: 'Neuhodl nikdo, pole zčernalo',
+  stealMine: 'Soupeř neuhodl, odpovídáte vy', stealOf: (name) => `Teď může odpovědět ${name}`, gray: 'Neuhodl nikdo, pole zčernalo',
   cellMine: 'Pole je vaše', cellOf: (name) => `Pole získává ${name}`, done: 'Hotovo, spojili jste tři strany!',
   cupWon: 'Vyhráli jste turnaj!', cupWonOf: (name) => `Vítězem turnaje je ${name}`, won: 'Vyhráli jste!', wonOf: (name) => `Vyhrává ${name}`,
   listening: 'Poslouchám…', micStarting: 'Zapínám mikrofon…', speak: 'Odpovědět hlasem',
@@ -53,7 +53,8 @@ const cs = {
     lang: 'cs-CZ', pass: /^(ne ?v[ií]m|pas|dál)$/i, yes: ['ano', 'jo', 'jasně'], no: ['ne'],
     filler: /^(?:(?:myslím,? )?že )?(?:(?:je|byl[aoiy]?|jsou) to|to (?:je|byl[aoiy]?|jsou)|jmenoval[ao]? se) (?=\S)/i, // „Byl to Noe.“ → „Noe“
   },
-  sounds: { intro: 'uvitani3', right: 'spravne', wrong: 'spatne' },
+  answerIs: 'Správná odpověď:',
+  sounds: { intro: 'uvitani3', right: 'spravne', wrong: 'spatne', answer: 'spravna-odpoved' },
 };
 
 // Ostatní jazyky nejsou namluvené: znělka je jen hudba a místo hlášek zní tóny.
@@ -99,7 +100,7 @@ const no = {
   wins: 'seire', soundOff: 'Slå av lyden', soundOn: 'Slå på lyden', leaveGame: 'Gå ut av spillet', leaveSure: 'Vil du virkelig gå ut av spillet før det er ferdig?',
   board: 'Spillebrett', cell: (n) => `Felt ${n}`, has: (name) => `, tilhører ${name}`, black: ', svart, ja/nei-spørsmål', initials: (list) => `Første bokstaver: ${list}`, cellYesno: (n) => `Felt ${n}, ja/nei-spørsmål`,
   opponent: 'motspilleren', pickSolo: 'Velg et felt', pickMine: 'Det er din tur, velg et felt', pickOf: (name) => `${name} velger felt`, answerMine: 'Du svarer', answerOf: (name) => `${name} svarer`,
-  stealMine: 'Motspilleren klarte det ikke, nå kan du svare', stealOf: (name) => `Nå kan ${name} svare`, grayAgain: 'Ikke denne gangen, feltet er fortsatt svart', graySolo: 'Ikke denne gangen, feltet ble svart', gray: 'Ingen klarte det, feltet ble svart',
+  stealMine: 'Motspilleren klarte det ikke, nå kan du svare', stealOf: (name) => `Nå kan ${name} svare`, gray: 'Ingen klarte det, feltet ble svart',
   cellMine: 'Feltet er ditt', cellOf: (name) => `${name} får feltet`, done: 'Ferdig, du har knyttet sammen de tre sidene!',
   cupWon: 'Du har vunnet turneringen!', cupWonOf: (name) => `${name} har vunnet turneringen`, won: 'Du har vunnet!', wonOf: (name) => `${name} har vunnet`,
   listening: 'Lytter …', micStarting: 'Slår på mikrofonen …', speak: 'Svar med stemmen',
@@ -110,7 +111,8 @@ const no = {
     lang: 'nb-NO', pass: /^(?:(?:jeg )?vet (?:jeg )?ikke|pass|neste)$/i, yes: ['ja', 'jo', 'jada'], no: ['nei', 'neida'],
     filler: /^(?:(?:jeg tror|kanskje)(?: at)? )?(?:(?:det|han|hun|den|de) (?:er|var|het|heter)|(?:er|var) det) (?=\S)/i, // «Det var Noah.» → «Noah»
   },
-  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne' },
+  answerIs: 'Riktig svar:',
+  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne', answer: '' },
 };
 
 const en = {
@@ -155,7 +157,7 @@ const en = {
   wins: 'wins', soundOff: 'Turn sound off', soundOn: 'Turn sound on', leaveGame: 'Leave the game', leaveSure: 'Do you really want to leave the game before it ends?',
   board: 'Game board', cell: (n) => `Field ${n}`, has: (name) => `, held by ${name}`, black: ', black, yes/no question', initials: (list) => `First letters: ${list}`, cellYesno: (n) => `Field ${n}, yes/no question`,
   opponent: 'the opponent', pickSolo: 'Pick a field', pickMine: 'Your turn, pick a field', pickOf: (name) => `${name} is picking a field`, answerMine: 'Your turn to answer', answerOf: (name) => `${name} is answering`,
-  stealMine: 'Your opponent missed it, now you can answer', stealOf: (name) => `Now ${name} can answer`, grayAgain: 'Not this time, the field stays black', graySolo: 'Not this time, the field turned black', gray: 'Nobody got it, the field turned black',
+  stealMine: 'Your opponent missed it, now you can answer', stealOf: (name) => `Now ${name} can answer`, gray: 'Nobody got it, the field turned black',
   cellMine: 'The field is yours', cellOf: (name) => `${name} wins the field`, done: 'Done, you have connected the three sides!',
   cupWon: 'You have won the tournament!', cupWonOf: (name) => `${name} has won the tournament`, won: 'You have won!', wonOf: (name) => `${name} has won`,
   listening: 'Listening…', micStarting: 'Turning on the microphone…', speak: 'Answer by voice',
@@ -166,7 +168,8 @@ const en = {
     lang: 'en-US', pass: /^(?:i (?:don.?t|do not) know|pass|skip)$/i, yes: ['yes', 'yeah', 'yep'], no: ['no', 'nope'],
     filler: /^(?:(?:i think|maybe)(?: that)? )?(?:(?:it|he|she|they|that) (?:is|was|were|are)|(?:it|that|he|she).s|(?:his|her) name (?:is|was)) (?=\S)/i, // “It was Noah.” → “Noah”
   },
-  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne' },
+  answerIs: 'Correct answer:',
+  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne', answer: '' },
 };
 
 const pl = {
@@ -211,7 +214,7 @@ const pl = {
   wins: 'wygrane', soundOff: 'Wyłącz dźwięk', soundOn: 'Włącz dźwięk', leaveGame: 'Wyjdź z gry', leaveSure: 'Czy na pewno chcesz wyjść z rozpoczętej gry?',
   board: 'Plansza', cell: (n) => `Pole ${n}`, has: (name) => `, należy do: ${name}`, black: ', czarne, pytanie tak/nie', initials: (list) => `Pierwsze litery: ${list}`, cellYesno: (n) => `Pole ${n}, pytanie tak/nie`,
   opponent: 'przeciwnik', pickSolo: 'Wybierz pole', pickMine: 'Twoja kolej, wybierz pole', pickOf: (name) => `Pole wybiera ${name}`, answerMine: 'Odpowiadasz ty', answerOf: (name) => `Odpowiada ${name}`,
-  stealMine: 'Przeciwnik nie zgadł, teraz odpowiadasz ty', stealOf: (name) => `Teraz może odpowiedzieć ${name}`, grayAgain: 'Tym razem nie, pole pozostaje czarne', graySolo: 'Tym razem nie, pole stało się czarne', gray: 'Nikt nie zgadł, pole stało się czarne',
+  stealMine: 'Przeciwnik nie zgadł, teraz odpowiadasz ty', stealOf: (name) => `Teraz może odpowiedzieć ${name}`, gray: 'Nikt nie zgadł, pole stało się czarne',
   cellMine: 'Pole jest twoje', cellOf: (name) => `Pole zdobywa ${name}`, done: 'Gotowe, trzy boki są połączone!',
   cupWon: 'Wygrywasz turniej!', cupWonOf: (name) => `Turniej wygrywa ${name}`, won: 'Wygrywasz!', wonOf: (name) => `Wygrywa ${name}`,
   listening: 'Słucham…', micStarting: 'Włączam mikrofon…', speak: 'Odpowiedz głosem',
@@ -222,7 +225,8 @@ const pl = {
     lang: 'pl-PL', pass: /^(?:nie wiem|pas|dalej)$/i, yes: ['tak', 'no tak'], no: ['nie'],
     filler: /^(?:(?:myślę|chyba),? (?:że )?)?(?:(?:to|jest|był[aoy]?|byli|są) (?:to|jest|był[aoy]?|byli|są)|(?:to|nazywał[ao]? się|ma na imię|miał[ao]? na imię)) (?=\S)/i, // „To był Noe.” → „Noe”
   },
-  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne' },
+  answerIs: 'Poprawna odpowiedź:',
+  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne', answer: '' },
 };
 
 const sk = {
@@ -267,7 +271,7 @@ const sk = {
   wins: 'výhry', soundOff: 'Vypnúť zvuk', soundOn: 'Zapnúť zvuk', leaveGame: 'Odísť z hry', leaveSure: 'Naozaj chcete odísť z rozohranej hry?',
   board: 'Hracie pole', cell: (n) => `Pole ${n}`, has: (name) => `, má ho ${name}`, black: ', čierne, otázka áno/nie', initials: (list) => `Začiatočné písmená: ${list}`, cellYesno: (n) => `Pole ${n}, otázka áno/nie`,
   opponent: 'súper', pickSolo: 'Vyberte pole', pickMine: 'Ste na ťahu, vyberte pole', pickOf: (name) => `Pole vyberá ${name}`, answerMine: 'Odpovedáte vy', answerOf: (name) => `Odpovedá ${name}`,
-  stealMine: 'Súper neuhádol, odpovedáte vy', stealOf: (name) => `Teraz môže odpovedať ${name}`, grayAgain: 'Tentoraz nie, pole zostáva čierne', graySolo: 'Tentoraz nie, pole sčernelo', gray: 'Neuhádol nikto, pole sčernelo',
+  stealMine: 'Súper neuhádol, odpovedáte vy', stealOf: (name) => `Teraz môže odpovedať ${name}`, gray: 'Neuhádol nikto, pole sčernelo',
   cellMine: 'Pole je vaše', cellOf: (name) => `Pole získava ${name}`, done: 'Hotovo, spojili ste tri strany!',
   cupWon: 'Vyhrali ste turnaj!', cupWonOf: (name) => `Víťazom turnaja je ${name}`, won: 'Vyhrali ste!', wonOf: (name) => `Vyhráva ${name}`,
   listening: 'Počúvam…', micStarting: 'Zapínam mikrofón…', speak: 'Odpovedať hlasom',
@@ -278,7 +282,8 @@ const sk = {
     lang: 'sk-SK', pass: /^(?:neviem|pas|ďalej)$/i, yes: ['áno', 'hej', 'jasné'], no: ['nie'],
     filler: /^(?:(?:myslím,? )?že )?(?:(?:je|bol[aoi]?|sú) to|to (?:je|bol[aoi]?|sú)|volal[ao]? sa) (?=\S)/i, // „Bol to Noe.“ → „Noe“
   },
-  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne' },
+  answerIs: 'Správna odpoveď:',
+  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne', answer: '' },
 };
 
 export const TEXTS = { cs, en, no, pl, sk };

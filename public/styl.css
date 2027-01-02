@@ -177,6 +177,7 @@ legend { font-weight: 700; padding: 0; margin-bottom: .5rem; }
 .tries li { display: flex; gap: .55rem; align-items: center; }
 .tries s { text-decoration-thickness: 2px; }
 .answer { font-size: clamp(1.7rem, 6vw, 2.2rem); line-height: 1.1; font-weight: 900; }
+.answer span { font-size: 1.15rem; font-weight: 700; }
 
 @media (min-width: 52rem) {
   .game { --pad: 1.5rem; }

@@ -1,0 +1,103 @@
+N|Var Kain yngre enn Abel?|1:4:1-2|Kain ble født først.
+N|Hadde Noahs ark fire etasjer?|1:6:16|Den hadde tre.
+A|Sendte Noah en due ut av arken?|1:8:8
+A|Var Abraham ti år eldre enn Sara?|1:17:17
+N|Var Jakob den eldste av tvillingene Jakob og Esau?|1:25:25-26|Esau ble født først.
+A|Var Lea den eldste av søstrene Lea og Rakel?|1:29:16
+N|Ble Josef solgt av brødrene sine for tretti sølvstykker?|1:37:28|De solgte ham for tjue.
+A|Var Josef tenåring da han ble solgt til Egypt?|1:37:2
+A|Gikk drømmen om de sju magre kyrne i oppfyllelse ved at det ble hungersnød?|1:41:27
+N|Hadde Jakob tretten sønner?|1:35:22|Han hadde tolv.
+A|Ble Abraham 175 år gammel?|1:25:7
+N|Døde Abraham før Isak ble født?|1:21:5|Abraham var 100 år da Isak ble født.
+A|Var Moses 80 år da han snakket med farao?|2:7:7
+N|Var Aron yngre enn Moses?|2:7:7|Aron var tre år eldre.
+A|Fikk Moses de ti bud på steintavler?|2:31:18
+N|Gikk Moses inn i det lovte land?|5:34:4-5|Han fikk bare se det fra Nebo-fjellet.
+A|Ble Moses 120 år gammel?|5:34:7
+N|Spiste israelittene manna i fire år?|2:16:35|De spiste manna i 40 år.
+A|Var Kaleb fra Judas stamme?|4:13:6
+N|Gikk israelittene bare én gang rundt Jeriko den sjuende dagen?|6:6:15|De gikk sju ganger rundt byen.
+A|Var Rahab prostituert?|6:2:1
+A|Var Debora profetinne?|7:4:4
+N|Beseiret Gideon midjanittene med 10 000 mann?|7:7:7|300 mann var nok.
+A|Var Samson nasireer fra fødselen av?|7:13:7
+N|Var Rut israelitt?|8:1:4|Hun var fra Moab.
+A|Var Rut oldemoren til David?|8:4:17
+N|Var Goliat lavere enn Saul?|9:17:4|Goliat var over seks alen høy.
+A|Var Saul et hode høyere enn alle andre?|9:9:2
+N|Var David den eldste av brødrene?|9:16:11|Han var den yngste.
+A|Valgte David ut fem glatte steiner fra elveleiet?|9:17:40
+N|Drepte David kong Saul?|9:31:4|Saul kastet seg over sitt eget sverd.
+A|Var David 30 år da han ble konge?|10:5:4
+N|Var det kong David som bygde Jehovas tempel?|13:28:3-6|Sønnen hans Salomo bygde det.
+A|Regjerte Salomo i Jerusalem i 40 år?|11:11:42
+N|Var Jonatan broren til David?|9:18:1|Han var sønn av Saul og venn av David.
+A|Fikk Elia brød og vann av en engel?|11:19:5-6
+A|Var profeten Elisja skallet?|12:2:23
+A|Oppreiste Elisja sønnen til kvinnen i Sjunem?|12:4:32-37
+N|Var Josjia en ond konge?|12:22:1-2|Han gjorde det som var rett i Jehovas øyne.
+N|Var Jona inni fisken i sju dager?|32:1:17|Han var der i tre dager og tre netter.
+A|Trodde folket i Ninive på Gud da Jona forkynte for dem?|32:3:5
+N|Var Daniel i løvehulen i to uker?|27:6:16-19|Han var der én natt.
+A|Hadde Daniel åpne vinduer mot Jerusalem når han ba?|27:6:10
+N|Så kongen bare tre menn i den brennende ovnen?|27:3:25|Han så fire menn.
+A|Ble ovnen gjort sju ganger varmere enn vanlig?|27:3:19
+N|Var Ester gift med Mordekai?|17:2:7|Hun var datter av onkelen hans.
+A|Ble Haman hengt på den pælen han hadde gjort i stand til Mordekai?|17:7:10
+N|Var Job en fattig mann?|18:1:3|Han hadde tusenvis av dyr og mange tjenere.
+A|Fikk Job ti barn igjen etter prøven?|18:42:13
+N|Er Ester den eneste boken i Bibelen som er oppkalt etter en kvinne?|8:1:4|Ruts bok er også oppkalt etter en kvinne.
+A|Var profeten Amos gjeter?|30:7:14
+A|Ga Kyros befaling om at tempelet i Jerusalem skulle bygges opp igjen?|15:1:2-3
+N|Tok det et år å reparere Jerusalems mur på Nehemjas tid?|16:6:15|Den var ferdig på 52 dager.
+A|Ble Jesus født mens Herodes var konge?|40:2:1
+N|Sier Bibelen at det var tre astrologer som lette etter Jesus?|40:2:1|Bibelen sier ikke hvor mange de var.
+A|Besøkte astrologene Jesus i et hus?|40:2:11
+N|Var døperen Johannes en av de tolv apostlene?|40:10:2-4|Han var ikke en av apostlene.
+A|Var Jesus omkring 30 år da han begynte sin tjeneste?|42:3:23
+N|Fastet Jesus i ødemarken i sju dager?|40:4:2|Han fastet i 40 dager.
+A|Var det første miraklet til Jesus at han gjorde vann til vin?|43:2:11
+N|Var apostelen Peter ugift?|40:8:14|Bibelen forteller om svigermoren hans.
+A|Var Andreas broren til Peter?|40:4:18
+A|Var Matteus skatteoppkrever?|40:10:3
+N|Hadde Lasarus ligget i graven i to dager da Jesus oppreiste ham?|43:11:39|Han hadde ligget der i fire dager.
+A|Gråt Jesus da Lasarus var død?|43:11:35
+N|Kom alle de ti spedalske som ble helbredet, tilbake for å takke?|42:17:15-18|Bare én kom tilbake.
+A|Var den spedalske som kom tilbake for å takke Jesus, samaritan?|42:17:16
+N|Mettet Jesus fem tusen menn med sju brød og fem fisker?|40:14:17|Han hadde fem brød og to fisker.
+A|Vasket Jesus føttene til disiplene?|43:13:5
+N|Var det Herodes som vasket hendene foran folkemengden?|40:27:24|Det var Pilatus som gjorde det.
+A|Ga Judas tilbake sølvmyntene?|40:27:3-5
+N|Nektet Peter to ganger for at han kjente Jesus?|40:26:75|Han nektet tre ganger.
+A|Ble to forbrytere henrettet sammen med Jesus?|42:23:32-33
+N|Døde Jesus om morgenen ved soloppgang?|42:23:44-46|Han døde omkring den niende time, omkring klokken tre om ettermiddagen.
+A|Var det kvinner som først så at graven til Jesus var tom?|40:28:1-6
+N|Var Tomas til stede første gang den oppstandne Jesus viste seg for disiplene?|43:20:24|Tomas var ikke sammen med dem da.
+A|Ble Jesus løftet opp mot himmelen mens disiplene så på?|44:1:9
+N|Ble Stefanus drept med sverd?|44:7:58|Han ble steinet.
+A|Var Saulus til stede da Stefanus ble steinet?|44:7:58
+N|Ble apostelen Johannes henrettet med sverd?|44:12:2|Det var broren hans Jakob som ble henrettet med sverd.
+A|Var Paulus romersk borger?|44:22:25-28
+N|Led Paulus skipbrudd bare én gang i livet?|47:11:25|Han skriver at han led skipbrudd tre ganger.
+A|Var Lukas lege?|51:4:14
+N|Skrev apostelen Paulus Apostlenes gjerninger?|d:1001061171|Lukas skrev den boken.
+A|Skrev apostelen Johannes Åpenbaringen?|d:1001061171
+N|Er Judas’ brev den siste boken i Bibelen?|d:1001061171|Den siste er Åpenbaringen.
+A|Var det Samuel som skrev Dommerne?|d:1001061171
+N|Ble De kristne greske skrifter opprinnelig skrevet på latin?|d:1001061171|De ble skrevet på gresk.
+N|Er Salme 23 den lengste salmen?|19:119:176|Den lengste er Salme 119, som har 176 vers.
+A|Har Salme 117 bare to vers?|19:117:2
+A|Sier Bibelen at kjærligheten til penger er en rot til alle slags skadelige ting?|54:6:10
+N|Er glede den siste egenskapen som er nevnt i åndens frukt?|48:5:22-23|Den er nummer to. Selvkontroll er den siste.
+A|Er selvkontroll en del av åndens frukt?|48:5:23
+N|Er et spyd en del av den åndelige rustningen i Efeserne?|49:6:13-17|Spyd er ikke nevnt der.
+A|Skal døden ifølge Åpenbaringen forsvinne?|66:21:4
+N|Blir Djevelen omtalt som en løve i Åpenbaringen 12?|66:12:9|Han blir beskrevet som en drage og en slange.
+A|Har det nye Jerusalem i Åpenbaringen tolv porter?|66:21:12
+N|Hadde rytteren på den hvite hesten en vekt i hånden?|66:6:2;66:6:5|Det var rytteren på den svarte hesten. Han på den hvite hadde en bue.
+A|Blir bladet Vakttårnet brukt på møtene til Jehovas vitner?|f:hvilken-oppl%C3%A6ring-f%C3%A5r-jehovas-vitner
+N|Blir det tatt opp kollekt på møtene til Jehovas vitner?|f:hvilken-oppl%C3%A6ring-f%C3%A5r-jehovas-vitner|Det blir aldri tatt opp kollekt.
+A|Er møtene til Jehovas vitner åpne for alle?|f:hvilken-oppl%C3%A6ring-f%C3%A5r-jehovas-vitner
+N|Feirer Jehovas vitner minnet om Jesu død hver måned?|f:herrens-maltid|De feirer det én gang i året.
+A|Har Gileadskolen eksistert siden 1943?|f:misjonsarbeid

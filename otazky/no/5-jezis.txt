@@ -1,0 +1,124 @@
+1|I hvilken by ble Jesus født?|Betlehem|40:2:1|
+1|Hva het moren til Jesus?|Maria|40:1:18|marie;jomfru maria
+1|I hvilken by vokste Jesus opp?|Nasaret|40:2:23|nazareth;nasareth
+1|Hvilket yrke lærte Jesus?|Snekker|41:6:3|tømmermann;snekkeren
+1|Hvilken engel fortalte Maria at hun skulle føde Jesus?|Gabriel|42:1:26-27|
+1|Hvem var de første som fikk høre av en engel at Jesus var født?|Gjeterne|42:2:8-11|gjetere;gjeter;hyrder;hyrdene
+1|Hva la Maria den nyfødte Jesus i?|En krybbe|42:2:7|krybbe;krybben
+2|Hvem kom fra øst til Jerusalem for å finne den nyfødte kongen?|Astrologer|40:2:1-2|astrologene;astrolog;vismenn;de tre vise menn;stjernetydere;vise menn
+2|Hvilken gave fikk Jesus av astrologene i tillegg til gull og myrra?|Røkelse|40:2:11|Virak;virakrøkelse;røkelse;virakharpiks
+2|Hvilken konge lot guttene i Betlehem bli drept?|Herodes|40:2:16|kong herodes;herodes den store
+1|Til hvilket land flyktet Josef med Maria og den lille Jesus?|Egypt|40:2:13-14|til egypt
+2|Hvilken gammel mann tok den lille Jesus i armene i tempelet?|Simeon|42:2:25-28|
+2|Hva het den gamle profetinnen som alltid var i tempelet?|Anna|42:2:36-37|
+2|Hvor gammel var Jesus da han snakket med lærerne i tempelet?|Tolv|42:2:42|12;tolv år;12 år
+1|Hvem døpte Jesus?|Døperen Johannes|40:3:13|johannes døper;johannes;johannes døperen;døperen johannes
+1|I hvilken elv ble Jesus døpt?|Jordan|40:3:13|jordanelven;jordan-elven
+2|Hvilken fugl lignet den hellige ånd på da den kom over Jesus?|En due|40:3:16|due;duen
+2|Hvem var moren til døperen Johannes?|Elisabet|42:1:13|elisabeth
+2|Hva het faren til døperen Johannes?|Sakarja|42:1:13|sakarias
+2|Hvilket dyr kom hårene i klærne til døperen Johannes fra?|En kamel|40:3:4|Kamel;kamelen;kamelhår;en kamel
+2|Hva slags insekter spiste døperen Johannes?|Gresshopper|40:3:4|gresshoppe
+1|Hvem fristet Jesus i ødemarken?|Djevelen|40:4:1|satan;satan djevelen;djevel
+2|Hvor mange dager fastet Jesus i ødemarken?|Førti|40:4:2|40;førti dager;40 dager
+2|Hva skulle Jesus ifølge fristeren gjøre steinene om til?|Brød|40:4:3|til brød
+1|Hvor mange apostler valgte Jesus ut?|Tolv|40:10:2|12
+1|Hvilket yrke hadde Peter og Andreas?|Fiskere|40:4:18|fisker
+1|Hva het broren til Peter, som også var apostel?|Andreas|40:10:2|
+2|Hvem var faren til apostlene Jakob og Johannes?|Sebedeus|40:4:21|
+2|Hvilket arameisk navn ga Jesus til Simon?|Kefas|43:1:42|kefa
+2|Hvilken apostel var skatteoppkrever?|Matteus|40:10:3|levi;mattheus
+2|Hvilken apostel trodde først ikke at Jesus hadde stått opp fra de døde?|Tomas|43:20:24-25|thomas;tvillingen
+2|Hvem tok med seg Natanael til Jesus?|Filip|43:1:45|philip
+3|Hvilket navn, som betyr «tordensønnene», ga Jesus til Jakob og Johannes?|Boanerges|41:3:17|
+1|I hvilken by gjorde Jesus vann til vin?|Kana|43:2:1-11|kana i galilea
+1|Hvor mange brød brukte Jesus til å mette fem tusen menn?|Fem|40:14:17-21|5;fem brød
+2|Hvor mange kurver ble det til overs da Jesus mettet fem tusen menn?|Tolv|40:14:20|12;tolv kurver
+1|Hvilken apostel gikk på vannet bort til Jesus?|Peter|40:14:29|simon peter;simon
+1|Hvem ga Jesus livet tilbake fire dager etter at han var død?|Lasarus|43:11:39-44|lazarus
+2|Hva het den av Lasarus’ søstre som var opptatt med husarbeid?|Marta|42:10:40|martha
+2|I hvilken landsby bodde Lasarus og søstrene hans?|Betania|43:11:1|
+2|Hva het faren til den tolv år gamle jenta som Jesus oppreiste?|Jairus|42:8:41-42|
+2|Ved hvilken by oppreiste Jesus sønnen til en enke?|Nain|42:7:11-15|
+2|Hvilken fariseer kom til Jesus om natten?|Nikodemus|43:3:1-2|
+2|Hvilken sjef for skatteoppkreverne klatret opp i et tre for å få se Jesus?|Sakkeus|42:19:2-4|zakkeus;sakkæus
+3|Hva slags tre klatret en liten mann opp i for å få se Jesus?|Et morbærfikentre|42:19:4|morbærfikentre;morbærfiken;fikentre;morbærtre
+3|Hva het den blinde tiggeren ved Jeriko?|Bartimeus|41:10:46|
+2|Hvilken patriarks brønn satt Jesus ved da han snakket med en samaritansk kvinne?|Jakob|43:4:6|jakobs;jakobs kilde;jakobs brønn
+2|Hvor mange spedalske helbredet Jesus på én gang? Bare én kom tilbake for å takke.|Ti|42:17:12-17|10
+2|I hvilken dam skulle den blinde mannen som Jesus helbredet, vaske seg?|Siloam|43:9:7|siloamdammen;siloa
+3|Ved hvilken dam helbredet Jesus en mann som hadde vært syk i 38 år?|Betzata|43:5:2-9|betesda;bethesda;betsata
+1|Hvem hjalp den skadde mannen ved veien i Jesus’ lignelse?|Samaritanen|42:10:33|samaritan;en samaritan;den barmhjertige samaritan
+2|Til hvilken by var mannen som ble overfalt av røvere i lignelsen, på vei?|Jeriko|42:10:30|til jeriko
+1|Hvor mange sauer forlot gjeteren i lignelsen for å lete etter én som var kommet bort?|Nittini|42:15:4|99;ni og nitti
+2|Hva slags dyr passet den bortkomne sønnen på?|Griser|42:15:15|gris;svin;grisene;svinene
+2|Hva slags frø sammenlignet Jesus Himmelens rike med?|Sennepsfrø|40:13:31|Sennep;sennepsfrø;et sennepsfrø;sennepsplanten;sennepskorn
+2|Hvor mange av de ti jomfruene var uforstandige?|Fem|40:25:2|5
+2|Hva hadde ikke de uforstandige jomfruene med seg til lampene?|Olje|40:25:3|oljen
+2|Hva slags penger betrodde herren i lignelsen de tre slavene sine?|Talenter|40:25:14-15|talent
+2|Hva fant en mann gjemt på en mark i en av Jesus’ lignelser?|En skatt|40:13:44|skatt;skatten
+2|Hva slags verdifull ting lette kjøpmannen i lignelsen etter?|Perler|40:13:45-46|perle;en perle;fine perler
+1|Hva bygde den kloke mannen huset sitt på?|Fjell|40:7:24|berggrunn;på fjell;klippe;fjellgrunn;stein;berg
+1|Hva bygde den uforstandige mannen huset sitt på?|Sand|40:7:26|på sand;sanden
+2|Hva kalles talen der Jesus sa: «Lykkelige er de som skaper fred»?|Bergprekenen|40:5:1-9|bergpreken
+1|Hva red Jesus på da han dro inn i Jerusalem?|Et esel|40:21:5-7|esel;eselet;eselfole;en eselfole
+2|Hvor mange små mynter la den fattige enken i bidragsbøssen?|To|42:21:2|2;to mynter
+1|Hvem forrådte Jesus?|Judas Iskariot|40:26:14-16|judas
+1|Hvor mange sølvmynter fikk forræderen for Jesus?|Tretti|40:26:15|30;tredve;tretti sølvmynter
+2|Hva heter hagen der Jesus ba før han ble arrestert?|Getsemane|40:26:36|getsemane hage;gethsemane
+2|Hvilket tegn brukte forræderen for å vise hvem Jesus var?|Et kyss|40:26:48-49|kyss;kysset;han kysset ham
+3|Hva het slaven som Peter hogg av øret på?|Malkus|43:18:10|malchus
+1|Hvor mange ganger fornektet Peter Jesus?|Tre ganger|40:26:75|3;tre;3 ganger
+1|Hvilket dyr gol etter at Peter hadde fornektet Jesus?|En hane|40:26:74|hane;hanen
+2|Hvilken øversteprest ledet rettssaken mot Jesus?|Kaifas|40:26:57|
+2|Hvilken romersk stattholder overga Jesus for at han skulle bli henrettet?|Pontius Pilatus|42:3:1;40:27:26|pilatus
+1|Hvem valgte folket å få løslatt i stedet for Jesus?|Barabbas|40:27:20-21|barabas
+1|Hva var kronen som soldatene satte på hodet til Jesus, laget av?|Torner|40:27:29|torn;tornekrone;av torner
+2|Hvem ble tvunget til å bære Jesus’ torturpæl?|Simon fra Kyréne|40:27:32|simon;simon fra kyrene
+2|Hvilket sted betyr «Hodeskallestedet»?|Golgata|40:27:33|golgota
+2|Hvem fra Arimatea la Jesus i sin egen grav?|Josef|40:27:57-60|josef fra arimatea;josef av arimatea
+2|Hva i tempelet revnet fra øverst til nederst da Jesus døde?|Forhenget|40:27:51|forheng;tempelforhenget
+1|På hvilken dag etter sin død ble Jesus oppreist?|Den tredje|42:24:46|tredje;tredje dag;den tredje dagen;3;tre
+2|Hvilken kvinne trodde at den oppstandne Jesus var gartneren?|Maria Magdalena|43:20:15-18|magdalena
+3|Til hvilken landsby var to disipler på vei da den oppstandne Jesus slo følge med dem?|Emmaus|42:24:13|
+2|Hvor mange dager viste den oppstandne Jesus seg for disiplene?|Førti|44:1:3|40;førti dager;40 dager
+2|Fra hvilket fjell steg Jesus opp til himmelen?|Oljeberget|44:1:9-12|oljefjellet
+2|Hva het adoptivfaren til Jesus, en snekker fra Nasaret?|Josef|40:1:20|josef fra nasaret
+3|Hva het apostelen Matteus også, sønnen til Alfeus?|Levi|41:2:14|
+2|Hva var det som ledet astrologene til den lille Jesus?|En stjerne|40:2:9|stjerne;stjernen
+2|Hvilken keiser ga ordre om folketelling på den tiden da Jesus ble født?|Augustus|42:2:1|keiser augustus
+2|Hvor mange dager var det gått da Jesus skulle omskjæres?|Åtte|42:2:21|8;åtte dager;åttende
+3|Hva skrev Sakarja navnet til sønnen sin på da han ikke kunne snakke?|En tavle|42:1:63|tavle;tavlen;en liten tavle;skrivetavle
+2|Hva skal vi ifølge Jesus søke først? Guds …|Rike|40:6:33|riket;rike og rettferdighet
+1|Hva lærte Jesus oss å be Gud om å få for hver dag?|Mat|40:6:11|brød;maten vi trenger;dagens mat;vårt brød
+2|Hvilke blomster var ifølge Jesus vakrere kledd enn Salomo?|Liljene|40:6:28-29|liljer;lilje;liljene på marken
+2|Hva slags vei fører ifølge Jesus til livet? Ikke den brede, men den …|Smale|40:7:13-14|smal;trange;trang
+2|Hvor mange fisker hadde gutten da fem tusen ble mettet?|To|43:6:9|2
+3|Hvor mange brød brukte Jesus til å mette fire tusen menn?|Sju|40:15:34-38|7;syv
+2|Hvem snakket Jesus til i den voldsomme stormen? Til vinden og …|Sjøen|41:4:39|havet;sjø;bølgene
+3|Hvilket navn oppga mannen som var besatt av demoner og bodde blant gravene?|Legion|41:5:9|
+2|Hvilke dyr fór demonene som Jesus drev ut, inn i?|Griser|41:5:12-13|gris;svin;grisene;svinene
+3|Hvor mange år hadde kvinnen som tok på kappen til Jesus, hatt blødninger?|Tolv|42:8:43-44|12;tolv år
+2|Hvilke tre apostler tok Jesus med seg opp på et høyt fjell? Peter, Johannes og …|Jakob|40:17:1|
+3|Hvem viste seg sammen med Moses da Jesus ble forvandlet?|Elia|40:17:3|elias
+3|I hvilket dyr fant Peter mynten til tempelskatten?|En fisk|40:17:27|fisk;fisken;i en fisk
+2|Hvilken søster av Lasarus salvet føttene til Jesus med kostbar olje?|Maria|43:12:3|
+3|Hva slags parfymert olje salvet Maria føttene til Jesus med?|Nardus|43:12:3|nardusolje;ekte nardus;nard
+2|Hva forbannet Jesus, slik at det visnet?|Et fikentre|40:21:19|fikentre;fikentreet
+2|Hvilket tre kom greinene som folk tok med da de hilste Jesus velkommen, fra?|Palmer|43:12:13|palme;palmegreiner;palmetre;palmetrær;palmene
+2|Hvem sitt bilde var det på mynten de viste Jesus da de spurte om skatt?|Keiserens|40:22:20-21|keiseren;keiser;keiserens bilde
+2|Hvem vasket Jesus føttene til den siste kvelden? Føttene til …|Disiplene|43:13:5|disipler;disiplene sine;apostlene;apostler
+3|Hvor i huset spiste Jesus det siste måltidet natten før han døde? I et stort rom …|Ovenpå|42:22:12|i overetasjen
+2|Hvor mye fikk arbeiderne i vingården i lønn for dagen i lignelsen?|En denar|40:20:2|denar;én denar
+3|Hvor gjemte slaven den ene talenten han hadde fått? I …|Jorden|40:25:18|jord;jorda;bakken
+2|Hva skiller gjeteren sauene fra i lignelsen?|Geitene|40:25:32|geiter;geit;bukkene
+3|Hva het tiggeren i Jesus’ lignelse, han som lå ved porten til en rik mann?|Lasarus|42:16:20|lazarus
+3|Hva het svigersønnen til Annas, som var øversteprest da Jesus døde?|Kaifas|43:18:13|
+3|Hvor mange språk var innskriften over Jesus på pælen skrevet på?|Tre|43:19:20|3
+2|Hvem advarte Pilatus på grunn av en drøm om Jesus?|Kona hans|40:27:19|kona;kone;konen;hans kone;kona til pilatus
+2|Hvilken farge hadde kappen som soldatene kledde Jesus i?|Purpur|43:19:2|purpurrød;lilla;purpurfarget
+2|Hvor mange forbrytere ble henrettet sammen med Jesus?|To|42:23:32|2
+3|Hva kastet soldatene lodd om etter at de hadde henrettet Jesus?|Klærne hans|43:19:23-24|klær;klærne;kjortelen;kappen;underkjortelen
+3|Hvem kom med en blanding av myrra og aloe til Jesus’ begravelse?|Nikodemus|43:19:39|
+3|Hvor mange fisker fikk disiplene da den oppstandne Jesus hjalp dem? Hundre og femti…|Tre|43:21:11|153;hundre og femtitre;3
+2|Hvor mange ganger spurte Jesus Peter om han var glad i ham?|Tre ganger|43:21:15-17|3;tre;3 ganger

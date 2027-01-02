@@ -197,8 +197,8 @@
 3|Ve kterém městě byla v roce 2004 zakázána činnost právního subjektu svědků?|Moskva|d:1102014254|v moskvě
 3|Který evropský soud rozhodl v roce 2010 ve prospěch svědků v Moskvě? Evropský soud pro lidská…|Práva|d:1102014254|lidská práva
 3|Jak se jmenoval arménský svědek, který v roce 2011 vyhrál spor o odmítnutí vojenské služby? Vahan…|Bajatjan|d:1102014253|bayatyan;vahan bajatjan;bajatyan
-3|Jaké dítě... Jak se jmenovala sestra Williama Gobitase, který také odmítl zdravit vlajku?|Lillian|d:1102014253|lilian;lillian gobitasová
-3|Jak se jmenovala sestra Williama Gobitase, která také odmítla zdravit vlajku?|Cantwellovi|d:1102014252|cantwell;cantwellová
+3|Jak se jmenovala sestra Williama Gobitase, která také odmítla zdravit vlajku?|Lillian|d:1102014253|lilian;lillian gobitasová
+3|Jak se jmenovala rodina průkopníků zatčená v dubnu 1938 při kázání v Connecticutu?|Cantwellovi|d:1102014252|cantwell;cantwellová
 3|Ve kterém americkém městě byli Cantwellovi zatčeni v roce 1938? New…|Haven|d:1102014252|new haven
 3|Ve které kanadské provincii byli svědkové ve 40. letech obviňováni z pobuřování?|Québec|d:1102014252|quebec;kvebek;v quebecu
 3|Kdo byl otec rodiny z Québeku, jehož případ projednával Nejvyšší soud Kanady roku 1950? Aimé…|Boucher|d:1102014252|bouchera;aimé boucher;buše

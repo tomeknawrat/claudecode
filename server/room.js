@@ -2,6 +2,7 @@
 // Režimy: solo (trénink), local (dva na jednom zařízení), duel (dva po síti), cup (čtyři hráči, dvě semifinále a finále).
 import { randomUUID, randomInt } from 'node:crypto';
 import { Game } from './game.js';
+import { QUESTIONS } from './questions.js';
 
 const LETTERS = 'ABCDEFGHJKLMNPRSTUVXYZ'; // bez snadno zaměnitelných znaků
 const READING = 20_000; // nejdéle tak dlouho se s odpočtem čeká na dočtení otázky
@@ -10,6 +11,8 @@ const TAKEOVER = 60_000; // po této době může odpojeného hráče nahradit n
 const MAX_ROOMS = 1000;
 const MAX_CLIENTS = 30;
 const SEATS = { solo: 1, local: 2, duel: 2, cup: 4 };
+
+const NAMES = { cs: { me: 'Já', player: 'Hráč' }, no: { me: 'Jeg', player: 'Spiller' } };
 
 export const rooms = new Map();
 
@@ -25,10 +28,11 @@ export class Room {
     return room;
   }
 
-  constructor(code, { mode, kids, name2, settings } = {}) {
+  constructor(code, { mode, kids, lang, name2, settings } = {}) {
     this.code = code;
     this.mode = Object.hasOwn(SEATS, mode) ? mode : 'duel';
     this.kids = kids === true;
+    this.lang = Object.hasOwn(QUESTIONS, lang) ? lang : 'cs';
     this.players = Array(SEATS[this.mode]).fill(null); // { name, token, socket, leftAt }
     this.watchers = new Set();
     this.touched = Date.now();
@@ -41,14 +45,14 @@ export class Room {
     if (this.single) {
       this.matches[0].game.configure(settings ?? {});
       this.matches[0].game.start();
-      if (this.mode === 'local') this.players[1] = { name: cleanName(name2, 'Hráč 2'), token: randomUUID(), socket: null, leftAt: 0 };
+      if (this.mode === 'local') this.players[1] = { name: cleanName(name2, `${NAMES[this.lang].player} 2`), token: randomUUID(), socket: null, leftAt: 0 };
     }
   }
 
   get single() { return this.mode === 'solo' || this.mode === 'local'; }
 
   match(seats) {
-    const game = new Game(Math.random, { kids: this.kids, solo: this.mode === 'solo', open: this.single, settings: this.settings, used: this.used, seen: this.seen });
+    const game = new Game(Math.random, { lang: this.lang, kids: this.kids, solo: this.mode === 'solo', open: this.single, settings: this.settings, used: this.used, seen: this.seen });
     return { game, seats, timer: null, deadline: null, waiting: null };
   }
 
@@ -67,7 +71,7 @@ export class Room {
         player.socket.close(4001, 'Otevřeno jinde');
       }
       player.socket = socket;
-      player.name = this.mode === 'solo' ? 'Já' : cleanName(name, player.name || `Hráč ${slot + 1}`);
+      player.name = this.mode === 'solo' ? NAMES[this.lang].me : cleanName(name, player.name || `${NAMES[this.lang].player} ${slot + 1}`);
       if (Array.isArray(seen)) for (const id of seen.slice(-1000)) if (typeof id === 'string' && id.length < 10) this.seen.add(id);
     } else this.watchers.add(socket);
     socket.room = this;
@@ -241,7 +245,7 @@ export class Room {
       const inMatch = match.seats.indexOf(slot);
       const me = lobby ? (slot < 0 ? null : slot) : inMatch < 0 ? null : inMatch;
       socket.send(JSON.stringify({
-        type: 'state', mode: this.mode, kids: this.kids, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
+        type: 'state', mode: this.mode, kids: this.kids, lang: this.lang, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
         players: lobby ? this.players.map(person) : match.seats.map((s) => person(this.players[s])),
         host: slot >= 0 && slot === host, watchers: this.watchers.size,
         remaining: match.deadline ? Math.max(0, match.deadline - Date.now()) : null,

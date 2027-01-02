@@ -1,3 +1,5 @@
+import { TEXTS } from './texty.js';
+
 const $ = (sel, root = document) => root.querySelector(sel);
 const app = $('#app');
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -7,6 +9,24 @@ const store = {
   get(key, fallback) { try { return JSON.parse(localStorage.getItem(`biblebee.${key}`)) ?? fallback; } catch { return fallback; } },
   set(key, value) { try { localStorage.setItem(`biblebee.${key}`, JSON.stringify(value)); } catch { /* nevadí */ } },
 };
+
+// Ve hře platí jazyk místnosti, jinak pozvánka (?lang=no), uložená volba a jazyk prohlížeče.
+const known = (code) => (Object.hasOwn(TEXTS, code ?? '') ? code : null);
+let chosen = known(new URLSearchParams(location.search).get('lang')) ?? known(store.get('lang', null)) ?? (/^(no|nb|nn)\b/i.test(navigator.language) ? 'no' : 'cs');
+let lang = null;
+let t = TEXTS.cs;
+function speakLanguage() {
+  const now = known(state?.lang) ?? chosen;
+  if (now === lang) return;
+  lang = now; t = TEXTS[lang];
+  document.documentElement.lang = lang === 'no' ? 'nb' : lang;
+  document.title = t.title;
+  $('#offline').textContent = t.offline;
+  $('#rules-title').textContent = t.rulesTitle;
+  $('#rules ol').innerHTML = t.rules.map((rule) => `<li>${esc(rule)}</li>`).join('');
+  $('#rules .btn').textContent = t.close;
+}
+const gamePath = (code, l) => `?hra=${code}${l === 'cs' ? '' : `&lang=${l}`}`;
 
 let state = null; // poslední stav ze serveru
 let deadline = null;
@@ -39,7 +59,7 @@ function connect() {
   };
   socket.onmessage = (e) => receive(JSON.parse(e.data));
   socket.onclose = (e) => {
-    if (e.code === 4001) { session = null; state = null; tabStore.set(null); error = 'Hra pokračuje v jiném okně nebo na jiném zařízení.'; render(); }
+    if (e.code === 4001) { session = null; state = null; tabStore.set(null); error = t.elsewhere; render(); }
     if (state) $('#offline').hidden = false;
     setTimeout(connect, Math.min(8000, 500 * 2 ** retry++));
   };
@@ -53,11 +73,12 @@ setInterval(() => { if (state) send({ type: 'ping' }); }, 30_000); // drží bez
 function receive(msg) {
   if (msg.type === 'error') {
     session = null; state = null; saveSession();
-    error = msg.message;
+    error = t.errors[msg.code] ?? msg.message;
     return render();
   }
   const before = state;
   state = msg;
+  speakLanguage();
   error = '';
   deadline = msg.remaining === null ? null : performance.now() + msg.remaining;
   if (!before) send({ type: 'reading', on: reading });
@@ -66,7 +87,8 @@ function receive(msg) {
   if (msg.host || msg.mode === 'solo' || msg.mode === 'local') {
     if (msg.kids) { kidsPrefs = { time: msg.settings.time }; store.set('kidsPrefs', kidsPrefs); } else { prefs = msg.settings; store.set('prefs', prefs); }
   }
-  if (location.search !== `?hra=${msg.code}`) history.replaceState(history.state, '', `?hra=${msg.code}`);
+  const path = gamePath(msg.code, msg.lang);
+  if (location.search !== path) history.replaceState(history.state, '', path);
   if (msg.question && msg.question.id !== before?.question?.id) {
     store.set('seen', [...store.get('seen', []).filter((id) => id !== msg.question.id), msg.question.id].slice(-900));
   }
@@ -104,7 +126,7 @@ function playTune(file, fallback) {
   tune.play().catch((err) => { if (fallback && err.name !== 'AbortError') tone(fallback); });
 }
 function effects(a, b) {
-  if (b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null)) playTune('uvitani3');
+  if (b.phase === 'pick' && a?.phase !== 'pick' && a?.phase !== 'result' && b.board.every((c) => c === null)) playTune(t.sounds.intro);
   else if (a?.phase !== b.phase && b.phase !== 'over') tune.pause();
   if (!a) return;
   const tries = b.question?.attempts ?? [];
@@ -137,7 +159,7 @@ function bigHex(s) {
   const done = s.phase === 'result';
   const timed = !done && s.settings.time;
   const cls = ['big', done ? (q.outcome === 'gray' ? 'gray' : `o${q.outcome}`) : `p${q.answering}`, timed && 'clock'].filter(Boolean).join(' ');
-  const label = q.initials ? `Počáteční písmena: ${q.initials.join(', ')}` : `Pole ${q.cell + 1}, otázka ano/ne`;
+  const label = q.initials ? t.initials(q.initials.join(', ')) : t.cellYesno(q.cell + 1);
   return `<svg class="${cls}" viewBox="-46 -52 92 104" role="img" aria-label="${esc(label)}"><path class="face" d="${HEX}"/>${timed ? `<path class="ring" d="${HEX}" pathLength="1"/><text class="secs" y="31"></text>` : ''}<text class="ini" style="font-size:${size.toFixed(1)}px">${esc(text)}</text></svg>`;
 }
 
@@ -149,32 +171,32 @@ function boardSvg(s) {
     const can = mine && owner !== 0 && owner !== 1;
     const taken = owner === 0 || owner === 1;
     const cls = ['hex', taken && `o${owner}`, owner === 'gray' && 'gray', can && 'can', s.question?.cell === i && 'now', s.winCells?.includes(i) && 'win'].filter(Boolean).join(' ');
-    const label = `Pole ${i + 1}${taken ? `, má ${s.players?.[owner]?.name ?? ''}` : owner === 'gray' ? ', černé, otázka ano/ne' : ''}`;
+    const label = `${t.cell(i + 1)}${taken ? t.has(s.players?.[owner]?.name ?? '') : owner === 'gray' ? t.black : ''}`;
     cells += `<g class="${cls}" transform="translate(${303 + (c - r / 2) * 84} ${50 + r * 73})" data-cell="${i}" aria-label="${esc(label)}"${can ? ' role="button" tabindex="0"' : ''}><path d="${HEX}"/><text>${i + 1}</text></g>`;
   }
-  return `<svg class="board" viewBox="6 0 594 538" role="group" aria-label="Hrací pole">${FILLS}${cells}</svg>`;
+  return `<svg class="board" viewBox="6 0 594 538" role="group" aria-label="${t.board}">${FILLS}${cells}</svg>`;
 }
 
 /* ---------- Texty ---------- */
 // Na jednom zařízení hrají z téhož okna oba hráči.
 const plays = (s, p) => s.me !== null && (s.mode === 'local' || p === s.me);
-const name = (s, p) => s.players[p]?.name ?? 'soupeř';
+const name = (s, p) => s.players[p]?.name ?? t.opponent;
 function headline(s) {
   const q = s.question;
   const mine = (p) => s.mode !== 'local' && plays(s, p);
-  const grayed = q?.yesno ? 'zůstává černé' : 'zčernalo';
-  if (s.phase === 'pick') return mine(s.turn) ? (s.mode === 'solo' ? 'Vyberte pole' : 'Jste na tahu, vyberte pole') : `Pole vybírá ${name(s, s.turn)}`;
-  if (s.phase === 'answer') return mine(q.answering) ? 'Odpovídáte vy' : `Odpovídá ${name(s, q.answering)}`;
-  if (s.phase === 'steal') return mine(q.answering) ? 'Soupeř neuhodl, odpovídáte vy' : `Teď může odpovědět ${name(s, q.answering)}`;
+  const of = (p, yours, theirs) => (mine(p) ? yours : theirs(name(s, p)));
+  if (s.phase === 'pick') return of(s.turn, s.mode === 'solo' ? t.pickSolo : t.pickMine, t.pickOf);
+  if (s.phase === 'answer') return of(q.answering, t.answerMine, t.answerOf);
+  if (s.phase === 'steal') return of(q.answering, t.stealMine, t.stealOf);
   if (s.phase === 'result') {
-    if (q.outcome === 'gray') return s.mode === 'solo' ? `Tentokrát ne, pole ${grayed}` : 'Neuhodl nikdo, pole zčernalo';
-    return mine(q.outcome) ? 'Pole je vaše' : `Pole získává ${name(s, q.outcome)}`;
+    if (q.outcome === 'gray') return s.mode !== 'solo' ? t.gray : q.yesno ? t.grayAgain : t.graySolo;
+    return of(q.outcome, t.cellMine, t.cellOf);
   }
   if (s.phase === 'over') {
-    if (s.mode === 'solo') return 'Hotovo, spojili jste tři strany!';
-    if (s.cup?.stage === 'semi') return mine(s.winner) ? 'Postupujete do finále!' : `Do finále postupuje ${name(s, s.winner)}`;
-    if (s.cup) return mine(s.winner) ? 'Vyhráli jste turnaj!' : `Vítězem turnaje je ${name(s, s.winner)}`;
-    return mine(s.winner) ? 'Vyhráli jste!' : `Vyhrává ${name(s, s.winner)}`;
+    if (s.mode === 'solo') return t.done;
+    if (s.cup?.stage === 'semi') return of(s.winner, t.toFinal, t.toFinalOf);
+    if (s.cup) return of(s.winner, t.cupWon, t.cupWonOf);
+    return of(s.winner, t.won, t.wonOf);
   }
   return '';
 }
@@ -211,7 +233,7 @@ function sayVerdict(ok) {
   hush();
   busy = verdict = true;
   const run = readRun;
-  const files = [`/zvuky/${ok ? 'spravne' : 'spatne'}.mp3`];
+  const files = [`/zvuky/${ok ? t.sounds.right : t.sounds.wrong}.mp3`];
   if (ok && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
   const play = () => {
     if (run !== readRun) return;
@@ -250,13 +272,12 @@ let turnKey = null;
 let note = '';
 let heard = null; // { text, others } čekající na odeslání
 let sendTimer = null;
-const KEYBOARD = 'Tady rozpoznávání řeči nejde. Klepněte do pole a použijte mikrofon na klávesnici, nebo hru otevřete v Safari či Chromu.';
 const myTurn = () => (state && (state.phase === 'answer' || state.phase === 'steal') && plays(state, state.question.answering) ? `${state.question.id}/${state.question.answering}` : null);
 function paintMic() {
   const button = $('.mic');
   if (!button) return;
   button.setAttribute('aria-pressed', String(Boolean(rec)));
-  $('span', button).textContent = rec ? (rec.ready ? 'Poslouchám…' : 'Zapínám mikrofon…') : 'Odpovědět hlasem';
+  $('span', button).textContent = rec ? (rec.ready ? t.listening : t.micStarting) : t.speak;
   $('.note').textContent = note;
 }
 function dropHeard() { clearTimeout(sendTimer); heard = null; }
@@ -286,38 +307,37 @@ function startEngine(s) {
   const began = performance.now();
   let fatal = '';
   const current = () => rec === s && s.engine === r && s.key === myTurn();
-  r.lang = 'cs-CZ'; r.interimResults = true; r.maxAlternatives = 5; r.continuous = true;
+  r.lang = t.speech.lang; r.interimResults = true; r.maxAlternatives = 5; r.continuous = true;
   r.onstart = r.onaudiostart = () => { if (current() && !s.ready) { s.ready = true; paintMic(); } };
   r.onresult = (e) => {
     if (!current()) return;
     const results = [...e.results];
     // Android v dalším výsledku opakuje i předchozí slova, ostatní jen přidávají.
     const text = results.map((x) => x[0].transcript.trim()).filter(Boolean)
-      .reduce((all, t) => (t.toLowerCase().startsWith(all.toLowerCase()) ? t : `${all} ${t}`), '');
+      .reduce((all, part) => (part.toLowerCase().startsWith(all.toLowerCase()) ? part : `${all} ${part}`), '');
     if (!text) return;
     understood(text, results.length === 1 ? [...results[0]].map((a) => a.transcript) : [], text !== s.text);
     s.text = text;
   };
   r.onerror = (e) => {
-    if (e.error === 'not-allowed') fatal = 'Mikrofon není povolený. Klepněte znovu a povolte ho, nebo odpověď napište.';
-    else if (e.error === 'service-not-allowed' || e.error === 'language-not-supported') fatal = KEYBOARD;
-    else if (e.error === 'audio-capture') fatal = 'Mikrofon se nepodařilo zapnout. Klepněte a zkuste to znovu.';
-    else if (e.error === 'network') fatal = 'Rozpoznávání řeči se nepřipojilo. Zkuste to znovu, nebo odpověď napište.';
+    if (e.error === 'not-allowed') fatal = t.micDenied;
+    else if (e.error === 'service-not-allowed' || e.error === 'language-not-supported') fatal = t.keyboard;
+    else if (e.error === 'audio-capture') fatal = t.micFailed;
+    else if (e.error === 'network') fatal = t.micNetwork;
   };
   r.onend = () => {
     if (!current()) return;
     if (performance.now() - began < 500) s.fails++; else s.fails = 0;
-    if (!fatal && s.fails > 3) fatal = 'Mikrofon se nepodařilo zapnout. Klepněte a zkuste to znovu.';
+    if (!fatal && s.fails > 3) fatal = t.micFailed;
     if (fatal) { rec = null; note = fatal; return paintMic(); }
     if (heard) return; // odpověď je v poli a za okamžik odejde
     s.ready = false; s.text = '';
     setTimeout(startEngine, 100 + s.fails * 200, s);
     paintMic();
   };
-  try { r.start(); } catch { rec = null; note = KEYBOARD; }
+  try { r.start(); } catch { rec = null; note = t.keyboard; }
 }
-// „Byl to Noe.“ → „Noe“
-const clean = (text) => text.replace(/[.,!?]+$/, '').replace(/^(?:(?:myslím,? )?že )?(?:(?:je|byl[aoiy]?|jsou) to|to (?:je|byl[aoiy]?|jsou)|jmenoval[ao]? se) (?=\S)/i, '').trim();
+const clean = (text) => text.replace(/[.,!?]+$/, '').replace(t.speech.filler, '').trim();
 // Co je slyšet, se hned píše do pole; odešle se to, až se text chvíli nemění.
 function understood(raw, others, changed) {
   const text = clean(raw);
@@ -326,15 +346,15 @@ function understood(raw, others, changed) {
   if (input) input.value = text;
   let wait = 1500;
   let act = submitAnswer;
-  note = 'Odešlu, jakmile domluvíte. Klepnutím do pole odpověď opravíte.';
-  if (/^(ne ?v[ií]m|pas|dál)$/i.test(text)) { wait = 800; act = () => answer(null); }
+  note = t.willSend;
+  if (t.speech.pass.test(text)) { wait = 800; act = () => answer(null); }
   else if (state.question.yesno) {
     const words = text.toLowerCase().split(/[\s,.]+/);
-    const yes = words.some((w) => ['ano', 'jo', 'jasně'].includes(w));
-    const no = words.includes('ne');
+    const yes = words.some((w) => t.speech.yes.includes(w));
+    const no = words.some((w) => t.speech.no.includes(w));
     wait = 800; // „ne“ může být začátek „nevím“
-    note = `Slyším: ${text}`;
-    act = yes !== no ? () => answer(yes) : () => { listen(); note = `Slyšel jsem „${text}“. Řekněte ano, nebo ne.`; paintMic(); };
+    note = t.hear(text);
+    act = yes !== no ? () => answer(yes) : () => { listen(); note = t.heardOdd(text); paintMic(); };
   }
   heard = { text, others: others.map(clean) };
   if (changed) {
@@ -352,105 +372,102 @@ function submitAnswer() {
 }
 
 /* ---------- Obrazovky ---------- */
-const nameField = () => `<label class="field"><span>Vaše jméno</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>`;
-const LANGS = ['CS']; // další jazykové verze přibudou sem
+const nameField = () => `<label class="field"><span>${t.yourName}</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>`;
 function startView() {
   const err = error ? `<p class="error" role="alert">${esc(error)}</p>` : '';
-  const back = page === 'home' ? '<button class="wide" type="button" data-do="rules" aria-haspopup="dialog">Pravidla hry</button>' : `<button type="button" data-do="back" aria-label="Zpět">${ICON.back}</button>`;
-  const bar = `<div class="tools bar">${back}<select class="lang" aria-label="Jazyk">${LANGS.map((l) => `<option>${l}</option>`).join('')}</select></div>`;
+  const back = page === 'home' ? `<button class="wide" type="button" data-do="rules" aria-haspopup="dialog">${t.rulesTitle}</button>` : `<button type="button" data-do="back" aria-label="${t.back}">${ICON.back}</button>`;
+  const bar = `<div class="tools bar">${back}<select class="lang" aria-label="${t.language}">${Object.keys(TEXTS).map((l) => `<option value="${l}" ${l === lang ? 'selected' : ''}>${l.toUpperCase()}</option>`).join('')}</select></div>`;
   const wrap = (body, foot = '') => `<div class="start">${bar}<div class="middle">${body}</div>${foot}</div>`;
   if (page === 'home') {
     return wrap(`<h1 class="logo"><b>Bible</b> Bee</h1>${err}
-      <div class="menu"><button class="big-btn" type="button" data-go="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button><button class="big-btn kids" type="button" data-go="kids">Hra pro děti</button></div>`, '<footer class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</footer>');
+      <div class="menu"><button class="big-btn" type="button" data-go="solo">${t.alone}</button><button class="big-btn" type="button" data-go="more">${t.together}</button><button class="big-btn kids" type="button" data-go="kids">${t.kids}</button></div>`, `<footer class="foot">${t.disclaimer}</footer>`);
   }
-  const tag = kids ? '<p class="tag">Hra pro děti</p>' : '';
+  const tag = kids ? `<p class="tag">${t.kids}</p>` : '';
   if (page === 'kids') {
     return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1>${tag}${err}
-      <div class="menu"><button class="big-btn" type="button" data-go="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button></div>`);
+      <div class="menu"><button class="big-btn" type="button" data-go="solo">${t.alone}</button><button class="big-btn" type="button" data-go="more">${t.together}</button></div>`);
   }
   if (page === 'solo') {
-    return wrap(`${tag}<h1 class="say">Trénink</h1>${err}<div class="card">
+    return wrap(`${tag}<h1 class="say">${t.training}</h1>${err}<div class="card">
       ${settingsView({ host: true, kids, settings: kids ? kidsPrefs : prefs })}
-      <button class="btn" type="button" data-do="solo">Začít hru</button></div>`);
+      <button class="btn" type="button" data-do="solo">${t.start}</button></div>`);
   }
   if (page === 'kind') {
-    return wrap(`${tag}<h1 class="say">Jak budete hrát?</h1>${err}<div class="menu">
-      <button class="big-btn" type="button" data-go="local">Dva na jednom zařízení</button>
-      <button class="big-btn" type="button" data-go="invite">Pozvat soupeře</button></div>`);
+    return wrap(`${tag}<h1 class="say">${t.how}</h1>${err}<div class="menu">
+      <button class="big-btn" type="button" data-go="local">${t.oneDevice}</button>
+      <button class="big-btn" type="button" data-go="invite">${t.invite}</button></div>`);
   }
   if (page === 'invite') {
-    return wrap(`${tag}<h1 class="say">Co si zahrajete?</h1>${err}<div class="menu">
-      <button class="big-btn" type="button" data-do="create" data-mode="cup">Semifinále<small>čtyři hráči, každý na svém zařízení</small></button>
-      <button class="big-btn" type="button" data-do="create" data-mode="duel">Finále<small>dva hráči, každý na svém zařízení</small></button></div>`);
+    return wrap(`${tag}<h1 class="say">${t.what}</h1>${err}<div class="menu">
+      <button class="big-btn" type="button" data-do="create" data-mode="cup">${t.semifinal}<small>${t.semiHint}</small></button>
+      <button class="big-btn" type="button" data-do="create" data-mode="duel">${t.final}<small>${t.finalHint}</small></button></div>`);
   }
   if (page === 'local') {
-    return wrap(`${tag}<h1 class="say">Dva na jednom zařízení</h1>${err}<form id="local" class="card" autocomplete="off">
-      <label class="field"><span>První hráč</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" placeholder="Hráč 1" autocapitalize="words" enterkeyhint="next"></label>
-      <label class="field"><span>Druhý hráč</span><input type="text" name="name2" maxlength="16" value="${esc(store.get('name2', ''))}" placeholder="Hráč 2" autocapitalize="words" enterkeyhint="go"></label>
+    return wrap(`${tag}<h1 class="say">${t.oneDevice}</h1>${err}<form id="local" class="card" autocomplete="off">
+      <label class="field"><span>${t.first}</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" placeholder="${t.playerN(1)}" autocapitalize="words" enterkeyhint="next"></label>
+      <label class="field"><span>${t.second}</span><input type="text" name="name2" maxlength="16" value="${esc(store.get('name2', ''))}" placeholder="${t.playerN(2)}" autocapitalize="words" enterkeyhint="go"></label>
       ${settingsView({ host: true, kids, settings: kids ? kidsPrefs : prefs })}
-      <button class="btn" type="submit">Začít hru</button></form>`);
+      <button class="btn" type="submit">${t.start}</button></form>`);
   }
   const invited = new URLSearchParams(location.search).get('hra')?.toUpperCase().slice(0, 4) ?? '';
   return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1>${tag}<form id="home" class="card" autocomplete="off">${err}${nameField()}
-      ${invited ? '' : '<button class="btn" type="button" data-go="kind">Založit novou hru</button>'}
+      ${invited ? '' : `<button class="btn" type="button" data-go="kind">${t.newGame}</button>`}
       <div class="join ${invited ? '' : 'or'}">
-        <label class="field"><span>Kód hry</span><input type="text" name="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>
-        <button class="btn" type="submit">Připojit se do hry</button>
-        <button class="btn plain" type="button" data-do="watch">Sledovat hru</button></div>
-      ${invited ? '<button class="link" type="button" data-go="kind">Založit raději novou hru</button>' : ''}</form>`);
+        <label class="field"><span>${t.gameCode}</span><input type="text" name="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>
+        <button class="btn" type="submit">${t.join}</button>
+        <button class="btn plain" type="button" data-do="watch">${t.watch}</button></div>
+      ${invited ? `<button class="link" type="button" data-go="kind">${t.newGameInstead}</button>` : ''}</form>`);
 }
 
-const DIFF = { lehka: 'Lehká', tezka: 'Těžká', mix: 'Mix' };
 function settingsView(s) {
   const dis = s.host ? '' : 'disabled';
   const chip = (key, value, label, on) => `<button class="chip" type="button" data-set="${key}" data-value="${value}" aria-pressed="${on}" ${dis}>${label}</button>`;
-  return `${s.kids ? '' : `<fieldset><legend>Obtížnost</legend><div class="chips">${Object.entries(DIFF).map(([v, l]) => chip('difficulty', v, l, s.settings.difficulty === v)).join('')}</div></fieldset>`}
-    <fieldset><legend>Čas na odpověď</legend><div class="chips">${(s.kids ? [60, 0] : [30, 45]).map((v) => chip('time', v, v ? `${v} s` : 'Bez limitu', s.settings.time === v)).join('')}</div></fieldset>`;
+  return `${s.kids ? '' : `<fieldset><legend>${t.difficulty}</legend><div class="chips">${Object.entries(t.levels).map(([v, l]) => chip('difficulty', v, l, s.settings.difficulty === v)).join('')}</div></fieldset>`}
+    <fieldset><legend>${t.time}</legend><div class="chips">${(s.kids ? [60, 0] : [30, 45]).map((v) => chip('time', v, v ? `${v} s` : t.noLimit, s.settings.time === v)).join('')}</div></fieldset>`;
 }
 function lobbyView(s) {
-  const link = `${location.origin}/?hra=${s.code}`;
+  const link = `${location.origin}/${gamePath(s.code, s.lang)}`;
   const ready = s.players.every((p) => p?.online);
   const cup = s.mode === 'cup';
   const missing = s.players.filter((p) => !p?.online).length;
-  const status = s.me === null ? 'Sledujete hru. Začne, až ji zakladatel spustí.' : !ready ? (cup ? `Čeká se na ${missing === 1 ? 'posledního hráče' : `další ${missing} hráče`}.` : 'Čeká se na druhého hráče.') : s.host ? '' : 'Čeká se, až zakladatel hru spustí.';
-  return `<div class="lobby"><section>${s.kids ? '<p class="tag">Hra pro děti</p>' : ''}
-      <p class="muted">Kód hry</p><p class="code">${s.code}</p>
-      <div class="invite"><img class="qr" src="/qr.svg?t=${encodeURIComponent(link)}" alt="QR kód s odkazem do hry" width="176" height="176">
-        <div><p>Naskenujte kód ${cup ? 'dalšími zařízeními' : 'druhým zařízením'},<br>nebo pošlete odkaz.</p><button class="btn plain" type="button" data-do="share">Poslat odkaz</button></div></div>
+  const status = s.me === null ? t.lobbyWatch : !ready ? (!cup ? t.lobbySecond : missing === 1 ? t.lobbyLast : t.lobbyMissing(missing)) : s.host ? '' : t.lobbyHost;
+  return `<div class="lobby"><section>${s.kids ? `<p class="tag">${t.kids}</p>` : ''}
+      <p class="muted">${t.gameCode}</p><p class="code">${s.code}</p>
+      <div class="invite"><img class="qr" src="/qr.svg?t=${encodeURIComponent(link)}" alt="${t.qr}" width="176" height="176">
+        <div><p>${t.scan(cup)}</p><button class="btn plain" type="button" data-do="share">${t.share}</button></div></div>
     </section><section class="settings">
-      <div><h2 class="say">${cup ? 'Turnaj čtyř hráčů' : 'Hráči'}</h2>${cup ? '<p class="muted">Dvojice pro semifinále určí los.</p>' : ''}<ul class="roster">${s.players.map((_, p) => `<li class="${s.players[p] ? '' : 'empty'}">${cup ? `<span class="num">${p + 1}</span>` : mark(p)}${s.players[p] ? esc(s.players[p].name) + (p === s.me ? ' (vy)' : '') + (s.players[p].online ? '' : ' – odpojeno') : 'volné místo'}</li>`).join('')}</ul></div>
+      <div><h2 class="say">${cup ? t.cupPlayers : t.players}</h2>${cup ? `<p class="muted">${t.drawn}</p>` : ''}<ul class="roster">${s.players.map((_, p) => `<li class="${s.players[p] ? '' : 'empty'}">${cup ? `<span class="num">${p + 1}</span>` : mark(p)}${s.players[p] ? esc(s.players[p].name) + (p === s.me ? t.you : '') + (s.players[p].online ? '' : t.away) : t.free}</li>`).join('')}</ul></div>
       ${settingsView(s)}
       ${status ? `<p class="muted">${status}</p>` : ''}
-      <div class="row">${s.host && s.me !== null ? `<button class="btn" type="button" data-do="start" ${ready ? '' : 'disabled'}>${cup ? 'Losovat a začít' : 'Začít hru'}</button>` : ''}<button class="btn plain" type="button" data-do="leave">Odejít</button></div>
+      <div class="row">${s.host && s.me !== null ? `<button class="btn" type="button" data-do="start" ${ready ? '' : 'disabled'}>${cup ? t.drawStart : t.start}</button>` : ''}<button class="btn plain" type="button" data-do="leave">${t.leave}</button></div>
     </section></div>`;
 }
 
 function triesView(s) {
-  const list = s.question.attempts.map((a) => `<li>${mark(a.player)}<span>${esc(s.players[a.player]?.name)}: ${a.text === null ? '<span class="muted">bez odpovědi</span>' : a.ok ? `<b>${esc(a.text)}</b>${a.granted ? ' <span class="muted">(uznáno soupeřem)</span>' : ''}` : `<s>${esc(a.text)}</s>`}</span></li>`);
+  const list = s.question.attempts.map((a) => `<li>${mark(a.player)}<span>${esc(s.players[a.player]?.name)}: ${a.text === null ? `<span class="muted">${t.noAnswer}</span>` : a.ok ? `<b>${esc(a.text)}</b>${a.granted ? ` <span class="muted">${t.granted}</span>` : ''}` : `<s>${esc(a.text)}</s>`}</span></li>`);
   return list.length ? `<ul class="tries">${list.join('')}</ul>` : '';
 }
-const SEMI = (i) => `${i + 1}. semifinále`;
 function bracketView(s) {
   const row = (label, m, now) => `<li><span class="muted">${label}</span> <span>${m.names.map((n, i) => (m.winner === i ? `<b>${esc(n)}</b>` : esc(n))).join(' – ')}</span>${m.winner === null ? ` <span class="muted">${now}</span>` : ''}</li>`;
   const { semis, final } = s.cup;
-  return `<ul class="bracket">${semis.map((m, i) => row(SEMI(i), m, 'hraje se')).join('')}${final ? row('Finále', final, 'hraje se') : ''}</ul>`;
+  return `<ul class="bracket">${semis.map((m, i) => row(t.semiN(i + 1), m, t.playing)).join('')}${final ? row(t.final, final, t.playing) : ''}</ul>`;
 }
 function cupButtons(s) {
   const c = s.cup;
   if (!c) return '';
-  return `${c.canClaim ? '<button class="btn plain" type="button" data-do="claim">Soupeř chybí, ukončit zápas</button>' : ''}${c.canLook ? `<button class="btn plain" type="button" data-look="${1 - c.match}">Sledovat ${SEMI(1 - c.match)}</button>` : ''}`;
+  return `${c.canClaim ? `<button class="btn plain" type="button" data-do="claim">${t.claim}</button>` : ''}${c.canLook ? `<button class="btn plain" type="button" data-look="${1 - c.match}">${t.watchMatch(t.semiN(2 - c.match))}</button>` : ''}`;
 }
 function panelView(s) {
   const q = s.question;
   const say = `<p class="say">${esc(headline(s))}</p>`;
   const row = (html) => (html ? `<div class="row">${html}</div>` : '');
-  const change = `<details class="rules"><summary>Změnit nastavení</summary><div class="settings">${settingsView(s)}</div></details>`;
-  const leave = '<button class="btn plain" type="button" data-do="leave">Odejít</button>';
+  const change = `<details class="rules"><summary>${t.change}</summary><div class="settings">${settingsView(s)}</div></details>`;
+  const leave = `<button class="btn plain" type="button" data-do="leave">${t.leave}</button>`;
   if (s.phase === 'pick') {
     const gone = s.players.findIndex((p) => !p?.online);
     const hint = s.mode === 'solo' ? ''
-      : gone >= 0 ? `<p class="muted">${esc(s.players[gone]?.name ?? 'Hráč')} se odpojil. Hra počká, vrátit se může odkazem nebo kódem ${s.code}.</p>`
-      : s.cup ? `<p class="muted">${s.cup.stage === 'final' ? 'Finále' : SEMI(s.cup.match)}: ${s.players.map((p) => esc(p?.name)).join(' – ')}</p>`
+      : gone >= 0 ? `<p class="muted">${esc(t.gone(s.players[gone]?.name ?? t.player, s.code))}</p>`
+      : s.cup ? `<p class="muted">${s.cup.stage === 'final' ? t.final : t.semiN(s.cup.match + 1)}: ${s.players.map((p) => esc(p?.name)).join(' – ')}</p>`
       : '';
     return `${say}${hint}${row(cupButtons(s))}`;
   }
@@ -458,24 +475,24 @@ function panelView(s) {
     const title = `<p class="answer">${esc(headline(s))}</p>`;
     if (s.cup) {
       const c = s.cup;
-      const wait = c.stage === 'semi' ? (c.canFinal ? '' : c.finalReady ? 'Čeká se, až finalisté začnou finále.' : 'Čeká se na konec druhého semifinále.') : '';
-      return `${title}${bracketView(s)}${wait ? `<p class="muted">${wait}</p>` : ''}${row(`${c.canFinal ? '<button class="btn" type="button" data-do="final">Začít finále</button>' : ''}${c.stage === 'final' && s.seated ? '<button class="btn" type="button" data-do="again">Nový turnaj</button>' : ''}${cupButtons(s)}${leave}`)}`;
+      const wait = c.stage === 'semi' ? (c.canFinal ? '' : c.finalReady ? t.waitFinal : t.waitSemi) : '';
+      return `${title}${bracketView(s)}${wait ? `<p class="muted">${wait}</p>` : ''}${row(`${c.canFinal ? `<button class="btn" type="button" data-do="final">${t.startFinal}</button>` : ''}${c.stage === 'final' && s.seated ? `<button class="btn" type="button" data-do="again">${t.newCup}</button>` : ''}${cupButtons(s)}${leave}`)}`;
     }
-    if (s.mode === 'solo') return `${title}<p>Správně ${s.right} z ${s.asked} otázek.</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Hrát znovu</button>${leave}`)}`}`;
-    return `${title}<p>Všechny tři strany jsou spojené. Stav zápasů: ${s.wins[0]}:${s.wins[1]}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Odveta</button>${leave}`)}`}`;
+    if (s.mode === 'solo') return `${title}<p>${t.score(s.right, s.asked)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.again}</button>${leave}`)}`}`;
+    return `${title}<p>${t.matches(...s.wins)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.rematch}</button>${leave}`)}`}`;
   }
-  const read = s.phase === 'result' || !q.voice ? '' : `<button class="read" type="button" data-do="read" aria-pressed="${reading}" aria-label="Číst otázky nahlas">${ICON.talk}Číst</button>`;
+  const read = s.phase === 'result' || !q.voice ? '' : `<button class="read" type="button" data-do="read" aria-pressed="${reading}" aria-label="${t.readLabel}">${ICON.talk}${t.read}</button>`;
   const body = `<div class="ask"><h2 class="question">${esc(q.text)}</h2>${read}</div>`;
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
-      <p class="muted">Zdroj: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
-      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">Pokračovat</button>${q.grantable.map((p) => `<button class="btn plain" type="button" data-do="grant" data-player="${p}">${s.mode === 'solo' ? 'Uznat mou odpověď' : `Uznat: ${esc(name(s, p))}`}</button>`).join('')}${q.canGrant ? '<button class="btn plain" type="button" data-do="grant">Uznat odpověď soupeře</button>' : ''}</div>`}`;
+      <p class="muted">${t.source}: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
+      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">${t.next}</button>${q.grantable.map((p) => `<button class="btn plain" type="button" data-do="grant" data-player="${p}">${esc(s.mode === 'solo' ? t.grantMine : t.grantOf(name(s, p)))}</button>`).join('')}${q.canGrant ? `<button class="btn plain" type="button" data-do="grant">${t.grant}</button>` : ''}</div>`}`;
   }
   const mine = plays(s, q.answering);
-  const mic = `<button class="btn mic" type="button" data-do="mic" aria-pressed="false">${ICON.mic}<span>Odpovědět hlasem</span></button><p class="note" role="status"></p>`;
+  const mic = `<button class="btn mic" type="button" data-do="mic" aria-pressed="false">${ICON.mic}<span>${t.speak}</span></button><p class="note" role="status"></p>`;
   const input = !mine ? '' : q.yesno
-    ? '<div class="yesno"><button class="btn" type="button" data-yes="1">Ano</button><button class="btn" type="button" data-yes="0">Ne</button></div>' + mic
-    : `<form id="reply"><div class="reply"><input type="text" name="text" maxlength="80" aria-label="Vaše odpověď" placeholder="Napište odpověď" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button class="send" aria-label="Odeslat odpověď">${ICON.ok}</button></div><div class="row">${mic}<button class="btn" type="button" data-do="pass">Nevím</button></div></form>`;
+    ? `<div class="yesno"><button class="btn" type="button" data-yes="1">${t.yes}</button><button class="btn" type="button" data-yes="0">${t.no}</button></div>${mic}`
+    : `<form id="reply"><div class="reply"><input type="text" name="text" maxlength="80" aria-label="${t.yourAnswer}" placeholder="${t.write}" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button class="send" aria-label="${t.send}">${ICON.ok}</button></div><div class="row">${mic}<button class="btn" type="button" data-do="pass">${t.dontKnow}</button></div></form>`;
   return `${body}${triesView(s)}${mine && s.mode !== 'local' && s.phase === 'answer' ? '' : say}${input}`;
 }
 
@@ -490,10 +507,10 @@ const ICON = {
 };
 function gameView(s) {
   const active = s.question && s.phase !== 'result' ? s.question.answering : s.phase === 'pick' ? s.turn : -1;
-  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? 'volné místo')}</span>${s.mode === 'solo' || s.cup ? '' : `<span class="wins" aria-label="výhry">${s.wins[p]}</span>`}</div>`;
+  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? t.free)}</span>${s.mode === 'solo' || s.cup ? '' : `<span class="wins" aria-label="${t.wins}">${s.wins[p]}</span>`}</div>`;
   const asking = ['answer', 'steal', 'result'].includes(s.phase);
   return `<div class="game ${s.phase === 'over' ? 'over' : ''}"><header class="top ${s.mode === 'solo' ? 'solo' : ''}">${player(0)}
-      <div class="tools"><button type="button" data-do="sound" aria-label="${sound ? 'Vypnout zvuk' : 'Zapnout zvuk'}">${sound ? ICON.on : ICON.off}</button><button type="button" data-do="leave" aria-label="Odejít ze hry">${ICON.exit}</button></div>${s.mode === 'solo' ? '' : player(1)}</header>
+      <div class="tools"><button type="button" data-do="sound" aria-label="${sound ? t.soundOff : t.soundOn}">${sound ? ICON.on : ICON.off}</button><button type="button" data-do="leave" aria-label="${t.leaveGame}">${ICON.exit}</button></div>${s.mode === 'solo' ? '' : player(1)}</header>
     <div class="stage">${boardSvg(s)}${asking ? bigHex(s) : ''}<section class="panel">${panelView(s)}</section></div></div>`;
 }
 
@@ -502,6 +519,7 @@ let shownPage = '';
 let screen = '';
 let popped = null;
 function render() {
+  speakLanguage();
   const view = !state ? startView() : state.phase === 'lobby' ? lobbyView(state) : gameView(state);
   if (view === shown) return;
   const draft = $('#reply input')?.value;
@@ -578,11 +596,11 @@ const answer = (value) => { stopListening(); send({ type: 'answer', question: st
 const saveNames = () => {
   for (const key of ['name', 'name2']) { const field = $('#home, #local')?.elements[key]; if (field) store.set(key, field.value.trim()); }
 };
-const create = (mode, extra) => send({ type: 'create', mode, name: store.get('name', ''), seen: store.get('seen', []), kids, settings: kids ? kidsPrefs : prefs, ...extra });
+const create = (mode, extra) => send({ type: 'create', mode, lang: chosen, name: store.get('name', ''), seen: store.get('seen', []), kids, settings: kids ? kidsPrefs : prefs, ...extra });
 function enter(watch) {
   saveNames();
   const code = $('#home').elements.code.value.trim().toUpperCase();
-  if (code.length !== 4) { error = 'Zadejte čtyřpísmenný kód hry.'; render(); $('#home').elements.code.focus(); return; }
+  if (code.length !== 4) { error = t.errors.code; render(); $('#home').elements.code.focus(); return; }
   send({ type: 'join', code, name: store.get('name', ''), seen: store.get('seen', []), watch });
 }
 function go(to) {
@@ -616,7 +634,7 @@ const ACTIONS = {
   pass: () => answer(null),
   mic: () => {
     unlocked = true;
-    if (!Recognition) { note = KEYBOARD; paintMic(); $('#reply input')?.focus(); return; }
+    if (!Recognition) { note = t.keyboard; paintMic(); $('#reply input')?.focus(); return; }
     if (rec) { talking = false; stopListening(); note = ''; paintMic(); }
     else { talking = true; listen(); }
     store.set('talking', talking);
@@ -630,7 +648,7 @@ const ACTIONS = {
   },
   sound: () => { sound = !sound; if (!sound) tune.pause(); store.set('sound', sound); render(); },
   leave: () => {
-    if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.stage === 'semi' && state.winner === state.me)) && !confirm('Opravdu chcete odejít z rozehrané hry?')) return;
+    if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.stage === 'semi' && state.winner === state.me)) && !confirm(t.leaveSure)) return;
     send({ type: 'leave' });
     session = null; state = null; saveSession();
     page = 'home'; kids = false;
@@ -638,11 +656,11 @@ const ACTIONS = {
     render();
   },
   share: async (button) => {
-    const url = `${location.origin}/?hra=${state.code}`;
+    const url = `${location.origin}/${gamePath(state.code, state.lang)}`;
     try {
-      if (navigator.share) await navigator.share({ title: 'Bible Bee', text: `Pojďte si zahrát, kód hry je ${state.code}.`, url });
-      else { await navigator.clipboard.writeText(url); button.textContent = 'Odkaz zkopírován'; }
-    } catch (err) { if (err.name !== 'AbortError') prompt('Odkaz do hry:', url); }
+      if (navigator.share) await navigator.share({ title: 'Bible Bee', text: t.shareText(state.code), url });
+      else { await navigator.clipboard.writeText(url); button.textContent = t.copied; }
+    } catch (err) { if (err.name !== 'AbortError') prompt(t.link, url); }
   },
 };
 function activate(target) {
@@ -661,6 +679,13 @@ function activate(target) {
   else if (set) send({ type: 'settings', [set]: set === 'time' ? Number(value) : value });
   else if (cell) send({ type: 'pick', cell: Number(cell) });
 }
+app.addEventListener('change', (e) => {
+  if (!e.target.matches('.lang')) return;
+  saveNames();
+  chosen = e.target.value; store.set('lang', chosen); error = '';
+  render();
+  $('.lang').focus();
+});
 app.addEventListener('click', (e) => activate(e.target));
 app.addEventListener('keydown', (e) => {
   if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.hex.can')) { e.preventDefault(); activate(e.target); }

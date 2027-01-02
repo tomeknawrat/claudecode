@@ -6,6 +6,7 @@ Online vědomostní hra ve stylu televizních kvízů se šestiúhelníky. Hrá�
 - Jeden hráč založí hru, ostatní se připojí kódem, odkazem nebo QR kódem. Další zařízení (třeba televize) mohou hru sledovat.
 - 1105 otázek ve třech obtížnostech a osmi tématech, která se ve hře míchají, a 103 otázek ano/ne pro černá pole.
 - Hra pro děti má vlastní výběr 140 lehkých otázek a 54 otázek ano/ne.
+- Hra je česky a norsky (přepínač CS/NO vpravo nahoře). Hráči v jedné místnosti hrají v jazyce, ve kterém byla založena.
 - Otázky vycházejí z Překladu nového světa a stránek jw.org. U každé odpovědi je odkaz na zdroj.
 
 Soukromý projekt, není to oficiální aplikace svědků Jehovových ani České televize.
@@ -35,6 +36,12 @@ Nahrávky otázek jsou v `public/hlas/<id>.mp3` (hlas Zazy z ElevenLabs, jen pro
 ## Zvuky a hlas
 
 Znělky a tikání v `public/zvuky/` jsou vlastní, uvítání v `uvitani3.mp3` a hlášky `spravne.mp3` a `spatne.mp3` mluví Zazy. Po správné odpovědi zazní i ta odpověď, pokud je v `public/odpovedi/`. Zvuky prohlížeč drží den v paměti, změněný soubor proto přejmenujte. Když některé zařízení otázku předčítá, server spustí odpočet až po dočtení (nejpozději po 20 s). Odpovědi hlasem rozpoznává prohlížeč.
+
+## Jazykové verze
+
+- Texty rozhraní a pravidel jsou v `public/texty.js`, otázky v `otazky/` (česky) a `otazky/no/` (norsky, ověřené podle norského Překladu nového světa a norských publikací na wol.jw.org a jw.org).
+- Soubory obou jazyků mají stejné otázky na stejných řádcích. Když otázku přidáte nebo zrušíte, udělejte to v obou, jinak test neprojde.
+- Norská verze není namluvená: hraje `znelka.mp3` bez hlasu a místo hlášek zní `ton-spravne.mp3` a `ton-spatne.mp3`. Odkaz s `&lang=no` otevře pozvánku norsky.
 
 ## Úprava otázek
 

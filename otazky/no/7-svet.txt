@@ -1,0 +1,78 @@
+1|Hva er Guds navn?|Jehova|19:83:18|
+1|Hva heter den første boken i Bibelen?|Første Mosebok|d:1001061171|1. mosebok;1 mosebok;mosebok;genesis
+1|Hva heter den siste boken i Bibelen?|Åpenbaringen|d:1001061171|johannes åpenbaring;johannes’ åpenbaring;åpenbaring
+2|Hvor mange bøker er det i Bibelen?|Sekstiseks|d:1001061171|66;seksti seks
+2|Hvilket språk ble mesteparten av De hebraiske skrifter skrevet på?|Hebraisk|d:1001061203|
+2|Hvilken bok i Bibelen består av 150 hellige sanger?|Salmene|19:150:1|salme;salmenes bok
+2|Hvilken konge skrev mange salmer, for eksempel den som begynner: «Jehova er min Hyrde»?|David|19:23:1|kong david
+2|Hvem er hyrden til David ifølge Salme 23?|Jehova|19:23:1|gud;jehova gud
+2|Hva er Guds ord for foten vår ifølge Salme 119?|En lampe|19:119:105|lampe;lykt;et lys;lys;en lykt
+2|Hvilket insekt skal den late lære av?|Mauren|20:6:6|maur;en maur
+2|Hva kommer ifølge Ordspråkene før et fall?|Stolthet|20:16:18|stolthet;hovmod;overmot;en hovmodig ånd;stoltheten
+2|Hva demper ifølge Ordspråkene sinne?|Et mildt svar|20:15:1|mildt svar;svar;et vennlig svar
+2|Det å frykte hvem er begynnelsen til visdom?|Jehova|20:9:10|gud;å frykte jehova
+3|Hva er en dyktig kone ifølge Ordspråkene mer verdt enn?|Koraller|20:31:10|korall;korallene;perler
+2|Hvem uttalte tre tusen ordspråk?|Salomo|11:4:30-32|salomon
+3|Hvem sine ord finner vi i Ordspråkene kapittel 30?|Agur|20:30:1|agurs
+3|Hvem fikk av moren sin lære det som står i Ordspråkene kapittel 31?|Lemuel|20:31:1|kong lemuel
+2|Hvilken fugls vinger nevner Jesaja når han sier at de som håper på Jehova, skal få ny kraft?|Ørnen|23:40:31|ørn;ørner;en ørn
+3|Hvilket dyr i Jobs bok kan ikke fanges med fiskekrok?|Leviatan|18:41:1|krokodille;krokodillen
+2|Hvilken stor fugl ler av hesten og rytteren?|Strutsen|18:39:13-18|struts;en struts
+2|Hvilken by var hovedstad i nordriket Israel?|Samaria|11:16:29|
+2|I hvilken by sto tempelet som Salomo bygde?|Jerusalem|14:3:1|
+3|Hva kaller vi i dag Salthavet, som Jordan renner ut i?|Dødehavet|d:1001061226|døde havet;det døde hav
+2|Hva heter sjøen som Jesus ofte seilte på sammen med disiplene?|Galileasjøen|40:4:18|gennesaretsjøen;genesaretsjøen;tiberiassjøen
+3|Hvilket fjell nord i Israel blir også kalt Sirjon i Bibelen?|Hermon|5:3:8-9|hermonfjellet;hermon-fjellet
+2|Hva het det bærbare teltet som ble brukt i tilbedelsen av Gud i ødemarken?|Tabernaklet|2:26:1|tabernakel;møteteltet;helligdommen
+2|Hva het det innerste rommet i tabernaklet?|Det aller helligste|2:26:33|aller helligste;det høyhellige
+2|Hvem fikk gå inn i Det aller helligste én gang i året?|Øverstepresten|3:16:2;58:9:7|øversteprest;ypperstepresten
+2|Hvilken romersk sølvmynt tilsvarte en dagslønn?|Denaren|d:1001061236|denar;en denar;denarer
+2|Hva het den jødiske kobbermynten som den fattige enken ga?|Lepton|d:1001061236|lepta
+2|Hvilken vekt- og pengeenhet hos israelittene veide 11,4 gram?|Sekel|d:1001061236|en sekel;sekler;shekel
+3|Hvor mange sekel var det i en mine?|Femti|d:1001061236|50
+3|Hvor mange miner var det i en talent?|Seksti|d:1001061236|60
+2|Hva het lengdemålet fra albuen til tuppen av langfingeren?|Alen|d:1001061175|en alen
+2|I hvilken hebraisk måned ble påsken feiret?|Nisan|d:1001061237|abib
+3|I hvilken hebraisk måned var soningsdagen?|Tisjri|d:1001061237|etanim;tishri
+3|Hva heter den tolvte måneden i den jødiske kalenderen, da purim feires?|Adar|17:9:17-26|
+2|Hva heter dagen da øverstepresten ofret for hele nasjonens synder?|Soningsdagen|3:23:27-28|soningsdag;forsoningsdagen;jom kippur
+2|Hva het hvert femtiende år, da det ble utropt frihet i Israel?|Jubelåret|3:25:10|jubelår;et jubelår
+1|Hva het den ukentlige hviledagen til israelittene?|Sabbaten|2:20:8|sabbat
+2|Hva het den jødiske høyesteretten i Jerusalem?|Sanhedrinet|d:1001061175|sanhedrin;det høye råd;rådet
+2|Hvilken jødisk religiøs gruppe trodde ikke på oppstandelsen?|Saddukeerne|44:23:8|saddukeere;saddukeer
+2|Hvilken jødisk gruppe holdt strengt på tradisjonene og gikk ofte imot Jesus?|Fariseerne|41:7:3|fariseere;fariseer
+2|Hva het bygningen der jødene samlet seg for å lese Skriftene og be?|Synagogen|d:1001061175|synagoge;en synagoge
+2|Hva kaltes de som avla et løfte og ikke kunne drikke vin eller klippe håret?|Nasireere|4:6:2-5|nasireer;nasireerne
+2|Hvilket ord sier vi på slutten av en bønn for å vise at vi er enige?|Amen|d:1001061175|
+2|Hvilket hebraisk uttrykk betyr «lovpris Jah»?|Halleluja|66:19:1|hallelujah
+2|Hvilket gresk ord er navnet på menneskehetens felles grav?|Hades|d:1001061175|
+3|Hvilket hebraisk ord tilsvarer det greske ordet hades?|Sjeol|d:1001061175|sheol;sjeol
+2|Hvilket gresk navn på Hinnomdalen er et symbol på fullstendig tilintetgjørelse?|Gehenna|d:1001061175|
+3|Hva het den første sønnen til Kain?|Hanok|1:4:17|Enok;henok
+3|Hva hadde øverstepresten i brystduken sammen med urim?|Tummim|2:28:30|tummim;thummim
+2|Hva slags velluktende harpiks ble brent på alteret?|Røkelse|2:30:7|Virak;virakharpiks;røkelse
+2|Hvor mange stammer var det i Israel?|Tolv|1:49:28|12
+2|Hvilken stamme fikk ikke noe arveland i det lovte land?|Levi|6:13:33|levis stamme;levittene
+1|Hvem skapte himmelen og jorden?|Gud|1:1:1|jehova;jehova gud
+1|På hvilken dag begynte Gud ifølge 1. Mosebok å hvile?|Den sjuende|1:2:2|sjuende;7;syvende;den syvende;sjuende dag
+3|Hva kalles de fire hebraiske bokstavene i Guds navn?|Tetragrammet|d:1001061204|tetragram;tetragrammaton
+2|Hvilken verdensmakt kom ifølge Daniel etter Babylon?|Medo-Persia|d:1001061229|medopersia;persia;mederne og perserne
+2|Hvilken verdensmakt ødela Jerusalem i år 70 evt.?|Roma|d:1001061229|romerriket;romerne;rom
+3|Hvilken gresk hersker erobret Persia i år 331 fvt.?|Aleksander den store|d:1001061229|alexander den store;aleksander;alexander
+2|Hva betyr titlene Messias og Kristus?|Salvet|d:1001061175|den salvede;en som er salvet;en salvet;guds salvede
+2|Hvem kommer hjelpen fra ifølge Salme 121?|Jehova|19:121:2|fra jehova;gud
+2|Hvilket dyr lengter ifølge Salme 42 etter bekker med vann?|En hjort|19:42:1|Hjorten;hjort;en hjort;hind;hinden
+2|Hva skal de ydmyke ifølge Salme 37:11 eie?|Jorden|19:37:11|jord;jorda
+2|Hvem sier ifølge Salme 14 i sitt hjerte: «Jehova finnes ikke»? De …|Ufornuftige|19:14:1|ufornuftig
+1|Hva skal vi ifølge Ordspråkene 3:5 stole på Jehova med? Av hele ditt …|Hjerte|20:3:5|hjertet
+2|Hva er ifølge Ordspråkene et glad hjerte? God …|Medisin|20:17:22|legedom;legemiddel
+3|Hvilken av visdomsbøkene sier: «Alt har sin tid»?|Forkynneren|21:3:1|forkynnerens bok
+2|Hva er det ifølge Forkynneren ikke lett å slite av? En tredobbel …|Tråd|21:4:12|snor;tau;tråden
+3|Hva sier jenta i Høysangen at hun er? «Jeg er bare en … på kystsletten»|Markblomst|22:2:1|blomst;en markblomst
+2|Hva lar Gud ifølge Jobs bok henge på ingenting?|Jorden|18:26:7|jord;jorda;jordkloden
+3|Hvilket mektig dyr i Jobs bok spiser gress som en okse?|Behemot|18:40:15|flodhesten;flodhest
+2|Hvilken bok i Bibelen kommer etter Johannes’ evangelium?|Apostlenes gjerninger|d:1001061171|apostelgjerningene;gjerningene
+3|Hvilken bok i Bibelen har bare ett kapittel og er skrevet til Gaius?|Tredje Johannes|64:1:1|3. johannes;3 johannes
+2|Hvilken bok i De hebraiske skrifter inneholder en kjærlighetssang om en sulamittisk jente?|Høysangen|22:1:1|salomos høysang
+2|Hvilket annet språk enn hebraisk ble deler av De hebraiske skrifter skrevet på?|Arameisk|d:1001061203|
+2|Hvilket språk ble evangeliene og brevene til de kristne skrevet på?|Gresk|d:1001061203|

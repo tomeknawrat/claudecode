@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { WebSocketServer } from 'ws';
 import QRCode from 'qrcode';
 import { Room, rooms, sweep } from './room.js';
-import { OPEN, YESNO } from './questions.js';
+import { QUESTIONS } from './questions.js';
 
 const PUBLIC = fileURLToPath(new URL('../public/', import.meta.url));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg' };
@@ -76,7 +76,7 @@ wss.on('connection', (socket) => {
       const room = msg.type === 'create' ? Room.create(msg) : rooms.get(String(msg.code ?? '').toUpperCase());
       if (!room) return msg.type === 'create' ? fail('full', 'Server je teď plný, zkuste to za chvíli.') : fail('missing', 'Místnost s tímto kódem neexistuje nebo už skončila.');
       const problem = room.join(socket, msg);
-      return problem ? fail('full', problem) : undefined;
+      return problem ? fail('crowded', problem) : undefined;
     }
     if (msg.type === 'leave') return socket.room?.leave(socket, true);
     return socket.room?.handle(socket, msg);
@@ -97,4 +97,4 @@ setInterval(() => {
 }, 25_000).unref();
 
 const port = Number(process.env.PORT) || 3000;
-server.listen(port, '0.0.0.0', () => console.log(`Hra běží na http://localhost:${port} (${OPEN.length} otázek, ${YESNO.length} ANO/NE)`));
+server.listen(port, '0.0.0.0', () => console.log(`Hra běží na http://localhost:${port} (${Object.entries(QUESTIONS).map(([lang, q]) => `${lang}: ${q.OPEN.length} otázek, ${q.YESNO.length} ano/ne`).join('; ')})`));

@@ -1,0 +1,112 @@
+1|Hvem ble slukt av en stor fisk?|Jona|32:1:17|jonas
+1|Hvilken by sendte Jehova Jona til?|Ninive|32:1:2|nineve
+2|Hvilken by ville Jona flykte til med båt fra Joppe?|Tarsis|32:1:3|tarsjisj
+2|Hvor lenge var Jona i magen på fisken?|Tre dager|32:1:17|tre;3;tre dager og tre netter;3 dager
+2|Hvilken plante ga Jona skygge?|En flaskegresskarplante|32:4:6|flaskegresskar;gresskar;gresskarplante;et flaskegresskar;flaskegresskarplanten
+2|Hva ødela planten som ga Jona skygge?|En orm|32:4:7|En mark;mark;orm;en orm;marken;larve
+1|Hvilken profet ble kastet i løvehulen?|Daniel|27:6:16|
+1|Hvilke dyr lukket Guds engel munnen på så de ikke skadet Daniel?|Løvene|27:6:22|løver;løve
+2|Hvilket babylonsk navn fikk Daniel?|Beltsasar|27:1:7|beltsazar;beltesasar
+2|Hvilket babylonsk navn fikk Daniels venn Hananja?|Sjadrak|27:1:7|Sadrak;shadrak;sjadrak
+2|Hvilket babylonsk navn fikk Daniels venn Misjael?|Mesjak|27:1:7|Mesak;meshak;mesjak
+2|Hvilket babylonsk navn fikk Daniels venn Asarja?|Abed-Nego|27:1:7|abednego
+1|Hvor ble de tre jødene kastet da de ikke ville bøye seg for gullstatuen til kongen?|I ovnen|27:3:20|ovnen;ovn;ildovn;ildovnen;i ildovnen;en brennende ovn;i en ovn
+2|Hva slags metall var hodet på statuen i den babylonske kongens drøm laget av?|Gull|27:2:32|av gull
+2|Hva var føttene på statuen i den babylonske kongens drøm laget av? Jern og …|Leire|27:2:33|leir;keramikk
+2|Hva knuste den enorme statuen i drømmen?|En stein|27:2:34|stein;steinen
+2|Hvilken konge levde som et dyr og spiste gress?|Nebukadnesar|27:4:33|nebukadnessar
+2|Ved hvilken konges festmåltid var det en hånd som skrev på veggen?|Belsasar|27:5:1-5|belsazar
+3|Hvilket ord sto to ganger på veggen?|Mene|27:5:25|
+2|Hvilken medisk hersker lot Daniel bli kastet i løvehulen?|Dareios|27:6:9-16|darius;mederen dareios
+2|Hvilken engel forklarte Daniel hva synet betydde?|Gabriel|27:8:16|
+2|Hvilket dyr i synet står for kongene i Media og Persia?|Væren|27:8:20|vær;en vær
+3|Hvilket dyr i synet står for kongen i Hellas?|Geitebukken|27:8:21|geitebukk;bukk;bukken;den lodne geitebukken
+2|Hvilken persisk konge lot jødene dra hjem og bygge tempelet?|Kyros|15:1:1-3|kyrus
+2|Hvem ledet de første jødene som dro tilbake fra Babylon? Han var stattholder i Juda.|Serubabel|15:2:2|serubbabel;zerubabel
+3|Hvilken øversteprest tjente sammen med Serubabel da tempelet ble gjenoppbygd?|Jesjua|15:3:2|josva;jesua
+2|Hvilken avskriver og prest førte jøder fra Babylon og lærte dem loven?|Esra|15:7:6|ezra
+1|Hvem kom fra Persia til Jerusalem for å bygge opp igjen byens murer?|Nehemja|16:1:1;16:2:11-18|nehemia
+2|Hvilken jobb hadde Nehemja hos den persiske kongen?|Munnskjenk|16:1:11|kongens munnskjenk;vinskjenk
+3|Hvilken persisk konge tjente Nehemja hos?|Artaxerxes|16:2:1|artakserkses
+3|Hvilken horonitt gjorde narr av jødene da de bygde muren?|Sanballat|16:2:10;16:4:1|
+1|Hvilken jødisk jente ble dronning i Persia?|Ester|17:2:17|esther;hadassa
+2|Hva var Esters hebraiske navn?|Hadassa|17:2:7|
+1|Hvem oppdro den foreldreløse Ester?|Mordekai|17:2:7|mordekais
+1|Hvem ville utrydde alle jødene i Perserriket?|Haman|17:3:5-6|
+2|Hvilken dronning nektet å komme til festmåltidet hos den persiske kongen?|Vasjti|17:1:12|vasti;vashti
+2|Hva het Esters mann, kongen i Persia?|Ahasverus|17:2:16|xerxes;kserkses
+2|I hvilken by med kongens borg foregår handlingen i Esters bok?|Susa|17:1:2|susan;sjusjan
+2|Hvilken høytid minner om at jødene ble reddet på Esters tid?|Purim|17:9:26|purimfesten
+3|Hva het Hamans kone?|Seresj|17:5:10|seres;zeresh
+2|Hvem fikk se hos en pottemaker hvordan Jehova kan forme nasjoner?|Jeremia|24:18:1-6|
+2|Hvem var sekretæren til profeten Jeremia?|Baruk|24:36:4|Barukh;baruk
+3|Hvilken konge brente bokrullen med Jeremias ord?|Jehojakim|24:36:22-28|jojakim
+3|Hva ble profeten Jeremia senket ned i med tau, så han sank ned i gjørma?|En cisterne|24:38:6|cisterne;cisternen;sisterne;sisternen;en sisterne;brønn
+3|Hvilken etiopier reddet Jeremia opp av cisternen?|Ebed-Melek|24:38:7-13|ebedmelek
+2|Hvor mange år forutsa Jeremia at Juda skulle ligge øde?|Sytti|24:25:11|70;sytti år;70 år
+2|Hvilken by kom Jeremia fra?|Anatot|24:1:1|
+3|Hvilken falsk profet brakk i stykker åket som Jeremia hadde på nakken?|Hananja|24:28:10|
+3|Hvem sitt hus var et eksempel på lydighet fordi de ikke drakk vin?|Rekabittene|24:35:5-6|rekabitter;rekab;rekabs
+2|Hvilken profet fikk se en dal full av tørre bein i et syn?|Esekiel|26:37:1;26:24:24|ezekiel
+2|Ved hvilken elv i Babylonia fikk Esekiel syner?|Kebar|26:1:1|kebarelven;kebar-elven
+2|Hvilken profet giftet seg med Gomer, som var utro?|Hosea|28:1:2-3|
+2|Hvilken profet forutsa at Israels hersker skulle komme fra Betlehem?|Mika|33:1:1;33:5:2|
+2|Hvilken profet var gjeter og stelte med morbærfiken?|Amos|30:7:14|
+3|I hvilken by bodde profeten Amos?|Tekoa|30:1:1|
+2|Hvilken profet sa: «Her er jeg! Send meg!»?|Jesaja|23:1:1;23:6:8|esaias
+2|Hvilket navn betyr «Gud er med oss»?|Immanuel|40:1:23|emmanuel
+2|Hva skulle folk ifølge Jesaja smi om sverdene sine til?|Plogskjær|23:2:4|ploger;plog
+2|Hvilket rovdyr skal ifølge Jesaja være sammen med lammet en stund?|Ulven|23:11:6|ulv;en ulv
+2|Hvilken storby inntok mederne og perserne den natten kong Belsasar døde?|Babylon|d:1001061229|
+3|Hvilken bys undergang profeterte Nahum om?|Ninive|34:1:1|nineve
+3|Hvilket folk profeterte Obadja mot?|Edom|31:1:1|edomittene;edomitter
+3|Hvilken profet forutsa at Gud skulle utøse sin ånd over alle slags mennesker?|Joel|29:1:1;29:2:28|
+3|Hvilken profet skrev at den rettferdige skal leve på grunn av sin trofasthet?|Habakkuk|35:1:1;35:2:4|habakuk
+2|Hva er den siste boken i De hebraiske skrifter?|Malaki|d:1001061171|malakias
+3|Hvem oppmuntret jødene til å gjenoppbygge tempelet sammen med profeten Sakarja?|Haggai|15:5:1|
+2|Hva slags dyr skulle den ydmyke kongen ifølge Sakarja komme ridende på?|Et esel|38:9:9|esel;eselet;eselfole;en eselfole
+3|Hvor mange dager sa Jona at det var igjen til Ninive skulle bli ødelagt?|Førti|32:3:4|40
+2|Hva tok folk i Ninive på seg for å vise at de angret?|Sekkelerret|32:3:5|sekkestrie;strie;sekk
+2|Hva spiste Daniel og vennene hans i stedet for kongens lekre mat?|Grønnsaker|27:1:12|grønnsak;grønt
+3|Hvor mange dager varte prøven da Daniel bare spiste enkel mat?|Ti|27:1:12|10
+2|Hvor mange personer så kongen gå omkring i ildovnen?|Fire|27:3:25|4
+2|Hvor mange ganger om dagen ba Daniel?|Tre ganger|27:6:10|3;tre;3 ganger
+3|Hva slags metall var brystet på statuen i den babylonske kongens drøm laget av?|Sølv|27:2:32|av sølv
+2|Hvor mange personer så kongen gå omkring i ovnen?|Jern|27:2:33|av jern
+3|På hvilken slette i provinsen Babylon satte kongen opp en gullstatue?|Dura|27:3:1|dura-sletten;durasletten
+3|Hvor mange alen høy var gullstatuen som Nebukadnesar laget?|Seksti|27:3:1|60
+2|Hvor mange villdyr så Daniel komme opp av havet?|Fire|27:7:3|4
+3|Hvilket dyr med fire vinger og fire hoder så Daniel?|En leopard|27:7:6|leopard;leoparden
+3|Hva het hoffembetsmannen som hadde ansvaret for de unge jødene i Babylon?|Asjpenas|27:1:3-7|aspenas;ashpenas
+2|Hvor mange dager tok det å bygge opp igjen Jerusalems mur?|Femtito|16:6:15|52;femti to;to og femti
+3|Hvilken ammonitt sa hånlig at en rev ville kunne rive ned jødenes mur?|Tobia|16:4:3|tobias;tobija
+3|Hva leste Esra opp for folket på torget? Boken med …|Moseloven|16:8:1-3|loven;mose lov;lovboken;moses lov
+3|Hva het faren til Haman?|Hammedata|17:3:1|
+2|Hvem nektet Mordekai å bøye seg for?|Haman|17:3:5|
+2|Hva rakte kongen fram mot Ester så hun kunne komme nærmere?|Gullsepteret|17:5:2|septer;gullsepter;septeret;et gullsepter
+3|Hvor mange alen høy var pelen som Haman lot sette opp til Mordekai?|Femti|17:5:14|50
+2|Hva red Mordekai på da Haman måtte ære ham offentlig?|En hest|17:6:11|hest;hesten;kongens hest
+3|Hvor mange provinser var det i riket til kong Ahasverus?|Hundre og tjuesju|17:1:1|127;hundre og tyvesyv;hundre og syvogtyve
+2|Hva sa Jeremia at han var, da Jehova ga ham et oppdrag? «Jeg er jo bare en …»|Gutt|24:1:6|gutten;en gutt;ung gutt
+3|Hva slags tre var greinen som Jeremia så i det første synet, fra?|Mandeltre|24:1:11|mandel;mandeltreet;et mandeltre
+2|Hva så Jeremia i to kurver foran tempelet?|Fikener|24:24:1|Fiken;fikener
+3|Til hvilket land ble Jeremia tatt med mot sin vilje etter at Jerusalem var ødelagt?|Egypt|24:43:6-7|til egypt
+3|Hvilket dyr kan ifølge Jeremia ikke forandre flekkene sine?|Leoparden|24:13:23|leopard;en leopard
+2|Hva spiste Esekiel i et syn? Det var søtt som honning.|En bokrull|26:3:1-3|bokrull;bokrullen;rull;bok
+3|Hvor mange ansikter hadde hver av skapningene i synet til Esekiel?|Fire|26:1:6|4
+3|På hvilken side lå Esekiel i 390 dager?|Venstre|26:4:4-5|venstre side;den venstre
+3|Hva heter fyrsten i landet Magog, som Esekiel profeterte mot?|Gog|26:38:2|
+3|Hva het den førstefødte sønnen til Hosea?|Jisre’el|28:1:3-4|jisreel;jesreel
+3|Hvilken prest i Betel ville jage bort profeten Amos?|Amasja|30:7:12-13|amazja
+2|Hva skal spyd ifølge Mika bli gjort om til?|Beskjæringskniver|33:4:3|Vingårdskniver;kniver;beskjæringskniver;kniv;vingårdskniv
+3|Hva het faren til profeten Sefanja?|Kusji|36:1:1|kusi;kushi
+2|Hva var det som fløy i et av profeten Sakarjas syner?|En bokrull|38:5:1|bokrull;bokrullen;en flygende bokrull
+2|Hvor mange sølvstykker ble ifølge Sakarjas profeti veid opp som lønn?|Tretti|38:11:12|30;tredve
+2|Hvilken profet lovte Jehova i Malakis bok å sende før den store dagen?|Elia|39:4:5|elias
+2|Hva skal vi ifølge Malaki komme med til forrådshuset, så Gud åpner himmelens sluser?|Tienden|39:3:10|tiende;hele tienden;tiendene
+2|Hva skal ingen som bor i landet, si ifølge Jesaja? «Jeg er …»|Syk|23:33:24|jeg er syk
+2|Hvilket dyr skal ifølge Jesaja spise halm som oksen?|Løven|23:11:7|løve;en løve
+3|Hvor mange år gikk Jesaja naken og barbeint som et tegn?|Tre|23:20:3|3;tre år
+3|Hvor mange vinger hadde hver av serafene i synet til Jesaja?|Seks|23:6:2|6
+2|Hva rørte serafen ved leppene til Jesaja med?|Et glødende kullstykke|23:6:6-7|glødende kullstykke;kullstykke;et kull
+3|Hva ble han som ifølge Jesaja var lik en sau, ført bort for? For å bli …|Slaktet|23:53:7|slakting;slakt;å slaktes;drept

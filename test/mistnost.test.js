@@ -141,3 +141,20 @@ test('odpočet začne, až všechna předčítající zařízení dočtou', () =
   room.handle(b, { type: 'reading', on: false }); assert.ok(a.state.remaining > 40_000); // vypnuté čtení nezdržuje
   room.stop();
 });
+
+test('norská místnost: otázky, jména i odpovědi norsky, neznámý jazyk je čeština', () => {
+  const { room, all: [a] } = open('solo', 1, { lang: 'no', kids: true });
+  const { game } = room.matches[0];
+  assert.equal(a.state.lang, 'no'); assert.equal(a.state.players[0].name, 'Jeg');
+  room.handle(a, { type: 'pick', cell: 0 });
+  assert.equal(game.current.question.lang, 'no'); assert.equal(a.state.question.voice, false);
+  room.handle(a, { type: 'answer', question: game.current.question.id, value: null });
+  room.handle(a, { type: 'next' });
+  room.handle(a, { type: 'pick', cell: 0 });
+  assert.equal(game.current.question.lang, 'no');
+  room.handle(a, { type: 'answer', question: game.current.question.id, value: right(game) });
+  assert.match(a.state.question.answer, /^(JA|NEI)$/);
+  room.destroy();
+  const local = Room.create({ mode: 'local', lang: 'no' }); assert.equal(local.players[1].name, 'Spiller 2'); local.destroy();
+  for (const lang of ['de', '__proto__', undefined]) { const r = Room.create({ lang }); assert.equal(r.lang, 'cs'); r.destroy(); }
+});

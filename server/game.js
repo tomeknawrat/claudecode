@@ -1,18 +1,21 @@
 // Pravidla hry. Modul nic neví o síti: room.js mu předává akce hráčů a stará se o časomíru.
-import { OPEN, YESNO, KIDS_OPEN, KIDS_YESNO, VOICED, answerVoice } from './questions.js';
+import { QUESTIONS, VOICED, answerVoice } from './questions.js';
 import { isCorrect, initials } from './answers.js';
 import { SIZE, winningGroup } from './board.js';
 
 export const TIMES = [30, 45];
 export const KIDS_TIMES = [0, 60];
 export const DIFFICULTIES = ['lehka', 'mix', 'tezka'];
+const YES_NO = { cs: ['NE', 'ANO'], no: ['NEI', 'JA'] };
 const TIERS = { lehka: [[1], [2], [3]], mix: [[1, 2, 3]], tezka: [[3], [2], [1]] };
 
 export class Game {
+  // lang: jazyk otázek
   // kids: jen dětský výběr otázek, obtížnost se nevolí
   // solo: trénink jednoho hráče; open: oba hrají na jednom zařízení, odpovědi se neskrývají
-  constructor(random = Math.random, { kids = false, solo = false, open = solo, settings, used, seen } = {}) {
+  constructor(random = Math.random, { lang = 'cs', kids = false, solo = false, open = solo, settings, used, seen } = {}) {
     this.random = random;
+    this.lang = lang;
     this.kids = kids;
     this.solo = solo;
     this.open = open;
@@ -68,6 +71,7 @@ export class Game {
   }
 
   drawOpen() {
+    const { OPEN, KIDS_OPEN } = QUESTIONS[this.lang];
     if (this.kids) return this.draw([KIDS_OPEN]);
     return this.draw(TIERS[this.settings.difficulty].map((levels) => OPEN.filter((q) => levels.includes(q.level))));
   }
@@ -77,6 +81,7 @@ export class Game {
     const owner = this.board[cell];
     if (owner === 0 || owner === 1) return false;
     const yesno = owner === 'gray';
+    const { YESNO, KIDS_YESNO } = QUESTIONS[this.lang];
     this.current = { cell, yesno, question: yesno ? this.draw([this.kids ? KIDS_YESNO : YESNO]) : this.drawOpen(), answering: player, attempts: [], outcome: null };
     this.phase = 'answer';
     this.asked++;
@@ -91,7 +96,7 @@ export class Game {
     if (cur.yesno) {
       if (value !== null && typeof value !== 'boolean') return false;
       const ok = value === cur.question.yes;
-      cur.attempts.push({ player, text: value === null ? null : value ? 'ANO' : 'NE', ok });
+      cur.attempts.push({ player, text: value === null ? null : YES_NO[this.lang][+value], ok });
       if (ok) this.right++;
       this.finish(ok ? player : this.solo ? 'gray' : 1 - player);
       return true;
@@ -175,9 +180,9 @@ export class Game {
       question = {
         id: q.id, cell: cur.cell, yesno: cur.yesno, text: q.text, answering: cur.answering,
         attempts: cur.attempts,
-        voice: VOICED.has(q.id), topic: q.topicName ?? null, level: q.level ?? null, initials: cur.yesno ? null : initials(q.answer),
+        voice: VOICED.has(q.id), topic: q.topicName ?? null, level: q.level ?? null, initials: cur.yesno ? null : initials(q.answer, this.lang),
         ...(done && {
-          outcome: cur.outcome, answer: cur.yesno ? (q.yes ? 'ANO' : 'NE') : q.answer, note: q.note ?? '', sources: q.sources,
+          outcome: cur.outcome, answer: cur.yesno ? YES_NO[this.lang][+q.yes] : q.answer, note: q.note ?? '', sources: q.sources,
           answerVoice: cur.yesno ? null : answerVoice(q.answer),
           grantable: this.grantable(), canGrant: player !== null && this.canGrant(player),
         }),

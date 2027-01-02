@@ -1,9 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Game } from '../server/game.js';
-import { OPEN } from '../server/questions.js';
+import { QUESTIONS } from '../server/questions.js';
 import { SIZE, NEIGHBORS, winningGroup } from '../server/board.js';
 
+const { OPEN } = QUESTIONS.cs;
 const started = () => { const g = new Game(() => 0.1); g.start(); return g; };
 const right = (g) => (g.current.yesno ? g.current.question.yes : g.current.question.answer);
 

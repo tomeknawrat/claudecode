@@ -92,8 +92,19 @@ export function isCorrect(question, text) {
   });
 }
 
-// Velikost písmen zůstává jako v odpovědi: Kázání na hoře → K, n, h.
+// Předložky a spojky zůstávají malé: Kázání na hoře → K, n, H. V angličtině i členy, pokud jimi odpověď nezačíná.
+const SMALL = Object.fromEntries(Object.entries({
+  cs: 'a i k ke ku na nad nade o od ode po pod pode pro před přede přes při s u v ve z za ze do bez mezi aby ale nebo než že',
+  en: 'a an the of on in at to for from by with and or but into over under',
+  no: 'i på av til fra for med om ved mot under over og eller men som',
+  pl: 'a i o u w we z ze za na nad do od po pod dla przed przez przy bez lub albo ale że',
+  sk: 'a i k ku na nad nado o od odo po pod pre pred pri s so u v vo z za zo do bez medzi cez aby ale alebo než že',
+}).map(([lang, words]) => [lang, new Set(words.split(' '))]));
 export function initials(answer, lang = 'cs') {
-  return answer.split(/[\s\-.]+/).filter(Boolean)
-    .map((w) => (['cs', 'sk'].includes(lang) && /^ch/i.test(w) ? w.slice(0, 2) : w[0]));
+  const words = answer.split(/[\s\-.]+/).filter(Boolean);
+  return words.map((w, i) => {
+    const first = ['cs', 'sk'].includes(lang) && /^ch/i.test(w) ? 2 : 1;
+    if (words.length > 1 && SMALL[lang].has(w.toLowerCase()) && !(i === 0 && lang === 'en' && /^(?:the|an?)$/i.test(w))) return w[0].toLowerCase();
+    return w[0].toUpperCase() + w.slice(1, first).toLowerCase();
+  });
 }

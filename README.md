@@ -2,7 +2,7 @@
 
 Online vědomostní hra ve stylu televizních kvízů se šestiúhelníky. Hráči odpovídají na biblické otázky podle počátečních písmen a snaží se spojit všechny tři strany pole.
 
-- Sám hrajete trénink, dva hráči duel na jednom zařízení nebo po síti, 4, 8 nebo 16 hráčů turnaj od osmifinále, čtvrtfinále nebo semifinále po finále a zápas o 3. místo.
+- Sám hrajete trénink, dva hráči duel na jednom zařízení nebo po síti, 3 až 16 hráčů turnaj od osmifinále, čtvrtfinále nebo semifinále po finále a zápas o 3. místo. Kdo nemá soupeře, postupuje automaticky, na konci je pořadí všech.
 - Jeden hráč založí hru, ostatní se připojí kódem, odkazem nebo QR kódem. Další zařízení (třeba televize) mohou hru sledovat.
 - 1105 otázek ve třech obtížnostech a osmi tématech, která se ve hře míchají, a 103 otázek ano/ne pro černá pole.
 - Hra pro děti má vlastní výběr 140 lehkých otázek a 54 otázek ano/ne.

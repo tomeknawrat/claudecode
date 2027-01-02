@@ -433,10 +433,10 @@ function settingsView(s) {
 }
 function lobbyView(s) {
   const link = `${location.origin}/${gamePath(s.code, s.lang)}`;
-  const ready = s.players.every((p) => p?.online);
   const cup = s.mode === 'cup';
-  const missing = s.players.filter((p) => !p?.online).length;
-  const status = s.me === null ? t.lobbyWatch : !ready ? (!cup ? t.lobbySecond : missing === 1 ? t.lobbyLast : t.lobbyMissing(missing)) : s.host ? '' : t.lobbyHost;
+  const full = s.players.every((p) => p?.online);
+  const ready = cup ? s.players.filter((p) => p?.online).length >= 3 : full;
+  const status = s.me === null ? t.lobbyWatch : cup && !full ? t.lobbyCup : !ready ? t.lobbySecond : s.host ? '' : t.lobbyHost;
   return `<div class="lobby"><section>${s.kids ? `<p class="tag">${t.kids}</p>` : ''}
       <p class="muted">${t.gameCode}</p><p class="code">${s.code}</p>
       <div class="invite"><img class="qr" src="/qr.svg?t=${encodeURIComponent(link)}" alt="${t.qr}" width="176" height="176">
@@ -457,13 +457,10 @@ const roundName = (c, i) => (c.round > 2 ? t.matchN(i + 1, `r${c.round}`) : i ? 
 // Zápasy právě hraného kola; kdo nehraje, může se na rozehrané podívat.
 function matchList(s) {
   const c = s.cup;
-  const list = c.matches.map((m, i) => `<li><span>${c.matches.length > 1 ? `<span class="muted">${roundName(c, i)}</span> ` : ''}${m.names.map((n, k) => (m.winner === k ? `<b>${esc(n)}</b>` : esc(n))).join(' – ')}</span>${m.winner !== null ? '' : c.canLook && i !== c.match ? `<button class="btn plain" type="button" data-look="${i}" aria-label="${esc(`${t.look}: ${m.names.join(' – ')}`)}">${t.look}</button>` : `<span class="muted">${t.playing}</span>`}</li>`);
+  const list = c.matches.map((m, i) => `<li><span>${c.matches.length > 1 ? `<span class="muted">${roundName(c, i)}</span> ` : ''}${m.names.map((n, k) => (m.winner === k ? `<b>${esc(n)}</b>` : esc(n))).join(' – ')}${m.names.length < 2 ? ` – <span class="muted">${t.bye}</span>` : ''}</span>${m.winner !== null ? '' : c.canLook && i !== c.match ? `<button class="btn plain" type="button" data-look="${i}" aria-label="${esc(`${t.look}: ${m.names.join(' – ')}`)}">${t.look}</button>` : `<span class="muted">${t.playing}</span>`}</li>`);
   return `<ul class="bracket">${list.join('')}</ul>`;
 }
-function podiumView(podium) {
-  const shared = podium.length === 3 && podium[2].length === 2;
-  return `<ol class="podium">${podium.map((names, i) => `<li><b class="num">${i + 1}.${shared && i === 2 ? '–4.' : ''}</b><span>${names.length ? names.map(esc).join(', ') : `<span class="muted">${t.thirdMatch}: ${t.playing}</span>`}</span></li>`).join('')}</ol>`;
-}
+const rankingView = (rows) => `<ol class="ranking">${rows.map((x) => `<li><b class="num">${x.place}.</b>${x.playing ? `<span class="muted">${t.thirdMatch}: ${t.playing}</span>` : `<span>${esc(x.name)}</span><span class="muted">${x.right}/${x.asked}</span>`}</li>`).join('')}</ol><p class="muted">${t.rankNote}</p>`;
 function cupButtons(s) {
   const c = s.cup;
   if (!c) return '';
@@ -491,7 +488,7 @@ function panelView(s) {
       const c = s.cup;
       const next = `r${c.round / 2}`;
       const wait = c.round === 2 || c.canAdvance ? '' : c.roundDone ? t.waitAdvance[next] : t.waitRound;
-      return `${title}${c.podium ? podiumView(c.podium) : matchList(s)}${[wait, c.third === 'wait' ? t.thirdWait : ''].filter(Boolean).map((x) => `<p class="muted">${x}</p>`).join('')}${row(`${c.canAdvance ? `<button class="btn" type="button" data-do="advance">${t.advance[next]}</button>` : ''}${c.canAgain ? `<button class="btn" type="button" data-do="again">${t.newCup}</button>` : ''}${cupButtons(s)}${leave}`)}`;
+      return `${title}${c.ranking ? rankingView(c.ranking) : matchList(s)}${[wait, c.third === 'wait' ? t.thirdWait : ''].filter(Boolean).map((x) => `<p class="muted">${x}</p>`).join('')}${row(`${c.canAdvance ? `<button class="btn" type="button" data-do="advance">${t.advance[next]}</button>` : ''}${c.canAgain ? `<button class="btn" type="button" data-do="again">${t.newCup}</button>` : ''}${cupButtons(s)}${leave}`)}`;
     }
     if (s.mode === 'solo') return `${title}<p>${t.score(s.right, s.asked)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.again}</button>${leave}`)}`}`;
     return `${title}<p>${t.matches(...s.wins)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.rematch}</button>${leave}`)}`}`;
@@ -520,7 +517,7 @@ const ICON = {
 };
 function gameView(s) {
   const active = s.question && s.phase !== 'result' ? s.question.answering : s.phase === 'pick' ? s.turn : -1;
-  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? t.free)}</span>${s.mode === 'solo' || s.cup ? '' : `<span class="wins" aria-label="${t.wins}">${s.wins[p]}</span>`}</div>`;
+  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online || p >= s.players.length ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? (s.cup ? t.bye : t.free))}</span>${s.mode === 'solo' || s.cup ? '' : `<span class="wins" aria-label="${t.wins}">${s.wins[p]}</span>`}</div>`;
   const asking = ['answer', 'steal', 'result'].includes(s.phase);
   return `<div class="game ${s.phase === 'over' ? 'over' : ''}"><header class="top ${s.mode === 'solo' ? 'solo' : ''}">${player(0)}
       <div class="tools"><button type="button" data-do="sound" aria-label="${sound ? t.soundOff : t.soundOn}">${sound ? ICON.on : ICON.off}</button><button type="button" data-do="leave" aria-label="${t.leaveGame}">${ICON.exit}</button></div>${s.mode === 'solo' ? '' : player(1)}</header>

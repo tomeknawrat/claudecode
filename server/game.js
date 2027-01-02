@@ -35,6 +35,7 @@ export class Game {
     this.winCells = [];
     this.asked = 0;
     this.right = 0;
+    this.tally = [{ right: 0, asked: 0 }, { right: 0, asked: 0 }]; // úspěšnost hráčů pro pořadí v turnaji
   }
 
   configure({ difficulty, time }) {
@@ -151,6 +152,8 @@ export class Game {
   next() {
     if (this.phase !== 'result') return false;
     const owner = this.current.outcome;
+    // Cizí otázka, kterou hráč neuhodl, se mu do úspěšnosti nepočítá.
+    this.current.attempts.forEach(({ player, ok }, i) => { if (ok || i === 0) this.tally[player].asked++; if (ok) this.tally[player].right++; });
     const group = owner === 'gray' ? null : winningGroup(this.board, owner);
     this.current = null;
     if (group) {

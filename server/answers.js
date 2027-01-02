@@ -59,6 +59,7 @@ const WORDS = {
   sk: { times: /^(\d+) ?(krat|razy|raz|x)?$/, digits: SK_DIGITS, multiples: multiples(SK_DIGITS, (w) => [`${w}krat`, `${w} razy`], { 1: ['raz', 'jedenkrat'] }), known: [] },
 };
 for (const [lang, words] of Object.entries(WORDS)) {
+  words.answers = new Set(QUESTIONS[lang].OPEN.map((q) => normalize(q.answer)));
   words.known = new Set([...words.known, ...Object.values(words.digits).flat(), ...QUESTIONS[lang].OPEN.flatMap((q) => q.accept.map(normalize))]);
 }
 
@@ -69,7 +70,34 @@ function spelled(given, { times, digits, multiples }) {
 
 const sorted = (s) => s.split(' ').sort().join(' ');
 
+// „do Ninive“ i „v Betlémě“ je správně: předložka se vynechá a u ohebných jazyků nevadí ani pádová koncovka.
+const PREPOSITIONS = {
+  cs: /^(?:do|v|ve|z|ze|na|u|od|s|se|k|ke|ku|po|pod|nad|o|proti|pro|za) (?=.)/, sk: /^(?:do|v|vo|z|zo|na|u|od|s|so|k|ku|po|pod|nad|o|proti|pre|za) (?=.)/,
+  pl: /^(?:do|w|we|z|ze|na|u|od|k|ku|po|pod|nad|o|przeciw|za) (?=.)/, en: /^(?:in|into|to|from|on|at|of|by|with|near) (?=.)/, no: /^(?:i|til|fra|pa|ved|av|med|hos|mot) (?=.)/,
+};
+const ENDINGS = { cs: /(?:em|ou|eho|emu|ych|ym|ech|ach|ich|ami|[aeiouy])$/, sk: /(?:om|ou|eho|emu|ych|ym|och|ach|ami|[aeiouy])$/, pl: /(?:em|iem|ie|ego|emu|ych|ym|ach|ami|[aeiouy])$/ };
+const longEnough = (w, word) => w === word || w.length >= 3;
+// Základ správného slova bez koncové samohlásky; „Damašek“ a „Damašku“ se liší i pohyblivým e.
+const bases = (word) => [word, word.replace(/[aeiouy]$/, ''), word.replace(/e(?=[^aeiouy]$)/, '')].filter((w) => longEnough(w, word));
+function inflected(accepted, given, ending) {
+  if (!ending || /\d/.test(given)) return false;
+  const words = given.split(' ').map((w) => [w, w.replace(ending, ''), w.replace(/[aeiouy]$/, '')].filter((x) => longEnough(x, w) || x.length === 2));
+  return accepted.some((a) => {
+    const base = a.split(' ');
+    return base.length === words.length && base.every((w, i) => bases(w).some((x) => words[i].includes(x)));
+  });
+}
+
 export function isCorrect(question, text) {
+  if (matches(question, text)) return true;
+  const lang = question.lang ?? 'cs';
+  const given = normalize(text);
+  const bare = given.replace(PREPOSITIONS[lang], '');
+  if (bare === given || WORDS[lang].answers.has(given)) return false;
+  return matches(question, bare) || (!WORDS[lang].answers.has(bare) && inflected(question.accept.map(normalize), bare, ENDINGS[lang]));
+}
+
+function matches(question, text) {
   const words = WORDS[question.lang ?? 'cs'];
   const KNOWN = words.known;
   const clean = (s) => normalize(s).replace(words.article ?? '', ''); // „the Jordan“ = „Jordan“

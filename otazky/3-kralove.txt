@@ -90,7 +90,7 @@
 2|Kolik oblých kamenů si David vybral proti Goliášovi?|Pět|9:17:40|5
 2|Ze kterého zvířete kromě lva zachránil David ovce?|Medvěd|9:17:34-36|medvěda
 2|Jakou zbraň hodil král Saul po Davidovi?|Kopí|9:18:10-11|oštěp
-3|Který kněz v Nobu dal David posvátný chléb?|Achimelek|9:21:1-6|ahimelech;achimelech
+3|Který kněz v Nobu dal Davidovi posvátný chléb?|Achimelek|9:21:1-6|ahimelech;achimelech
 3|Který Edomec pobil kněze v Nobu?|Doeg|9:22:18|doég
 3|Který kněz unikl z Nobu a utekl k Davidovi?|Abjatar|9:22:20|abiatar;ebjatar
 2|Co David uřízl Saulovi v jeskyni? Cíp…|Pláště|9:24:4|plášť;cíp pláště;roucha
@@ -125,5 +125,5 @@
 2|Který král rozdrtil měděného hada, kterého udělal Mojžíš?|Ezekjáš|12:18:1-4|ezechiáš;ezechjáš
 3|O kolik stupňů se vrátil stín na schodišti jako znamení pro Ezekjáše?|Deset|12:20:11|10
 3|Ve kterém městě byl smrtelně zraněn král Josijáš?|Megiddo|12:23:29|megido
-3|Který král Juda byl 37 let ve vyhnanství, než ho propustili z vězení?|Jehojakin|12:25:27|jojakin;jojachin
+3|Který judský král byl 37 let ve vyhnanství, než ho propustili z vězení?|Jehojakin|12:25:27|jojakin;jojachin
 3|Kterého správce ustanovil Nebukadnecar nad zbytkem lidu v Judsku?|Gedaljáš|12:25:22|gedalijáš;gedaliáš

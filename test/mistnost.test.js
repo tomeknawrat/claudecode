@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { Room } from '../server/room.js';
+import { Room, rooms, sweep, MAX_ROOMS } from '../server/room.js';
 import { Game } from '../server/game.js';
 
 const client = () => ({ send(d) { this.state = JSON.parse(d); }, close() {}, state: null, room: null });
@@ -215,4 +215,52 @@ test('místnost v cizím jazyce: otázky, jména i odpovědi v něm, neznámý j
   }
   const local = Room.create({ mode: 'local', lang: 'no' }); assert.equal(local.players[1].name, 'Spiller 2'); local.destroy();
   for (const lang of ['de', '__proto__', undefined]) { const r = Room.create({ lang }); assert.equal(r.lang, 'cs'); r.destroy(); }
+});
+
+// Duel, ve kterém první hráč odpověděl chybně a druhý neodpověděl.
+function missed() {
+  const { room, all } = open('duel', 2);
+  room.handle(all[0], { type: 'start' });
+  const [match] = room.matches;
+  const a = room.players[match.game.turn].socket; const b = all.find((c) => c !== a);
+  room.handle(a, { type: 'pick', cell: 0 });
+  room.handle(a, { type: 'answer', question: match.game.current.question.id, value: 'nesmysl' });
+  room.handle(b, { type: 'answer', question: match.game.current.question.id, value: null });
+  return { room, match, a, b };
+}
+
+test('kdo chyboval, nevezme soupeři možnost odpověď uznat', () => {
+  const { room, match, a, b } = missed();
+  const me = a.state.me;
+  room.handle(a, { type: 'next' });
+  assert.equal(a.state.phase, 'result'); assert.equal(a.state.waived, true); assert.equal(b.state.waived, false); assert.equal(b.state.question.canGrant, true);
+  room.handle(b, { type: 'grant' });
+  assert.equal(b.state.board[0], me); assert.equal(a.state.waived, false);
+  room.handle(a, { type: 'next' });
+  assert.equal(match.game.phase, 'pick');
+});
+
+test('hra pokračuje, když soupeř uznat nechce, odejde nebo nereaguje', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  const one = missed(); one.room.handle(one.a, { type: 'next' }); one.room.handle(one.b, { type: 'next' });
+  assert.equal(one.match.game.phase, 'pick');
+  const two = missed(); two.room.leave(two.b); two.room.handle(two.a, { type: 'next' });
+  assert.equal(two.match.game.phase, 'pick');
+  const three = missed(); three.room.handle(three.a, { type: 'next' }); t.mock.timers.tick(10_000);
+  assert.equal(three.match.game.phase, 'pick'); assert.equal(three.a.state.phase, 'pick');
+});
+
+test('opuštěné místnosti nezaplní server', () => {
+  for (const room of rooms.values()) room.destroy();
+  const { room: live, all: [host] } = open('duel', 1);
+  const played = missed().room; for (const s of played.sockets()) played.leave(s);
+  while (rooms.size < MAX_ROOMS) Room.create({});
+  const fresh = Room.create({});
+  assert.ok(fresh); assert.equal(rooms.size, MAX_ROOMS); assert.ok(rooms.has(live.code)); assert.ok(rooms.has(played.code));
+  sweep(Date.now() + 11 * 60_000);
+  assert.deepEqual([...rooms.values()], [live, played]);
+  sweep(Date.now() + 31 * 60_000);
+  assert.deepEqual([...rooms.values()], [live]);
+  live.leave(host, false, true);
+  assert.equal(rooms.size, 0);
 });

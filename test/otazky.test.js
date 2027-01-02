@@ -104,3 +104,20 @@ test('norské odpovědi: æ, ø, å, překlepy a čísla', () => {
   assert.deepEqual(initials('Jw.org'), ['J', '.O']); assert.deepEqual(initials('St. Petersburg', 'en'), ['S', 'P']); assert.deepEqual(initials('Slovo – dar'), ['S', '–D']);
   assert.deepEqual(initials('Rudé moře'), ['R', 'M']); assert.deepEqual(initials('Ve vlaku'), ['v', 'V']); assert.deepEqual(initials('Ark of the covenant', 'en'), ['A', 'o', 't', 'C']); assert.deepEqual(initials('The Watchtower', 'en'), ['T', 'W']);
 });
+
+test('předložka a pád: „do Ninive“, „v Betlémě“', () => {
+  const ok = (lang, list) => { for (const [a, g, right = true] of list) assert.equal(isCorrect({ lang, accept: [a] }, g), right, `${lang} ${a} ${g}`); };
+  ok('cs', [['Ninive', 'do Ninive'], ['Betlém', 'v Betlémě'], ['Nazaret', 'v Nazaretu'], ['Jordán', 'v Jordánu'], ['Jericho', 'z Jericha'], ['Damašek', 'do Damašku'], ['Kána', 'v Káně'], ['Antiochie', 'v Antiochii'], ['Ur', 'z Uru'], ['Silas', 'se Silasem'],
+    ['Ohnivá pec', 'do ohnivé pece'], ['Olivová hora', 'z Olivové hory'], ['Ada', 'do Adamu', false], ['Noe', 'do Noemu', false], ['Betlém', 'v Betelu', false], ['Gaza', 'v Gatu', false], ['Nazaret', 'v', false], ['Tři', 've čtyřech', false]]);
+  ok('sk', [['Ninive', 'do Ninive'], ['Nazaret', 'v Nazarete'], ['Egypt', 'do Egypta'], ['Egypt', 'do Edomu', false]]);
+  ok('pl', [['Niniwa', 'do Niniwy'], ['Nazaret', 'w Nazarecie', false], ['Egipt', 'do Egiptu']]);
+  ok('en', [['Nineveh', 'to Nineveh'], ['Jordan', 'in the Jordan'], ['Nazareth', 'in Bethlehem', false]]);
+  ok('no', [['Ninive', 'til Ninive'], ['Betlehem', 'i Betlehem'], ['Betlehem', 'i Nasaret', false]]);
+});
+
+test('česká odpověď není prozrazená v zadání', () => {
+  for (const q of OPEN) {
+    const text = ` ${normalize(q.text)} `;
+    for (const a of q.accept.map(normalize)) assert.ok(a.length <= 3 || /^bodec/.test(a) || !text.includes(` ${a} `), `${q.text}: ${a}`);
+  }
+});

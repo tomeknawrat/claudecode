@@ -98,7 +98,7 @@
 2|Jaká cesta vede podle Ježíše k životu? Široká, nebo…|Úzká|40:7:13-14|úzkou;těsná
 2|Kolik ryb měl chlapec při nasycení pěti tisíc?|Dvě|43:6:9|2
 3|Kolika chleby nasytil Ježíš čtyři tisíce mužů?|Sedm|40:15:34-38|7
-2|Co udělal Ježíš na moři, když byla velká bouře a učedníci se báli? Poručil větru a…|Moři|41:4:39|moře;vlnám
+2|Co udělal Ježíš, když byla velká bouře a učedníci se báli? Poručil větru a…|Moři|41:4:39|moře;vlnám
 3|Jaké jméno dali démoni muži, který bydlel mezi hroby?|Legie|41:5:9|legion;legió
 2|Do kterých zvířat vešli démoni, které Ježíš vyhnal?|Prasata|41:5:12-13|prase;vepři;prasat
 3|Kolik let trpěla krvácením žena, která se dotkla Ježíšova oděvu?|Dvanáct|42:8:43-44|12;dvanáct let
@@ -116,7 +116,7 @@
 3|Kam uložil otrok v podobenství jediný talent, který dostal? Do…|Země|40:25:18|zem;zemi
 2|Od koho odděluje pastýř v podobenství ovce?|Kozly|40:25:32|kozlů;kozlové;kozel;kůzlata;kozy
 3|Jak se jmenoval žebrák z Ježíšova podobenství, který ležel u brány bohatého muže?|Lazar|42:16:20|lazarus
-3|Jak se jmenoval Annin zeť, který byl veleknězem v době Ježíšovy smrti?|Kaifáš|43:18:13|kaifas
+3|Jak se jmenoval Annášův zeť, který byl veleknězem v době Ježíšovy smrti?|Kaifáš|43:18:13|kaifas
 3|V kolika jazycích byl nápis nad Ježíšem na kůlu?|Tři|43:19:20|3;ve třech
 2|Kdo varoval Piláta kvůli snu o Ježíšovi? Jeho…|Manželka|40:27:19|žena
 2|Jakou barvu mělo roucho, do kterého vojáci oblékli Ježíše?|Purpurová|43:19:2|purpur;fialová;purpurové

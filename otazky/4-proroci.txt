@@ -102,7 +102,7 @@
 3|Jak se jmenoval prvorozený Ozeášův syn?|Jezreel|28:1:3-4|jizreel
 3|Který kněz v Betelu chtěl vyhnat proroka Amose?|Amacjáš|30:7:12-13|amasjáš;amaciáš
 2|Co se podle Micheáše stane z kopí? Vinařské…|Nože|33:4:3|nůž;vinařské nože
-3|Jak se jmenoval otec proroka Sofonjáše?|Kuši|36:1:1|kúší
+3|Jak se jmenoval otec proroka Sefanjáše?|Kuši|36:1:1|kúší
 2|Jaký předmět létal ve vidění proroka Zecharjáše?|Svitek|38:5:1|letící svitek
 2|Kolik stříbrných navážili podle Zecharjášova proroctví jako mzdu?|Třicet|38:11:12|30
 2|Kterého proroka slíbil Jehova poslat podle Malachiáše před velkým dnem?|Elijáš|39:4:5|eliáš;elijáše

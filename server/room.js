@@ -8,7 +8,10 @@ const LETTERS = 'ABCDEFGHJKLMNPRSTUVXYZ'; // bez snadno zaměnitelných znaků
 const READING = 20_000; // nejdéle tak dlouho se s odpočtem čeká na dočtení otázky
 const GRACE = 1200; // klient při vypršení času odešle rozepsanou odpověď
 const TAKEOVER = 60_000; // po této době může odpojeného hráče nahradit někdo jiný
-const MAX_ROOMS = 1000;
+const WAIVER = 10_000; // nejdéle tak dlouho se čeká, jestli soupeř chybnou odpověď uzná
+const UNPLAYED = 10 * 60_000; // opuštěná místnost, kde se ještě nehrálo
+const ABANDONED = 30 * 60_000;
+export const MAX_ROOMS = 1000;
 const MAX_CLIENTS = 30;
 const SEATS = { solo: 1, local: 2, duel: 2, cup: 4 };
 const CUPS = [4, 8, 16];
@@ -22,7 +25,7 @@ const cleanName = (name, fallback) => (typeof name === 'string' ? name.replace(/
 
 export class Room {
   static create(options = {}) {
-    if (rooms.size >= MAX_ROOMS) return null;
+    if (rooms.size >= MAX_ROOMS && !evict()) return null;
     let code;
     do code = Array.from({ length: 4 }, () => LETTERS[randomInt(LETTERS.length)]).join(''); while (rooms.has(code));
     const room = new Room(code, options);
@@ -32,9 +35,9 @@ export class Room {
 
   constructor(code, { mode, size, kids, lang, name2, settings } = {}) {
     this.code = code;
-    this.mode = Object.hasOwn(SEATS, mode) ? mode : 'duel';
+    this.mode = typeof mode === 'string' && Object.hasOwn(SEATS, mode) ? mode : 'duel';
     this.kids = kids === true;
-    this.lang = Object.hasOwn(QUESTIONS, lang) ? lang : 'cs';
+    this.lang = typeof lang === 'string' && Object.hasOwn(QUESTIONS, lang) ? lang : 'cs';
     this.players = Array(this.mode === 'cup' && CUPS.includes(size) ? size : SEATS[this.mode]).fill(null); // { name, token, socket, leftAt }
     this.watchers = new Set();
     this.touched = Date.now();
@@ -57,7 +60,7 @@ export class Room {
 
   match(seats) {
     const game = new Game(Math.random, { lang: this.lang, kids: this.kids, solo: this.mode === 'solo', open: this.single, settings: this.settings, used: this.used, seen: this.seen });
-    return { game, seats, timer: null, deadline: null, waiting: null };
+    return { game, seats, timer: null, deadline: null, waiting: null, waived: new Set() };
   }
 
   join(socket, { name, token, seen, watch, tab }) {
@@ -87,7 +90,8 @@ export class Room {
     return null;
   }
 
-  leave(socket, forGood = false) {
+  // replaced: hráč hned zakládá jinou hru
+  leave(socket, forGood = false, replaced = false) {
     const slot = this.slotOf(socket);
     this.watchers.delete(socket);
     socket.room = null;
@@ -102,8 +106,12 @@ export class Room {
       // Po minutě nepřítomnosti se v turnaji nabídne kontumace.
       if (this.mode === 'cup' && !forGood) setTimeout(() => { if (!player.socket) this.broadcast(); }, TAKEOVER + 100).unref?.();
     }
-    this.broadcast();
+    // Do téhle hry se už nikdo nevrátí, nemá smysl ji držet.
+    if (!this.sockets().length && ((replaced && !this.started) || (forGood && this.single))) return this.destroy();
+    return this.broadcast();
   }
+
+  get started() { return Boolean(this.round) || this.matches.some(({ game }) => game.asked > 0 || game.wins.some(Boolean)); }
 
   slotOf(socket) { return this.players.findIndex((p) => p?.socket === socket); }
   sockets() { return [...this.players.map((p) => p?.socket).filter(Boolean), ...this.watchers]; }
@@ -186,7 +194,7 @@ export class Room {
   handle(socket, msg) {
     if (msg.type === 'reading' || msg.type === 'ready') {
       if (msg.type === 'reading') socket.reading = msg.on === true;
-      else socket.ready = String(msg.key);
+      else socket.ready = typeof msg.key === 'string' ? msg.key : null;
       if (this.checkReading()) this.broadcast();
       return;
     }
@@ -220,15 +228,33 @@ export class Room {
     else if (msg.type === 'pick') changed = game.pick(me, msg.cell);
     else if (msg.type === 'answer' && msg.question === game.current?.question.id) changed = game.answer(me, msg.value ?? null, msg.heard);
     else if (msg.type === 'grant') changed = game.grant(me, this.single ? msg.player : undefined);
-    else if (msg.type === 'next') changed = game.next();
+    else if (msg.type === 'next') {
+      if (this.holdForGrant(match, me)) return this.broadcast();
+      changed = game.next();
+    }
     if (changed) {
       if (this.matches.includes(match)) this.schedule(match);
       this.broadcast();
     }
   }
 
+  // Kdo chyboval, nesmí soupeři vzít možnost odpověď uznat: počká, až pokračuje i on, nejdéle WAIVER.
+  holdForGrant(match, me) {
+    const { game, waived, seats } = match;
+    const other = 1 - me;
+    if (this.single || game.phase !== 'result' || waived.has(other) || !this.players[seats[other]]?.socket || !game.canGrant(other)) return false;
+    if (!waived.has(me)) {
+      waived.add(me);
+      clearTimeout(match.timer);
+      match.timer = setTimeout(() => { if (game.next()) { this.schedule(match); this.broadcast(); } }, WAIVER);
+      match.timer.unref?.();
+    }
+    return true;
+  }
+
   schedule(match) {
     clearTimeout(match.timer);
+    match.waived.clear();
     match.deadline = null;
     match.waiting = null;
     const { game } = match;
@@ -319,6 +345,7 @@ export class Room {
       socket.send(JSON.stringify({
         type: 'state', mode: this.mode, kids: this.kids, lang: this.lang, code: this.code, me, seated: slot >= 0, token: slot < 0 ? null : this.players[slot].token,
         players: lobby ? this.players.map(person) : match.seats.map((s) => person(this.players[s])),
+        waived: !lobby && me !== null && match.waived.has(me),
         host: slot >= 0 && slot === host, watchers: this.watchers.size,
         remaining: match.deadline ? Math.max(0, match.deadline - Date.now()) : null,
         ...(this.mode === 'cup' && { cup: this.cupView(match, slot) }), ...match.game.view(me),
@@ -335,5 +362,12 @@ export class Room {
 }
 
 export function sweep(now = Date.now()) {
-  for (const room of rooms.values()) if (!room.sockets().length && now - room.touched > 30 * 60_000) room.destroy();
+  for (const room of rooms.values()) if (!room.sockets().length && now - room.touched > (room.started ? ABANDONED : UNPLAYED)) room.destroy();
+}
+
+// Plný server: uvolní místo po nejdéle opuštěné místnosti, nejdřív po té, kde se nehrálo.
+function evict() {
+  const empty = [...rooms.values()].filter((r) => !r.sockets().length).sort((a, b) => a.started - b.started || a.touched - b.touched);
+  empty[0]?.destroy();
+  return empty.length > 0;
 }

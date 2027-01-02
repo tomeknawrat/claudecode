@@ -59,8 +59,9 @@ const wss = new WebSocketServer({ server, path: '/ws', maxPayload: 32 * 1024 });
 wss.on('connection', (socket) => {
   socket.alive = true;
   socket.room = null;
+  let created = 0; // nejvýš 10 založených místností za 10 sekund
   let budget = 120; // ochrana proti zahlcení: nejvýš 120 zpráv za 10 sekund
-  const refill = setInterval(() => { budget = 120; }, 10_000);
+  const refill = setInterval(() => { budget = 120; created = 0; }, 10_000);
   const fail = (code, message) => socket.send(JSON.stringify({ type: 'error', code, message }));
 
   socket.on('pong', () => { socket.alive = true; });
@@ -69,18 +70,23 @@ wss.on('connection', (socket) => {
     if (--budget < 0) return socket.close(4008, 'Příliš mnoho zpráv');
     let msg;
     try { msg = JSON.parse(data); } catch { return undefined; }
+    // Vadná zpráva jednoho klienta nesmí shodit server a s ním všechny hry.
+    try { return receive(msg); } catch (err) { console.error('Vadná zpráva:', err.message); return undefined; }
+  });
+  function receive(msg) {
     if (!msg || typeof msg !== 'object') return undefined;
     if (msg.type === 'ping') return undefined;
     if (msg.type === 'create' || msg.type === 'join') {
-      if (socket.room) socket.room.leave(socket);
-      const room = msg.type === 'create' ? Room.create(msg) : rooms.get(String(msg.code ?? '').toUpperCase());
+      if (msg.type === 'create' && ++created > 10) return fail('full', 'Server je teď plný, zkuste to za chvíli.');
+      if (socket.room) socket.room.leave(socket, false, msg.type === 'create');
+      const room = msg.type === 'create' ? Room.create(msg) : rooms.get(typeof msg.code === 'string' ? msg.code.toUpperCase() : '');
       if (!room) return msg.type === 'create' ? fail('full', 'Server je teď plný, zkuste to za chvíli.') : fail('missing', 'Místnost s tímto kódem neexistuje nebo už skončila.');
       const problem = room.join(socket, msg);
       return problem ? fail('crowded', problem) : undefined;
     }
     if (msg.type === 'leave') return socket.room?.leave(socket, true);
     return socket.room?.handle(socket, msg);
-  });
+  }
   socket.on('close', () => {
     clearInterval(refill);
     socket.room?.leave(socket);

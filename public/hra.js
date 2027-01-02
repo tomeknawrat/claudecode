@@ -499,7 +499,7 @@ function panelView(s) {
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
       <p class="muted">${t.source}: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
-      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">${t.next}</button>${q.grantable.map((p) => `<button class="btn plain" type="button" data-do="grant" data-player="${p}">${esc(s.mode === 'solo' ? t.grantMine : t.grantOf(name(s, p)))}</button>`).join('')}${q.canGrant ? `<button class="btn plain" type="button" data-do="grant">${t.grant}</button>` : ''}</div>`}`;
+      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next" ${s.waived ? 'disabled' : ''}>${s.waived ? t.waitGrant : t.next}</button>${q.grantable.map((p) => `<button class="btn plain" type="button" data-do="grant" data-player="${p}">${esc(s.mode === 'solo' ? t.grantMine : t.grantOf(name(s, p)))}</button>`).join('')}${q.canGrant ? `<button class="btn plain" type="button" data-do="grant">${t.grant}</button>` : ''}</div>`}`;
   }
   const mine = plays(s, q.answering);
   const mic = `<button class="btn mic" type="button" data-do="mic" aria-pressed="false">${ICON.mic}<span>${t.speak}</span></button><p class="note" role="status"></p>`;

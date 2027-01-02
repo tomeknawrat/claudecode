@@ -110,7 +110,7 @@
 2|Kolik minut trvá víkendová veřejná přednáška?|Třicet|d:1102012148|30;30 minut;třicet minut
 2|Jak dlouho trvá studium Strážné věže na shromáždění?|Hodinu|d:1102012148|hodina;jednu hodinu;60 minut;1 hodinu
 1|Čím se shromáždění svědků Jehovových zahajují a zakončují? Písní a…|Modlitbou|d:1101993020|modlitba;písní a modlitbou
-2|Jak se jmenuje sešit, podle kterého probíhá shromáždění v týdnu? Pracovní…|Sešit|d:1102012148|pracovní sešit
+2|Podle čeho probíhá shromáždění v týdnu? Pracovní…|Sešit|d:1102012148|pracovní sešit
 1|Kolik sjezdů mají svědkové Jehovovi každý rok?|Tři|d:1102012152|3
 2|Kolik dnů trvá regionální sjezd?|Tři|d:1102012152|3;tři dny
 2|Kolik dnů trvá krajský sjezd?|Jeden|d:1102012152|1;jeden den
@@ -204,7 +204,7 @@
 3|Kdo byl otec rodiny z Québeku, jehož případ projednával Nejvyšší soud Kanady roku 1950? Aimé…|Boucher|d:1102014252|bouchera;aimé boucher;buše
 3|Jak se jmenoval kanadský advokát svědků Jehovových, který vyhrál stovky případů? Glen…|How|d:1102014252|glen how;w glen how
 3|Kolik případů ze 13 vyhráli svědkové před Nejvyšším soudem USA 3. května 1943?|Dvanáct|d:1102014252|12
-3|Ve kterém africkém státě byli svědkové v roce 1986 prohlášeni za nelegální? Dnes je to Konžská demokratická republika.|Zair|d:1102014252|v zairu;konžská demokratická republika
+3|Ve kterém africkém státě byli svědkové v roce 1986 prohlášeni za nelegální? Dnes je to Konžská demokratická republika.|Zair|d:1102014252|v zairu
 3|Ve které africké zemi byla činnost svědků v roce 1976 zakázána a zákaz se vysílal ve všech místních jazycích?|Benin|d:1102014248|v beninu
 3|V jaké zemi roku 1943 Nejvyšší soud zrušil zákaz svědků Jehovových? Je to zároveň kontinent.|Austrálie|d:1102014254|v austrálii
 2|Co odmítají svědkové Jehovovi z důvodu svědomí? Vojenskou…|Službu|d:1102014253|služba;vojenská služba
@@ -288,7 +288,7 @@
 1|Jaký postoj mají svědkové Jehovovi k politice?|Neutrální|d:1101993012|neutralita;neutrálně
 2|Kolik měl Charles Russell let, když zemřel? Šedesát…|Čtyři|d:1101993007|64;šedesát čtyři
 3|Ve kterém městě měl Charles Russell pohřební obřad v Carnegie Hall?|Pittsburgh|d:1101993007|v pittsburghu
-2|Jaká učebnice z roku 1982 se věnuje životu v ráji? Můžeš žít navždy v pozemském…|Ráji|d:1101993010|ráj
+2|Jak se jmenuje učebnice z roku 1982? Můžeš žít navždy v pozemském…|Ráji|d:1101993010|ráj
 3|Jak se jmenovala kniha z roku 1958? Od ráje ztraceného k ráji znovu…|Získanému|d:1101993009|získaný;nalezenému
 3|Ve které zemi bydlel svědek Martin Pötzinger, vězněný v Dachau a Mauthausenu?|Německo|d:1101993029|v německu
 3|Na jaký nejsevernější stát USA jezdil bratr Day víc než 12 let kázat?|Aljaška|d:1101993028|na aljašku

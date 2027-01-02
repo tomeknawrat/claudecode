@@ -76,3 +76,53 @@
 2|Która księga Pism Hebrajskich zawiera pieśń miłosną o Szulamitce?|Pieśń nad Pieśniami|22:1:1|pieśni nad pieśniami;pieśń salomona
 2|W jakim innym języku oprócz hebrajskiego napisano fragmenty Pism Hebrajskich?|Aramejski|d:1001061203|aramejskim;po aramejsku
 2|W jakim języku napisano Ewangelie i listy do chrześcijan?|Grecki|d:1001061203|greckim;po grecku;greka;koine
+2|Co według Psalmu 23 Bóg zastawia Dawidowi wobec wrogów?|Stół|19:23:5
+2|Ile lat według Psalmu 90 zwykle żyjemy, jeśli nie jesteśmy wyjątkowo silni?|Siedemdziesiąt|19:90:10|70
+2|Co według Psalmu 19 opowiada o chwale Bożej?|Niebiosa|19:19:1|niebo
+1|Gdzie według Psalmu 37 prawi będą żyć wiecznie?|Na ziemi|19:37:29|ziemia
+2|Do czego Psalm 1 przyrównuje człowieka, który lubi prawo Jehowy?|Do drzewa|19:1:3|drzewo
+3|Pod czym według Psalmu 91 znajdziemy u Boga schronienie?|Pod skrzydłami|19:91:4|skrzydła
+3|Co według Psalmu 103 Bóg oddalił od nas tak, jak daleko jest wschód od zachodu?|Nasze występki|19:103:12|występki;przewinienia;grzechy;nasze grzechy
+2|Kto według Psalmu 127 jest dziedzictwem od Jehowy?|Dzieci|19:127:3|synowie
+1|Co według Psalmu 147 Bóg liczy i nazywa po imieniu?|Gwiazdy|19:147:4|gwiazda
+1|Czemu Bóg według Psalmu 46 położy kres na całej ziemi?|Wojnom|19:46:9|wojny;wojna
+2|Czego według Psalmu 72 będzie na ziemi pod dostatkiem?|Zboża|19:72:16|zboże
+3|Co według Psalmu 55 mamy zrzucić na Jehowę?|Troski|19:55:22|swoje troski;brzemię;ciężar;zmartwienia
+2|Z jakich dwóch metali są bożki według Psalmu 115?|Ze srebra i złota|19:115:4|srebro i złoto;złoto i srebro;ze złota i srebra
+1|Kto według Przysłów okazuje miłość w każdym czasie?|Prawdziwy przyjaciel|20:17:17|przyjaciel
+2|Piękna, lecz nierozsądna kobieta jest jak złoty kolczyk w ryju jakiego zwierzęcia?|Świni|20:11:22|świnia;wieprza
+1|Z kim według Przysłów mamy chodzić, żeby być mądrzy?|Z mądrymi|20:13:20|mądrzy;z mądrymi ludźmi
+2|Jakie zwierzę według Przysłów wraca do tego, co zwymiotowało?|Pies|20:26:11
+3|Jakie małe zwierzę według Przysłów wchodzi nawet do pałacu króla?|Gekon|20:30:28|jaszczurka
+3|Do jakich złotych owoców przyrównano w Przysłowiach słowo powiedziane w stosownym czasie?|Do jabłek|20:25:11|jabłka;złote jabłka;jabłko
+2|Czym według Przysłów jest imię Jehowy, do którego biegnie prawy?|Potężną wieżą|20:18:10|wieża;wieżą;silna wieża;potężna wieża
+2|Który metal według Przysłów ostrzy się nim samym, tak jak człowiek przyjaciela?|Żelazo|20:27:17
+1|Do czego słodkiego przyrównano w Przysłowiach miłe słowa?|Do miodu|20:16:24|miód;plaster miodu
+2|Komu według Przysłów pożycza ten, kto jest życzliwy dla biednego?|Jehowie|20:19:17|jehowa;bogu
+1|Co według Kaznodziei wiedzą umarli?|Nic|21:9:5|zupełnie nic;nic nie wiedzą
+1|Czyich przykazań mamy przestrzegać według Kaznodziei?|Bożych|21:12:13|boga;bóg;jehowy
+1|Dokąd według Kaznodziei płyną wszystkie rzeki?|Do morza|21:1:7|morze
+1|Ilu według Kaznodziei jest lepszych niż jeden?|Dwaj|21:4:9|dwóch;dwa;2
+3|Co według Kaznodziei mamy rzucać na wodę?|Chleb|21:11:1|swój chleb
+2|Jak co silna jest miłość według Pieśni nad Pieśniami?|Jak śmierć|22:8:6|śmierć
+3|Jakie zwierzęta według Pieśni nad Pieśniami niszczą winnice?|Lisy|22:2:15|lis
+1|Która Ewangelia jest w Biblii pierwsza?|Mateusza|d:1001061171|mateusz;ewangelia mateusza
+1|Ile Ewangelii jest w Biblii?|Cztery|d:1001061171|4
+1|Która księga biblijna nosi imię perskiej królowej?|Estery|17:2:7|estera;księga estery
+2|Komu według Psalmu 8 Bóg dał władzę nad zwierzętami?|Człowiekowi|19:8:4-6|ludziom;człowiek;ludzie
+2|Jaki napój według Przysłów na końcu kąsa jak wąż?|Wino|20:23:31-32|czerwone wino
+3|Droga którego ptaka po niebie jest dla Agura zbyt zdumiewająca?|Orła|20:30:18-19|orzeł
+3|Jakie zwierzę według Przysłów jest najpotężniejsze i przed nikim nie ustępuje?|Lew|20:30:30
+2|Nad czym psalmista rozmyśla cały dzień według Psalmu 119?|Nad prawem Bożym|19:119:97|prawo;prawo boże;prawo boga;nad prawem
+1|Kto według Psalmu 65 wysłuchuje modlitw?|Bóg|19:65:2|jehowa
+1|Co według Psalmu 145 Bóg otwiera, by zaspokoić pragnienie wszystkiego, co żyje?|Rękę|19:145:16|ręka;dłoń;swoją rękę
+1|Kogo według Psalmu 37 już wkrótce nie będzie?|Niegodziwców|19:37:10|niegodziwcy;niegodziwych;złych ludzi;źli ludzie
+2|Co miłuje według Psalmu 11 ten, kogo Jehowa nienawidzi?|Przemoc|19:11:5
+2|Dla jakich dzieci Bóg jest ojcem według Psalmu 68?|Dla sierot|19:68:5|sieroty
+2|Czego według Psalmu 121 nigdy nie robi Ten, który strzeże Izraela?|Nie śpi|19:121:4|śpi;nie drzemie;spanie
+2|Nad rzekami jakiego miasta według Psalmu 137 Żydzi siedzieli i płakali?|Babilonu|19:137:1|babilon
+3|Co według Przysłów jest z miłością lepsze niż tuczny byk z nienawiścią?|Danie z warzyw|20:15:17|warzywa;jarzyny;potrawa z warzyw
+3|Gdzie według Przysłów lepiej mieszkać niż w domu z kłótliwą żoną?|Na rogu dachu|20:21:9|na dachu;dach;w kącie dachu;róg dachu
+3|Ile razy według Przysłów prawy może upaść, a i tak znowu powstanie?|Siedem|20:24:16|siedem razy;7
+2|Jakimi wargami brzydzi się Jehowa według Przysłów?|Kłamliwymi|20:12:22|kłamliwe;kłamliwe wargi
+3|Z czym według Psalmu 126 będą żąć ci, którzy sieją ze łzami?|Z radością|19:126:5|radość;z radosnym okrzykiem;okrzyk radości

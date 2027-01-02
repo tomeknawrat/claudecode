@@ -110,3 +110,89 @@
 3|Hvor mange vinger hadde hver av serafene i synet til Jesaja?|Seks|23:6:2|6
 2|Hva rørte serafen ved leppene til Jesaja med?|Et glødende kullstykke|23:6:6-7|glødende kullstykke;kullstykke;et kull
 3|Hva ble han som ifølge Jesaja var lik en sau, ført bort for?|Å bli slaktet|23:53:7|for å bli slaktet;å slaktes;slaktet;slakting;slakt;til slakting
+2|Hvor sov Jona da stormen kom på havet?|Under dekk|32:1:5|nede i skipet;i skipet;i lasterommet
+3|Fra hvilken havneby seilte Jona?|Joppe|32:1:3
+2|Hvordan fant sjømennene ut hvem som hadde skylden for stormen?|Ved å kaste lodd|32:1:7|kastet lodd;loddkasting;lodd
+1|Hvor spydde fisken ut Jona?|På land|32:2:10|land;på tørt land;på stranden
+3|Hvor mange mennesker bodde det i Ninive ifølge Jonas bok?|Over hundre og tjue tusen|32:4:11|120 000;120000;hundre og tjue tusen;mer enn 120000
+3|Hvor mange år skulle Daniel og vennene hans få opplæring?|Tre|27:1:5|3
+3|Hvilket metall var magen og lårene på statuen i babylonerkongens drøm laget av?|Kobber|27:2:32|bronse
+3|Hva ble steinen som traff statuen i drømmen, til?|Et stort fjell|27:2:35|fjell;stort fjell;et fjell
+3|Hva het han som skulle drepe vismennene i Babylon?|Arjok|27:2:14-16|ariok
+2|Hvilken lukt var det ikke på de tre jødene som kom ut av ildovnen?|Ild|27:3:27|lukt av ild;røyk;brann;brent
+3|Hva ble hogd ned i babylonerkongens drøm?|Et tre|27:4:10-14|tre;et stort tre;et enormt tre
+3|Hva drakk gjestene av på kong Belsasars fest?|Karene fra templet|27:5:2|tempelkar;kar fra templet;karene;gullkar;gull- og sølvkarene
+3|Hvilken rang i riket fikk Daniel da han hadde tydet skriften på veggen?|Den tredje|27:5:29|tredje;tredje hersker;nummer tre;3
+2|Hva ble lagt over åpningen til løvehulen da Daniel var kastet ned i den?|En stein|27:6:17|stein
+3|I hvor mange dager skulle man bare be til kong Dareios?|Tretti|27:6:7|30
+3|Det første dyret i Daniels syn lignet en løve. Hvilken fugls vinger hadde det?|Ørnens|27:7:4|ørn;en ørn;ørnevinger
+3|Hvilket dyr lignet det andre dyret i Daniels syn på?|En bjørn|27:7:5|bjørn
+3|Hvor mange horn hadde det fjerde dyret i Daniels syn?|Ti|27:7:7|10
+3|Hvor mange uker var fastsatt for Daniels folk ifølge profetien?|Sytti|27:9:24|70
+3|Hvilken fremstående fyrste kom for å hjelpe en engel i Daniels bok?|Mikael|27:10:13|michael
+3|I hvilken måned i den jødiske kalenderen ble det gjenreiste templet ferdig?|Adar|15:6:15
+3|Hva gjorde de gamle som hadde sett det første templet, da grunnvollen til det nye ble lagt?|De gråt|15:3:12-13|gråt
+3|Hvilken persisk konge lot arkivene gjennomsøke og fant Kyros’ befaling om templet?|Dareios|15:6:1-3|darius
+2|Hva hadde de som bygde muren, i den ene hånden mens de arbeidet med den andre?|Et våpen|16:4:17|våpen;spyd;sverd;kastevåpen
+3|Hvilken øversteprest var med på å bygge Saueporten på Nehemjas tid?|Eljasjib|16:3:1|eliasjib
+3|Hva het araberen som hånte Nehemja?|Gesjem|16:2:19
+3|Når på døgnet inspiserte Nehemja murene i Jerusalem?|Om natten|16:2:13-15|natt;natten
+3|Hva bodde jødene i under høytiden i den sjuende måneden på Nehemjas tid?|Løvhytter|16:8:14-17|i løvhytter;hytter
+3|Portene til hvilken by lot Nehemja stenge på grunn av handelsmenn på sabbaten?|Jerusalem|16:13:19-22
+3|I hvor mange dager viste kong Ahasverus fram rikdommen sin?|Hundre og åtti|17:1:3-4|180
+3|Hvem tok seg av Ester og de andre unge kvinnene i det persiske palasset?|Hegai|17:2:8
+3|Hvor mange måneder varte skjønnhetspleien før kvinnene kom til kong Ahasverus?|Tolv|17:2:12|12
+2|Hva fortalte ikke Ester til noen i palasset?|At hun var jøde|17:2:10|hun var jøde;hvilket folk hun tilhørte;hvem som var folket hennes;jøde
+3|Hvem avslørte to embetsmenns plan om å drepe kong Ahasverus?|Mordekai|17:2:21-23
+3|Hva ble loddet som ble kastet foran Haman, kalt?|Pur|17:3:7
+2|Hvor mange dager fastet jødene i Susan for Ester?|Tre|17:4:16|3
+3|Hva ble lest opp for kong Ahasverus da han ikke fikk sove?|Krøniken|17:6:1-2|krønike;historiske opptegnelser;boken med historiske opptegnelser;opptegnelser;krønikeboken
+2|Hvem ble den nest mektigste etter kong Ahasverus?|Mordekai|17:10:3
+3|Hvor mange sønner hadde Haman?|Ti|17:9:10|10
+3|Hva het profeten Jesajas far?|Amos|23:1:1|amoz
+2|Hvilket dyr kjenner sin eier, til forskjell fra Israel, ifølge Jesaja?|Oksen|23:1:3|okse;en okse
+1|Hvor hvite skal synder som er skarlagenrøde, bli ifølge Jesaja?|Som snø|23:1:18|snø;hvite som snø;som ull
+3|Hva het Jesajas sønn, som var med ham til kong Akas?|Sjear-Jasjub|23:7:3|sjearjasjub;sjear jasjub
+3|Hva skal ifølge Jesaja hvile på skulderen til barnet som er lovt?|Herredømmet|23:9:6|herredømme;regjeringsmakten;fyrstestyret;fyrsteveldet;styret
+3|Fra hvem sin stubbe skal det skyte opp en kvist ifølge Jesaja?|Isais|23:11:1|isai;isais stubbe
+1|Hvem skal ifølge Jesaja lede kalven og løven?|En liten gutt|23:11:6|gutt;liten gutt;et barn;barn
+1|Hvem skal få øynene åpnet ifølge Jesaja?|De blinde|23:35:5|blinde;den blinde
+3|Som hvilket dyr skal den lamme hoppe ifølge Jesaja?|Hjorten|23:35:6|hjort;som hjorten;en hjort
+3|Ifølge Jesaja er nasjonene som støv på vektskålen og som hva fra et spann?|En dråpe|23:40:15|dråpe
+3|Hvilken persisk konge navnga Jesaja på forhånd som erobrer?|Kyros|23:45:1
+3|Som hva skal dagene til Guds folk bli ifølge Jesaja?|Et tres dager|23:65:21-22|et tre;tre;trær;treets dager;som trærnes
+3|Hvem drepte assyrerkongen Sankerib?|Sønnene hans|23:37:38|sønnene;hans sønner;sønner
+3|Hva het profeten Jeremias far?|Hilkia|24:1:1
+3|Hva gjemte Jeremia ved Eufrat, så det ble ødelagt?|Et linbelte|24:13:1-7|belte;linbelte;et belte
+3|Hva sa Jehova at Jeremia ikke skulle gjøre?|Gifte seg|24:16:2|ta seg en kone;få barn;giftemål
+3|Hvilken prest fikk Jeremia slått og satt i stokken?|Pasjhur|24:20:1-2
+3|Hva kjøpte Jeremia av fetteren sin mens babylonerne beleiret byen?|Et jordstykke|24:32:9|jordstykke;åker;åkeren;mark
+3|Hva ga Ebed-Melek Jeremia til å legge under armene da han ble dratt opp av brønnen?|Filler|24:38:11-12|filler og tøystykker;tøystykker;klær;gamle filler
+3|Hva bandt Seraja til boken som han kastet i Eufrat?|En stein|24:51:63-64|stein
+2|Hvem brente ned Jehovas tempel i Jerusalem for babylonerkongen?|Nebusaradan|24:52:12-13|nebuzaradan
+2|Hva er mer forrædersk enn alt annet ifølge Jeremia?|Hjertet|24:17:9|hjerte
+3|Hva skulle Esekiel risse inn byen Jerusalem på?|En teglstein|26:4:1-2|teglstein;murstein
+3|Hva skulle Esekiel barbere av med et sverd?|Hodet og skjegget|26:5:1|hår og skjegg;håret;skjegget;håret og skjegget;hodet
+3|Hvilken gud gråt kvinnene over ved porten til Jehovas hus?|Tammuz|26:8:14|tammus
+3|Hva satte mannen i linklær på dem som sukket over det avskyelige?|Et merke på pannen|26:9:4|merke;et merke;merke i pannen;merke på pannen
+3|Hvem døde, uten at Esekiel fikk lov til å sørge?|Kona hans|26:24:15-18|kona;kone;hans kone
+3|Over kongen i hvilken by skulle Esekiel synge en klagesang?|Tyros|26:28:2-12|tyrus
+3|Hva gjorde Jehova Esekiel til for Israels hus?|Vaktmann|26:33:7|en vaktmann;vekter;vokter
+3|Hva strømmet ut fra under terskelen til templet i Esekiels syn?|Vann|26:47:1-9|elv;bekk
+3|Hva het datteren til Gomer?|Lo-Ruhama|28:1:6|loruhama;lo ruhama
+3|Hva er det Gud gleder seg mer over enn offer, ifølge Hosea?|Lojal kjærlighet|28:6:6|kjærlighet;barmhjertighet
+3|Hvilke insekter herjet landet i Joels bok?|Gresshopper|29:1:4|gresshoppe
+3|Hvilket redskap for å sjekke om en mur er rett, så Amos i Jehovas hånd?|Et lodd|30:7:7-8|lodd;loddsnor;en loddsnor
+3|Hva så Amos i en kurv?|Sommerfrukt|30:8:1-2|frukt
+3|Ifølge Amos skulle det bli hunger, ikke etter brød, men etter å høre hva?|Jehovas ord|30:8:11|guds ord
+2|Hva skal vi ifølge Mika gjøre sammen med Gud i beskjedenhet?|Vandre|33:6:8|gå;vandre med ham
+3|Hvor skal Gud kaste folkets synder ifølge Mika?|I havets dyp|33:7:18-19|havets dyp;havet;i havet
+3|Hva legger leiearbeideren lønnen sin i ifølge Haggai?|En hullete pung|37:1:6|pung;hullete pung;en pung full av hull;pose med hull;en pose full av hull
+3|Hva slags klær hadde øverstepresten Josva på seg i synet?|Skitne|38:3:1-4|skitne klær
+3|Hvem satt inne i beholderen i Sakarjas syn?|En kvinne|38:5:7-9|kvinne;ondskap
+3|Hvor mange menn skal ifølge Sakarja gripe fatt i kappen til en jøde?|Ti|38:8:23|10
+3|Hvilket fjell skal bli delt i to ifølge Sakarja?|Oljeberget|38:14:4|oljetreberget;oliventreberget;oljetrefjellet
+3|Ifølge Malaki skulle Levis sønner renses som gull og hva?|Sølv|39:3:3
+3|Hva slags bok ble skrevet for dem som frykter Jehova, ifølge Malaki?|Minnebok|39:3:16|en minnebok;en bok til minne;bok til minne
+1|Hva skal folk bygge og bo i ifølge Jesaja?|Hus|23:65:21|husene
+1|Hva varer evig mens gresset tørker og blomsten visner, ifølge Jesaja?|Guds ord|23:40:8|vår guds ord;ordet;jehovas ord

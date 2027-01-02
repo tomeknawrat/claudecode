@@ -26,9 +26,10 @@ for (const [lang, { OPEN, YESNO, TOPICS }] of Object.entries(QUESTIONS)) {
 
   test(`${lang}: odpověď na jednu otázku se neuzná u otázky s jinou odpovědí`, () => {
     for (const q of OPEN) {
-      const ok = new Set(q.accept.map(normalize));
+      const bare = (a) => (lang === 'en' ? normalize(a).replace(/^(an?|the) | ?s$/g, '') : normalize(a)); // člen ani množné číslo odpověď nemění
+      const ok = new Set(q.accept.map(bare));
       for (const other of OPEN) {
-        const given = normalize(other.answer);
+        const given = bare(other.answer);
         if (ok.has(given) || ok.has(given.split(' ').sort().join(' ')) || [...ok].some((a) => a.split(' ').sort().join(' ') === given.split(' ').sort().join(' '))) continue;
         assert.ok(!isCorrect(q, other.answer), `${q.text} (${q.answer}) uznalo ${other.answer}`);
       }

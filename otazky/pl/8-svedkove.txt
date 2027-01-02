@@ -298,3 +298,201 @@
 3|W pobliżu jakiego miasta w Teksasie Charles Russell zmarł w pociągu?|Pampa|d:1101993007|pampy
 3|W którym roku Minos Kokkinakis wygrał sprawę przed Europejskim Trybunałem Praw Człowieka?|1993|d:1102014252|
 3|Na jakiej greckiej wyspie mieszkał Świadek Manoussakis, który wynajął salę na zebrania?|Kreta|d:1102014254|na krecie
+3|Na jakim instrumencie grał Charles Rohner podczas pokazów „Fotodramy stworzenia” we Francji?|Na skrzypcach|d:1102014246|skrzypce
+3|Ile rozgłośni radiowych prowadzili Badacze Pisma Świętego w roku 1926?|Sześć|d:1102014246|6
+3|W jakiej instytucji kulturalnej w Filadelfii Joseph Rutherford wygłosił wykład radiowy w kwietniu 1922 roku?|W operze|d:1102014246|opera;metropolitan opera house
+3|Jak nazywał się duchowny, który w roku 1903 zaproponował Charlesowi Russellowi publiczne debaty?|Eaton|d:1102014246|dr eaton
+2|Z jakiego materiału były przezrocza wyświetlane podczas „Fotodramy stworzenia”?|Ze szkła|d:1102014246|szkło;szklane
+3|W którym kraju Ameryki Południowej od 1961 roku nadawano co tydzień 15-minutową audycję biblijną?|Surinam|d:1102014246|w surinamie
+3|Z której części podzielonego niemieckiego miasta do 1991 roku nadawano wykłady biblijne słyszane też na wschodzie?|Z Berlina Zachodniego|d:1102014246|berlin zachodni;zachodni berlin;zachodnia
+3|Jak nazwano grupę więzionych za odmowę służby wojskowej, do której należał Herbert Senior? To liczba i angielskie miasto.|Szesnastka z Richmond|d:1102014253|richmond sixteen;16 z richmond
+1|Jakiego pozdrowienia Świadkowie Jehowy w nazistowskich Niemczech nie chcieli używać?|Heil Hitler|d:1102014253|hajl hitler
+3|W którym kraju Ameryki Południowej w 1976 roku wydalono ze szkoły małych braci Pabla i Huga Barrosów?|Argentyna|d:1102014253|w argentynie
+3|W którym kraju Azji sąd przyznał rację rodzinie Roela i Emily, którzy nie salutowali w szkole fladze?|Filipiny|d:1102014253|na filipinach
+3|Który europejski kraj w roku 2001 objął amnestią Iwajła Stefanowa, który odmówił służby wojskowej?|Bułgaria|d:1102014253|w bułgarii
+3|W którym kraju Ameryki Środkowej Sąd Najwyższy w czerwcu 1953 roku uchylił zakaz działalności Świadków Jehowy?|Nikaragua|d:1102014252|w nikaragui
+3|W którym kraju w 1932 roku sądzono Augusta Lehmanna za rzekomy handel publikacjami bez zezwolenia?|Dania|d:1102014252|w danii
+3|Który prezydent Zairu podpisał w roku 1986 zakaz działalności Świadków Jehowy?|Mobutu|d:1102014252|mobutu sese seko
+3|Który premier Quebecu wypowiedział w latach czterdziestych Świadkom Jehowy „wojnę bez litości”?|Duplessis|d:1102014252|maurice duplessis
+2|Do którego biblijnego nauczyciela Prawa porównano sędziów, którzy stanęli w obronie Świadków Jehowy?|Gamaliel|d:1102014252|do gamaliela
+3|Czym holenderscy Świadkowie jechali pod koniec wojny po żywność, gdy spytali oficera o drogę do Amsterdamu?|Rowerami|d:1101993022|rowery;rower;na rowerach;rowery bagażowe
+3|Co w roku 1986 zmusiło 10 000 ludzi do opuszczenia japońskiej wyspy Izu Oshima?|Wybuch wulkanu|d:1101993022|wulkan;erupcja wulkanu;wybuchy wulkanu
+2|Jaka klęska spustoszyła w grudniu 1972 roku Managuę, dokąd Świadkowie szybko dostarczyli pomoc?|Trzęsienie ziemi|d:1101993022
+3|Do którego ukraińskiego miasta w grudniu 1991 roku przyjechały ciężarówki z darami od duńskich Świadków?|Do Lwowa|d:1101993022|lwów
+3|Który wczesnochrześcijański pisarz zanotował słowa o chrześcijanach: „Patrzcie, jak oni się miłują”?|Tertulian|d:1101993022
+3|Jakiego wulkanicznego materiału użyli Świadkowie do budowy Sali Królestwa w Colfax w Kalifornii?|Lawy|d:1101993023|lawa
+3|Z gliny jakich owadów były ściany Sali Królestwa w Katima Mulilo w Namibii?|Termitów|d:1101993023|termity
+3|Jaki obiekt rozrywkowy Świadkowie w Japonii przerobili na Salę Zgromadzeń?|Kręgielnię|d:1101993023|kręgielnia
+3|Jaką nieużywaną fabrykę Świadkowie w Australii przerobili na Salę Zgromadzeń?|Tekstylną|d:1101993023|tekstylna;włókienniczą;fabryka tekstyliów
+3|Ilu kątów ma niezwykła Sala Zgromadzeń w angielskim Hellaby?|Osiem|d:1101993023|8;ośmiu;ośmiokąt
+3|Czym w roku 1985 dostało się do Goose Bay 450 kanadyjskich Świadków, by zbudować Salę Królestwa?|Samolotami|d:1101993023|samolot;samolotem;samoloty
+2|Na którą wyspę w roku 1985 udało się 800 Świadków z Trynidadu, by zbudować Salę Królestwa?|Tobago|d:1101993023|na tobago
+3|W jakim warsztacie spotykali się pierwsi głosiciele w Sztokholmie, gdy kończono tam pracę?|Stolarskim|d:1101993023|stolarski;stolarnia;stolarz
+3|Jak nazywał się zabytkowy teatr w Jersey City, który kupili Świadkowie?|Stanley|d:1101993023|stanley theater;teatr stanleya
+3|Kto we wrześniu 1942 roku zaproponował utworzenie szkoły dla misjonarzy?|Nathan Knorr|d:1101993032|knorr;brat knorr
+2|Ile miesięcy trwał kurs pierwszej klasy Szkoły Gilead?|Pięć|d:1101993032|5;pięć miesięcy
+3|Jak początkowo nazywano Szkołę Gilead, zanim w jej nazwie pojawiło się słowo „szkoła”?|Kolegium|d:1101993032|biblijne kolegium;college
+3|Na czym spali Charles Eisenhower i inni misjonarze podczas pierwszej nocy na Kubie?|Na podłodze|d:1101993032|podłoga
+3|O co misjonarz na Samoa zapytał przez pomyłkę, gdy chciał spytać, jak się miewa żona rozmówcy?|O brodę|d:1101993032|broda
+3|Jakiego owocu misjonarz w Singapurze nie powinien był mylić ze słowem „głowa”?|Kokosa|d:1101993032|kokos;orzech kokosowy
+3|Co niektóre matki w Botswanie zakładały dzieciom dla ochrony, zanim zrozumiały, że to przesąd?|Koraliki|d:1101993032|paciorki;sznurki paciorków;korale
+3|Jaki zawód miał Adolf Weber, który przywiózł dobrą nowinę z USA do Szwajcarii?|Ogrodnik|d:1101993027
+3|Jak nazywała się publikacja, której w roku 1881 rozdano ponad milion egzemplarzy w USA i Wielkiej Brytanii?|Pokarm dla myślących chrześcijan|d:1101993027|food for thinking christians
+2|Przed jakimi budynkami przez kilka niedziel w roku 1881 rozdawano publikacje Badaczy Pisma Świętego?|Przed kościołami|d:1101993027|kościoły;kościół
+3|W jakiej organizacji religijnej ze stopniami wojskowymi kapitanem był August Lundborg?|Armia Zbawienia|d:1101993027|w armii zbawienia
+3|W którym włoskim mieście powstał pierwszy w tym kraju zbór Badaczy Pisma Świętego?|Pinerolo|d:1101993027|w pinerolo
+2|W którym austriackim mieście Charles Russell przemawiał na zebraniu w roku 1911?|Wiedeń|d:1101993027|w wiedniu
+3|Jaki tytuł szlachecki miał Nikolaus von Tornow, który ze względu na prawdę sprzedał majątki w Rosji?|Baron|d:1101993027
+3|Dokąd w roku 1911 Herkendellowie pojechali w podróż poślubną, by głosić ludziom mówiącym po niemiecku?|Do Rosji|d:1101993027|rosja
+3|Jak nazywa się dzisiejsza stolica Mołdawii, którą Charles Russell odwiedził w 1891 roku?|Kiszyniów|d:1101993031
+3|W którym mieście na Jamajce w roku 1913 na wykład Charlesa Russella przyszło tyle osób, że zapełniły dwie sale?|Kingston|d:1101993027|w kingston
+3|Co Edwin Scott nosił w ręku, by odpędzać groźne psy podczas głoszenia w Afryce Południowej?|Kij|d:1101993028|laska;laskę
+3|Któremu cesarzowi Etiopii dał świadectwo samotny pionier Krikor Hatzakortzian?|Hajle Sellasje|d:1101993028|haile selassie;sellasje
+3|Ile ważnych rezolucji uchwalili Badacze Pisma Świętego na zgromadzeniach w latach 1922–1928?|Siedem|d:1101993028|7
+3|Gdzie pracowały tysiące Polaków, którzy po I wojnie światowej wyjechali do Francji i poznawali tam prawdę?|W kopalniach|d:1101993028|kopalnie;kopalnia
+3|Kto w kanadyjskim Port Arthur rozprowadził zakazaną literaturę, gdy jeden z Badaczy spędzał noc w areszcie?|Policjanci|d:1101993028|policja;policjant
+3|Co sprzedał Armando Menazzi z argentyńskiej Kordoby, by zostać pionierem?|Warsztat samochodowy|d:1101993029|warsztat
+3|Jaki pojazd wyposażyli w łóżka Świadkowie z Kordoby, by jeździć na wyprawy kaznodziejskie?|Autobus|d:1101993029|stary autobus
+3|Jak nazywał się statek, którym w roku 1935 Frank Dewar z innymi pionierami przypłynął do Singapuru?|Lightbearer|d:1101993029|light bearer
+3|Do której stolicy w roku 1936 Frank Dewar dojechał pociągiem, mając w kieszeni zaledwie pięć dolarów?|Do Bangkoku|d:1101993029|bangkok
+3|W którym szkockim mieście w roku 1936 Świadkowie po raz pierwszy nosili plakaty zapraszające na wykłady?|Glasgow|d:1101993029|w glasgow
+3|Jak nazywała się rodzina z niemieckiego Bad Lippspringe, której syna Wilhelma stracono za wiarę?|Kusserow|d:1101993029|kusserowowie
+3|Kto w holenderskim więzieniu postarał się dla Arthura Winklera o Biblię?|Strażnik|d:1101993029|strażnik więzienny
+3|Brak czego w roku 1918 zmusił Badaczy Pisma Świętego do powrotu z Brooklynu do Pittsburgha?|Węgla|d:1101993036|węgiel
+3|Kto według jednego z drukarzy jako jedyny nie pomagał w druku specjalnego wydania Złotego Wieku w 1920 roku?|Kucharz|d:1101993036
+3|O którym rzemieślniku pracującym przy Przybytku pomyślał brat Martin, gdy miano zacząć drukować i oprawiać książki?|Besalel|d:1101993036|o besalelu;becalel;oholiab
+3|Do którego niemieckiego miasta w roku 1923 Badacze Pisma Świętego przenieśli drukarnię i Betel?|Do Magdeburga|d:1101993036|magdeburg
+3|W którym rumuńskim mieście w latach dwudziestych Towarzystwo miało drukarnię literatury rumuńskiej i węgierskiej?|Kluż|d:1101993036|cluj;kluż-napoka;w klużu
+3|W którym szwajcarskim mieście bracia założyli drukarnię po I wojnie światowej?|Berno|d:1101993036|w bernie;bern
+3|Kto był prezesem towarzystwa założonego w 1881 roku, zanim został nim Charles Russell?|Conley|d:1101993036|william conley;w. h. conley
+2|Jaki podręcznik dla początkujących z roku 1921 miał w tytule instrument strunowy?|Harfa Boża|d:1101993036|harfa;harfa boga
+1|Jak często według napisu na drukarni Świadków Jehowy w Brooklynie powinniśmy czytać Biblię?|Codziennie|d:1101993037|każdego dnia
+3|Kto sporządził przekład Biblii na współczesny angielski z imieniem Bożym, wydany przez Świadków w 1972 roku?|Steven Byington|d:1101993037|byington
+3|W ilu tomach stopniowo wydawano Pisma Hebrajskie w Przekładzie Nowego Świata?|W pięciu|d:1101993037|pięć;5
+3|Jak nazywał się szkuner, który od roku 1948 był pływającym domem misjonarskim na Karaibach?|Sibia|d:1101993030
+3|Dokąd czarownik Paitu z Surinamu wyrzucił bożki i amulety, gdy przyjął orędzie biblijne?|Do rzeki|d:1101993030|rzeka
+2|Czego na kursach Świadków Jehowy w Meksyku i w Afryce nauczyły się tysiące analfabetów?|Czytać i pisać|d:1101993030|czytania i pisania;czytać;czytania
+3|Jaki sport uprawiał wcześniej Akakpo Agbetor, jeden z pierwszych głosicieli w Togo?|Boks|d:1101993030|bokser
+3|Jaki przydomek miał William Brown, który w Liberii i Nigerii wygłaszał wykłady oparte na Piśmie Świętym?|Biblijny Brown|d:1101993030|bible brown;„biblia” brown
+3|W którym kraju misjonarzy Harolda Kinga i Stanleya Jonesa skazano na wiele lat więzienia?|Chiny|d:1101993030|w chinach
+3|W Dahomeju sekretarce klasztoru zapowiedziano śmierć w siedem dni, bo poznała prawdę. Co tam czczono?|Fetysze|d:1101993030|fetysz;fetysza
+2|Na którym praskim stadionie w sierpniu 1991 roku odbył się międzynarodowy kongres Świadków Jehowy?|Strahov|d:1101993031|na strahovie;strahow;stadion strahovski
+3|Co zaczęto burzyć cztery miesiące przed uchyleniem zakazu działalności Świadków w NRD?|Mur Berliński|d:1101993031|mur
+3|W którym chorwackim mieście w roku 1991 na międzynarodowym zgromadzeniu byli razem Chorwaci i Serbowie?|Zagrzeb|d:1101993031|w zagrzebiu
+3|Jak nazywa się stadion w Budapeszcie, na którym w roku 1991 odbyło się międzynarodowe zgromadzenie?|Népstadion|d:1101993031|nepstadion
+3|W którym estońskim mieście odbyło się w 1991 roku jedno z pierwszych publicznych zgromadzeń w ZSRR?|Tallinn|d:1101993031|tallin;w tallinnie
+3|Jakie zwierzę ciągnęło bryczkę kolportera, który pod koniec XIX wieku przemierzał zachód USA?|Koń|d:1101993035
+3|Wystawa w Chicago w 1893 roku dała Badaczom tanie bilety kolejowe. Którego odkrywcę upamiętniała?|Kolumba|d:1101993020|kolumb;krzysztof kolumb
+3|Jak nazywano zakończenie pierwszych zgromadzeń, gdy wszyscy brali chleb, podawali sobie ręce i śpiewali?|Uczta miłości|d:1101993020|uczty miłości
+3|Co w latach 1911 i 1913 wynajął brat z Chicago, by setki osób mogły jeździć z Charlesem Russellem na zgromadzenia?|Pociągi|d:1101993020|pociąg
+3|Jaka książka ukazała się w 1941 roku na kongresie w St. Louis i nosiła tytuł taki jak jej młodzi odbiorcy?|Dzieci|d:1102014250
+2|Jakim przezwiskiem, od nazwiska, określano Badaczy Pisma Świętego wbrew ich woli?|Russellici|d:1101993013|russelici;russellistami;russelliści
+2|Jak w I wieku nazywano chrześcijański sposób życia?|Droga|d:1101993013|drogą
+3|W którym hiszpańskim mieście zbudowano Salę Królestwa, o czym gazeta napisała „Wiara góry przenosi”?|Martos|d:1102014258|w martosie
+2|Jaki nawyk od roku 1973 muszą porzucić osoby chcące przyjąć chrzest?|Palenie|d:1101993015|palenie tytoniu;używanie tytoniu;palenie papierosów
+2|Jak nazywa się posiadanie wielu żon, na które Świadkowie nie pozwalają nawet tam, gdzie jest zwyczajem?|Poligamia|d:1101993015|wielożeństwo
+3|Co Strażnica w roku 1935 nazwała „plugawym zielskiem”?|Tytoń|d:1102014250|tabaka
+3|W którym kraju Sąd Najwyższy w roku 2000 uznał, że lekarze nie powinni byli przetoczyć krwi Misae Takedzie?|Japonia|d:1102014254|w japonii
+3|Sąd Najwyższy którego kraju nordyckiego przywrócił Anicie Hansen opiekę nad córką Amandą?|Danii|d:1102014254|dania
+3|Który kraj próbował nałożyć na Świadków ogromny podatek od darów, zanim interweniował Europejski Trybunał?|Francja|d:1102014254|we francji
+3|Jak nazywał się podręcznik do teokratycznej szkoły służby kaznodziejskiej z roku 1946?|Wyposażony do wszelkiego dobrego dzieła|d:1102014247|equipped for every good work
+3|Od mieszkańców jakiego biblijnego miasta w roku 1905 wzięły nazwę kółka studium Biblii?|Berei|d:1102014255|berea
+3|Na co Charles Russell „skierował wąż i ugasił ogień”, jak po debatach powiedział pewien duchowny?|Na piekło|d:1101993012|piekło;ogień piekielny
+3|Czym według Charlesa Russella w rzeczywistości są biblijny Szeol i Hades?|Grobem|d:1101993012|grób;grobowcem
+3|Jaki tytuł miała broszura Johna Edgara, dzięki której student Frederick Franz poznał prawdę?|Gdzie są umarli?|d:1101993012|gdzie są umarli;where are the dead
+3|Duchownym jakiego kościoła chciał zostać Frederick Franz, zanim poznał prawdę?|Prezbiteriańskiego|d:1101993012|prezbiteriański;prezbiterianie
+1|Jak się nazywa to, gdy Świadek jeszcze raz przychodzi do osoby zainteresowanej Biblią?|Odwiedziny ponowne|d:1102014255|ponowne odwiedziny;odwiedziny
+1|Jaką pensję za swoją pracę dostają osoby usługujące w Betel?|Żadnej|d:1102012162|żadną;nic;nie dostają pensji;zero
+1|Jak nazywa się ochotnika, który mieszka i pracuje w Biurze Oddziału Świadków Jehowy?|Betelczyk|d:1102012162|członek rodziny betel
+1|Kto według Biblii jest głową żony?|Mąż|d:1102014953|jej mąż
+2|Co jest jedyną biblijną podstawą do rozwodu i ponownego małżeństwa?|Niemoralność|d:1102014953|niemoralność seksualna;rozpusta;cudzołóstwo;zdrada
+1|Co trzeba zrobić w modlitwie, zanim zostanie się ochrzczonym?|Oddać się Jehowie|d:1102014954|oddać się;oddać się bogu;oddanie
+1|Jaką radosną uroczystość dwojga ludzi można za zgodą starszych urządzić w Sali Królestwa?|Ślub|d:1102014941|wesele
+1|Na czym Świadkowie wystawiają publikacje, gdy stoją na ulicach i dworcach?|Na wózku|d:1102014939|wózek;stojak;na stojaku;wózki;stojaki;stolik
+2|Jak nazywa się pionierów, którzy poświęcają służbie mniej godzin, może tylko przez miesiąc?|Pomocniczy|d:1102012154|pionierzy pomocniczy;pionier pomocniczy;stali pomocniczy
+2|Jak nazywa się pionierów, których organizacja posyła tam, gdzie są szczególnie potrzebni?|Specjalni|d:1101993021|pionierzy specjalni;pionier specjalny
+2|Jak nazywają się mniejsze części zboru, które wspólnie głoszą?|Grupy służby|d:1102014935|grupa służby;grupy służby polowej;grupy służby kaznodziejskiej
+2|Jak nazywa się starszy, który przewodniczy zebraniom grona starszych?|Koordynator|d:1102014935|koordynator grona starszych
+3|Ilu starszych tworzy zborowy komitet służby?|Trzech|d:1102014935|trzej;3;trzy
+3|Co Joseph Rutherford sprzedawał od domu do domu, by utrzymać się podczas studiów?|Encyklopedie|d:1101993007|encyklopedię
+3|Do czego wpadł młody Joseph Rutherford, gdy jako sprzedawca chodził po farmach i omal nie zginął?|Do lodowatej rzeki|d:1101993007|rzeka;do rzeki;lodowata rzeka;strumień;rzeczka
+2|Jakim tytułem określano Josepha Rutherforda, bo czasem kogoś zastępował w sądzie w Missouri?|Sędzia|d:1101993007|sędzia rutherford
+3|W którym amerykańskim stanie urodził się Joseph Rutherford?|Missouri|d:1101993007|w missouri
+3|Nathan Knorr urodził się w Pensylwanii w mieście o nazwie znanej z Biblii. Jakiej?|Betlejem|d:1101993009|bethlehem
+3|W jakiej wodzie ochrzczono w 1923 roku Nathana Knorra?|W rzece|d:1101993009|rzeka;little lehigh
+3|Z kim w roku 1947 Nathan Knorr wyruszył w podróż służbową dookoła świata?|Milton Henschel|d:1101993009|henschel;z miltonem henschelem
+3|Jak nazywał się dom w Kalifornii, w którym Joseph Rutherford spędził ostatnie dni życia?|Beth-Sarim|d:1101993008|bet sarim;beth sarim
+3|Jak nazywał się adwentystyczny kaznodzieja, który umocnił chwiejną wiarę młodego Charlesa Russella?|Jonas Wendell|d:1101993006|wendell
+3|Ile lat miał Charles Russell, gdy został wspólnikiem w firmie ojca?|Jedenaście|d:1101993006|11
+3|Na czym jeździła siostra Early z Nowej Zelandii, a potem już tylko się o to opierała?|Na rowerze|d:1101993021|rower
+3|Na którą indonezyjską wyspę w roku 1931 wyruszył z Australii Frank Rice, by głosić?|Jawa|d:1101993021|na jawę
+3|Jak Freida Johnson podróżowała po północnym wybrzeżu Hondurasu, głosząc w latach trzydziestych?|Konno|d:1101993021|koń;na koniu
+3|Jakie owoce uprawiano na plantacjach w Hondurasie, które odwiedzała Freida Johnson?|Banany|d:1101993021|banan;bananów
+3|Do którego kraju Ameryki Południowej przyjechała sama w 1934 roku Kathe Palm, by głosić?|Kolumbia|d:1101993021|do kolumbii
+3|Do którego kraju w roku 1929 wyruszyli z Anglii Claude Goodman i Ronald Tippin, by głosić?|Do Indii|d:1101993021|indie
+2|Na co pionierzy często wymieniali literaturę, gdy ludzie nie mieli pieniędzy?|Na żywność|d:1101993021|żywność;jedzenie;jajka;ziemniaki;na jedzenie;kurczaki
+2|Czym głosiciele na Alasce docierali do odległych części terenu?|Samolotem|d:1101993025|samolot
+3|Na jakiej arenie w 1988 roku zebrało się ponad 74 000 osób na zgromadzeniu w Walencji w Wenezueli?|Arena walk byków|d:1101993025|do walk byków;na arenie walk byków;byków;korrida
+3|Jak nazywało się czasopismo dla młodych Świadków wydawane w szwajcarskim Bernie?|Młodzież Jehowy|d:1101993019
+3|Jaki tytuł miała książka z 1971 roku do czytania z dziećmi?|Przysłuchiwanie się Wielkiemu Nauczycielowi|d:1101993019|wielki nauczyciel;słuchajmy wielkiego nauczyciela
+3|Jak nazywano zajęcia, na których około roku 1916 bracia uczyli się przemawiać publicznie?|Szkoły proroków|d:1101993019|szkoła proroków
+3|Co Harold King obserwował w chińskim więzieniu, by wiedzieć, kiedy obchodzić Pamiątkę?|Księżyc|d:1101993019|pełnia;pełnię księżyca
+2|Jaki tytuł nosi książka z roku 1991 o życiu Jezusa?|Największy ze wszystkich ludzi|d:1101993010|największy człowiek;największy człowiek jaki kiedykolwiek żył
+3|Jaki tytuł nosi książka z roku 1990 o różnych religiach świata?|Człowiek poszukuje Boga|d:1101993010
+3|Ile komitetów Ciała Kierowniczego rozpoczęło pracę w styczniu 1976 roku?|Sześć|d:1101993010|6
+3|Jaki tytuł miała książka z radami dla małżeństw i rodziców, wydana w 1978 roku?|Jak zapewnić sobie szczęście w życiu rodzinnym|d:1101993010|szczęście w życiu rodzinnym
+3|W którym kraju europejskim w roku 1949 stracono Świadków Tsukarisa i Orfanidisa, bo nie chwycili za broń?|Grecja|d:1101993016|w grecji
+3|Jak nazywał się włoski Badacz Pisma Świętego, który podczas I wojny światowej nie założył munduru?|Remigio Cuminetti|d:1101993016|cuminetti
+2|Jaką organizację z roku 1919 kościoły w USA nazwały „politycznym wyrazem Królestwa Bożego na ziemi”?|Ligę Narodów|d:1101993016|liga narodów
+2|Jaka światowa instytucja pokojowa powstała w 1945 roku, czego Świadkowie oczekiwali na podstawie Objawienia 17:8?|Organizacja Narodów Zjednoczonych|d:1101993016|onz;narody zjednoczone
+3|W jakim pojeździe misjonarka Zola Hoffman straciła równowagę i usiadła pewnemu mężczyźnie na kolanach?|W autobusie|d:1101993032|autobus
+3|W którym kraju w roku 1967 aresztowano misjonarkę Sonę Haidostian i jej rodziców?|Syria|d:1101993032|w syrii
+3|Na jaką afrykańską wyspę najpierw skierowano misjonarkę Margaritę Königer z Niemiec?|Madagaskar|d:1101993032|na madagaskar
+3|Do worka czego pewien afrykański Świadek przyrównał siebie i innych, których wywożono?|Do worka zboża|d:1101993030|zboże;ziarno;ziarna;zboża
+3|Który afrykański król przyjął pionierów i zebrał stu wojowników, by ich wysłuchać?|Sobhuza|d:1101993028|sobhuza ii;sobhuza drugi
+2|Na jakie paliwo australijscy Świadkowie przerobili auta, by w czasie wojny dojechać na zgromadzenie?|Węgiel drzewny|d:1101993029|węgiel;na węgiel drzewny
+3|Czym jest religia według napisu, który Świadkowie nosili na tablicach w 1938 roku?|Sidłem i oszustwem|d:1101993029|sidło i oszustwo
+3|Co oprócz żywności zbierali Świadkowie po II wojnie światowej dla potrzebujących w Europie?|Odzież|d:1101993022|ubrania;ubranie;buty
+3|Co oznaczały tajemnicze litery ADV, widoczne na zgromadzeniu w Cedar Point w 1922 roku?|Ogłaszajcie|d:1101993020|advertise;rozgłaszajcie;ogłaszać
+3|Do kogo według Strażnicy należy „wszystko złoto i srebro gór”, więc nigdy nie będzie ona prosić o pieniądze?|Do Jehowy|d:1101993024|jehowa;bóg;do boga
+3|Jaki cykl artykułów dla nastolatków zaczął się ukazywać w Przebudźcie się! w 1982 roku?|Młodzi ludzie pytają|d:1102014250
+2|Jakiego koloru są trójkąty w tytule filmu o Świadkach w czasach nazizmu?|Fioletowe|d:1101993036|fioletowy;fioletowego
+3|Jak nazywała się rozgłośnia Badaczy Pisma Świętego koło Chicago? To angielskie określenie „słowa”.|WORD|d:1102014246
+3|Jaki tytuł miał nagrany wykład, który w 1938 roku w New Haven rozzłościł dwóch katolików?|Wrogowie|d:1102014252|nieprzyjaciele
+3|W którym kraju brat Thlimmenos nie mógł zostać księgowym, bo był karany za odmowę włożenia munduru?|Grecja|d:1102014253|w grecji
+3|Ile lat miał Gerhard Steinacher, gdy stracono go za odmowę służby wojskowej?|Dziewiętnaście|d:1102014253|19
+3|Jaki lokal rozrywkowy w kanadyjskim Quebecu Świadkowie przerobili na Salę Zgromadzeń?|Salę taneczną|d:1101993023|sala taneczna;salę tańca;dansing;sala tańca
+3|Ile dni trwała w roku 1985 budowa Sali Zgromadzeń na kanadyjskiej wyspie Vancouver?|Dziewięć|d:1101993023|9
+3|Na czym stał garnek misjonarzy Watkinsów w Liberii, którzy nie mieli kuchenki?|Na kamieniach|d:1101993032|kamienie;trzy kamienie
+3|Kto w roku 1963 otoczył 400 uczestników zgromadzenia w liberyjskiej Gbarndze?|Żołnierze|d:1101993032|żołnierz;wojsko
+3|W której stolicy usługiwał Erich Kattner, zanim przeniósł się do Brazylii?|W Pradze|d:1101993029|praga
+3|Gdzie Bill Barry miał w roku 1909 sześć tygodni na przeczytanie książek Charlesa Russella?|Na statku|d:1101993027|statek;podczas rejsu
+3|Do którego kraju nordyckiego wrócił w roku 1892 Knud Hammer, by dać świadectwo krewnym?|Do Norwegii|d:1101993027|norwegia
+3|Od którego apostoła pochodzi nazwa karaibskiej wyspy, dokąd około 1905 roku trafił Boski plan wieków?|Od Tomasza|d:1101993027|tomasz;święty tomasz
+1|Jak nazywamy gry na pieniądze, których Świadkowie Jehowy unikają?|Hazard|d:1101993015|gry hazardowe;hazardowe;uprawianie hazardu
+1|Jak nazywa się nadmierne picie alkoholu, którego chrześcijanie zgodnie z Biblią unikają?|Pijaństwo|d:1101993012|upijanie się
+3|Jak nazywał się kapitan łodzi misjonarskiej Sibia?|Gust Maki|d:1101993030|maki
+3|Jak nazywała się większa łódź, która zastąpiła Sibię? Po polsku to „światło”.|Light|d:1101993030
+3|Jaki tytuł miał film z roku 1954 o organizacji Świadków Jehowy?|Społeczeństwo Nowego Świata w działaniu|d:1101993030|the new world society in action
+3|W którym irlandzkim mieście duchowieństwo w roku 1948 nazywało Świadków „komunistycznymi diabłami”?|Cork|d:1101993030|w corku
+3|W którym kraju na Półwyspie Iberyjskim Świadkowie zostali prawnie uznani w roku 1970?|Hiszpania|d:1101993030|w hiszpanii
+3|Przez jaką pustynię podróżowali Świadkowie z RPA, by głosić mieszkańcom wiosek w Botswanie?|Kalahari|d:1101993030
+3|Z której wyspy koło Japonii delegaci przybyli aż do Petersburga na zgromadzenie w 1992 roku?|Z Sachalinu|d:1101993031|sachalin
+3|Co według Charlesa Russella naprawdę oznacza greckie słowo paruzja?|Obecność|d:1101993012|osobistą obecność
+3|Jaką zmianę wprowadzono we wrześniu 1968 roku w drukarni w Brooklynie z powodu popytu na książkę Prawda?|Nocną|d:1102014247|nocna;nocna zmiana
+3|W którym roku Świadkowie rozpoczęli pierwszą w nowożytnych dziejach wielką akcję pomocy?|1945|d:1102014262
+3|Świadkowie z Europy wysłali pomoc do środkowej Afryki po ludobójstwie w 1994 roku. W którym kraju do niego doszło?|Rwanda|d:1102014262|w rwandzie
+3|Czym handlował Świadek, który w 1950 roku przeniósł się z Egiptu do Chartumu i głosił klientom?|Wełną|d:1101993030|wełna
+3|Do czego przyrównał prawdę Houphouët-Boigny, późniejszy prezydent Wybrzeża Kości Słoniowej?|Do rzeki|d:1101993030|rzeka;potężna rzeka
+3|Gdzie misjonarze na Wybrzeżu Kości Słoniowej znaleźli skonfiskowane książki i je odkupili?|Na targu|d:1101993030|targ;rynek;na targowisku;na rynku
+3|Która książka z 1967 roku pomagała przed chrztem powtarzać nauki biblijne? Tytuł pochodzi z Psalmu 119.|Słowo Twoje jest pochodnią dla nóg moich|d:1101993030
+3|Co Frank Rice kupił w Sajgonie za pieniądze z lekcji angielskiego, by głosić aż do Hanoi?|Samochód|d:1101993029|auto;stary samochód
+3|W której dzisiejszej stolicy ciężarówka potrąciła jadącego na rowerze Franka Dewara?|Kuala Lumpur|d:1101993029|w kuala lumpur
+3|Na jaki język od roku 1941 tłumaczyła była dyrektorka szkoły dla dziewcząt w Chiang Mai?|Na tajski|d:1101993029|tajski
+2|Czym dzieci w Belgii miały z namowy duchownych obrzucać Świadków?|Kamieniami|d:1101993029|kamienie
+3|Gdzie Joseph Rutherford przemawiał w Sydney w 1938 roku, gdy odmówiono mu ratusza?|Na stadionie|d:1101993029|stadion
+3|Tytuł jakiego nowego czasopisma kryły litery GA na zgromadzeniu w Cedar Point w 1919 roku?|Złoty Wiek|d:1101993020|the golden age
+3|Do którego kraju w roku 1924 skierowano George’a Phillipsa, by usługiwał w Biurze Oddziału?|Do Afryki Południowej|d:1101993021|afryka południowa;południowa afryka;rpa
+3|Do której księgi biblijnej ukazał się w 1988 roku komentarz omawiający każdy jej werset?|Do Objawienia|d:1101993010|objawienie;księga objawienia
+3|Jak miała na imię żona Nathana Knorra?|Audrey|d:1101993010|audrey knorr
+3|Ile dni w tygodniu odbywały się od 1914 roku zebrania w stolicy Cejlonu?|Siedem|d:1101993019|7;codziennie

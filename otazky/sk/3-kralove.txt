@@ -124,3 +124,89 @@
 3|V ktorom meste bol smrteľne zranený kráľ Joziáš?|Megiddo|12:23:29|megido
 3|Ktorý judský kráľ bol 37 rokov vo vyhnanstve, kým ho prepustili z väzenia?|Jehojachin|12:25:27|jojachin;jehojakin
 3|Ktorého správcu ustanovil Nabuchodonozor nad zvyškom ľudu v Judsku?|Gedaljah|12:25:22|Gedaliáš;gedalja
+2|Komu Hana sľúbila, že dá svojho syna na celý život?|Jehovovi|9:1:11|jehova;bohu
+3|Ako sa volala druhá Elkánova manželka, ktorá Hanu trápila?|Peninna|9:1:2|penina
+3|Čo si Éli myslel o Hane, keď sa potichu modlila?|Že je opitá|9:1:13-14|je opitá;opitá
+3|Ako zomrel veľkňaz Éli, keď počul o strate truhly?|Spadol zo sedadla|9:4:18|spadol zo stoličky;zlomil si väz;spadol a zlomil si väz;spadol
+3|Aké zvieratá ťahali voz, na ktorom Filištínci poslali truhlu späť?|Kravy|9:6:7|dve kravy;krava
+3|Ako sa volal prvorodený syn proroka Samuela?|Joel|9:8:2
+1|Koho chceli mať Izraeliti nad sebou ako ostatné národy?|Kráľa|9:8:5|kráľ
+1|Čím Samuel pomazal Saula za kráľa?|Olejom|9:10:1|olej
+3|Kde sa skryl Saul, keď ho mali predstaviť ako kráľa?|Medzi batožinou|9:10:21-22|batožina;pri batožine;v batožine
+3|Ktorý ammónsky kráľ chcel obyvateľom Jábeša vypichnúť pravé oko?|Náchaš|9:11:1-2|nachaš
+3|Čo zjedol Jonatan v lese napriek Saulovmu zákazu?|Med|9:14:27
+3|Čo sa roztrhlo, keď Samuel odchádzal od neposlušného Saula?|Plášť|9:15:27-28|samuelov plášť;jeho plášť
+1|Na čo sa podľa Biblie pozerá u človeka Jehova?|Na srdce|9:16:7|srdce
+1|Aké zvieratá pásol mladý Dávid?|Ovce|9:16:11|ovečky
+3|Koľko lakťov a piaď meral Goliáš?|Šesť|9:17:4|šesť lakťov;6
+2|Koľko dní vyzýval Goliáš Izraelitov na boj?|Štyridsať|9:17:16|40
+1|Do ktorej časti tela zasiahol Dávid Goliáša kameňom?|Do čela|9:17:49|čelo
+3|Kam priniesol Dávid Goliášovu hlavu?|Do Jeruzalema|9:17:54|jeruzalem
+3|Ktorá Saulova dcéra bola najprv sľúbená Dávidovi, ale dostal ju iný muž?|Merab|9:18:19-21|mérab
+3|Čo položila Míchal do Dávidovej postele, aby oklamala Saula?|Sochu terafim|9:19:13|terafim;sochu;socha;domáceho bôžika;bôžik
+3|Čím dal Jonatan Dávidovi znamenie, že má utiecť?|Šípmi|9:20:20-22|šípy;šíp;šípom
+2|Čí meč dostal Dávid od kňaza v Nóbe?|Goliášov|9:21:9|goliáš;goliášov meč
+3|Čo predstieral Dávid pred gátskym kráľom Achišom?|Že sa zbláznil|9:21:13|že je šialený;šialenstvo;šialený;blázna;že je blázon
+3|V ktorej jaskyni našiel Dávid útočisko?|Adulam|9:22:1|adullam
+3|Čo sa stalo s Nábalom, keď počul, čo Abigail urobila?|Skamenel|9:25:37-38|ochrnul;ležal ako kameň;stuhol ako kameň;ostal ako kameň;zostal ochromený
+3|Čo vzal Dávid spiacemu Saulovi spolu s džbánom na vodu?|Kopiju|9:26:7-12|kopija;jeho kopiju
+3|Ktoré mesto daroval kráľ Achiš Dávidovi?|Ciklag|9:27:6|siklag
+3|Na hradby ktorého mesta zavesili Filištínci Saulovo telo?|Bét-šan|9:31:10|betšan;bet šan
+3|Ktorý Joábov brat bežal rýchlo ako gazela?|Asael|10:2:18-19|asahel
+3|Kto zabil Abnera v hebronskej bráne?|Joáb|10:3:27|joab
+3|Čo robil Dávid, keď truhlu prinášali do mesta a Míchal ním pohrdla?|Tancoval|10:6:16|skákal;tancoval a skákal;skákal a tancoval
+3|Ako sa volal Saulov sluha, ktorý povedal Dávidovi o Mefibošetovi?|Cíba|10:9:2|ciba
+2|Odkiaľ uvidel Dávid kúpať sa Bat-Šebu?|Zo strechy|10:11:2|strecha;zo strechy paláca
+3|Aké meno dal prorok Nátan Šalamúnovi?|Jedidjáš|10:12:24-25|jedidja;jedidiáš
+3|Čo vrazil Joáb Abšalómovi do srdca?|Tri šípy|10:18:14|šípy;šíp;oštepy;tri oštepy;kopije
+3|Ktorý Benjamínovec sa vzbúril proti Dávidovi po Abšalómovej smrti?|Šeba|10:20:1
+3|Koľko prstov na každej ruke mal obor z Gatu?|Šesť|10:21:20|6
+3|Aké zviera zabil Benajáš v jame, keď snežilo?|Leva|10:23:20|lev
+3|Čím bol Izrael potrestaný, keď dal Dávid spočítať ľud?|Morom|10:24:10-15|mor;epidémia;epidémiou
+2|Koľko rokov mal Dávid, keď sa stal kráľom?|Tridsať|10:5:4|30
+3|Ako sa volala krásna Šunemčanka, ktorá sa starala o starého Dávida?|Abišag|11:1:3
+3|Na čom sa viezol Šalamún, keď ho viedli, aby bol pomazaný za kráľa?|Na Dávidovej mulici|11:1:38|mulica;na mulici;dávidova mulica;na mule
+3|Čoho sa chytil Joáb v Jehovovom stane, keď sa bál o život?|Rohov oltára|11:2:28-34|rohy oltára;oltára;oltár
+3|V ktorom meste sa Jehova zjavil Šalamúnovi vo sne?|V Gibeone|11:3:5|gibeon
+2|Koľko žien prišlo za Šalamúnom pre spor o dieťa?|Dve|11:3:16-27|2
+3|Čo sa pri stavbe chrámu na mieste neozývalo?|Kladivá a sekery|11:6:7|železné nástroje;kladivo;sekera;nástroje
+3|Koľko rokov staval Šalamún svoj palác?|Trinásť|11:7:1|13
+3|Na koľkých býkoch stála veľká nádrž z liateho kovu pri chráme?|Na dvanástich|11:7:23-25|dvanásť;12
+3|Ktoré zvieratá okrem pávov privážali Šalamúnove lode?|Opice|11:10:22|opica
+2|Kto odvrátil v starobe Šalamúnovo srdce od Jehovu?|Jeho manželky|11:11:4|manželky;ženy;jeho ženy
+3|Čo sa stalo s rukou kráľa Jeroboáma, ktorú vystrel proti mužovi pravého Boha?|Vyschla|11:13:4-6|uschla;ochrnula;stuhla
+3|Ktoré zviera zabilo proroka, ktorý neposlúchol a jedol v Bételi?|Lev|11:13:24
+3|Ktorú ženu Asa zbavil postavenia kráľovnej matky?|Maaku|11:15:13|maaka;maacha
+3|Ktorý izraelský kráľ vládol len sedem dní?|Zimri|11:16:15-18
+3|Kto znovu postavil Jericho a prišiel pritom o dvoch synov?|Chiel|11:16:34|hiel
+2|Koho vzkriesil Eliáš v Sarepte?|Syna vdovy|11:17:21-22|vdovinho syna;syn vdovy;chlapca
+3|Koľko Baalových prorokov stálo proti Eliášovi na Karmeli?|Štyristopäťdesiat|11:18:22|450;štyristo päťdesiat
+3|Koľko džbánov vody dal Eliáš zakaždým vyliať na obeť?|Štyri|11:18:33-34|4
+3|Ku ktorému vrchu išiel Eliáš štyridsať dní a nocí?|K Chorebu|11:19:8|choreb;horeb;sinaj
+3|Ktoré zvieratá mali podľa proroctva zožrať Jezábel?|Psi|11:21:23|pes;psy
+3|Čím bol v boji smrteľne zranený kráľ Achab?|Šípom|11:22:34|šíp;z luku
+3|Ktorého ekronského boha sa chcel kráľ Achaziah opýtať, či vyzdravie?|Baal-Zebuba|12:1:2|baalzebub;belzebub;baal-zebub;baal zebub
+2|Čím udrel Eliáš do Jordána, aby sa voda rozdelila?|Plášťom|12:2:8|plášť;odevom;odev
+3|Aký diel Eliášovho ducha si želal Elizeus?|Dvojnásobný|12:2:9|dvojnásobok;dva diely;dvojitý;dvojnásobný diel
+3|Čo nasypal Elizeus do prameňa v Jerichu, aby uzdravil vodu?|Soľ|12:2:20-22
+3|Ktorý moábsky kráľ choval ovce a vzbúril sa proti Izraelu?|Méša|12:3:4|meša
+3|Čo dal Elizeus do hrnca, aby jedlo nebolo jedovaté?|Múku|12:4:38-41|múka
+1|Kto povedal Naamanovej manželke o prorokovi, ktorý ho môže uzdraviť?|Izraelské dievča|12:5:2-3|malé dievča;dievča;dievčatko;malé dievčatko;slúžka
+3|Čím zasiahol Jehova sýrske vojsko na Elizeovu modlitbu?|Slepotou|12:6:18|slepota;oslepli
+3|Akou chorobou trpeli štyria muži, ktorí našli prázdny sýrsky tábor?|Malomocenstvom|12:7:3-8|malomocenstvo;lepra
+3|Kto zadusil sýrskeho kráľa Ben-hadada mokrou prikrývkou?|Chazael|12:8:7-15|hazael
+3|Kto nastúpil k Jehuovi do voza, aby videl jeho horlivosť za Jehovu?|Jehonadab|12:10:15|jonadab
+3|Kto ukradol malého Joáša, aby ho zachránil pred smrťou?|Jehošeba|12:11:2|jeho teta;jehošabat
+3|Koľkokrát udrel kráľ Joáš šípmi do zeme, hoci mal viackrát?|Trikrát|12:13:18-19|3x;tri;3
+3|Ktorého asýrskeho kráľa požiadal kráľ Achaz o pomoc?|Tiglat-pilesera|12:16:5-9|tiglatpileser;tiglat-pileser;tiglat pileser
+3|Ktorý asýrsky hodnostár kričal pred hradbami Jeruzalema na Ezechiášových mužov?|Rabšake|12:18:17-19|rabšak
+3|Z akého ovocia bol obklad, ktorý priložili na Ezechiášov vred?|Z fíg|12:20:7|figy;sušené figy
+3|Čo urobili Babylončania kráľovi Sedekiášovi, než ho odviedli do Babylona?|Oslepili ho|12:25:7|vypichli mu oči;oslepili
+3|Kto prosil Jehovu, aby rozšíril jeho územie a chránil ho?|Jabec|13:4:9-10|jábec
+3|Kto bol jedným z hlavných chrámových hudobníkov spolu s Hémanom a Jedutúnom?|Asaf|13:25:1|ásaf
+3|Kto dal Šalamúnovi plány na stavbu chrámu?|Dávid|13:28:11-12|jeho otec;kráľ dávid
+2|Čo naplnilo Šalamúnov chrám, takže kňazi nemohli slúžiť?|Oblak|14:5:13-14|jehovova sláva
+3|Ktorý egyptský kráľ vytiahol proti Jeruzalemu za dní Rechoboáma?|Šišak|14:12:2
+3|Ktorého Jehojadovho syna ukameňovali na nádvorí chrámu?|Zachariáša|14:24:20-21|zachariáš
+3|Do ktorého mesta odviedli v okovách kráľa Manaššeho, ktorý potom oľutoval?|Do Babylona|14:33:11-13|babylon
+3|Proti ktorému egyptskému kráľovi bojoval Joziáš, keď bol smrteľne zranený?|Nécho|14:35:20-23|necho;neko

@@ -120,3 +120,101 @@
 3|Kolik starších viděl Jan kolem Božího trůnu?|Dvacet čtyři|66:4:4|24
 3|Kolik bran má symbolický Nový Jeruzalém?|Dvanáct|66:21:12|12
 2|Kolik hlav měl velký drak ze Zjevení?|Sedm|66:12:3|7
+1|Co zakrylo Ježíše, když stoupal do nebe?|Oblak|44:1:9|mrak
+3|Co si někteří lidé mysleli o učednících, kteří o Letnicích mluvili cizími jazyky?|Že jsou opilí|44:2:13-15|jsou opilí;opilí
+3|U které chrámové brány sedával chromý žebrák?|Krásné|44:3:2|krásná;u krásné
+3|Kterému muži dali apoštolové jméno Barnabáš?|Josefovi|44:4:36|josef
+3|Co z Petra mělo aspoň padnout na nemocné, které vynášeli na ulici?|Stín|44:5:15|jeho stín
+3|Koho máme podle apoštolů poslouchat víc než lidi?|Boha|44:5:29|bůh
+3|Co s apoštoly udělali, než je Sanhedrin propustil?|Zbičovali je|44:5:40|zmlátili je;zbili je;zbičovali
+3|Čí obličej viděli členové Sanhedrinu, když se dívali na Štěpána?|Anděla|44:6:15|anděl;andělský
+3|Koho viděl Štěpán stát po Boží pravici?|Ježíše|44:7:55-56|ježíš;syna člověka;krista
+3|Které královně sloužil etiopský dvořan?|Kandake|44:8:27|kandaké
+3|Kolik dní Saul po vidění na cestě neviděl?|Tři|44:9:9|3
+3|Kterého ochrnutého muže uzdravil Petr v Lyddě?|Ainease|44:9:33-34|aineas;eneáš
+3|Co ukazovaly Petrovi vdovy po smrti Tabithy?|Oblečení|44:9:39|šaty;oděvy;oblečení, které vyrobila
+3|V čem byla zvířata, která Petr viděl ve vidění?|V plachtě|44:10:11-12|plachta;velká plachta;plátno;prostěradlo
+3|Za kterého císaře nastal hlad, který předpověděl prorok Agabos?|Claudius|44:11:28|klaudius;za claudia
+3|Co sežralo krále Heroda Agrippu, když nevzdal slávu Bohu?|Červi|44:12:21-23
+3|Jak se ještě říkalo kouzelníkovi Elymovi?|Bar-Jezus|44:13:6|barjezus;bar jezus
+3|Kde Pavla ukamenovali, ale on přežil?|V Lystře|44:14:19|lystra
+3|Která zvířata chtěl Zeův kněz obětovat Pavlovi a Barnabášovi?|Býky|44:14:13|býci;býk
+3|Kvůli komu se Pavel pohádal s Barnabášem?|Kvůli Markovi|44:15:37-39|marek;jan marek;kvůli janu markovi
+3|Kdo na schůzi v Jeruzalémě navrhl, aby nežidovským křesťanům napsali?|Jakub|44:15:13-20|ježíšův bratr jakub
+2|Čeho se mají křesťané zdržovat kromě modlářství a smilstva? Je v ní život.|Krve|44:15:28-29|krev
+3|Ve kterém městě žila Lydie, která prodávala purpur?|Filipy|44:16:12-14|ve filipech;filipi
+3|Kdo se ve Filipech po zemětřesení chtěl zabít, ale pak se dal pokřtít?|Žalářník|44:16:27-33|dozorce;strážce vězení;vězeňský dozorce
+3|Čím vydělávala svým pánům služka ve Filipech, ze které Pavel vyhnal démona?|Věštěním|44:16:16-18|věštění;předpovídáním budoucnosti;předpovídání
+3|Jak se jmenovala žena, která v Aténách uvěřila?|Damaris|44:17:34
+3|Který představený synagogy v Korintu uvěřil v Pána?|Krispus|44:18:8|crispus
+3|Kterého představeného synagogy zbili v Korintu před soudnou stolicí?|Sosthena|44:18:17|sosthenes
+3|Ve kterém městě zůstal Pavel rok a šest měsíců?|Korint|44:18:11|v korintu
+3|V čí posluchárně mluvil Pavel v Efezu?|Tyrannově|44:19:9|tyrannos;tyrannus
+3|Kam v Efezu odvlekl dav Pavlovy společníky?|Do divadla|44:19:29|divadlo
+3|Ve kterém městě vypadl Eutychos z okna?|V Troadě|44:20:7-9|troada
+3|V čem je podle Ježíše víc štěstí než v dostávání?|V dávání|44:20:35|dávání;dávat
+3|Ze kterého města si Pavel zavolal starší do Milétu?|Z Efezu|44:20:17|efez
+3|Kolik dcer, které prorokovaly, měl evangelista Filip?|Čtyři|44:21:8-9|4
+3|Čím si prorok Agabos svázal ruce a nohy?|Pavlovým páskem|44:21:10-11|páskem;opaskem;pásek;opasek;pavlovým opaskem;pás
+3|Kterým jazykem promluvil Pavel k davu v Jeruzalémě?|Hebrejsky|44:21:40|hebrejština;hebrejštinou
+2|U čích nohou se vzdělával apoštol Pavel?|Gamalielových|44:22:3|gamaliel;gamaliela;u gamaliela
+3|Který velekněz nařídil udeřit Pavla přes ústa?|Ananiáš|44:23:2
+3|Jak se jmenoval římský velitel, který poslal Pavla k místodržiteli Felixovi?|Claudius Lysias|44:23:26|lysias;klaudius lysias
+3|Jak se jmenovala manželka místodržitele Felixe? Byla Židovka.|Drusilla|44:24:24|druzila
+3|Kdo nahradil Felixe v úřadu místodržitele?|Festus|44:24:27|porcius festus
+3|Která žena přijela s králem Agrippou do Cesareje?|Bereniké|44:25:13|berenika
+3|Kolik lidí bylo na lodi, se kterou Pavel ztroskotal?|Dvě stě sedmdesát šest|44:27:37|276
+3|Za koho považovali Pavla Malťané, když po uštknutí nezemřel?|Za boha|44:28:6|bůh;bohem;boha
+3|Kolik let bydlel Pavel v Římě v najatém domě?|Dva|44:28:30|2
+3|Co vstoupilo do světa skrze hřích jednoho člověka?|Smrt|45:5:12
+1|Čí jméno máme podle Římanům vzývat, abychom byli zachráněni?|Jehovovo|45:10:13|jehova;boží;jehovy
+3|Do jakého stromu jsou v 11. kapitole Římanům naroubované větve?|Do olivovníku|45:11:17|olivovník;oliva
+3|Co máme podle Římanům dát nepříteli, když má hlad?|Najíst|45:12:20|jídlo;nasytit ho;jíst;chléb
+3|Kdo zapsal Pavlův dopis Římanům?|Tertius|45:16:22
+2|Co kazí podle 1. Korinťanům špatná společnost?|Dobré zvyky|46:15:33|zvyky;dobré návyky;užitečné zvyky;návyky
+3|Který nepřítel bude podle 1. Korinťanům odstraněn jako poslední?|Smrt|46:15:26
+3|Kdo podle Pavla zaléval, když on sám sázel?|Apollos|46:3:6
+3|Kdo je podle 1. Korinťanům hlavou Krista?|Bůh|46:11:3|jehova
+3|V koho se podle Pavla převléká Satan?|V anděla světla|47:11:14|anděl světla;za anděla světla;anděla
+3|Jak nazval Pavel problém, který ho stále trápil?|Trn v těle|47:12:7|trn;osten v těle
+3|Kolikrát podle 2. Korinťanům Pavel ztroskotal s lodí?|Třikrát|47:11:25|3x;3;tři
+3|Koho šel Pavel navštívit do Jeruzaléma po třech letech?|Kéfu|48:1:18|petra;petr;kéfa
+2|Co podle Galaťanům sklidíme?|Co zasejeme|48:6:7|to, co zasejeme;co jsme zaseli;to co zasejeme;co rozséváme
+2|Koho mají manželé podle Efezanům milovat jako Kristus sbor?|Své manželky|49:5:25|manželky;manželku;svou manželku;ženy
+1|Koho mají podle Efezanům děti poslouchat?|Rodiče|49:6:1|své rodiče;maminku a tatínka;mámu a tátu
+3|Čím mají být podle Efezanům opásány naše boky?|Pravdou|49:6:14|pravda;pásem pravdy
+3|Do kdy bychom se podle Efezanům měli přestat zlobit?|Do západu slunce|49:4:26|západ slunce;než zapadne slunce;večer;do večera
+3|Který posel z Filip přinesl Pavlovi dary a málem zemřel?|Epafroditos|50:2:25-30|epafrodit;epafrodita
+3|Která sestra z Filip se měla usmířit s Euodií?|Syntyche|50:4:2|syntyché
+3|Co podle Filipanům ochrání naše srdce?|Boží pokoj|50:4:6-7|pokoj;boží mír;mír
+3|Kterému sboru se měl kromě Kolos přečíst dopis?|Laodicejskému|51:4:16|laodicea;v laodiceji
+2|Jak často se máme podle 1. Tesaloničanům modlit?|Stále|52:5:17|neustále;nepřetržitě;pořád;vždy
+3|Jako kdo přijde podle 1. Tesaloničanům Jehovův den?|Jako zloděj|52:5:2|zloděj;zloděj v noci
+3|Co měl Timoteus pít kvůli žaludku?|Trochu vína|54:5:23|víno;vína
+3|Co si Pavel nechal u Karpa v Troadě kromě svitků?|Plášť|55:4:13
+3|Čím je podle 2. Timoteovi inspirováno celé Písmo?|Bohem|55:3:16|bůh;od boha
+3|Ostřejší než jaká dvojsečná zbraň je Boží slovo?|Meč|58:4:12
+3|Koho podle Hebrejcům někteří nevědomky pohostili?|Anděly|58:13:2|andělé;anděl
+3|Do čeho se dívá ten, kdo podle Jakuba slyší slovo, ale nejedná podle něj?|Do zrcadla|59:1:23-24|zrcadlo
+3|Která biblická postava je podle Jakuba příkladem vytrvalosti?|Job|59:5:11
+3|Čí modlitba podle Jakuba způsobila, že nepršelo tři a půl roku?|Elijášova|59:5:17|elijáš
+3|Kolik let je podle 2. Petra u Jehovy jako jeden den?|Tisíc|61:3:8|1000
+3|Kdo podle 3. Jana rád zaujímal přední místo?|Diotrefes|64:1:9|diotrefés
+3|Který muž prorokoval podle Judy o desetitisících Jehovových svatých?|Enoch|65:1:14|henoch
+3|Jak se řecky jmenuje Abaddon ze Zjevení?|Apollyon|66:9:11|apolyon
+3|Odkud vystoupilo ve Zjevení divoké zvíře se sedmi hlavami?|Z moře|66:13:1|moře
+3|Kolik hvězd měl Ježíš ve vidění v pravé ruce?|Sedm|66:1:16|7
+3|Na co troubilo ve Zjevení sedm andělů?|Na trubky|66:8:1-2|trubky;trubka;trumpety
+3|Co měl Jan ve vidění sníst?|Svitek|66:10:9-10|malý svitek;knihu;knížku
+3|Čí svatba je popsána ve Zjevení?|Beránkova|66:19:7|beránek;ježíšova;beránka
+3|Co vytéká ve Zjevení od Božího trůnu?|Řeka vody života|66:22:1-2|řeka;voda života;řeka života
+3|Z čeho byly brány Nového Jeruzaléma?|Z perel|66:21:21|perly;perla
+1|Kdo se k nám podle Jakuba přiblíží, když se přiblížíme my k němu?|Bůh|59:4:8|jehova
+2|Co máme podle 1. Petra hodit na Boha, protože se o nás stará?|Starosti|60:5:7|své starosti;úzkosti;všechny své starosti
+1|Čí moci podléhá podle 1. Jana celý svět?|Satanově|62:5:19|satan;ďáblově;ďábel;toho ničemného;ničema
+1|Co je podle Římanům dar, který dává Bůh?|Věčný život|45:6:23|život;život věčný
+1|Kdo je podle 1. Timoteovi jediný prostředník mezi Bohem a lidmi?|Ježíš|54:2:5|kristus;ježíš kristus
+2|Kdo je podle Kolosanům prvorozený ze všeho stvoření?|Ježíš|51:1:15|kristus;boží syn;ježíš kristus
+1|Co podle Pavla čeká spravedlivé i nespravedlivé?|Vzkříšení|44:24:15|budou vzkříšeni
+1|Kdo podle Hebrejcům postavil všechno, když každý dům někdo postavil?|Bůh|58:3:4|jehova
+1|Co už podle Zjevení nebude spolu se smutkem, křikem a bolestí?|Smrt|66:21:4|umírání

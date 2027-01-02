@@ -117,3 +117,101 @@
 3|Hvor mange eldste så Johannes rundt Guds trone?|Tjuefire|66:4:4|24;fireogtyve;tjue fire
 3|Hvor mange porter har det symbolske nye Jerusalem?|Tolv|66:21:12|12
 2|Hvor mange hoder hadde den store dragen i Åpenbaringen?|Sju|66:12:3|7;syv
+1|Hva skjulte Jesus da han ble løftet opp til himmelen?|En sky|44:1:9|sky;skyen
+3|Hva sa noen om disiplene som talte på forskjellige språk på pinsedagen?|At de var fulle|44:2:13-15|de var fulle;fulle;beruset
+3|Ved hvilken tempelport satt den lamme tiggeren?|Den vakre|44:3:2|vakre porten;den vakre porten;vakker
+3|Hvilken mann fikk tilnavnet Barnabas av apostlene?|Josef|44:4:36
+3|Hva av Peter håpet man skulle falle på de syke som ble båret ut på gatene?|Skyggen|44:5:15|skygge;skyggen hans
+3|Hvem må vi ifølge apostlene adlyde mer enn mennesker?|Gud|44:5:29
+3|Hva ble gjort med apostlene før Sanhedrinet lot dem gå?|De ble pisket|44:5:40|pisket;de ble slått;slått
+3|Ansiktet til Stefanus lignet ansiktet til hvem, da Sanhedrinet så på ham?|En engel|44:6:15|engel;et engleansikt
+3|Hvem så Stefanus stå ved Guds høyre hånd?|Jesus|44:7:55-56|menneskesønnen;kristus
+3|Hvilken dronning tjente den etiopiske hoffmannen?|Kandake|44:8:27
+3|Hvor mange dager var Saulus blind etter synet på veien?|Tre|44:9:9|3
+3|Hvilken lam mann helbredet Peter i Lydda?|Æneas|44:9:33-34|aeneas;eneas
+3|Hva viste enkene Peter etter at Tabita var død?|Klær|44:9:39|kapper;kjortler;klærne hun hadde laget
+3|Hva var dyrene i da Peter så dem i et syn?|En linduk|44:10:11-12|linduk;duk;stor duk;laken;et lerret
+3|Under hvilken keiser kom hungersnøden som Agabus forutsa?|Claudius|44:11:28|klaudius
+3|Hva ble Herodes Agrippa spist opp av fordi han ikke ga Gud æren?|Mark|44:12:21-23|markene;ormer
+3|Hvilket annet navn hadde trollmannen Elymas?|Bar-Jesus|44:13:6|barjesus;bar jesus
+3|I hvilken by ble Paulus steinet, men overlevde?|I Lystra|44:14:19|lystra
+3|Hvilke dyr ville Zevs-presten ofre til Paulus og Barnabas?|Okser|44:14:13|okse;stuter
+3|Hvem var årsaken til at Paulus og Barnabas ble uenige?|Markus|44:15:37-39|johannes markus
+3|Hvem foreslo på møtet i Jerusalem at de skulle skrive til de ikke-jødiske kristne?|Jakob|44:15:13-20
+2|Hva skal kristne avholde seg fra, i tillegg til avguder og umoral? Det står for livet.|Blod|44:15:28-29
+3|I hvilken by traff Paulus Lydia, som solgte purpur?|Filippi|44:16:12-14
+3|Hvem ville ta sitt liv etter et jordskjelv i Filippi, men ble døpt?|Fangevokteren|44:16:27-33|fangevokter;en fangevokter
+3|Hvordan tjente slavejenta i Filippi penger for herrene sine før Paulus drev ut en demon?|Ved å spå|44:16:16-18|spådom;spå;spådommer;hun spådde
+3|Hva het en kvinne i Aten som ble troende?|Damaris|44:17:34
+3|Hvilken synagogeforstander i Korint ble troende?|Krispus|44:18:8|crispus
+3|Hvilken synagogeforstander ble slått foran dommersetet i Korint?|Sostenes|44:18:17|sosthenes
+3|I hvilken by ble Paulus i ett år og seks måneder?|Korint|44:18:11
+3|I hvem sin skole holdt Paulus foredrag i Efesos?|Tyrannus’|44:19:9|tyrannus
+3|Hvor slepte folkemengden i Efesos reisefølget til Paulus?|Til teatret|44:19:29|teatret;teater;amfiteatret
+3|I hvilken by falt Eutykus ut av vinduet?|I Troas|44:20:7-9|troas
+3|Hva er det større lykke ved enn å få, ifølge Jesus?|Å gi|44:20:35|gi;i å gi
+3|Fra hvilken by ba Paulus de eldste komme til Milet?|Efesos|44:20:17|fra efesos
+3|Hvor mange døtre som profeterte, hadde evangelisten Filip?|Fire|44:21:8-9|4
+3|Hva bandt profeten Agabus hendene og føttene sine med?|Beltet til Paulus|44:21:10-11|belte;beltet;paulus’ belte
+3|Hvilket språk talte Paulus til folkemengden i Jerusalem på?|Hebraisk|44:21:40
+2|Hvem hadde vært læreren til apostelen Paulus?|Gamaliel|44:22:3
+3|Hvilken øversteprest ga befaling om å slå Paulus på munnen?|Ananias|44:23:2
+3|Hva het den romerske kommandanten som sendte Paulus til landshøvding Feliks?|Claudius Lysias|44:23:26|lysias;klaudius lysias
+3|Hva het den jødiske kona til landshøvding Feliks?|Drusilla|44:24:24
+3|Hvem etterfulgte Feliks som landshøvding?|Festus|44:24:27|porkius festus
+3|Hvilken kvinne kom til Cæsarea sammen med kong Agrippa?|Berenike|44:25:13|bernike
+3|Hvor mange var det om bord på skipet som Paulus led skibbrudd med?|Tohundreogsyttiseks|44:27:37|276;to hundre og syttiseks
+3|Hva sa maltesiske øyboere at Paulus var, da han overlevde slangebittet?|En gud|44:28:6|gud
+3|Hvor mange år bodde Paulus i et leid hus i Roma?|To|44:28:30|2
+3|Hva kom inn i verden gjennom synden, som kom ved ett menneske?|Døden|45:5:12|død
+1|Hvem sitt navn må vi ifølge Romerne påkalle for å bli frelst?|Jehovas|45:10:13|jehova;guds
+3|Hvilket tre blir det podet inn grener på i Romerne kapittel 11?|Oliventreet|45:11:17|oliventre;oljetreet;oljetre;et oliventre
+3|Hva skal vi ifølge Romerne gjøre hvis fienden vår er sulten?|Gi ham mat|45:12:20|gi ham noe å spise;mat
+3|Hvem skrev ned brevet fra Paulus til romerne?|Tertius|45:16:22
+2|Hva ødelegger dårlig omgang, ifølge 1. Korinter?|Gode vaner|46:15:33|vaner;nyttige vaner;god moral
+3|Hvilken fiende skal ifølge 1. Korinter gjøres til intet som den siste?|Døden|46:15:26|død
+3|Paulus plantet. Hvem vannet, ifølge 1. Korinter?|Apollos|46:3:6
+3|Hvem er hodet for Kristus ifølge 1. Korinter?|Gud|46:11:3|jehova
+3|Hva skaper Satan seg om til ifølge Paulus?|En lysets engel|47:11:14|lysets engel;engel
+3|Hva kalte Paulus problemet som stadig plaget ham?|En torn i kjødet|47:12:7|torn;torn i kjødet;en torn i kroppen
+3|Hvor mange ganger hadde Paulus lidd skibbrudd ifølge 2. Korinter?|Tre ganger|47:11:25|tre;3
+3|Hvem besøkte Paulus i Jerusalem etter tre år?|Kefas|48:1:18|peter
+2|Hva skal et menneske høste ifølge Galaterne?|Det det sår|48:6:7|det han sår;det man sår;det vi sår;som han sår
+2|Hvem skal ektemenn ifølge Efeserne elske slik Kristus elsket menigheten?|Konene sine|49:5:25|konen;konene;sin kone;koner
+1|Hvem skal barn være lydige mot ifølge Efeserne?|Foreldrene|49:6:1|foreldrene sine;foreldre;mamma og pappa
+3|Hva skal vi ifølge Efeserne ha som belte om livet?|Sannheten|49:6:14|sannhet;sannhetens belte
+3|Hva må ifølge Efeserne ikke skje mens vi fortsatt er sinte?|At solen går ned|49:4:26|solnedgang;solen går ned;solen må ikke gå ned
+3|Hvilken utsending fra Filippi hjalp Paulus og var nær ved å dø?|Epafroditus|50:2:25-30
+3|Hvilken søster i Filippi ble oppfordret til å være enig med Evodia?|Syntyke|50:4:2
+3|Hva skal ifølge Filipperne vokte hjertene våre?|Guds fred|50:4:6-7|fred;freden fra gud
+3|I hvilken annen menighet skulle brevet til kolosserne leses opp?|I Laodikea|51:4:16|laodikea
+2|Hvor ofte skal vi be ifølge 1. Tessaloniker?|Stadig|52:5:17|hele tiden;alltid;konstant;uavbrutt
+3|Som hva kommer Jehovas dag ifølge 1. Tessaloniker?|Som en tyv|52:5:2|tyv;tyv om natten;en tyv om natten
+3|Hva skulle Timoteus drikke på grunn av magen?|Litt vin|54:5:23|vin
+3|Hva hadde Paulus lagt igjen hos Karpus i Troas i tillegg til bokrullene?|Kappen|55:4:13|kappe;kappen sin
+3|Hvem er hele Skriften inspirert av ifølge 2. Timoteus?|Gud|55:3:16|av gud
+3|Guds ord er skarpere enn hvilket tveegget våpen?|Sverd|58:4:12
+3|Hvem hadde noen som gjester uten å vite det, ifølge Hebreerne?|Engler|58:13:2|engel
+3|Den som ifølge Jakob hører, men ikke handler, ligner en mann som ser i hva?|Et speil|59:1:23-24|speil;speilet
+3|Hvem nevner Jakob som et eksempel på utholdenhet?|Job|59:5:11
+3|Hvem sin bønn førte ifølge Jakob til at det ikke regnet på tre og et halvt år?|Elias|59:5:17|elia
+3|Hvor mange år er for Jehova som én dag ifølge 2. Peter?|Tusen|61:3:8|1000;ett tusen
+3|Hvem ville gjerne være den fremste, ifølge 3. Johannes?|Diotrefes|64:1:9
+3|Hvem profeterte om Jehovas hellige titusener ifølge Judas?|Enok|65:1:14|henok
+3|Hva er det greske navnet på Abaddon i Åpenbaringen?|Apollyon|66:9:11|apolyon
+3|Hvor kom villdyret med sju hoder i Åpenbaringen opp fra?|Havet|66:13:1|hav;fra havet;opp av havet
+3|Hvor mange stjerner hadde Jesus i høyre hånd i Johannes’ syn?|Sju|66:1:16|7;syv
+3|Hva fikk de sju englene i Åpenbaringen som de skulle blåse i?|Trompeter|66:8:1-2|trompet;sju trompeter;basuner
+3|Hva fikk Johannes beskjed om å spise i et syn?|En bokrull|66:10:9-10|bokrull;liten bokrull;bok
+3|Hvem sitt bryllup blir beskrevet i Åpenbaringen?|Lammets|66:19:7|lammet;jesu
+3|Hva renner ut fra Guds trone i Åpenbaringen?|En elv med livets vann|66:22:1-2|elv;livets elv;livets vann;en elv
+3|Hva var portene i Det nye Jerusalem laget av?|Perler|66:21:21|perle;av perler
+1|Hvem vil nærme seg oss hvis vi nærmer oss ham, ifølge Jakob?|Gud|59:4:8|jehova
+2|Hva skal vi kaste på Gud fordi han har omsorg for oss, ifølge 1. Peter?|Bekymringene|60:5:7|bekymringer;bekymring;bekymringene våre
+1|Hvem sin makt er hele verden i, ifølge 1. Johannes?|Den onde|62:5:19|satan;djevelen;satans;den ondes
+1|Hvilken gave gir Gud ifølge Romerne?|Evig liv|45:6:23|liv;evig liv ved kristus
+1|Hvem er den eneste mellommannen mellom Gud og mennesker, ifølge 1. Timoteus?|Jesus|54:2:5|kristus;jesus kristus;kristus jesus
+2|Hvem er den førstefødte av alt det skapte, ifølge Kolosserne?|Jesus|51:1:15|kristus;jesus kristus;guds sønn
+1|Hva skal både rettferdige og urettferdige få oppleve ifølge Paulus?|En oppstandelse|44:24:15|oppstandelse;oppstandelsen
+1|Hvert hus er bygd av noen. Hvem har ifølge Hebreerne bygd alt?|Gud|58:3:4|jehova
+1|Hva skal det ikke lenger være, i tillegg til sorg, skrik og smerte, ifølge Åpenbaringen?|Død|66:21:4|døden

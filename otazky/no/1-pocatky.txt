@@ -119,3 +119,80 @@
 2|Hvor mange døtre hadde Job?|Tre|18:1:2|3
 3|Hva het den av Jobs venner som var sjuhitt?|Bildad|18:2:11|sjuhitten bildad
 3|Hva het den av Jobs venner som var na’amatitt?|Sofar|18:2:11|zofar
+1|Hvor mange dager skapte Gud før han begynte å hvile?|Seks|2:20:11|6
+1|Hva kalte Gud vannet som samlet seg på ett sted?|Hav|1:1:10|havet
+1|Hvem ga navn til alle dyrene?|Adam|1:2:19-20|mannen;det første mennesket
+2|Hva skal ifølge 1. Mosebok en mann og hans kone bli?|Ett kjød|1:2:24|én kropp;en kropp;ett
+2|Hva skulle vokse opp for Adam på jorden som Gud forbannet?|Torner og tistler|1:3:18|torner;tistler
+3|Hvor mange år levde Adam?|Ni hundre og tretti|1:5:5|930
+1|Hvilket flammende våpen voktet veien til livets tre?|Sverd|1:3:24|et sverd
+2|Hva var Kains yrke?|Jorddyrker|1:4:2|jordbruk;dyrket jorden;jordbruker;bonde;dyrke jorden
+3|Hva het Tubal-Kains mor?|Silla|1:4:22|sila
+2|Hvem ble født da Guds sønner tok seg menneskedøtre før vannflommen?|Kjemper|1:6:4|kjempene;nefilim;nefilimene
+2|Hva skulle Noah stryke på arken både innvendig og utvendig?|Tjære|1:6:14|bek
+1|Hvor mange sønner hadde Noah?|Tre|1:6:10|3
+1|Hva het Noahs sønn som var bror til Sem og Kam?|Jafet|1:5:32
+1|Hvem lukket døren til arken etter Noah?|Jehova|1:7:16|gud
+2|Hvor gammel var Noah da vannflommen kom?|Seks hundre|1:7:6|600
+3|I hvor mange dager dekket vannmassene jorden?|Hundre og femti|1:7:24|150
+2|Hva brukte de som bygde Babels tårn, i stedet for stein?|Teglstein|1:11:3|murstein;tegl
+3|Hvilken sønn av Kam forbannet Noah?|Kanaan|1:9:25
+3|Hva het den sønnen til Eber som levde da jorden ble delt?|Peleg|1:10:25
+3|Hva het Lots far, som døde i Ur?|Haran|1:11:28
+3|Hva het Abrahams bror, som var bestefaren til Rebekka?|Nakor|1:24:15|nahor
+3|Hvor gammel var Abram da han dro fra Karan?|Syttifem|1:12:4|75
+2|Hvem skulle Sarai si at hun var, i Egypt?|Abrams søster|1:12:13|søster;søsteren hans;abrahams søster
+2|Hvem sine gjetere kranglet med Abrams gjetere?|Lots|1:13:7|lot;lots gjetere
+3|Hvor mange menn tok Abram med seg for å redde Lot?|Tre hundre og atten|1:14:14|318
+3|Hvor gammel var Abram da han fikk Ismael?|Åttiseks|1:16:16|86
+2|Hvor gammel skulle Sara være når hun fødte Isak?|Nitti|1:17:17|90
+2|Hva var tegnet på pakten mellom Gud og Abraham?|Omskjæring|1:17:10-11|omskjærelse;omskjæringen
+1|Hvor mange engler kom til Lot i Sodoma?|To|1:19:1|2
+2|Hva ble mennene foran døren til Lots hus i Sodoma slått med?|Blindhet|1:19:11|ble blinde;blinde
+3|Hvilket folk stammer fra sønnen til Lots yngste datter?|Ammonittene|1:19:38|ammonitter;ammon
+3|Hvilket folk stammer fra sønnen til Lots eldste datter?|Moabittene|1:19:37|moabitter;moab
+3|Hvilken konge i Gerar sendte bud etter Sara?|Abimelek|1:20:2
+2|Hva fikk Hagar se i ødemarken da sønnen hennes holdt på å dø av tørst?|En brønn|1:21:19|brønn;en vannkilde
+3|Hva ble Ismael da han vokste opp i ødemarken?|Bueskytter|1:21:20|en bueskytter
+3|Hva het stedet der Abraham sverget en ed til Abimelek på grunn av en brønn?|Beer-Sjeba|1:21:31-32|beersjeba;beer sjeba;beer-seba;beerseba
+1|Hva bar Isak da han gikk med faren sin til fjellet i Moria?|Ved|1:22:6|veden
+2|Hva satt væren som Abraham ofret, fast i?|Et kratt|1:22:13|kratt;krattet;buskas;busk
+3|Hvor mange sekel sølv betalte Abraham for marken med hulen?|Fire hundre|1:23:16|400
+3|Hvor mange år levde Sara?|Hundre og tjuesju|1:23:1|127;hundre og tjuesyv
+3|Hvor mange kameler hadde Abrahams tjener med seg da han skulle finne en kone til Isak?|Ti|1:24:10|10
+3|Hvor gammel var Isak da han giftet seg med Rebekka?|Førti|1:25:20|40
+2|Hvilken del av Esaus kropp holdt Jakob i da han ble født?|Hælen|1:25:26|hæl
+2|Hva var Esau dyktig til, mens Jakob bodde i telt?|Å jakte|1:25:27|jakt;jakte;jeger
+2|Hva hadde Jakob på hendene for at faren skulle tro at han var Esau?|Geiteskinn|1:27:16|skinn;skinn av geitekje;kjeskinn;skinnet av geitekjeene
+1|Hva la Jakob under hodet da han sov i Betel?|En stein|1:28:11|stein
+3|Hvor mange ganger forandret Laban på lønnen til Jakob?|Ti ganger|1:31:7|10 ganger;10;ti
+3|Hvor gjemte Rakel husgudene da Laban lette etter dem?|I kamelens salkurv|1:31:34|salkurv;kamelsal;kamelsalen;salen;i salen;damesalkurv
+1|Hva kalte Rakel sin første sønn?|Josef|1:30:23-24
+3|Hvilke planter fra marken ville Rakel ha fra Leas sønn?|Alruner|1:30:14-15|alrune;alruneplanter;mandragora
+3|Hva het Rebekkas amme, som ble begravd under et stort tre ved Betel?|Debora|1:35:8
+3|Hva kalte Rakel sin andre sønn da hun lå for døden?|Ben-Oni|1:35:18|benoni;ben oni
+1|Hvem av brødrene ville redde Josef og bringe ham tilbake til faren?|Ruben|1:37:21-22
+2|Hva var det i brønnen som Josef ble kastet ned i av brødrene sine?|Ingenting|1:37:24|den var tom;tom;ikke noe vann;intet
+3|Hvor gammel var Josef da han gjette sauer og fortalte faren om det brødrene gjorde?|Sytten|1:37:2|17
+1|Hva hadde Potifars kone igjen i hånden da Josef flyktet fra henne?|Kappen hans|1:39:12|kappe;kappen;kledning;kledningen;klær
+3|Hvor mange kurver med hvitt brød hadde bakeren på hodet i drømmen sin?|Tre|1:40:16|3
+2|Hva tok farao av hånden sin og ga til Josef?|Signetringen|1:41:42|signetring;ring;ringen
+1|Hvor mange år med overflod forutsa Josef at Egypt skulle få?|Sju|1:41:29|7;syv
+2|Hvor mange av Josefs brødre dro til Egypt første gang for å kjøpe korn?|Ti|1:42:3|10
+2|Hva beskyldte Josef brødrene for å være da de ikke kjente ham igjen i Egypt?|Spioner|1:42:9|spion;speidere
+3|Hvem tilbød seg å være Josefs slave i stedet for Benjamin?|Juda|1:44:18-33
+3|Hvor mange personer i Jakobs husstand kom til Egypt?|Sytti|1:46:27|70
+3|Hvor mange år levde Jakob?|Hundre og førtisju|1:47:28|147;hundre og førtisyv
+3|Hvilken sønn sammenlignet Jakob med en slange ved veien?|Dan|1:49:17
+3|Hvilken sønn sammenlignet Jakob med en slank hind?|Naftali|1:49:21
+3|Hvilken sønn sammenlignet Jakob med et kraftig esel?|Jissakar|1:49:14|isakar;jissakkar;issakar
+3|Hvilken sønn sa Jakob skulle bo ved havet?|Sebulon|1:49:13
+2|Hvilken sønn sammenlignet Jakob med et frukttre ved en kilde?|Josef|1:49:22
+2|Hvor mange sauer hadde Job før Satan begynte å sette ham på prøve?|Sju tusen|18:1:3|7000;syv tusen
+1|Hva slo Satan Job med fra hode til fot?|Byller|18:2:7|smertefulle byller;verkebyller
+3|Hva skrapte Job seg med da han satt i asken?|Et potteskår|18:2:8|potteskår;leirskår
+3|Hvor mange dager satt Jobs venner på bakken uten å si noe?|Sju|18:2:13|7;syv
+1|Hvem sa til Job at han skulle forbanne Gud og dø?|Hans kone|18:2:9|kona;kone;kona hans;jobs kone
+3|Hvor mange år levde Job etter at prøven var over?|Hundre og førti|18:42:16|140
+3|Hva het den første av de tre døtrene Job fikk etter prøven?|Jemima|18:42:14
+3|Hvem stjal kamelene til Job?|Kaldeerne|18:1:17|kaldeere

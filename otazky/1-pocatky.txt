@@ -122,3 +122,80 @@
 2|Kolik bylo Jobových dcer?|Tři|18:1:2|3
 3|Jak se jmenoval Jobův společník z rodu Šuacha?|Bildad|18:2:11|bildad šušský;bildad suchejský
 3|Jak se jmenoval Jobův společník, který byl Naamaťan?|Cofar|18:2:11|sofar;zofar
+1|Kolik dní Bůh tvořil, než začal odpočívat?|Šest|2:20:11|6
+1|Jak Bůh nazval vody, které se shromáždily na jedno místo?|Moře|1:1:10
+1|Kdo dal jména všem zvířatům?|Adam|1:2:19-20|člověk;první člověk
+2|Čím se podle 1. Mojžíšovy stanou muž a jeho manželka?|Jedním tělem|1:2:24|jedno tělo
+2|Co mělo Adamovi růst na půdě, kterou Bůh proklel?|Trní a bodláčí|1:3:18|trny a bodláky;trní;bodláčí
+3|Kolika let se dožil Adam?|Devět set třicet|1:5:5|930
+1|Jaká zbraň s plamennou čepelí střežila cestu ke stromu života?|Meč|1:3:24
+2|Čím se živil Kain?|Obdělával půdu|1:4:2|zemědělec;rolník;obdělávání půdy
+3|Jak se jmenovala matka Tubal-kajina?|Cilla|1:4:22|cila
+2|Kdo se narodil, když si Boží synové před potopou vzali lidské dcery?|Obři|1:6:4|obr;nefilim;nefilimové;silní muži
+2|Jakou látkou měl Noe potřít archu zevnitř i zvenčí?|Dehet|1:6:14|dehtem;smůla;smolou
+1|Kolik synů měl Noe?|Tři|1:6:10|3
+1|Jak se jmenoval Noemův syn, bratr Sema a Chama?|Jafet|1:5:32|jafeth;jáfet
+1|Kdo zavřel za Noemem dveře archy?|Jehova|1:7:16|bůh
+2|Kolik let bylo Noemovi, když přišla potopa?|Šest set|1:7:6|600
+3|Kolik dní pokrývaly vody potopy celou zemi?|Sto padesát|1:7:24|150
+2|Co používali stavitelé babylonské věže místo kamene?|Cihly|1:11:3|cihla
+3|Kterého Chamova syna Noe proklel?|Kanaán|1:9:25|kanaána
+3|Jak se jmenoval Eberův syn, za jehož života byla země rozdělena?|Peleg|1:10:25
+3|Jak se jmenoval Lotův otec, který zemřel v Uru?|Charan|1:11:28|haran;háran;cháran
+3|Jak se jmenoval Abrahamův bratr, dědeček Rebeky?|Nachor|1:24:15|náchor;nahor
+3|Kolik let bylo Abramovi, když odešel z Charanu?|Sedmdesát pět|1:12:4|75
+2|Za koho se měla Sarai vydávat v Egyptě?|Za Abramovu sestru|1:12:13|za sestru;sestra;abramova sestra;abrahamova sestra
+2|S čími pastýři se hádali pastýři Abrama?|S Lotovými|1:13:7|lotovými;lotovi;lot;lota
+3|S kolika muži se Abram vydal zachránit zajatého Lota?|Tři sta osmnáct|1:14:14|318
+3|Kolik let bylo Abramovi, když se mu narodil Išmael?|Osmdesát šest|1:16:16|86
+2|Kolik let mělo být Sáře, když porodí Izáka?|Devadesát|1:17:17|90
+2|Co bylo znamením smlouvy mezi Bohem a Abrahamem?|Obřízka|1:17:10-11|obřezání
+1|Kolik andělů přišlo za Lotem do Sodomy?|Dva|1:19:1|2;dva andělé
+2|Čím byli v Sodomě zasaženi muži před dveřmi Lotova domu?|Slepotou|1:19:11|slepota;oslepli;oslepnutí
+3|Který národ pochází od syna mladší Lotovy dcery?|Ammonité|1:19:38|amonité;amonitci;ammonitci
+3|Který národ pochází od syna starší Lotovy dcery?|Moabci|1:19:37|moabité;moab
+3|Který král Geraru si dal přivést Sáru?|Abimelek|1:20:2|abimelech
+2|Co uviděla Hagar v pustině, když její syn umíral žízní?|Studnu|1:21:19|studna;studnu s vodou;studnice
+3|Čím se stal Išmael, když vyrostl v pustině?|Lukostřelcem|1:21:20|lukostřelec;lučištník;lučištníkem;střelec
+3|Jak se jmenovalo místo, kde Abraham přísahal Abimelekovi kvůli studni?|Beer-šeba|1:21:31-32|beeršeba;beršeba;beer šeba
+1|Co nesl Izák, když šel s otcem na horu v Morii?|Dřevo|1:22:6|dříví
+2|V čem se zachytil beran, kterého pak Abraham obětoval?|V houští|1:22:13|houští;křoví;v křoví
+3|Kolik šekelů stříbra zaplatil Abraham za pole s jeskyní?|Čtyři sta|1:23:16|400
+3|Kolika let se dožila Sára?|Sto dvacet sedm|1:23:1|127
+3|S kolika velbloudy jel Abrahamův sluha hledat Izákovi manželku?|Deset|1:24:10|s deseti;10
+3|Kolik let bylo Izákovi, když se oženil s Rebekou?|Čtyřicet|1:25:20|40
+2|Kterou část Ezauova těla držel Jákob při narození?|Patu|1:25:26|pata;za patu
+2|V čem byl Ezau zkušený, zatímco Jákob bydlel ve stanech?|V lovu|1:25:27|lov;lovec;lovení;lovectví
+2|Čím měl Jákob zakryté ruce, aby si otec myslel, že je Ezau?|Kůží z kůzlat|1:27:16|kůzlečí kůže;kůže;kožešina;kůzlečí kožky;kožky z kůzlat
+1|Co si dal Jákob pod hlavu, když spal v Betelu?|Kámen|1:28:11
+3|Kolikrát změnil Laban Jákobovi mzdu?|Desetkrát|1:31:7|10x;10;deset
+3|Kde ukryla Ráchel terafim, když je hledal Laban?|V sedle na velblouda|1:31:34|velbloudí sedlo;sedlo;v sedle;ve velbloudím sedle
+1|Jak Ráchel pojmenovala svého prvního syna?|Josef|1:30:23-24
+3|Které rostliny z pole chtěla Ráchel od Leina syna?|Mandragory|1:30:14-15|mandragora
+3|Jak se jmenovala Rebečina chůva, kterou pohřbili pod velkým stromem u Betelu?|Debora|1:35:8
+3|Jaké jméno dala umírající Ráchel svému druhému synovi?|Ben-oni|1:35:18|benoni;ben oni
+1|Který z bratrů chtěl Josefa zachránit a vrátit ho otci?|Ruben|1:37:21-22
+2|Co bylo v jámě, do které hodili Josefa jeho bratři?|Nic|1:37:24|byla prázdná;nebyla v ní voda;prázdná;nebylo tam nic
+3|Kolik let bylo Josefovi, když pásl ovce a podával otci zprávy o bratrech?|Sedmnáct|1:37:2|17
+1|Co zůstalo Potifarově manželce v ruce, když od ní Josef utekl?|Oděv|1:39:12|jeho oděv;plášť;šaty;josefův oděv
+3|Kolik košů s bílým chlebem měl ve snu na hlavě pekař?|Tři|1:40:16|3
+2|Co si faraon sundal z ruky a dal Josefovi?|Pečetní prsten|1:41:42|prsten
+1|Kolik let hojnosti předpověděl Josef Egyptu?|Sedm|1:41:29|7
+2|Kolik Josefových bratrů šlo poprvé do Egypta koupit obilí?|Deset|1:42:3|10
+2|Za koho Josef označil své bratry, když ho v Egyptě nepoznali?|Za vyzvědače|1:42:9|vyzvědači;špehové;zvědové;za špehy;špioni;za zvědy
+3|Kdo nabídl, že bude Josefovým otrokem místo Benjamína?|Juda|1:44:18-33
+3|Kolik členů Jákobova domu přišlo do Egypta?|Sedmdesát|1:46:27|70
+3|Kolika let se dožil Jákob?|Sto čtyřicet sedm|1:47:28|147
+3|Kterého syna Jákob přirovnal k hadovi u silnice?|Dan|1:49:17|dana
+3|Kterého syna Jákob přirovnal ke štíhlé lani?|Naftali|1:49:21|neftali;naftaliho;neftaliho
+3|Kterého syna Jákob přirovnal k oslu se silnými kostmi?|Isachar|1:49:14|isachara;issachar
+3|O kterém synovi Jákob řekl, že bude bydlet na mořském pobřeží?|Zebulon|1:49:13|o zebulonovi;zabulon
+2|Kterého syna Jákob přirovnal k plodnému stromu u pramene?|Josef|1:49:22|josefa
+2|Kolik ovcí měl Job, než ho Satan začal zkoušet?|Sedm tisíc|18:1:3|7000
+1|Čím Satan zasáhl Jobovo tělo od hlavy k patě?|Vředy|18:2:7|bolestivé vředy;vředem
+3|Čím se Job škrábal, když seděl v popelu?|Hliněným střepem|18:2:8|střepem;střep;hliněný střep;úlomkem hliněné nádoby
+3|Kolik dní seděli Jobovi společníci na zemi a mlčeli?|Sedm|18:2:13|7
+1|Kdo řekl Jobovi: „Proklej Boha a zemři!“?|Jeho manželka|18:2:9|manželka;jeho žena;jobova manželka;žena
+3|Kolik let ještě žil Job, když jeho zkouška skončila?|Sto čtyřicet|18:42:16|140
+3|Jak se jmenovala první ze tří dcer, které měl Job po zkoušce?|Jemima|18:42:14|jemíma
+3|Kdo ukradl Jobovi velbloudy?|Chaldejci|18:1:17|chaldejské skupiny;kaldejci

@@ -123,3 +123,95 @@
 3|Ako sa volal Rútin prvý manžel?|Machlon|8:4:10|mahlon
 2|Čo zbierala Rút na Boazovom poli?|Klasy|8:2:2-3|klas;obilie;paberky
 3|Aké meno si priala Noemi namiesto svojho mena? Znamená „Horká“.|Mara|8:1:20|
+3|Ako sa volala hebrejská pôrodná baba, ktorá slúžila spolu so Šifrou?|Pua|2:1:15
+1|Kto strážil košík s malým Mojžišom v tŕstí?|Jeho sestra|2:2:4-8|sestra;miriam
+2|Čo si mal Mojžiš vyzuť pri horiacom kríku?|Sandále|2:3:5|topánky
+1|Čím mala oplývať krajina, ktorú Boh sľúbil Izraelitom?|Mliekom a medom|2:3:8|mlieko a med
+1|Na čo sa zmenila palica, ktorú Mojžiš hodil na zem pred Jehovom?|Na hada|2:4:3|had
+2|Kto hovoril k ľudu namiesto Mojžiša?|Áron|2:4:14-16|jeho brat
+3|Čo prestali Egypťania dávať Izraelitom na výrobu tehál?|Slamu|2:5:7|slama
+3|Ako sa volala Áronova manželka?|Elišeba|2:6:23
+1|Koľko rán postihlo Egypt, kým faraón Izraelitov prepustil?|Desať|2:12:29|10
+3|Čo vyhodil Mojžiš do vzduchu, kým sa na ľuďoch objavili vredy?|Sadze|2:9:8-10|sadza;popol
+1|Čo padalo na Egypt pri siedmej rane, keď šľahal oheň?|Krupobitie|2:9:23-24|krúpy;ľadovec
+2|Kto zomrel v egyptských rodinách pri desiatej rane?|Prvorodení|2:12:29|prvorodený;prvorodený syn
+3|Koľko rokov podľa Biblie trval pobyt Izraelitov v cudzine?|Štyristotridsať|2:12:40|430;štyristo tridsať
+2|Aké byliny mali jesť Izraeliti s pesachovým baránkom?|Horké|2:12:8|horké byliny
+1|Kde sa utopilo faraónovo vojsko?|V Červenom mori|2:14:27-28|červené more;v mori;more
+2|Čím Jehova rozdelil more, keď Mojžiš vystrel ruku?|Silným vetrom|2:14:21|vietor;silný vietor;vetrom;východným vetrom
+2|Na akom nástroji hrala Mirjam po prechode cez more?|Na tamburíne|2:15:20|tamburína
+2|Čo sa objavilo v manne, ktorú si niekto nechal do rána?|Červy|2:16:20|červ
+2|V ktorý deň v týždni Izraeliti zbierali dvojnásobok manny?|V šiesty|2:16:22-26|šiesty;šiesty deň
+3|Ako pomenoval Mojžiš oltár, ktorý postavil po víťazstve nad Amálekom?|Jehova-nissi|2:17:15|jehova nissi;jehova nisi
+2|Kto Mojžišovi poradil, aby si vybral pomocníkov na súdenie ľudu?|Jetro|2:18:17-22|jeho svokor;svokor
+1|Koho si máme podľa jedného z Desiatich prikázaní ctiť?|Otca a matku|2:20:12|rodičov;svojho otca a svoju matku
+3|Čím sa prepichovalo ucho otroka, ktorý nechcel odísť od svojho pána?|Šidlom|2:21:6|šidlo
+2|Koľko dní a nocí bol Mojžiš na vrchu Sinaj?|Štyridsať|2:24:18|40
+3|Z akého kovu bola nádrž na umývanie pri svätostánku?|Z medi|2:30:18|meď
+3|Čo bolo vyryté na zlatej doštičke na veľkňazovom turbane?|Jehova je svätý|2:28:36|svätosť patrí jehovovi;svätosť jehovovi
+3|Čo urobil Mojžiš s práškom zo zlatého teľaťa?|Nasypal ho do vody|2:32:20|nasypal ho na vodu;rozsypal ho na vodu;dal ho ľuďom vypiť
+1|Čo urobil Mojžiš s kamennými tabuľami, keď uvidel zlaté teľa?|Rozbil ich|2:32:19|rozbil;roztrieštil ich;hodil ich na zem
+2|Čím si Mojžiš zakrýval žiariacu tvár?|Závojom|2:34:33|závoj;rúškom;rúško
+2|Čo zakrylo stan stretávania, keď bol svätostánok hotový?|Oblak|2:40:34
+2|Ktoré zviera s rozdeleným kopytom nesmeli Izraeliti jesť?|Ošípanú|3:11:7|ošípaná;prasa;sviňa
+3|O koľkých kozloch sa losovalo v Deň zmierenia?|O dvoch|3:16:8-10|dva;dvoch;2
+2|Koho máme podľa Zákona milovať ako seba samého?|Svojho blížneho|3:19:18|blížneho;blížny
+3|Pre koho mali Izraeliti nechávať zvyšky úrody na okraji poľa?|Pre chudobných a cudzincov|3:19:9-10|chudobní;cudzinci;pre chudobných;chudobní a cudzinci
+3|Po koľkých rokoch mala mať zem v Izraeli celý rok odpočinok?|Po šiestich|3:25:3-4|šesť;6
+3|Ako sa volal Léviho syn okrem Geršona a Merariho?|Kehát|4:3:17|kehat
+3|Kto bol podľa Biblie najmiernejší zo všetkých ľudí na zemi?|Mojžiš|4:12:3
+3|Ako sa volal Jozua, kým mu Mojžiš nedal nové meno?|Hošea|4:13:16|hozea
+2|K akému hmyzu sa prirovnali vyzvedači popri obroch v Kanaáne?|Ku kobylkám|4:13:33|kobylky;kobylka
+2|Čo sa stalo so zemou pod Dátanom a Abirámom?|Roztvorila sa|4:16:31-33|otvorila sa;pohltila ich;rozstúpila sa;pukla
+3|Z akého mesta pochádzal Balaam?|Petor|4:22:5
+2|Kto stál v ceste oslici, na ktorej išiel Balaam?|Jehovov anjel|4:22:23|anjel
+3|Čo urobil Balaam s Izraelom namiesto toho, aby ho preklial?|Požehnal mu|4:24:10|požehnal ho;požehnal;žehnal mu
+3|Na koho vložil Mojžiš ruky, aby sa stal jeho nástupcom?|Na Jozuu|4:27:18-20|jozua
+2|Kto má byť milovaný celým srdcom, celou dušou a celou silou?|Jehova|5:6:5|boh
+2|Z čoho okrem chleba žije podľa Mojžiša človek?|Z Jehovových slov|5:8:3|z božieho slova;božie slovo;z každého slova z jehovových úst;jehovove slová
+2|Čo sa za štyridsať rokov v pustatine na Izraelitoch nezodralo?|Odev|5:8:4|oblečenie;šaty;odevy
+3|Na ktorom vrchu mali Izraeliti vysloviť požehnanie?|Gerizim|5:11:29|garizim
+3|Na ktorom vrchu mali Izraeliti vysloviť kliatbu?|Ébal|5:11:29|ebal
+3|Ktorému zvieraťu sa pri mlátení obilia nesmela zaviazať papuľa?|Býkovi|5:25:4|býk
+3|Koľko dní oplakávali Izraeliti Mojžiša?|Tridsať|5:34:8|30
+3|Kto z ľudí vie, kde je Mojžišov hrob?|Nikto|5:34:6|žiadny človek
+2|Ako často mal Jozua čítať knihu Zákona?|Dňom i nocou|6:1:8|vo dne v noci;cez deň i v noci
+2|Ako spustila Raab vyzvedačov z okna?|Po povraze|6:2:15|povraz;na povraze;lano;po lane
+2|Koľko vyzvedačov poslal Jozua do Jericha?|Dvoch|6:2:1|dvaja;2
+2|Kto ako prvý vstúpil do rozvodneného Jordánu?|Kňazi|6:3:13-15|kňaz
+3|Čo prestalo padať, keď Izraeliti jedli úrodu kanaánskej krajiny?|Manna|6:5:12
+1|Čo okrem trúbenia na rohy robili Izraeliti, keď hradby Jericha padli?|Kričali|6:6:20|krik;vojnový pokrik
+3|Ktorý jeruzalemský kráľ zavolal ďalších kráľov proti Gibeonu?|Adoni-cedek|6:10:1-5|adonicedek;adoni cedek
+3|Kde sa schovalo päť kráľov, ktorí utiekli pred Jozuom?|V jaskyni|6:10:16|jaskyňa
+3|Koľko rokov mal Kaleb, keď požiadal o svoje dedičstvo?|Osemdesiatpäť|6:14:10|85
+3|V akom meste postavili Izraeliti v Zasľúbenej krajine stan stretávania?|Šílo|6:18:1|šilo
+1|Komu chcel podľa svojich slov slúžiť Jozua a jeho dom?|Jehovovi|6:24:15|jehova;bohu
+3|Ktorému kráľovi odťali Izraeliti palce?|Adoni-bezekovi|7:1:6|adonibezek;adoni bezek
+3|Ktorý kanaánsky kráľ vládol v Chácore v čase Debory?|Jabín|7:4:2|jabin
+3|Pod akým stromom sedávala prorokyňa Debora?|Pod palmou|7:4:5|palma
+3|Koľko vojnových vozov so železnými kosami mal Sisera?|Deväťsto|7:4:13|900
+2|Čo dala Jael Siserovi napiť?|Mlieko|7:4:19
+3|Čo podľa Deborinej piesne bojovalo z neba proti Siserovi?|Hviezdy|7:5:20
+3|Kde mlátil Gedeon pšenicu, aby ju ukryl pred Madiancami?|V lise na víno|7:6:11|lis;lis na víno;v lise
+3|Koľko mužov zostalo Gedeonovi, kým ich Jehova vyskúšal pri vode?|Desaťtisíc|7:7:3-6|10000;desať tisíc
+3|Ako sa volal madianský kráľ, ktorého Gedeon prenasledoval spolu so Zebachom?|Calmunna|7:8:5|calmuna
+2|Kto mal podľa Gedeona vládnuť Izraelitom namiesto neho?|Jehova|7:8:22-23|boh
+3|Ktorý ker sa chcel v Jótamovom podobenstve stať kráľom stromov?|Tŕnistý ker|7:9:7-15|tŕnie;tŕň
+3|Ktorý sudca z Gileádu mal tridsať synov, ktorí jazdili na osloch?|Jair|7:10:3-4|jáir
+3|Do ktorej krajiny utiekol Jefta pred svojimi bratmi?|Tob|7:11:3|tób
+3|Proti ktorému národu bojoval Jefta?|Proti Ammóncom|7:11:32|ammónci;ammoniti;amónci
+3|Ktorý sudca z Betlehema mal tridsať synov a tridsať dcér?|Ibcan|7:12:8-9
+1|Ako pomenovala Manoachova manželka svojho syna?|Samson|7:13:24
+3|V ktorom meste uvidel Samson filištínsku ženu, ktorú si chcel vziať?|V Timne|7:14:1-2|timna
+2|Čo predložil Samson hosťom na svojej svadbe?|Hádanku|7:14:12-14|hádanka
+3|Koľko líšok pochytal Samson?|Tristo|7:15:4|300
+3|Čo vzal Samson z Gazy a vyniesol na vrch?|Mestskú bránu|7:16:3|brána;bránu;krídla mestskej brány
+3|Od koho dostala Dalila peniaze za Samsonovo tajomstvo?|Od Filištíncov|7:16:5|filištínci;filištínske kniežatá
+2|Čo urobili Filištínci Samsonovi s očami?|Vypichli mu ich|7:16:21|vypichli;vypichli mu oči;oslepili ho;vylúpili mu ich
+2|Prečo odišla Noemi s rodinou z Betlehema do Moábu?|Pre hlad|8:1:1|hlad;hladomor;kvôli hladu;pre hladomor
+3|Ako sa volal Noemin syn, brat Machlóna?|Kiljón|8:1:2|kiljon
+2|Koho Boh sa mal podľa slov Rút stať jej Bohom?|Noemin|8:1:16|noemi;boh noemi;svokrin
+3|Čím mal Boaz podľa Rútinej prosby prikryť ju na mlate?|Cípom plášťa|8:3:7-9|plášť;odev;cíp odevu;plášťom;cíp plášťa
+3|Čo si vyzul Boazov príbuzný na potvrdenie dohody o kúpe?|Sandál|8:4:7-8|topánku;svoj sandál;sandále
+3|Kto bol vnukom Rút a Boaza a otcom Dávida?|Izai|8:4:21-22|jesse;jišai
+1|Čo sa podľa ôsmeho prikázania nesmie robiť?|Kradnúť|2:20:15|kradnutie;nepokradneš;krádež

@@ -76,3 +76,53 @@
 2|Hvilken bok i De hebraiske skrifter inneholder en kjærlighetssang om en sulamittisk jente?|Høysangen|22:1:1|salomos høysang
 2|Hvilket annet språk enn hebraisk ble deler av De hebraiske skrifter skrevet på?|Arameisk|d:1001061203|
 2|Hvilket språk ble evangeliene og brevene til de kristne skrevet på?|Gresk|d:1001061203|
+2|Hva gjør Gud i stand for David foran fiendene, ifølge Salme 23?|Et bord|19:23:5|bord
+2|Hvor mange år lever vi vanligvis ifølge Salme 90, hvis vi ikke er spesielt sterke?|Sytti|19:90:10|70
+2|Hva forteller om Guds herlighet ifølge Salme 19?|Himmelen|19:19:1|himmel
+1|Hvor skal de rettferdige bo for evig ifølge Salme 37?|På jorden|19:37:29|jorden;jorda
+2|Hva ligner den som er glad i Jehovas lov, ifølge Salme 1?|Et tre|19:1:3|tre
+3|Hva kan vi søke tilflukt under hos Gud ifølge Salme 91?|Vingene hans|19:91:4|vinger;vingene
+3|Hva har Gud fjernet så langt fra oss som østen er fra vesten, ifølge Salme 103?|Våre overtredelser|19:103:12|overtredelser;synder;våre synder
+2|Hvem er en arv fra Jehova ifølge Salme 127?|Barn|19:127:3|sønner;barna
+1|Hva teller Gud og kaller ved navn ifølge Salme 147?|Stjernene|19:147:4|stjerner
+1|Hva gjør Gud slutt på over hele jorden ifølge Salme 46?|Kriger|19:46:9|krig;krigene
+2|Hva skal det bli overflod av på jorden ifølge Salme 72?|Korn|19:72:16
+3|Hva skal vi kaste på Jehova ifølge Salme 55?|Byrden|19:55:22|byrde;byrden vår
+2|Hvilke to metaller er avguder laget av ifølge Salme 115?|Sølv og gull|19:115:4|gull og sølv
+1|Hvem viser kjærlighet til enhver tid ifølge Ordspråkene?|En sann venn|20:17:17|venn;sann venn;en venn
+2|En vakker, men uforstandig kvinne er som en gullring i snuten på hvilket dyr?|En gris|20:11:22|gris;svin;et svin
+1|Hvem skal vi vandre sammen med for å bli vise, ifølge Ordspråkene?|De vise|20:13:20|vise;vise mennesker;kloke
+2|Hvilket dyr vender tilbake til sitt eget spy ifølge Ordspråkene?|Hunden|20:26:11|hund;en hund
+3|Hvilket lite dyr kommer seg inn i kongens palass ifølge Ordspråkene?|Gekkoen|20:30:28|gekko;firfisle;øgle
+3|Hvilken frukt av gull blir et ord talt i rett tid sammenlignet med i Ordspråkene?|Epler|20:25:11|gullepler;eple
+2|Hva er Jehovas navn, som den rettferdige løper inn i, ifølge Ordspråkene?|Et sterkt tårn|20:18:10|tårn;sterkt tårn
+2|Hvilket metall skjerper seg selv, slik en mann skjerper sin venn, ifølge Ordspråkene?|Jern|20:27:17
+1|Hva søtt blir vennlige ord sammenlignet med i Ordspråkene?|Honning|20:16:24|vokskake;honningkake
+2|Hvem låner man til når man er god mot den fattige, ifølge Ordspråkene?|Jehova|20:19:17|gud
+1|Hva vet de døde ifølge Forkynneren?|Ingenting|21:9:5|ingen ting;intet
+1|Hvem sine bud skal vi holde ifølge Forkynneren?|Guds|21:12:13|gud;jehovas
+1|Hvor renner alle elvene ifølge Forkynneren?|Til havet|21:1:7|havet;hav;ut i havet
+1|Hvor mange er ifølge Forkynneren bedre enn én?|To|21:4:9|2
+3|Hva skal vi kaste ut på vannet ifølge Forkynneren?|Brødet|21:11:1|brød;brødet vårt
+2|Like sterk som hva er kjærligheten ifølge Høysangen?|Døden|22:8:6|død;som døden
+3|Hvilke dyr ødelegger vingårdene ifølge Høysangen?|Revene|22:2:15|rev;rever
+1|Hvilket evangelium kommer først i Bibelen?|Matteus|d:1001061171
+1|Hvor mange evangelier er det i Bibelen?|Fire|d:1001061171|4
+1|Hvilken bibelbok har navn etter en dronning i Persia?|Ester|17:2:7|esters bok
+2|Hvem har Gud satt til å herske over dyrene ifølge Salme 8?|Mennesket|19:8:4-6|mennesker;menneskene
+2|Hvilken drikk biter til slutt som en slange ifølge Ordspråkene?|Vin|20:23:31-32|rødvin
+3|Hvilken fugls vei over himmelen er for forunderlig for Agur?|Ørnens|20:30:18-19|ørn;en ørn
+3|Hvilket dyr er det mektigste og viker ikke for noen, ifølge Ordspråkene?|Løven|20:30:30|løve
+2|Hva grubler salmisten på hele dagen ifølge Salme 119?|Guds lov|19:119:97|loven;lov;jehovas lov
+1|Hvem er det som hører bønner, ifølge Salme 65?|Gud|19:65:2|jehova
+1|Hva åpner Gud for å gi alt levende det de ønsker, ifølge Salme 145?|Hånden|19:145:16|hånd;hånden sin
+1|Hvem skal snart ikke finnes mer, ifølge Salme 37?|De onde|19:37:10|onde;onde mennesker
+2|Jehova hater den som elsker hva, ifølge Salme 11?|Vold|19:11:5
+2|Hvem er Gud en far for ifølge Salme 68?|Farløse|19:68:5|de farløse;foreldreløse
+2|Hva gjør han som vokter Israel, aldri, ifølge Salme 121?|Sover|19:121:4|han sover aldri;blir søvnig;sove
+2|Ved elvene i hvilken by satt jødene og gråt, ifølge Salme 137?|Babylon|19:137:1
+3|Hva er bedre med kjærlighet enn en gjøokse med hat, ifølge Ordspråkene?|En rett med grønnsaker|20:15:17|grønnsaker;grønnsaksrett
+3|Hvor er det bedre å bo enn i et hus med en trettekjær kone, ifølge Ordspråkene?|I et hjørne på taket|20:21:9|på taket;tak;et hjørne på taket;taket
+3|Hvor mange ganger kan den rettferdige falle og likevel reise seg igjen, ifølge Ordspråkene?|Sju|20:24:16|sju ganger;7;syv;syv ganger
+2|Hva slags lepper avskyr Jehova ifølge Ordspråkene?|Løgnaktige|20:12:22|løgnaktige lepper;løgnens lepper;løgn
+3|De som sår med tårer, skal høste med hva, ifølge Salme 126?|Glede|19:126:5|gledesrop;jubel;med glede;gledesskrik

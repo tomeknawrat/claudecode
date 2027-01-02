@@ -110,3 +110,89 @@
 3|Koľko krídel mal každý seraf v Izaiášovom videní?|Šesť|23:6:2|6
 2|Čím sa seraf dotkol Izaiášových pier?|Žeravý uhlík|23:6:6-7|uhlík;žeravým uhlíkom;uhlíkom;uhlie;žeravý uhoľ
 3|Kam bol podľa Izaiáša vedený ten, kto bol ako ovca a mlčal?|Na zabitie|23:53:7|zabitie;na porážku;porážka;porážku
+2|Kde Jonáš spal, keď na mori prišla búrka?|V podpalubí|32:1:5|podpalubie;dole v lodi;v lodi
+3|Z ktorého prístavu vyplával Jonáš?|Z Joppy|32:1:3|joppa;joppe
+2|Ako námorníci zisťovali, kto spôsobil búrku?|Losovaním|32:1:7|los;lósom;losovali;hádzali lósy
+1|Kam ryba vyvrhla Jonáša?|Na súš|32:2:10|na pevninu;na breh;súš;na zem
+3|Koľko ľudí žilo podľa knihy Jonáš v Ninive?|Vyše stodvadsaťtisíc|32:4:11|120000;stodvadsaťtisíc;viac ako 120000;sto dvadsať tisíc
+3|Koľko rokov sa mali Daniel a jeho priatelia učiť, kým predstúpia pred kráľa?|Tri|27:1:5|3
+3|Z akého kovu bolo brucho a stehná sochy vo sne babylonského kráľa?|Z medi|27:2:32|meď
+3|Čím sa stal kameň, ktorý vo sne rozdrvil sochu?|Veľkým vrchom|27:2:35|vrch;hora;vrchom;veľká hora;veľký vrch
+3|Ako sa volal veliteľ, ktorý mal zabiť babylonských mudrcov?|Arjoch|27:2:14-16|arioch;arjok
+2|Čo nebolo cítiť z troch Židov, ktorí vyšli z ohnivej pece?|Oheň|27:3:27|dym;zápach ohňa;spálenina
+3|Čo bolo vo sne babylonského kráľa vyťaté?|Strom|27:4:10-14|obrovský strom
+3|Z čoho pili hostia na hostine babylonského kráľa Balsazára?|Z chrámových nádob|27:5:2|nádoby z chrámu;z nádob z chrámu;zlaté nádoby;zo zlatých nádob
+3|Koľkým vládcom v kráľovstve mal byť Daniel za výklad písma na stene?|Tretím|27:5:29|tretí;3
+2|Čo položili na otvor levovej jamy, keď do nej hodili Daniela?|Kameň|27:6:17
+3|Koľko dní sa podľa výnosu smelo prosiť len kráľa Dária?|Tridsať|27:6:7|30
+3|Krídla ktorého vtáka malo prvé zviera z Danielovho videnia, podobné levovi?|Orla|27:7:4|orol;orlie
+3|Akému zvieraťu sa podobalo druhé zviera z Danielovho videnia?|Medveďovi|27:7:5|medveď
+3|Koľko rohov malo štvrté zviera z Danielovho videnia?|Desať|27:7:7|10
+3|Koľko týždňov bolo podľa proroctva určených Danielovmu ľudu?|Sedemdesiat|27:9:24|70
+3|Ktorý z popredných kniežat prišiel v knihe Daniel na pomoc anjelovi?|Michael|27:10:13|michal
+3|V ktorom mesiaci židovského kalendára bol dokončený obnovený chrám?|Adar|15:6:15|v adare
+3|Čo robili starci, ktorí videli prvý chrám, keď sa kládol základ druhého?|Plakali|15:3:12-13|hlasno plakali;plač
+3|Ktorý perzský kráľ dal hľadať v archívoch a našiel Kýrov príkaz postaviť chrám?|Dárius|15:6:1-3|dareios
+2|Čo mali stavitelia hradieb v jednej ruke, keď druhou pracovali?|Zbraň|16:4:17|oštep;meč
+3|Ktorý veľkňaz pomáhal stavať Ovčiu bránu za Nehemiáša?|Eljašib|16:3:1|eliašib
+3|Ako sa volal Arab, ktorý sa posmieval Nehemiášovi?|Gešem|16:2:19
+3|Kedy si Nehemiáš prezeral zničené hradby Jeruzalema?|V noci|16:2:13-15|noc
+3|V čom bývali Židia za Nehemiášových dní počas sviatku v siedmom mesiaci?|V chatrčiach|16:8:14-17|chatrče;stánky;v stánkoch;prístrešky;chýše
+3|Brány ktorého mesta dal Nehemiáš zatvárať pre obchodníkov v sabat?|Jeruzalema|16:13:19-22|jeruzalem
+3|Koľko dní ukazoval perzský kráľ Ahasver svoje bohatstvo?|Stoosemdesiat|17:1:3-4|180;sto osemdesiat
+3|Kto sa v perzskom paláci staral o Ester a ďalšie dievčatá?|Hegaj|17:2:8|hegai
+3|Koľko mesiacov trvala starostlivosť o krásu dievčat, kým išli ku kráľovi Ahasverovi?|Dvanásť|17:2:12|12
+2|Čo Ester v paláci nikomu nepovedala?|Že je Židovka|17:2:10|je židovka;svoj pôvod;o svojom pôvode;pôvod
+3|Kto odhalil sprisahanie dvoch úradníkov proti kráľovi Ahasverovi?|Mardochej|17:2:21-23|mordechaj
+3|Ako sa volal lós, ktorý hádzali pred Hámanom?|Púr|17:3:7|pur
+2|Koľko dní sa za Ester postili Židia v Šušane?|Tri|17:4:16|3
+3|Čo čítali kráľovi Ahasverovi, keď v noci nemohol spať?|Knihu historických záznamov|17:6:1-2|kroniku;kronika;historické záznamy;letopisy;záznamy
+2|Kto sa stal druhým po kráľovi Ahasverovi?|Mardochej|17:10:3|mordechaj
+3|Koľko synov mal Háman?|Desať|17:9:10|10;desiatich
+3|Ako sa volal otec proroka Izaiáša?|Amoc|23:1:1|amos;amóc
+2|Ktoré zviera na rozdiel od Izraela pozná podľa Izaiáša svojho majiteľa?|Býk|23:1:3|vôl
+1|Aké biele budú podľa Izaiáša hriechy, ktoré boli šarlátové?|Ako sneh|23:1:18|sneh;ako vlna
+3|Ako sa volal Izaiášov syn, ktorý s ním išiel za kráľom Achazom?|Šear-Jašub|23:7:3|šearjašub;šear jašub
+3|Čo bude podľa Izaiáša na pleciach zasľúbeného syna?|Vláda|23:9:6|kniežacia vláda;vládnutie
+3|Z koho pňa vyrastie podľa Izaiáša výhonok?|Z Izajovho|23:11:1|izaj;izajov;izaiovho;jesseho;jesse
+1|Kto povedie podľa Izaiáša teľa a leva?|Malý chlapec|23:11:6|chlapec;malé dieťa;dieťa;chlapček
+1|Komu sa podľa Izaiáša otvoria oči?|Slepým|23:35:5|slepí;nevidomým
+3|Ako ktoré zviera bude podľa Izaiáša skákať chromý?|Ako jeleň|23:35:6|jeleň
+3|Národy sú podľa Izaiáša ako prach na váhach a ako čo z vedra?|Ako kvapka|23:40:15|kvapka
+3|Ktorého perzského kráľa Izaiáš vopred menoval ako dobyvateľa?|Kýra|23:45:1|kýros;cyrus
+3|K čomu prirovnal Izaiáš dni Božieho ľudu?|K dňom stromu|23:65:21-22|strom;stromu;dni stromu;k stromu
+3|Kto zabil asýrskeho kráľa Sancheriba?|Jeho synovia|23:37:38|synovia;vlastní synovia
+3|Ako sa volal otec proroka Jeremiáša?|Chilkijah|24:1:1|chilkiáš
+3|Čo ukryl Jeremiáš pri Eufrate, takže sa to zničilo?|Ľanový opasok|24:13:1-7|opasok;pás;ľanový pás
+3|Čo Jehova zakázal Jeremiášovi?|Oženiť sa|24:16:2|ženiť sa;manželstvo;mať manželku;mať deti
+3|Ktorý kňaz dal Jeremiáša zbiť a zavrieť do klady?|Pašchur|24:20:1-2
+3|Čo kúpil Jeremiáš od bratranca, hoci Babylončania obliehali mesto?|Pole|24:32:9
+3|Čo dal Ebed-Melech Jeremiášovi pod pazuchy, keď ho vyťahoval z nádrže?|Handry|24:38:11-12|staré handry;kusy látky;látku
+3|Čo priviazal Serajah ku knihe, ktorú hodil do Eufratu?|Kameň|24:51:63-64
+2|Kto na babylonský rozkaz spálil Jehovov chrám v Jeruzaleme?|Nebuzaradán|24:52:12-13|nebuzaradan
+2|Čo je podľa Jeremiáša zradnejšie než čokoľvek iné?|Srdce|24:17:9|ľudské srdce
+3|Na čo mal Ezechiel vyryť mesto Jeruzalem?|Na tehlu|26:4:1-2|tehla
+3|Čo si mal Ezechiel oholiť mečom?|Hlavu a bradu|26:5:1|vlasy a bradu;vlasy;bradu;hlavu
+3|Ktorého boha oplakávali ženy pri bráne Jehovovho domu?|Tammúza|26:8:14|tammuz;tamúz
+3|Čo dával muž v ľanovom odeve ľuďom, ktorí vzdychali nad ohavnosťami?|Znak na čelo|26:9:4|znak;značku na čelo;znamenie na čelo;znamenie
+3|Kto zomrel Ezechielovi, hoci nesmel smútiť?|Jeho manželka|26:24:15-18|manželka;žena;jeho žena
+3|Nad kráľom ktorého mesta mal Ezechiel spievať žalospev?|Týru|26:28:2-12|týr;tyr
+3|Kým ustanovil Jehova Ezechiela pre izraelský dom?|Strážcom|26:33:7|strážca;strážnikom;strážnym
+3|Čo vytekalo vo videní spod prahu chrámu?|Voda|26:47:1-9|rieka;potok
+3|Ako sa volala Gomerina dcéra?|Lo-Ruchama|28:1:6|loruchama;lo ruchama
+3|Čo má Boh podľa Ozeáša radšej než obeť?|Vernú lásku|28:6:6|láska;verná láska;lásku;milosrdenstvo
+3|Aký hmyz spustošil krajinu v knihe Joel?|Kobylky|29:1:4|kobylka;saranče
+3|Aký nástroj na zisťovanie zvislosti videl Amos v Jehovovej ruke?|Olovnicu|30:7:7-8|olovnica
+3|Čo videl Amos v koši?|Letné ovocie|30:8:1-2|ovocie
+3|Po čom bude podľa Ámosa hlad namiesto po chlebe?|Po Jehovových slovách|30:8:11|jehovove slová;božie slovo;po slovách jehovu;po božom slove
+2|Čo máme podľa Micheáša robiť s Bohom skromne?|Chodiť|33:6:8|chodiť s ním;kráčať
+3|Kam podľa Micheáša hodí Boh hriechy svojho ľudu?|Do morských hlbín|33:7:18-19|do mora;more;morské hlbiny;do hlbín mora
+3|Kam dáva podľa Aggea nádenník svoju mzdu?|Do deravého mešca|37:1:6|deravý mešec;deravé vrecko;do deravého vrecka;mešec
+3|Aké oblečenie mal na sebe vo videní veľkňaz Jozua?|Špinavé|38:3:1-4|špinavý odev;špinavé šaty
+3|Kto sedel vo videní v nádobe?|Žena|38:5:7-9
+3|Koľko mužov sa podľa Zachariáša pevne chytí odevu jedného Žida?|Desať|38:8:23|10;desiati
+3|Ktorá hora sa podľa Zachariáša rozdelí na dve časti?|Olivová|38:14:4|olivová hora;olivový vrch
+3|Podľa Malachiáša budú Léviho synovia očistení ako zlato a čo?|Striebro|39:3:3
+3|Aká kniha sa podľa Malachiáša písala pre tých, čo sa boja Jehovu?|Pamätná|39:3:16|pamätná kniha;kniha na pamiatku;kniha pamäti
+1|Čo si podľa Izaiáša ľudia postavia a budú v tom bývať?|Domy|23:65:21|dom
+1|Čo podľa Izaiáša zostáva naveky, hoci tráva uschne a kvet zvädne?|Božie slovo|23:40:8|slovo nášho boha;slovo;jehovovo slovo

@@ -113,3 +113,89 @@
 3|Kolik křídel měl každý seraf v Izajášově vidění?|Šest|23:6:2|6
 2|Čím se seraf dotkl Izajášových rtů?|Žhavý uhel|23:6:6-7|uhlík;žhavým uhlem;žhavý uhlík;uhel;uhlím
 3|Kam byl podle Izajáše veden ten, kdo byl jako beran a mlčel?|Na porážku|23:53:7|porážka;porážku;k porážce;na jatka
+2|Kde Jonáš spal, když přišla na moři bouře?|V podpalubí|32:1:5|podpalubí;dole v lodi;v lodi
+3|Ze kterého přístavu vyplul Jonáš?|Joppe|32:1:3|joppa;z joppe
+2|Jak námořníci zjišťovali, kdo způsobil bouři?|Losováním|32:1:7|los;losem;losovali;házeli losy
+1|Kam ryba vyvrhla Jonáše?|Na pevninu|32:2:10|na souš;na zem;na břeh;pevnina;na suchou zem
+3|Kolik tisíc lidí žilo v Ninive podle knihy Jonáš?|Přes sto dvacet tisíc|32:4:11|120;120000;sto dvacet;sto dvacet tisíc;víc než 120000
+3|Kolik let se měli Daniel a jeho přátelé učit, než předstoupí před krále?|Tři|27:1:5|3
+3|Z jakého kovu bylo břicho a stehna sochy ve snu babylonského krále?|Z mědi|27:2:32|měď
+3|Čím se stal kámen, který ve snu rozdrtil sochu?|Velkou horou|27:2:35|hora;velká hora;horou
+3|Jak se jmenoval velitel, který měl zabít babylonské mudrce?|Arjok|27:2:14-16|arioch;arjoch
+2|Co nebylo cítit na třech Židech, kteří vyšli z ohnivé pece?|Oheň|27:3:27|kouř;zápach ohně;spálenina;ohněm
+3|Co bylo ve snu babylonského krále pokáceno?|Obrovský strom|27:4:10-14|strom
+3|Z čeho pili hosté na hostině babylonského krále Belšacara?|Z chrámových nádob|27:5:2|z nádob z chrámu;nádoby z chrámu;ze zlatých nádob;zlaté nádoby;z chrámových pohárů
+3|Kolikátým vládcem v království měl být Daniel, když vyložil písmo na zdi?|Třetím|27:5:29|třetí;3
+2|Co položili na ústí lví jámy, když do ní hodili Daniela?|Kámen|27:6:17
+3|Kolik dní se podle výnosu směl modlit člověk jen ke králi Dareiovi?|Třicet|27:6:7|30
+3|Křídla kterého ptáka mělo první zvíře z Danielova vidění, které vypadalo jako lev?|Orla|27:7:4|orel;orlí
+3|Jakému zvířeti se podobalo druhé zvíře z Danielova vidění?|Medvědovi|27:7:5|medvěd
+3|Kolik rohů mělo čtvrté zvíře z Danielova vidění?|Deset|27:7:7|10
+3|Kolik týdnů bylo podle proroctví určeno Danielovu lidu?|Sedmdesát|27:9:24|70
+3|Který z předních knížat přišel v Danielově knize na pomoc andělovi?|Michael|27:10:13|michal
+3|Ve kterém měsíci židovského kalendáře byl dokončen obnovený chrám?|Adar|15:6:15|v adaru
+3|Co dělali staří muži, kteří viděli první chrám, když se kladl základ druhého?|Plakali|15:3:12-13|hlasitě plakali;pláč
+3|Který perský král našel v archivech Kýrův příkaz postavit chrám?|Dareios|15:6:1-3|darius;dareius
+2|Co měli stavitelé hradeb v jedné ruce, když druhou pracovali?|Zbraň|16:4:17|oštěp;meč
+3|Který velekněz pomáhal stavět Ovčí bránu za Nehemjáše?|Eljašib|16:3:1|eliašib
+3|Jak se jmenoval Arab, který se posmíval Nehemjášovi?|Gešem|16:2:19
+3|Kdy si Nehemjáš prohlížel zničené hradby Jeruzaléma?|V noci|16:2:13-15|noc
+3|V čem bydleli Židé za Nehemjášových dnů během sedmého měsíce?|V chýších|16:8:14-17|chýše;stánky;ve stáncích;chatrče
+3|Které brány města dal Nehemjáš zavírat kvůli obchodníkům v sabat?|Jeruzalémské|16:13:19-22|jeruzalém;brány jeruzaléma;jeruzaléma
+3|Kolik dní ukazoval perský král Ahasverus své bohatství?|Sto osmdesát|17:1:3-4|180
+3|Kdo v perském paláci pečoval o Ester a další dívky?|Hegai|17:2:8|hegaj
+3|Kolik měsíců trvala péče o krásu dívek, než šly ke králi Ahasverovi?|Dvanáct|17:2:12|12
+2|Co Ester v paláci nikomu neřekla?|Že je Židovka|17:2:10|svůj původ;je židovka;o svém původu;svou národnost;původ
+3|Kdo odhalil spiknutí dvou úředníků proti králi Ahasverovi?|Mordekai|17:2:21-23|mordechaj
+3|Jak se nazýval los, který házeli před Hamanem?|Pur|17:3:7
+2|Kolik dní se za Ester postili Židé v Šušanu?|Tři|17:4:16|3
+3|Co nechal král Ahasverus předčítat, když v noci nemohl spát?|Knihu historických záznamů|17:6:1-2|kroniku;historické záznamy;kronika;kniha záznamů;letopisy;záznamy
+2|Kdo se stal druhým po králi Ahasverovi?|Mordekai|17:10:3|mordechaj
+3|Kolik synů měl Haman?|Deset|17:9:10|10
+3|Jak se jmenoval otec proroka Izajáše?|Amoc|23:1:1|amos
+2|Které zvíře podle Izajáše na rozdíl od Izraele zná svého kupce?|Býk|23:1:3|vůl
+1|Jak bílé mají být podle Izajáše hříchy, které byly šarlatové?|Jako sníh|23:1:18|sníh;jako vlna
+3|Jak se jmenoval Izajášův syn, který s ním šel za králem Achazem?|Šear-jašub|23:7:3|šearjašub;šear jašub
+3|Co bude podle Izajáše na ramenou zaslíbeného syna: „Podivuhodný rádce“?|Vláda|23:9:6|vládnutí;knížecí vláda
+3|Z čího pařezu vyroste podle Izajáše výhonek?|Z Jišaiova|23:11:1|jišai;jišaiův;izaiův;z pařezu jišaie
+1|Kdo povede podle Izajáše tele a lva?|Malý chlapec|23:11:6|chlapec;malé dítě;dítě;chlapeček
+1|Komu se podle Izajáše otevřou oči?|Slepým|23:35:5|slepí;slepému
+3|Jak které zvíře bude podle Izajáše skákat chromý?|Jako jelen|23:35:6|jelen
+3|K čemu jsou podle Izajáše přirovnány národy? K prachu na vahách a k čemu z vědra?|Ke kapce|23:40:15|kapka;kapka z vědra
+3|Kterého perského krále Izajáš předem jmenoval jako dobyvatele?|Kýros|23:45:1|kýra;cyrus;kýrose
+3|K čemu budou podle Izajáše přirovnány dny Božího lidu?|Ke dnům stromu|23:65:21-22|strom;stromy;stromu;ke stromu;dny stromu
+3|Kdo zabil asyrského krále Senacheriba?|Jeho synové|23:37:38|synové;adrammelek a šarecer;vlastní synové
+3|Jak se jmenoval otec proroka Jeremjáše?|Chilkijáš|24:1:1
+3|Co ukryl Jeremjáš u Eufratu, takže se to zničilo?|Lněný pás|24:13:1-7|pás;opasek
+3|Co Jehova zakázal Jeremjášovi?|Oženit se|24:16:2|ženit se;manželství;mít manželku;ženit se a mít děti
+3|Který kněz dal Jeremjáše zbít a zavřít do klády?|Pašchur|24:20:1-2|pašhur
+3|Co koupil Jeremjáš od svého bratrance, přestože Babyloňané obléhali město?|Pole|24:32:9
+3|Co dal Ebed-melek Jeremjášovi pod paže, když ho vytahoval z nádrže?|Hadry|24:38:11-12|staré hadry;kusy látky;roztrhané hadry;látku
+3|Co přivázal Serajáš ke knize, kterou hodil do Eufratu?|Kámen|24:51:63-64
+2|Kdo na babylonský rozkaz spálil Jehovův chrám v Jeruzalémě?|Nebuzaradan|24:52:12-13
+2|Co je podle Jeremjáše zrádnější než cokoli jiného?|Srdce|24:17:9|lidské srdce
+3|Na co měl Ezekiel vyrýt obraz Jeruzaléma?|Na cihlu|26:4:1-2|cihla
+3|Co si měl Ezekiel oholit mečem?|Hlavu a vousy|26:5:1|vlasy a vousy;hlavu;vousy;vlasy
+3|Pro kterého boha plakaly ženy u brány Jehovova domu?|Tammuz|26:8:14|tamuz;pro tammuze
+3|Co dával muž v lněném oděvu lidem, kteří vzdychali nad špatnostmi?|Znamení na čelo|26:9:4|značku na čelo;označoval je;dával jim znamení na čelo;znamení;značka na čele
+3|Kdo zemřel Ezekielovi, ale on nesměl truchlit?|Jeho manželka|26:24:15-18|manželka;žena;jeho žena
+3|Nad králem kterého města měl Ezekiel zazpívat žalozpěv?|Tyru|26:28:2-12|tyr;týr;nad tyrským
+3|Kým ustanovil Jehova Ezekiela pro izraelský dům?|Strážným|26:33:7|strážce;strážný;hlídačem;hlídka;strážcem
+3|Co vytékalo ve vidění zpod prahu chrámu?|Voda|26:47:1-9|řeka;potok
+3|Jak se jmenovala Gomeřina dcera?|Lo-ruchama|28:1:6|loruchama;lo ruchama
+3|Co má Bůh podle Ozeáše raději než oběti?|Věrnou lásku|28:6:6|láska;věrná láska;lásku;milosrdenství
+3|Která hmyzí rána postihla zemi v knize Joel?|Sarančata|29:1:4|kobylky;saranče
+3|Jaký nástroj ke zjištění svislosti viděl Amos v Jehovově ruce?|Olovnici|30:7:7-8|olovnice
+3|Co viděl Amos v koši?|Letní ovoce|30:8:1-2|ovoce
+3|Po čem bude podle Amose hlad místo po chlebu?|Po Jehovových slovech|30:8:11|po slyšení jehovových slov;jehovova slova;boží slovo;po slovech jehovy;po božím slovu
+2|Co máme podle Micheáše dělat s Bohem skromně?|Chodit|33:6:8|chodit s ním;kráčet
+3|Kam podle Micheáše hodí Bůh hříchy svého lidu?|Do hlubin moře|33:7:18-19|do moře;moře;hlubiny moře;do mořských hlubin
+3|Do čeho dává podle Agea nádeník svou mzdu?|Do děravého pytle|37:1:6|do děravého měšce;děravý měšec;děravý pytel;do měšce s dírami;měšec
+3|Jaké oblečení měl na sobě ve vidění velekněz Jozue?|Špinavé|38:3:1-4|špinavý oděv;špinavé šaty;špinavé oblečení
+3|Kdo seděl ve vidění v nádobě na obilí?|Žena|38:5:7-9|jedna žena;zlo
+3|Kolik mužů se podle Zecharjáše pevně chytí roucha jednoho Žida?|Deset|38:8:23|10
+3|Která hora se podle Zecharjáše rozpoltí na dvě části?|Olivová|38:14:4|olivová hora
+3|K tavení jakého kovu přirovnal Malachiáš očišťování synů Leviho? Jako zlato a co?|Stříbro|39:3:3
+3|Jaká kniha se podle Malachiáše psala pro ty, kdo se bojí Jehovy?|Pamětní|39:3:16|pamětní kniha;kniha připomínky;kniha na památku;kniha vzpomínek
+1|Co si podle Izajáše lidé postaví a budou v tom bydlet?|Domy|23:65:21|dům;domky
+1|Co podle Izajáše vydrží navždy, zatímco tráva uschne a květ uvadne?|Boží slovo|23:40:8|slovo našeho boha;slovo;jehovovo slovo;bible

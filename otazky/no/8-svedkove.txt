@@ -298,3 +298,201 @@
 3|I nærheten av hvilken by i Texas døde Charles Russell på et tog?|Pampa|d:1101993007|
 3|I hvilket år vant Minos Kokkinakis i Den europeiske menneskerettighetsdomstol?|1993|d:1102014252|
 3|På hvilken gresk øy bodde Titos Manoussakis, som leide et rom til møter?|Kreta|d:1102014254|
+3|Hvilket musikkinstrument spilte Charles Rohner da «Skapelsens fotodrama» ble vist i Frankrike?|Fiolin|d:1102014246
+3|Hvor mange radiostasjoner drev bibelstudentene i 1926?|Seks|d:1102014246|6
+3|I hva slags kulturbygning i Philadelphia holdt Joseph Rutherford sitt radioforedrag i april 1922?|Operaen|d:1102014246|opera;operahus;metropolitan opera house
+3|Hva het presten som i 1903 utfordret Charles Russell til offentlige debatter?|Eaton|d:1102014246|dr. eaton
+2|Hvilket materiale var lysbildene i «Skapelsens fotodrama» laget av?|Glass|d:1102014246
+3|I hvilket søramerikansk land ble det fra 1961 sendt et ukentlig kvarterlangt bibelsk radioprogram?|Surinam|d:1102014246|suriname
+3|Fra hvilken del av en delt tysk by ble det fram til 1991 sendt bibelske foredrag som også kunne høres i øst?|Vest-Berlin|d:1102014246|vest;vestberlin
+3|Hva ble gruppen av militærnektere som Herbert Senior tilhørte, kalt? Navnet består av en engelsk by og et tall.|Richmond-sekstenen|d:1102014253|richmond sixteen;richmond 16;de seksten fra richmond
+1|Hvilken hilsen nektet Jehovas vitner i Nazi-Tyskland å bruke?|Heil Hitler|d:1102014253|hitlerhilsen
+3|I hvilket søramerikansk land ble de små brødrene Pablo og Hugo Barros utvist fra skolen i 1976?|Argentina|d:1102014253
+3|I hvilket asiatisk land vant familien til Roel og Emily, som ikke ville hilse flagget på skolen, i retten?|Filippinene|d:1102014253
+3|Hvilket europeisk land gav i 2001 amnesti til Ivailo Stefanov, som hadde nektet militærtjeneste?|Bulgaria|d:1102014253
+3|I hvilket mellomamerikansk land opphevet høyesterett forbudet mot Jehovas vitner i juni 1953?|Nicaragua|d:1102014252
+3|I hvilket land ble August Lehmann stilt for retten i 1932, anklaget for å selge bibelsk litteratur uten tillatelse?|Danmark|d:1102014252
+3|Hvilken president i Zaire undertegnet forbudet mot Jehovas vitner i 1986?|Mobutu|d:1102014252|mobutu sese seko
+3|Hvilken statsminister i Québec erklærte i 1940-årene «krig uten nåde» mot Jehovas vitner?|Duplessis|d:1102014252|maurice duplessis
+2|Hvilken lovlærer i Bibelen blir brukt som bilde på dommere som har forsvart Jehovas vitner?|Gamaliel|d:1102014252
+3|Hva slags kjøretøyer brukte nederlandske vitner mot slutten av krigen for å hente mat da de spurte en offiser om veien til Amsterdam?|Sykler|d:1101993022|varesykler;sykkel;transportsykler
+3|Hva tvang 10 000 mennesker til å forlate den japanske øya Izu-Oshima i 1986?|Et vulkanutbrudd|d:1101993022|vulkan;vulkanutbrudd
+2|Hvilken katastrofe rammet Managua i desember 1972, slik at Jehovas vitner raskt sendte hjelp?|Et jordskjelv|d:1101993022|jordskjelv
+3|Til hvilken by i Ukraina kom lastebiler med hjelp fra danske vitner i desember 1991?|Lvov|d:1101993022|lviv
+3|Hvilken tidlig kristen skribent gjengav uttalelsen om de kristne: «Se hvor de elsker hverandre»?|Tertullian|d:1101993022
+3|Hvilket vulkansk materiale brukte vitnene da de bygde Rikets sal i Colfax i California?|Lava|d:1101993023|lavastein
+3|Hvilke insekters leire ble brukt i veggene i Rikets sal i Katima Mulilo i Namibia?|Termitter|d:1101993023|termitt
+3|Hva slags fritidslokale gjorde vitnene i Japan om til stevnehall?|Bowlinghall|d:1101993023|en bowlinghall;bowlingbane;bowling
+3|Hva slags nedlagt fabrikk ble gjort om til stevnehall i Australia?|Tekstilfabrikk|d:1101993023|tekstil;en tekstilfabrikk
+3|Hvor mange kanter har stevnehallen i Hellaby i England?|Åtte|d:1101993023|8;åttekant;åttekantet
+3|Hvordan kom 450 kanadiske vitner seg til Goose Bay i 1985 for å bygge en Rikets sal?|Med fly|d:1101993023|fly
+2|Hvilken øy drog 800 vitner fra Trinidad til i 1985 for å bygge en Rikets sal?|Tobago|d:1101993023
+3|I hva slags verksted holdt de første i Stockholm møtene sine når arbeidsdagen der var over?|Snekkerverksted|d:1101993023|snekker;et snekkerverksted
+3|Hva het det historiske teateret i Jersey City som Jehovas vitner kjøpte?|Stanley|d:1101993023|stanley theater
+3|Hvem kom i september 1942 med forslaget om å opprette en skole for misjonærer?|Nathan Knorr|d:1101993032|knorr;bror knorr
+2|Hvor mange måneder varte kurset for den første Gilead-klassen?|Fem|d:1101993032|5;fem måneder
+3|Hva ble Gilead-skolen kalt i begynnelsen, før ordet «skole» ble brukt i navnet?|College|d:1101993032|bible college
+3|Hva sov Charles Eisenhower og de andre misjonærene på den første natten på Cuba?|På gulvet|d:1101993032|gulv;gulvet
+3|Hva spurte en misjonær på Samoa ved en feil om da han ville spørre hvordan det stod til med mannens kone?|Skjegg|d:1101993032|skjegget
+3|Hvilken frukt måtte en misjonær i Singapore passe på så han ikke forvekslet den med ordet for «hode»?|Kokosnøtt|d:1101993032|kokos
+3|Hva hadde noen mødre i Botswana på barna sine som beskyttelse før de forstod at det var overtro?|Perler|d:1101993032|perlesnorer;perlekjeder;perlekjede
+3|Hvilket yrke hadde Adolf Weber, som tok med seg det gode budskap fra USA til Sveits?|Gartner|d:1101993027
+3|Hvilken publikasjon ble delt ut i over en million eksemplarer i USA og Storbritannia i 1881?|Mat for tenkende kristne|d:1101993027|food for thinking christians;føde for tenkende kristne
+2|Utenfor hvilke bygninger ble bibelstudentenes publikasjoner delt ut flere søndager i 1881?|Kirker|d:1101993027|kirke
+3|I hvilken religiøs organisasjon med militære grader var svensken August Lundborg kaptein?|Frelsesarmeen|d:1101993027
+3|I hvilken italiensk by ble landets første menighet av bibelstudenter opprettet?|Pinerolo|d:1101993027
+2|I hvilken østerriksk by talte Charles Russell på et møte i 1911?|Wien|d:1101993027
+3|Hvilken adelstittel hadde Nikolaus von Tornow, som solgte godsene sine i Russland for sannhetens skyld?|Baron|d:1101993027
+3|Hvor drog ekteparet Herkendell på bryllupsreise i 1911 for å forkynne for tysktalende?|Til Russland|d:1101993027|russland
+3|Hva heter byen, nå hovedstaden i Moldova, som Charles Russell besøkte i 1891?|Kisjinev|d:1101993031|chisinau;kishinev;chisinev
+3|I hvilken by på Jamaica kom det så mange for å høre Charles Russell i 1913 at to saler ble fylt?|Kingston|d:1101993027
+3|Hva hadde Edwin Scott i hånden for å holde hissige hunder unna da han forkynte i Sør-Afrika?|En stokk|d:1101993028|stokk;kjepp
+3|Hvilken etiopisk keiser fikk den ensomme pioneren Krikor Hatzakortzian vitne for?|Haile Selassie|d:1101993028|selassie
+3|Hvor mange viktige resolusjoner vedtok bibelstudentene på stevnene fra 1922 til 1928?|Sju|d:1101993028|7;syv
+3|Hvor arbeidet de tusener av polakker som kom til Frankrike etter første verdenskrig, og som sannheten spredte seg blant?|I gruver|d:1101993028|gruver;gruvene;i gruvene;kullgruver
+3|Hvem i Port Arthur i Canada spredte den forbudte litteraturen mens en bibelstudent satt i fengsel over natten?|Politiet|d:1101993028|politi;politimenn;politifolk
+3|Hva solgte Armando Menazzi fra Córdoba i Argentina for å kunne være pioner?|Bilverkstedet|d:1101993029|bilverksted;verksted
+3|Hvilket kjøretøy utstyrte vitnene i Córdoba med senger for å dra på forkynnelsesturer?|Buss|d:1101993029|en buss;gammel buss
+3|Hva het båten som Frank Dewar og andre pionerer seilte til Singapore med i 1935?|Lightbearer|d:1101993029|light bearer
+3|Til hvilken hovedstad reiste Frank Dewar med tog i 1936 med bare fem dollar i lommen?|Bangkok|d:1101993029
+3|I hvilken skotsk by bar vitnene for første gang plakater for å gjøre kjent foredrag i 1936?|Glasgow|d:1101993029
+3|Hva het familien fra Bad Lippspringe i Tyskland som hadde en sønn, Wilhelm, som ble henrettet for sin tro?|Kusserow|d:1101993029
+3|Hvem i et fengsel i Nederland skaffet Arthur Winkler en bibel?|En fangevokter|d:1101993029|fangevokter;vokter;fengselsbetjent
+3|Mangel på hva drev bibelstudentene fra Brooklyn tilbake til Pittsburgh i 1918?|Kull|d:1101993036
+3|Hvem var ifølge en trykker den eneste som ikke hjalp til med å trykke et spesialnummer av The Golden Age i 1920?|Kokken|d:1101993036|kokk
+3|Hvilken håndverker som laget tabernaklet, tenkte bror Martin på da brødrene skulle begynne å trykke og binde bøker?|Besalel|d:1101993036|oholiab
+3|Til hvilken tysk by flyttet bibelstudentene trykkeriet og Betel-hjemmet i 1923?|Magdeburg|d:1101993036
+3|I hvilken rumensk by hadde Selskapet i 1920-årene et trykkeri for rumensk og ungarsk litteratur?|Cluj|d:1101993036|klausenburg
+3|I hvilken sveitsisk by opprettet brødrene et trykkeri etter første verdenskrig?|Bern|d:1101993036
+3|Hvem var president i selskapet som ble opprettet i 1881, før Charles Russell ble det?|Conley|d:1101993036|william conley;w. h. conley
+2|Hvilken studiebok for nybegynnere fra 1921 hadde et strengeinstrument i tittelen?|Guds harpe|d:1101993036|harpe;the harp of god;harpen
+1|Hvor ofte bør vi lese Bibelen, ifølge skiltet på Jehovas vitners trykkeri i Brooklyn?|Daglig|d:1101993037|hver dag
+3|Hvem laget den moderne engelske bibeloversettelsen med Guds navn som Jehovas vitner utgav i 1972?|Steven Byington|d:1101993037|byington
+3|I hvor mange bind kom De hebraiske skrifter i Ny verden-oversettelsen ut til å begynne med?|Fem|d:1101993037|5
+3|Hva het skonnerten som fra 1948 var et flytende misjonærhjem i Karibia?|Sibia|d:1101993030
+3|Hvor kastet heksedoktoren Paitu i Surinam gudebildene og amulettene sine da han tok imot Bibelens budskap?|I elven|d:1101993030|elven;elv;i elva
+2|Hva lærte tusener av analfabeter på kurs som Jehovas vitner holdt i Mexico og Afrika?|Å lese og skrive|d:1101993030|lese og skrive;lese;å lese
+3|Hvilken sport hadde Akakpo Agbetor, en av de første forkynnerne i Togo, drevet med før?|Boksing|d:1101993030|bokser;boksning
+3|Hva ble William Brown kalt, han som holdt kraftfulle foredrag i Liberia og Nigeria og alltid viste til Skriften?|Bibel-Brown|d:1101993030|bible brown;bibelbrown
+3|I hvilket land ble misjonærene Harold King og Stanley Jones dømt til mange års fengsel?|Kina|d:1101993030
+3|I Dahomey fikk en sekretær i et kloster høre at hun ville dø innen sju dager. Hva ble dyrket der?|Fetisjer|d:1101993030|fetisj;en fetisj
+2|På hvilket stadion i Praha holdt Jehovas vitner et internasjonalt stevne i august 1991?|Strahov|d:1101993031|strahov stadion
+3|Hva begynte å bli revet fire måneder før forbudet mot Jehovas vitner i Øst-Tyskland ble opphevet?|Berlinmuren|d:1101993031|muren;mur
+3|I hvilken kroatisk by var kroater og serbere fredelig samlet på et internasjonalt stevne i 1991?|Zagreb|d:1101993031
+3|Hva heter stadionet i Budapest hvor det ble holdt et internasjonalt stevne i 1991?|Népstadion|d:1101993031|nepstadion
+3|I hvilken estisk by ble et av de første offentlige stevnene i Sovjetunionen holdt i 1991?|Tallinn|d:1101993031
+3|Hvilket dyr trakk vognen til en kolportør som reiste rundt vest i USA i 1890-årene?|En hest|d:1101993035|hest
+3|Utstillingen i Chicago i 1893 gav bibelstudentene billige togbilletter. Hvilken oppdager var den en hyllest til?|Columbus|d:1101993020|christopher columbus;kristoffer columbus
+3|Hva kalte brødrene avslutningen på de første stevnene, da alle tok brød, håndhilste og sang?|Kjærlighetsmåltid|d:1101993020|et kjærlighetsmåltid
+3|Hva leide en bror fra Chicago i 1911 og 1913 så hundrevis kunne reise med Charles Russell til stevner?|Tog|d:1101993020|et tog;hele tog
+3|Hvilken bok kom ut i 1941 på stevnet i St. Louis og hadde navn etter de yngste tilhørerne?|Barn|d:1102014250
+2|Hvilket økenavn, laget av et etternavn, fikk bibelstudentene, selv om de ikke ville bli kalt det?|Russellitter|d:1101993013|russelitter
+2|Hva ble den kristne livsveien kalt i det første århundre?|Veien|d:1101993013|vei;guds vei
+3|I hvilken spansk by ble det bygd en Rikets sal som en avis omtalte under overskriften «Tro flytter fjell»?|Martos|d:1102014258
+2|Hvilken vane har man fra 1973 måttet slutte med for å kunne bli døpt?|Røyking|d:1101993015|å røyke;røyke;bruk av tobakk;tobakk
+2|Hva kalles det å ha flere koner, noe Jehovas vitner ikke godtar selv der det er vanlig?|Polygami|d:1101993015|flerkoneri
+3|Hva ble i 1935 omtalt i Vakttårnet som et «urent ugress»?|Tobakk|d:1102014250
+3|I hvilket land fastslo høyesterett i 2000 at legene ikke skulle ha gitt Misae Takeda blod?|Japan|d:1102014254
+3|Høyesterett i hvilket nordisk land lot Anita Hansen få tilbake omsorgen for datteren Amanda?|Danmark|d:1102014254
+3|Hvilket land prøvde å ilegge Jehovas vitner en enorm skatt på gaver før Den europeiske domstol grep inn?|Frankrike|d:1102014254
+3|Hva het læreboken for den teokratiske tjenesteskolen som kom ut i 1946?|Utrustet til all god gjerning|d:1102014247|equipped for every good work;„equipped for every good work“
+3|Etter innbyggerne i hvilken by i Bibelen fikk studiegruppene navn i 1905?|Berøa|d:1102014255|berea;berøanerne
+3|Hva rettet Charles Russell ’slangen mot, så ilden sluknet’, som en prest sa etter debattene?|Helvete|d:1101993012|mot helvete;helvetesilden
+3|Hva er Bibelens Sjeol og Hades i virkeligheten, ifølge Charles Russell?|Graven|d:1101993012|grav;dødens tilstand
+3|Hva het brosjyren av John Edgar som førte studenten Frederick Franz til sannheten?|Hvor er de døde?|d:1101993012|hvor er de døde;where are the dead
+3|I hvilken kirke hadde Frederick Franz tenkt å bli prest før han lærte sannheten å kjenne?|Den presbyterianske|d:1101993012|presbyteriansk;presbyterianske kirke;presbyterianerne
+1|Hva kalles det når et Jehovas vitne går tilbake til en som viste interesse for Bibelen?|Gjenbesøk|d:1102014255|et gjenbesøk
+1|Hvor mye lønn får de som tjener på Betel, for arbeidet sitt?|Ingen lønn|d:1102012162|ingen;ingenting;ikke noe;null
+1|Hva kalles en som bor og arbeider på et avdelingskontor for Jehovas vitner?|Betelitt|d:1102012162|betelmedarbeider;medlem av betel-familien;betelarbeider
+1|Hvem er ifølge Bibelen hustruens hode?|Mannen|d:1102014953|ektemannen;mannen hennes;hennes mann
+2|Hva er den eneste bibelske grunnen til skilsmisse som gjør at man kan gifte seg på nytt?|Seksuell umoral|d:1102014953|umoral;utroskap;ekteskapsbrudd;hor
+1|Hva må man gjøre i bønn før man kan bli døpt?|Innvie seg til Jehova|d:1102014954|innvie seg;innvielse;innvie seg til gud
+1|Hvilken gledelig begivenhet for en mann og en kvinne kan holdes i Rikets sal hvis de eldste godkjenner det?|Bryllup|d:1102014941|et bryllup;vielse
+1|Hva bruker Jehovas vitner for å vise fram publikasjoner når de står på gater og stasjoner?|En tralle|d:1102014939|tralle;litteraturtralle;stand;stativ;traller;bord
+2|Hva kalles pionerer som bruker færre timer i tjenesten, kanskje bare én måned?|Hjelpepionerer|d:1102012154|hjelpepioner
+2|Hva kalles pionerer som organisasjonen sender til steder der behovet er spesielt stort?|Spesialpionerer|d:1101993021|spesialpioner
+2|Hva kalles de mindre enhetene som en menighet er delt opp i med tanke på forkynnelsen?|Felttjenestegrupper|d:1102014935|tjenestegrupper;felttjenestegruppe;feltgrupper
+2|Hva kalles den eldste som er ordstyrer på de eldstes møter?|Koordinatoren|d:1102014935|koordinator;koordinator for eldsterådet;koordinatoren for eldsterådet
+3|Hvor mange eldste er det i menighetens tjenesteutvalg?|Tre|d:1102014935|3
+3|Hva solgte Joseph Rutherford fra hus til hus for å forsørge seg i studietiden?|Leksika|d:1101993007|leksikon;leksikoner;konversasjonsleksika;oppslagsverk
+3|Hva falt den unge Joseph Rutherford uti da han gikk fra gård til gård som selger og nær mistet livet?|En iskald elv|d:1101993007|elv;elven;bekk;iskald bekk;en elv
+2|Hvilken tittel ble Joseph Rutherford kjent under fordi han av og til vikarierte ved en domstol i Missouri?|Dommer|d:1101993007|dommer rutherford
+3|I hvilken amerikansk delstat ble Joseph Rutherford født?|Missouri|d:1101993007
+3|Nathan Knorr ble født i en by i Pennsylvania med samme navn som en by i Bibelen. Hvilken?|Betlehem|d:1101993009|bethlehem
+3|I hva slags vann ble Nathan Knorr døpt i 1923?|En elv|d:1101993009|elv;i en elv;little lehigh
+3|Hvem drog sammen med Nathan Knorr på en reise jorden rundt i 1947?|Milton Henschel|d:1101993009|henschel;milton g. henschel
+3|Hva het huset i California hvor Joseph Rutherford var de siste dagene han levde?|Bet-Sarim|d:1101993008|beth-sarim;beth sarim
+3|Hva het adventistpredikanten som styrket den vaklende troen til den unge Charles Russell?|Jonas Wendell|d:1101993006|wendell
+3|Hvor gammel var Charles Russell da han ble kompanjong i farens forretning?|Elleve|d:1101993006|11;elleve år
+3|Hva brukte søster Early på New Zealand til å komme seg fram og senere bare til å støtte seg på?|En sykkel|d:1101993021|sykkel;sykkelen
+3|Til hvilken indonesisk øy reiste Frank Rice fra Australia i 1931 for å forkynne?|Java|d:1101993021
+3|Hvordan tok Freida Johnson seg fram langs nordkysten av Honduras da hun forkynte i 1930-årene?|På hesteryggen|d:1101993021|hest;til hest;på hest;ridende
+3|Hvilken frukt ble dyrket på plantasjene i Honduras som Freida Johnson besøkte?|Bananer|d:1101993021|banan
+3|Til hvilket søramerikansk land kom Kathe Palm alene i 1934 for å forkynne?|Colombia|d:1101993021
+3|Hvilket land reiste Claude Goodman og Ronald Tippin til fra England i 1929 for å forkynne?|India|d:1101993021
+2|Hva tok pionerene ofte imot i bytte for litteratur når folk ikke hadde penger?|Mat|d:1101993021|matvarer;egg;poteter;kyllinger;høns
+2|Hva brukte forkynnerne i Alaska for å komme seg til avsidesliggende deler av distriktet?|Fly|d:1101993025|et fly
+3|På hva slags arena var over 74 000 samlet til stevne i Valencia i Venezuela i 1988?|Tyrefekterarena|d:1101993025|en tyrefekterarena;tyrefektning;tyrefektningsarena
+3|Hva het bladet for barn og tenåringer som ble utgitt i Bern i Sveits?|Jehovas ungdom|d:1101993019
+3|Hva het boken fra 1971 som foreldre skulle lese sammen med barna?|Lytt til den store lærer|d:1101993019|den store lærer
+3|Hva ble kursene kalt der brødre omkring 1916 lærte å holde taler?|Profetskoler|d:1101993019|profetskole;profetenes skoler;profetskolene
+3|Hva holdt Harold King øye med i fengselet i Kina for å vite når han skulle feire minnehøytiden?|Månen|d:1101993019|måne;fullmåne;fullmånen
+2|Hva heter boken fra 1991 om Jesu liv?|Det største menneske som har levd|d:1101993010|det største mennesket som har levd
+3|Hva heter boken fra 1990 om de forskjellige religionene i verden?|Menneskets søken etter Gud|d:1101993010|menneskenes søken etter gud
+3|Hvor mange utvalg under det styrende råd begynte å fungere i januar 1976?|Seks|d:1101993010|6
+3|Hvilken bok med råd for ekteskap og hjem kom ut i 1978?|Hvordan du kan oppnå et lykkelig familieliv|d:1101993010|et lykkelig familieliv;lykkelig familieliv
+3|I hvilket europeisk land ble Jehovas vitner Tsoukaris og Orfanidis henrettet i 1949 fordi de nektet å gripe til våpen?|Hellas|d:1101993016
+3|Hva het den italienske bibelstudenten som nektet å ta på seg uniform under første verdenskrig?|Remigio Cuminetti|d:1101993016|cuminetti
+2|Hvilken organisasjon fra 1919 kalte kirkene i USA «det politiske uttrykk for Guds rike på jorden»?|Folkeforbundet|d:1101993016
+2|Hvilken fredsorganisasjon ble opprettet i 1945, slik Jehovas vitner ventet ut fra Åpenbaringen 17:8?|De forente nasjoner|d:1101993016|fn;forente nasjoner
+3|I hvilket kjøretøy mistet misjonæren Zola Hoffman balansen og havnet på fanget til en mann?|Buss|d:1101993032|en buss;på en buss;bussen
+3|I hvilket land ble misjonæren Sona Haidostian arrestert i 1967 sammen med foreldrene sine?|Syria|d:1101993032
+3|Til hvilken afrikansk øy ble misjonæren Margarita Königer fra Tyskland først sendt?|Madagaskar|d:1101993032
+3|Hva slags sekk sammenlignet et afrikansk vitne seg selv og andre med da de ble sendt bort?|En sekk med korn|d:1101993030|korn;mais;afrikansk korn;afrikansk mais
+3|Hvilken afrikansk konge tok imot pionerene og samlet hundre krigere for å høre på?|Sobhuza|d:1101993028|sobhuza ii;sobhuza den andre
+2|Hva brukte australske vitner som drivstoff for bilene da de drog tvers over landet til et stevne under krigen?|Trekull|d:1101993029|trekullgass;generatorgass;kull
+3|Hva er religionen, ifølge plakatene som Jehovas vitner bar i London i 1938?|En snare og et bedrag|d:1101993029|snare og bedrag;en snare og svindel
+3|Hva samlet vitnene inn ved siden av mat etter andre verdenskrig til de trengende i Europa?|Klær|d:1101993022|klærne;tøy;sko
+3|Hva stod de mystiske bokstavene ADV for, som var å se på stevnet i Cedar Point i 1922?|Advertise|d:1101993020|forkynn;kunngjør;gjør kjent;advertiser
+3|Hvem eier ifølge Vakttårnet ’alt gull og sølv på fjellene’, slik at det aldri skulle bli tigget om penger?|Jehova|d:1101993024|gud;jehovas
+3|Hvilken artikkelserie for tenåringer begynte i Våkn opp! i 1982?|De unge spør|d:1102014250|unge spør
+2|Hvilken farge har trekantene i tittelen på en video om Jehovas vitner i Nazi-Tyskland?|Fiolett|d:1101993036|lilla;fiolette
+3|Hva het bibelstudentenes radiostasjon nær Chicago? Navnet er det engelske uttrykket for «ord».|WORD|d:1102014246
+3|Hva het foredraget på plate som gjorde to katolikker rasende i New Haven i 1938?|Fiender|d:1102014252
+3|I hvilket land fikk bror Thlimmenos ikke bli revisor fordi han var straffet for å ha nektet å bære uniform?|Hellas|d:1102014253
+3|Hvor gammel var Gerhard Steinacher da han ble henrettet fordi han nektet militærtjeneste?|Nitten|d:1102014253|19;19 år
+3|Hva slags fornøyelseslokale i Quebec i Canada gjorde Jehovas vitner om til stevnehall?|Dansesal|d:1101993023|en dansesal;danselokale;dansehall
+3|Hvor mange dager tok det å bygge stevnehallen på Vancouver Island i Canada i 1985?|Ni|d:1101993023|9
+3|Hva stod gryten til misjonærene Watkins i Liberia på, siden de ikke hadde noen vanlig komfyr?|På steiner|d:1101993032|steiner;tre steiner
+3|Hvem omringet 400 stevnedeltakere i Gbarnga i Liberia i 1963?|Soldater|d:1101993032|soldat;hæren
+3|I hvilken hovedstad hadde Erich Kattner tjent før han flyttet til Brasil?|Praha|d:1101993029
+3|Hvor hadde Bill Barry seks uker til å lese bøkene til Charles Russell i 1909?|På et skip|d:1101993027|skip;båt;på en båt;på sjøreise;ombord på et skip
+3|Til hvilket land vendte Knud Hammer tilbake i 1892 for å forkynne for slektningene sine?|Norge|d:1101993027
+3|Hvilken apostel er den karibiske øya oppkalt etter som omkring 1905 fikk boken Den guddommelige plan med tidsaldrene?|Thomas|d:1101993027|saint thomas;st. thomas;tomas
+1|Hva kalles det å spille om penger, noe Jehovas vitner unngår?|Gambling|d:1101993015|pengespill;hasardspill
+1|Hva kalles det å drikke for mye alkohol, noe de kristne unngår i samsvar med Bibelen?|Drukkenskap|d:1101993012|fyll;å drikke seg full;fyllesyke
+3|Hva het kapteinen på misjonærbåten «Sibia»?|Gust Maki|d:1101993030|maki
+3|Hva het den større båten som avløste «Sibia»? Navnet er det engelske uttrykket for «lys».|Light|d:1101993030
+3|Hva het filmen fra 1954 om Jehovas vitners organisasjon?|Den nye verdens samfunn i virksomhet|d:1101993030|the new world society in action
+3|I hvilken irsk by omtalte presteskapet i 1948 Jehovas vitner som «kommunistdjevler»?|Cork|d:1101993030
+3|I hvilket land på Den iberiske halvøy ble Jehovas vitner lovlig anerkjent i 1970?|Spania|d:1101993030
+3|Hvilken ørken krysset vitner fra Sør-Afrika for å forkynne for landsbybeboere i Botswana?|Kalahari|d:1101993030|kalahariørkenen
+3|Fra hvilken øy i nærheten av Japan reiste delegater helt til St. Petersburg for å være på et stevne i 1992?|Sakhalin|d:1101993031
+3|Hva betyr det greske ordet parousia egentlig, ifølge Charles Russell?|Nærvær|d:1101993012|personlig nærvær
+3|Hva slags skift begynte trykkeriet i Brooklyn med i september 1968 fordi så mange ville ha Sannhets-boken?|Nattskift|d:1102014247|natt
+3|I hvilket år begynte Jehovas vitners første store hjelpeaksjon i nyere tid?|1945|d:1102014262
+3|Vitner i Europa sendte hjelp til Sentral-Afrika etter folkemordet i 1994. I hvilket land skjedde det?|Rwanda|d:1102014262
+3|Hva handlet det vitnet med som flyttet fra Egypt til Khartoum i 1950 og forkynte for kundene sine?|Ull|d:1101993030
+3|Hva sammenlignet Houphouët-Boigny, som senere ble president i Elfenbenskysten, sannheten med?|En elv|d:1101993030|elv;mektig elv;en mektig elv
+3|Hvor fant misjonærene i Elfenbenskysten bøkene som var beslaglagt, så de kunne kjøpe dem tilbake?|På markedet|d:1101993030|marked;torget
+3|Hvilken bok fra 1967 hjalp dåpskandidater å repetere Bibelens lære? Tittelen er fra Salme 119.|Ditt ord er en lykt for min fot|d:1101993030
+3|Hva kjøpte Frank Rice i Saigon for pengene han tjente på engelsktimer, så han kunne forkynne helt til Hanoi?|En bil|d:1101993029|bil;gammel bil
+3|I hvilken nåværende hovedstad ble Frank Dewar påkjørt av en lastebil mens han syklet?|Kuala Lumpur|d:1101993029
+3|Til hvilket språk begynte en tidligere bestyrer for en pikeskole i Chiang Mai å oversette i 1941?|Thai|d:1101993029|thailandsk
+2|Hva sendte presteskapet i Belgia ut barna for å kaste på Jehovas vitner?|Stein|d:1101993029|steiner
+3|Hvor holdt Joseph Rutherford foredrag i Sydney i 1938 da han ikke fikk bruke rådhuset?|På et stadion|d:1101993029|stadion;idrettsplass;idrettsstadion
+3|Hva stod bokstavene GA for på stevnet i Cedar Point i 1919?|The Golden Age|d:1101993020|golden age;den gylne tidsalder
+3|Til hvilket land ble George Phillips sendt i 1924 for å tjene ved avdelingskontoret?|Sør-Afrika|d:1101993021
+3|Hvilken bok i Bibelen ble forklart vers for vers i en bok som kom ut i 1988?|Åpenbaringen|d:1101993010|åpenbaringsboken
+3|Hva het Nathan Knorrs kone til fornavn?|Audrey|d:1101993010|audrey knorr
+3|Hvor mange dager i uken ble det holdt møter i Colombo på Ceylon fra 1914 av?|Sju|d:1101993019|7;syv;hver dag

@@ -119,3 +119,80 @@
 2|Koľko dcér mal Jób?|Tri|18:1:2|3
 3|Ako sa volal Jóbov spoločník zo Šuachovho rodu?|Bildad|18:2:11|
 3|Ako sa volal Jóbov spoločník, ktorý pochádzal z Naamy?|Cófar|18:2:11|cofar;zofar;sofar
+1|Koľko dní Boh tvoril, kým začal odpočívať?|Šesť|2:20:11|6
+1|Ako Boh nazval vody, ktoré sa zhromaždili na jedno miesto?|More|1:1:10
+1|Kto dal mená všetkým zvieratám?|Adam|1:2:19-20|človek;prvý človek
+2|Čím sa podľa 1. Mojžišovej stanú muž a jeho manželka?|Jedným telom|1:2:24|jedno telo
+2|Čo malo Adamovi rásť na pôde, ktorú Boh preklial?|Tŕnie a bodľačie|1:3:18|tŕnie;bodľačie
+3|Koľkých rokov sa dožil Adam?|Deväťsto tridsať|1:5:5|930
+1|Aká ohnivá zbraň strážila cestu k stromu života?|Meč|1:3:24
+2|Aké zamestnanie mal Kain?|Roľník|1:4:2|obrábal pôdu;obrábanie pôdy;obrábal zem
+3|Ako sa volala matka Tubal-kaina?|Cilla|1:4:22|cila
+2|Kto sa narodil, keď si Boží synovia pred potopou vzali ľudské dcéry?|Obri|1:6:4|obor;nefilim
+2|Akou látkou mal Noe potrieť archu zvnútra i zvonka?|Smola|1:6:14|smolou;decht;dechtom
+1|Koľko synov mal Noe?|Troch|1:6:10|tri;3
+1|Ako sa volal Noachov syn, brat Sema a Chama?|Jafet|1:5:32
+1|Kto zavrel za Noachom dvere archy?|Jehova|1:7:16|boh
+2|Koľko rokov mal Noe, keď prišla potopa?|Šesťsto|1:7:6|600
+3|Koľko dní pokrývali vody potopy zem?|Stopäťdesiat|1:7:24|150;sto päťdesiat
+2|Čo používali stavitelia babylonskej veže namiesto kameňa?|Tehly|1:11:3|tehla
+3|Ktorého Chamovho syna Noe preklial?|Kanaán|1:9:25|kanaána
+3|Ako sa volal Eberov syn, za ktorého života bola zem rozdelená?|Peleg|1:10:25
+3|Ako sa volal Lótov otec, ktorý zomrel v Ure?|Háran|1:11:28|haran
+3|Ako sa volal Abrahámov brat, starý otec Rebeky?|Náchor|1:24:15|nachor
+3|Koľko rokov mal Abram, keď odišiel z Cháranu?|Sedemdesiatpäť|1:12:4|75
+2|Za koho sa mala Sarai vydávať v Egypte?|Za Abramovu sestru|1:12:13|sestra;za sestru;abramova sestra
+2|S čími pastiermi sa hádali Abramovi pastieri?|S Lótovými|1:13:7|lótovými;lót;lóta;lótovi
+3|S koľkými mužmi sa Abram vydal zachrániť zajatého Lóta?|Tristoosemnásť|1:14:14|318;tristo osemnásť
+3|Koľko rokov mal Abram, keď sa mu narodil Izmael?|Osemdesiatšesť|1:16:16|86
+2|Koľko rokov mala mať Sára, keď porodí Izáka?|Deväťdesiat|1:17:17|90
+2|Čo bolo znamením zmluvy medzi Bohom a Abrahámom?|Obriezka|1:17:10-11|obrezanie
+1|Koľko anjelov prišlo za Lótom do Sodomy?|Dvaja|1:19:1|dva;2
+2|Čím boli v Sodome zasiahnutí muži pred dverami Lótovho domu?|Slepotou|1:19:11|slepota;oslepli
+3|Ktorý národ pochádza zo syna mladšej Lótovej dcéry?|Ammónci|1:19:38|ammončania;ammoniti;amónci
+3|Ktorý národ pochádza zo syna staršej Lótovej dcéry?|Moábci|1:19:37|moabčania;moabiti;moab
+3|Ktorý kráľ Geraru si dal priviesť Sáru?|Abimelech|1:20:2|abimelek
+2|Čo uvidela Hagar v pustatine, keď jej syn umieral od smädu?|Studňu|1:21:19|studňa;studňu s vodou;studnica
+3|Čím sa stal Izmael, keď vyrástol v pustatine?|Lukostrelcom|1:21:20|lukostrelec;lučištník
+3|Ako sa volalo miesto, kde Abrahám prisahal Abimelechovi pre studňu?|Beer-šeba|1:21:31-32|beeršeba;beer šeba
+1|Čo niesol Izák, keď išiel s otcom na vrch v Morii?|Drevo|1:22:6
+2|V čom sa zachytil baran, ktorého potom Abrahám obetoval?|V húštine|1:22:13|húština;krovie;v kroví;húštie
+3|Koľko šekelov striebra zaplatil Abrahám za pole s jaskyňou?|Štyristo|1:23:16|400
+3|Koľkých rokov sa dožila Sára?|Stodvadsaťsedem|1:23:1|127;sto dvadsaťsedem
+3|S koľkými ťavami išiel Abrahámov sluha hľadať Izákovi manželku?|Desať|1:24:10|s desiatimi;10
+3|Koľko rokov mal Izák, keď sa oženil s Rebekou?|Štyridsať|1:25:20|40
+2|Ktorú časť Ezauovho tela držal Jakob pri narodení?|Pätu|1:25:26|päta;za pätu
+2|V čom bol Ezau skúsený, kým Jakob býval v stanoch?|V love|1:25:27|lov;lovec;poľovanie;poľovník
+2|Čím mal Jakob zakryté ruky, aby si otec myslel, že je Ezau?|Kožou z kozliat|1:27:16|kozľacia koža;koža;kožky z kozliat;kožušina;kožky
+1|Čo si dal Jakob pod hlavu, keď spal v Bételi?|Kameň|1:28:11
+3|Koľkokrát zmenil Laban Jakobovi mzdu?|Desaťkrát|1:31:7|10x;10;desať
+3|Kde ukryla Ráchel terafim, keď ich hľadal Laban?|V sedle na ťavu|1:31:34|sedlo;ťavie sedlo;v sedle;v ťavom sedle
+1|Ako pomenovala Ráchel svojho prvého syna?|Jozef|1:30:23-24
+3|Ktoré rastliny z poľa chcela Ráchel od Leinho syna?|Mandragory|1:30:14-15|mandragora
+3|Ako sa volala Rebekina dojka, ktorú pochovali pod veľkým stromom pri Bételi?|Debora|1:35:8
+3|Aké meno dala umierajúca Ráchel svojmu druhému synovi?|Ben-óni|1:35:18|benoni;ben oni
+1|Ktorý z bratov chcel Jozefa zachrániť a vrátiť ho otcovi?|Ruben|1:37:21-22
+2|Čo bolo v jame, do ktorej hodili Jozefa jeho bratia?|Nič|1:37:24|bola prázdna;prázdna;nebola v nej voda
+3|Koľko rokov mal Jozef, keď pásol ovce a podával otcovi správy o bratoch?|Sedemnásť|1:37:2|17
+1|Čo zostalo Putifárovej manželke v ruke, keď od nej Jozef utiekol?|Plášť|1:39:12|jeho plášť;odev;jeho odev;šaty;jozefov odev
+3|Koľko košov s bielym chlebom mal vo sne na hlave pekár?|Tri|1:40:16|3
+2|Čo si faraón zložil z ruky a dal Jozefovi?|Pečatný prsteň|1:41:42|prsteň;pečatidlo
+1|Koľko rokov hojnosti predpovedal Jozef Egyptu?|Sedem|1:41:29|7
+2|Koľko Jozefových bratov išlo prvýkrát do Egypta kúpiť obilie?|Desať|1:42:3|10;desiati
+2|Za koho Jozef označil svojich bratov, keď ho v Egypte nespoznali?|Za vyzvedačov|1:42:9|vyzvedači;špióni;špehovia;za špiónov
+3|Kto ponúkol, že bude Jozefovým otrokom namiesto Benjamína?|Júda|1:44:18-33|juda
+3|Koľko členov Jakobovho domu prišlo do Egypta?|Sedemdesiat|1:46:27|70
+3|Koľkých rokov sa dožil Jakob?|Stoštyridsaťsedem|1:47:28|147;sto štyridsaťsedem
+3|Ktorého syna Jakob prirovnal k hadovi pri ceste?|Dan|1:49:17|dana
+3|Ktorého syna Jakob prirovnal k štíhlej lani?|Naftali|1:49:21|neftali;naftaliho
+3|Ktorého syna Jakob prirovnal k oslovi so silnými kosťami?|Isachar|1:49:14|isachara;issachar
+3|O ktorom synovi Jakob povedal, že bude bývať na morskom pobreží?|Zebulon|1:49:13|o zebulonovi;zabulon
+2|Ktorého syna Jakob prirovnal k plodnému stromu pri prameni?|Jozef|1:49:22|jozefa
+2|Koľko oviec mal Jób, kým ho Satan začal skúšať?|Sedemtisíc|18:1:3|7000;sedem tisíc
+1|Čím Satan zasiahol Jóbovo telo od hlavy po päty?|Vredmi|18:2:7|vredy;bolestivé vredy
+3|Čím sa Jób škrabal, keď sedel v popole?|Hlineným črepom|18:2:8|črepom;črep;hlinený črep
+3|Koľko dní sedeli Jóbovi spoločníci na zemi a mlčali?|Sedem|18:2:13|7
+1|Kto povedal Jóbovi, aby preklial Boha a zomrel?|Jeho manželka|18:2:9|manželka;jeho žena;jóbova manželka;žena
+3|Koľko rokov ešte žil Jób, keď sa jeho skúška skončila?|Stoštyridsať|18:42:16|140;sto štyridsať
+3|Ako sa volala prvá z troch dcér, ktoré mal Jób po skúške?|Jemima|18:42:14|jemíma
+3|Kto ukradol Jóbovi ťavy?|Chaldejci|18:1:17|chaldejčania

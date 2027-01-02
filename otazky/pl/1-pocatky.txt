@@ -119,3 +119,80 @@
 2|Ile córek miał Hiob?|Trzy|18:1:2|3
 3|Jak miał na imię towarzysz Hioba, który był Szuchitą?|Bildad|18:2:11|
 3|Jak miał na imię towarzysz Hioba, który był Naamitą?|Cofar|18:2:11|sofar
+1|Ile dni Bóg stwarzał, zanim zaczął odpoczywać?|Sześć|2:20:11|6
+1|Jak Bóg nazwał wody, które zebrały się w jednym miejscu?|Morze|1:1:10|morza;morzem
+1|Kto nadał nazwy wszystkim zwierzętom?|Adam|1:2:19-20|człowiek;pierwszy człowiek
+2|Czym według Księgi Rodzaju staną się mężczyzna i jego żona?|Jednym ciałem|1:2:24|jedno ciało
+2|Co miało rosnąć Adamowi na ziemi, którą Bóg przeklął?|Ciernie i osty|1:3:18|ciernie;osty
+3|Ile lat żył Adam?|Dziewięćset trzydzieści|1:5:5|930
+1|Jaka płonąca broń strzegła drogi do drzewa życia?|Miecz|1:3:24
+2|Czym zajmował się Kain?|Uprawą roli|1:4:2|uprawa roli;uprawiał rolę;uprawiał ziemię;uprawą ziemi;rolnik;rolnictwo
+3|Jak miała na imię matka Tubal-Kaina?|Cylla|1:4:22|cyla
+2|Kto się narodził, gdy przed potopem synowie Boży wzięli sobie ludzkie córki?|Nefilimowie|1:6:4|nefilim;olbrzymi;giganci
+2|Jaką substancją Noe miał pokryć arkę wewnątrz i na zewnątrz?|Smoła|1:6:14|smołą
+1|Ilu synów miał Noe?|Trzech|1:6:10|trzy;3
+1|Jak miał na imię syn Noego, brat Sema i Chama?|Jafet|1:5:32
+1|Kto zamknął za Noem drzwi arki?|Jehowa|1:7:16|bóg
+2|Ile lat miał Noe, gdy nastał potop?|Sześćset|1:7:6|600
+3|Przez ile dni wody potopu zalewały ziemię?|Sto pięćdziesiąt|1:7:24|150
+2|Czego budowniczowie wieży Babel używali zamiast kamienia?|Cegieł|1:11:3|cegły;cegła
+3|Którego syna Chama Noe przeklął?|Kanaana|1:9:25|kanaan
+3|Jak miał na imię syn Ebera, za którego życia ziemia została podzielona?|Peleg|1:10:25
+3|Jak miał na imię ojciec Lota, który zmarł w Ur?|Haran|1:11:28
+3|Jak miał na imię brat Abrahama, dziadek Rebeki?|Nachor|1:24:15
+3|Ile lat miał Abram, gdy wyruszył z Charanu?|Siedemdziesiąt pięć|1:12:4|75
+2|Za kogo Saraj miała się podawać w Egipcie?|Za siostrę Abrama|1:12:13|siostra;za siostrę;siostra abrama
+2|Z czyimi pasterzami kłócili się pasterze Abrama?|Lota|1:13:7|z pasterzami lota;lot
+3|Z iloma mężczyznami Abram wyruszył uratować uprowadzonego Lota?|Trzystu osiemnastu|1:14:14|318;trzysta osiemnaście
+3|Ile lat miał Abram, gdy urodził mu się Ismael?|Osiemdziesiąt sześć|1:16:16|86
+2|Ile lat miała mieć Sara w chwili urodzenia Izaaka?|Dziewięćdziesiąt|1:17:17|90
+2|Co było znakiem przymierza między Bogiem a Abrahamem?|Obrzezanie|1:17:10-11
+1|Ilu aniołów przyszło do Lota w Sodomie?|Dwóch|1:19:1|dwaj;dwa;2
+2|Czym zostali porażeni mężczyźni pod drzwiami domu Lota w Sodomie?|Ślepotą|1:19:11|ślepota;oślepli
+3|Jaki naród pochodzi od syna młodszej córki Lota?|Ammonici|1:19:38|ammonitów;amonici
+3|Jaki naród pochodzi od syna starszej córki Lota?|Moabici|1:19:37|moabitów;moab
+3|Który król Geraru kazał sprowadzić do siebie Sarę?|Abimelech|1:20:2|abimelek
+2|Co zobaczyła na pustkowiu Hagar, gdy jej syn umierał z pragnienia?|Studnię|1:21:19|studnia;studnię z wodą
+3|Kim został Ismael, gdy dorastał na pustkowiu?|Łucznikiem|1:21:20|łucznik
+3|Jak nazywało się miejsce, gdzie Abraham złożył Abimelechowi przysięgę w sprawie studni?|Beer-Szeba|1:21:31-32|beerszeba;beer szeba
+1|Co niósł Izaak, gdy szedł z ojcem na górę w Morii?|Drewno|1:22:6|drwa
+2|W czym zaplątał się baran, którego Abraham złożył potem w ofierze?|W zaroślach|1:22:13|zarośla;krzaki;w krzakach
+3|Ile sykli srebra zapłacił Abraham za pole z jaskinią?|Czterysta|1:23:16|400
+3|Ile lat żyła Sara?|Sto dwadzieścia siedem|1:23:1|127
+3|Ile wielbłądów wziął sługa Abrahama, gdy jechał szukać żony dla Izaaka?|Dziesięć|1:24:10|10
+3|Ile lat miał Izaak, gdy ożenił się z Rebeką?|Czterdzieści|1:25:20|40
+2|Jaką część ciała Ezawa trzymał Jakub przy narodzinach?|Piętę|1:25:26|pięta;za piętę
+2|W czym był biegły Ezaw, podczas gdy Jakub mieszkał w namiotach?|W polowaniu|1:25:27|polowanie;myśliwy;łowiectwo;łowca
+2|Czym Jakub miał okryte ręce, żeby ojciec wziął go za Ezawa?|Skórkami koźląt|1:27:16|skóra koźląt;skóra;skórki;skórkami;koźlęce skórki
+1|Co Jakub podłożył sobie pod głowę, gdy spał w Betel?|Kamień|1:28:11
+3|Ile razy Laban zmienił Jakubowi zapłatę?|Dziesięć razy|1:31:7|10 razy;10;dziesięć
+3|Gdzie Rachela ukryła terafim, gdy szukał ich Laban?|W siodle wielbłąda|1:31:34|siodło;siodło wielbłądzie;w siodle;siodło wielbłąda
+1|Jak Rachela nazwała swojego pierwszego syna?|Józef|1:30:23-24|józefem
+3|Jakie rośliny z pola chciała Rachela od syna Lei?|Mandragory|1:30:14-15|mandragora;mandragor
+3|Jak miała na imię opiekunka Rebeki pochowana pod wielkim drzewem koło Betel?|Debora|1:35:8
+3|Jakie imię umierająca Rachela nadała swojemu drugiemu synowi?|Ben-Oni|1:35:18|benoni;ben oni
+1|Który z braci chciał uratować Józefa i zwrócić go ojcu?|Ruben|1:37:21-22
+2|Co było w dole, do którego bracia wrzucili Józefa?|Nic|1:37:24|był pusty;pusty;nie było w nim wody
+3|Ile lat miał Józef, gdy pasł owce i donosił ojcu o swoich braciach?|Siedemnaście|1:37:2|17
+1|Co zostało w ręce żony Potyfara, gdy Józef od niej uciekł?|Jego szata|1:39:12|szata;szatę;ubranie;płaszcz
+3|Ile koszy z białym chlebem miał we śnie na głowie piekarz?|Trzy|1:40:16|3
+2|Co faraon zdjął z ręki i dał Józefowi?|Sygnet|1:41:42|pierścień;pierścień sygnetowy;swój sygnet
+1|Ile lat obfitości Józef zapowiedział Egiptowi?|Siedem|1:41:29|7
+2|Ilu braci Józefa poszło za pierwszym razem do Egiptu kupić zboże?|Dziesięciu|1:42:3|dziesięć;10
+2|O co Józef oskarżył swoich braci, gdy go w Egipcie nie poznali?|O szpiegostwo|1:42:9|szpiedzy;szpiegostwo;że są szpiegami;są szpiegami
+3|Kto zaproponował, że zostanie niewolnikiem Józefa zamiast Beniamina?|Juda|1:44:18-33
+3|Ile osób z domu Jakuba przybyło do Egiptu?|Siedemdziesiąt|1:46:27|70
+3|Ile lat żył Jakub?|Sto czterdzieści siedem|1:47:28|147
+3|Którego syna Jakub przyrównał do węża przy drodze?|Dana|1:49:17|dan
+3|Którego syna Jakub przyrównał do smukłej łani?|Naftalego|1:49:21|naftali
+3|Którego syna Jakub przyrównał do osła o mocnych kościach?|Issachara|1:49:14|issachar;isachar
+3|O którym synu Jakub powiedział, że będzie mieszkał nad morzem?|Zebulon|1:49:13|o zebulonie;zebulun
+2|Którego syna Jakub przyrównał do owocującego drzewa przy źródle?|Józefa|1:49:22|józef
+2|Ile owiec miał Hiob, zanim Szatan zaczął go doświadczać?|Siedem tysięcy|18:1:3|7000
+1|Czym Szatan dotknął ciało Hioba od stóp do głów?|Wrzodami|18:2:7|wrzody;bolesne wrzody;czyraki
+3|Czym drapał się Hiob, gdy siedział w popiele?|Skorupą|18:2:8|skorupa;kawałkiem skorupy;gliniana skorupa
+3|Ile dni towarzysze Hioba siedzieli na ziemi i milczeli?|Siedem|18:2:13|7
+1|Kto powiedział Hiobowi, żeby przeklął Boga i umarł?|Jego żona|18:2:9|żona;żona hioba
+3|Ile lat żył Hiob po zakończeniu swojej próby?|Sto czterdzieści|18:42:16|140
+3|Jak miała na imię pierwsza z trzech córek, które Hiob miał po swojej próbie?|Jemima|18:42:14
+3|Kto ukradł Hiobowi wielbłądy?|Chaldejczycy|18:1:17|chaldejczyków

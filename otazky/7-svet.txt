@@ -79,3 +79,53 @@
 2|Která kniha Hebrejských písem obsahuje milostnou píseň o Šulamitce?|Píseň písní|22:1:1|píseň šalomounova
 2|Ve kterém dalším jazyce kromě hebrejštiny byly napsány části Hebrejských písem?|Aramejština|d:1001061203|aramejsky
 2|Kterým jazykem byla napsána evangelia a dopisy křesťanům?|Řečtina|d:1001061203|řecky
+2|Co podle Žalmu 23 prostírá Bůh Davidovi před nepřáteli?|Stůl|19:23:5
+2|Kolik let se podle Žalmu 90 obvykle dožíváme, pokud nejsme zvlášť silní?|Sedmdesát|19:90:10|70
+2|Co podle Žalmu 19 vypráví o Boží slávě?|Nebesa|19:19:1|nebe;obloha
+1|Kde budou podle Žalmu 37 spravedliví žít navždy?|Na zemi|19:37:29|země
+2|Čemu se podle Žalmu 1 podobá ten, kdo rád čte Jehovův zákon?|Stromu|19:1:3|strom;stromu u vody
+3|Pod čím najdeme podle Žalmu 91 u Boha útočiště?|Pod křídly|19:91:4|křídla
+3|Co od nás Bůh podle Žalmu 103 vzdálil tak, jako je východ daleko od západu?|Naše přestupky|19:103:12|přestupky;hříchy;naše hříchy
+2|Kdo je podle Žalmu 127 dědictvím od Jehovy?|Děti|19:127:3|synové;syni;dítě
+1|Co na obloze Bůh podle Žalmu 147 počítá a všechny volá jménem?|Hvězdy|19:147:4|hvězda
+1|Čemu Bůh podle Žalmu 46 udělá konec na celé zemi?|Válkám|19:46:9|války;válka;válčení
+2|Čeho bude podle Žalmu 72 na zemi hojnost?|Obilí|19:72:16
+3|Co máme podle Žalmu 55 uvrhnout na Jehovu?|Starosti|19:55:22|své starosti;břemeno;své břemeno;břímě
+2|Z jakých dvou kovů jsou podle Žalmu 115 modly?|Ze stříbra a zlata|19:115:4|stříbro a zlato;zlato a stříbro;ze zlata a stříbra
+1|Kdo podle Přísloví projevuje lásku za všech okolností?|Pravý přítel|20:17:17|přítel;kamarád;opravdový přítel
+2|Ke zlatému kroužku v rypáku kterého zvířete je přirovnána krásná, ale nerozumná žena?|Prasete|20:11:22|prase;svině;vepř
+1|S kým máme podle Přísloví chodit, abychom byli moudří?|S moudrými|20:13:20|s moudrými lidmi
+2|Které zvíře se podle Přísloví vrací k tomu, co vyzvracelo?|Pes|20:26:11
+3|Které malé zvíře se podle Přísloví dostane i do královského paláce?|Gekon|20:30:28|ještěrka
+3|K jakému ovoci ze zlata jsou v Příslovích přirovnána slova řečená v pravý čas?|K jablkům|20:25:11|jablka;zlatá jablka;jablko
+2|Čím je podle Přísloví Jehovovo jméno, do kterého se utíká spravedlivý?|Silnou věží|20:18:10|silná věž;věž;pevná věž;věží
+2|Který kov se podle Přísloví brousí sám o sebe, podobně jako přítel zlepšuje přítele?|Železo|20:27:17
+1|K čemu sladkému jsou v Příslovích přirovnána příjemná slova?|K medu|20:16:24|med;plást medu;plástev medu
+2|Komu podle Přísloví půjčuje ten, kdo je laskavý k chudému?|Jehovovi|20:19:17|jehova;bohu
+1|Co podle Kazatele vědí mrtví?|Nic|21:9:5|vůbec nic;nevědí nic
+1|Čí přikázání máme podle Kazatele dodržovat?|Boží|21:12:13|bůh;jehovova;boha
+1|Kam podle Kazatele tečou všechny řeky?|Do moře|21:1:7|moře
+1|Kolik lidí je na tom podle Kazatele lépe než jeden?|Dva|21:4:9|2
+3|Co máme podle Kazatele pouštět po vodě?|Svůj chléb|21:11:1|chléb
+2|Jak silná je podle Písně písní láska?|Jako smrt|22:8:6|smrt
+3|Která zvířata podle Písně písní ničí vinice?|Lišky|22:2:15|liška
+1|Která kniha je v Bibli první z evangelií?|Matouš|d:1001061171|matouše;matoušovo evangelium
+1|Kolik evangelií je v Bibli?|Čtyři|d:1001061171|4
+1|Která biblická kniha je pojmenovaná po perské královně?|Ester|17:2:7|kniha ester
+2|Komu podle Žalmu 8 dal Bůh vládu nad zvířaty?|Člověku|19:8:4-6|lidem;člověk;lidé
+2|Který nápoj podle Přísloví nakonec uštkne jako had?|Víno|20:23:31-32|červené víno
+3|Cesta kterého ptáka po nebi je podle Agura příliš podivuhodná?|Orla|20:30:18-19|orel
+3|Které zvíře je podle Přísloví nejmocnější a před nikým neustupuje?|Lev|20:30:30
+2|O čem žalmista podle Žalmu 119 přemýšlí celý den?|O Božím zákonu|19:119:97|zákon;o zákoně;boží zákon;o jehovově zákoně
+1|Kdo podle Žalmu 65 naslouchá modlitbám?|Jehova|19:65:2|bůh;jehovah
+1|Co podle Žalmu 145 Bůh otevírá, aby dal všemu živému to, co potřebuje?|Ruku|19:145:16|ruka;svou ruku;ruce
+1|Kdo podle Žalmu 37 už brzy na zemi nebude?|Zlí lidé|19:37:10|ničemní;zlí;ničemové;ničema;špatní lidé
+2|Co miluje podle Žalmu 11 ten, koho Jehova nenávidí?|Násilí|19:11:5
+2|Kterým dětem je Bůh podle Žalmu 68 otcem?|Sirotkům|19:68:5|sirotci;bez otce
+2|Co podle Žalmu 121 nikdy nedělá ten, kdo střeží Izrael?|Nespí|19:121:4|nedřímá;spí;nespí ani nedřímá;spánek
+2|U řek kterého města podle Žalmu 137 Židé seděli a plakali?|Babylon|19:137:1|babylonu;u babylonu
+3|Co je podle Přísloví s láskou lepší než vykrmený býk s nenávistí?|Jídlo ze zeleniny|20:15:17|zelenina;zeleninové jídlo;talíř zeleniny
+3|Kde je podle Přísloví lepší bydlet než v domě s hádavou manželkou?|V rohu střechy|20:21:9|na střeše;střecha;v koutě střechy;na rohu střechy
+3|Kolikrát podle Přísloví může dobrý člověk padnout, a přesto zase vstane?|Sedmkrát|20:24:16|7x;7;sedm
+2|Jaké rty se podle Přísloví Jehovovi hnusí?|Lživé|20:12:22|lživé rty;lhavé;prolhané
+3|S čím podle Žalmu 126 sklízejí ti, kdo sejí v slzách?|S radostí|19:126:5|radost;s jásotem;jásot;s radostným voláním

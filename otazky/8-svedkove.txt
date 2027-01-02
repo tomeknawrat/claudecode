@@ -303,3 +303,201 @@
 3|U kterého texaského města zemřel ve vlaku Charles Russell?|Pampa|d:1101993007|u pampy
 3|Ve kterém roce vyhrál Minos Kokkinakis u Evropského soudu pro lidská práva?|1993|d:1102014252
 3|Na kterém řeckém ostrově žil svědek Manoussakis, který si pronajal místnost pro shromáždění?|Kréta|d:1102014254|na krétě
+3|Na jaký hudební nástroj hrál Charles Rohner při promítání „Fotodramatu stvoření“ ve Francii?|Housle|d:1102014246|na housle
+3|Kolik rozhlasových stanic provozovali badatelé Bible v roce 1926?|Šest|d:1102014246|6
+3|V budově jaké kulturní instituce ve Philadelphii přednášel Joseph Rutherford v dubnu 1922 do rozhlasu?|Opera|d:1102014246|metropolitní opera;v opeře
+3|Jak se jmenoval duchovní, který v roce 1903 vyzval Charlese Russella k veřejným diskuzím?|Eaton|d:1102014246|doktor eaton
+2|Z jakého materiálu byly diapozitivy, které se promítaly při „Fotodramatu stvoření“?|Ze skla|d:1102014246|sklo;skleněné
+3|Ve kterém jihoamerickém státě zazníval od roku 1961 v rozhlase týdenní patnáctiminutový biblický pořad?|Surinam|d:1102014246|v surinamu
+3|V jaké polovině rozděleného německého města vysílala do roku 1991 stanice biblické přednášky i pro lidi na východě?|V Západním Berlíně|d:1102014246|západní berlín;západní
+3|Jak se říkalo skupině vězněných odpíračů, k níž patřil Herbert Senior? Je v tom anglické město a jejich počet.|Richmondská šestnáctka|d:1102014253|richmondských šestnáct
+1|Který pozdrav odmítali svědkové Jehovovi v nacistickém Německu používat?|Heil Hitler|d:1102014253|hajl hitler;hitlerův pozdrav
+3|Ve které jihoamerické zemi byli v roce 1976 vyloučeni ze školy malí bratři Pablo a Hugo Barrosovi?|Argentina|d:1102014253|v argentině
+3|Ve které asijské zemi vyhrála u soudu rodina, jejíž děti Roel a Emily nezdravily ve škole vlajku?|Filipíny|d:1102014253|na filipínách
+3|Ve kterém evropském státě udělila vláda v roce 2001 amnestii Ivajlu Stefanovovi, který odmítl vojenskou službu?|Bulharsko|d:1102014253|v bulharsku
+3|Ve které středoamerické zemi zrušil Nejvyšší soud v červnu 1953 zákaz činnosti svědků Jehovových?|Nikaragua|d:1102014252|v nikaragui
+3|Ve které zemi byl v roce 1932 souzen August Lehmann za to, že bez povolení prodával biblické publikace?|Dánsko|d:1102014252|v dánsku
+3|Který prezident Zairu podepsal v roce 1986 zákaz svědků Jehovových?|Mobutu|d:1102014252|mobutu sese seko;sese seko
+3|Který québecký premiér vyhlásil ve 40. letech svědkům Jehovovým „nemilosrdnou válku“?|Duplessis|d:1102014252|maurice duplessis
+2|Který učitel Zákona z Bible je příkladem soudců, kteří se svědků Jehovových zastali?|Gamaliel|d:1102014252
+3|Na čem vyrazili nizozemští svědkové na konci války pro jídlo, když se důstojníka zeptali na cestu do Amsterodamu?|Na kolech|d:1101993022|kola;nákladní kola;jízdní kola;na nákladních kolech
+3|Co v roce 1986 přinutilo 10 000 lidí opustit japonský ostrov Izu-Ošima?|Výbuch sopky|d:1101993022|sopka;erupce sopky;sopečný výbuch;sopečné výbuchy
+2|Jaká pohroma zpustošila v prosinci 1972 Managuu, kam pak svědkové rychle dováželi pomoc?|Zemětřesení|d:1101993022
+3|Do kterého ukrajinského města přijela v prosinci 1991 nákladní auta s dary od dánských svědků?|Lvov|d:1101993022|do lvova
+3|Který raný křesťanský spisovatel zapsal o křesťanech výrok „Pohleďte, jak jeden druhého milují“?|Tertullianus|d:1101993022|tertulián
+3|Jaký ztuhlý sopečný materiál použili svědkové na stavbu sálu Království v kalifornském Colfaxu?|Láva|d:1101993023|lávu;lávový kámen
+3|Z hlíny od jakého hmyzu byly stěny sálu Království v namibijském Katima Mulilo?|Termiti|d:1101993023|termitiště;termit;od termitů;všekazi
+3|Jaké zařízení pro zábavu předělali svědkové v Japonsku na sjezdový sál?|Kuželna|d:1101993023|kuželnu;bowling
+3|Jakou nepoužívanou továrnu přestavěli svědkové v Austrálii na sjezdový sál?|Textilní|d:1101993023|textilka;textilní továrna
+3|Kolik úhlů má půdorys sjezdového sálu v anglickém Hellaby?|Osm|d:1101993023|8;osmiúhelník
+3|Čím se v roce 1985 dopravilo 450 kanadských svědků do Goose Bay, aby tam postavili sál Království?|Letadly|d:1101993023|letadlo;letadlem;letecky
+2|Na který ostrov se v roce 1985 vydalo 800 svědků z Trinidadu postavit sál Království?|Tobago|d:1101993023|na tobago
+3|V jaké řemeslnické dílně se scházeli první svědkové ve Stockholmu, když v ní skončila práce?|V truhlářské|d:1101993023|truhlárna;truhlářská;truhlářská dílna;stolárna
+3|Jak se jmenovalo divadlo v Jersey City, historická budova, kterou svědkové koupili?|Stanley|d:1101993023|stanleyovo divadlo;stanleyovo
+3|Kdo byl v září 1942 autorem návrhu založit školu pro misionáře?|Nathan Knorr|d:1101993032|knorr;bratr knorr
+2|Kolik měsíců trval kurz první třídy školy Gilead?|Pět|d:1101993032|5;pět měsíců
+3|Jakým slovem se škola Gilead původně nazývala, než se jí začalo říkat biblická škola?|Kolej|d:1101993032|biblická kolej
+3|Na čem spali Charles Eisenhower a další misionáři první noc na Kubě?|Na podlaze|d:1101993032|podlaha;na zemi;zem
+3|Na co se jeden misionář na Samoi omylem zeptal, když chtěl zdvořile vědět, jak se daří mužově manželce?|Na vousy|d:1101993032|vousy;plnovous
+3|Které ovoce si misionář v Singapuru neměl plést se slovem „hlava“?|Kokos|d:1101993032|kokosový ořech
+3|Co si v Botswaně některé matky navlékaly na krk svých dětí, než pochopily, že je to pověra?|Korálky|d:1101993032|šňůra korálků;šňůry korálků;korále
+3|Jaké povolání měl Adolf Weber, který přinesl dobrou zprávu z USA do Švýcarska?|Zahradník|d:1101993027
+3|Jak se jmenovala publikace, které se v roce 1881 rozdalo přes milion výtisků v USA a Británii?|Potrava pro přemýšlející křesťany|d:1101993027|food for thinking christians
+2|Před jakými budovami se v roce 1881 několik nedělí po sobě rozdávaly publikace badatelů Bible?|Kostely|d:1101993027|před kostely;kostel
+3|Ve které náboženské organizaci s vojenskými hodnostmi byl kapitánem August Lundborg?|Armáda spásy|d:1101993027|v armádě spásy
+3|Ve kterém italském městě vznikl první sbor badatelů Bible v zemi?|Pinerolo|d:1101993027|v pinerolu
+2|Ve kterém rakouském hlavním městě promluvil Charles Russell na shromáždění v roce 1911?|Vídeň|d:1101993027|ve vídni
+3|Jaký šlechtický titul měl Nikolaus von Tornow, který kvůli pravdě prodal statky v Rusku?|Baron|d:1101993027
+3|Kde strávili svou svatební cestu v roce 1911 Herkendellovi, kteří při ní kázali německy mluvícím lidem?|V Rusku|d:1101993027|rusko
+3|Jak se jmenuje dnešní hlavní město Moldavska, které Charles Russell navštívil v roce 1891?|Kišiněv|d:1101993031|kišiňov
+3|Ve kterém městě na Jamajce přišlo v roce 1913 na přednášku Charlese Russella tolik lidí, že zaplnili dva sály?|Kingston|d:1101993027|v kingstonu
+3|Co nosil Edwin Scott v ruce, aby při kázání v Jižní Africe zahnal divoké psy?|Hůl|d:1101993028|klacek;hole
+3|Který etiopský císař vyslechl svědectví osamělého průkopníka Krikora Hatzakortziana?|Haile Selassie|d:1101993028|hailé selassie;selassie
+3|Kolik důležitých rezolucí přijali badatelé Bible na sjezdech v letech 1922 až 1928?|Sedm|d:1101993028|7
+3|Kde pracovali tisíce Poláků, kteří po první světové válce přišli do Francie a mezi nimiž se šířila pravda?|V dolech|d:1101993028|doly;důl;v uhelných dolech
+3|Kdo v kanadském Port Arthuru roznesl zabavenou literaturu, když byl jeden badatel Bible přes noc ve vězení?|Policisté|d:1101993028|policie;policajti;policista
+3|Co prodal Armando Menazzi z argentinské Córdoby, aby mohl sloužit jako průkopník?|Autoopravnu|d:1101993029|autoopravna;autodílna;dílna;autoservis
+3|Jaké vozidlo s lůžky si pořídili svědkové v Córdobě na kazatelské výpravy?|Autobus|d:1101993029|starý autobus
+3|Jak se jmenovala loď, na které v roce 1935 připlul Frank Dewar s průkopníky do Singapuru?|Lightbearer|d:1101993029|light bearer
+3|Do kterého hlavního města dojel v roce 1936 vlakem ze Singapuru Frank Dewar s pouhými pěti dolary v kapse?|Bangkok|d:1101993029|do bangkoku
+3|Ve kterém skotském městě svědkové v roce 1936 poprvé zvali na přednášky tím, že nosili plakáty?|Glasgow|d:1101993029|v glasgow
+3|Jak se jmenovala rodina z německého Bad Lippspringe, jejíž syn Wilhelm byl za války popraven pro svou víru?|Kusserowovi|d:1101993029|kusserow
+3|Kdo v nizozemském vězení opatřil Arthuru Winklerovi Bibli?|Vězeňský dozorce|d:1101993029|dozorce;strážný;žalářník
+3|Čeho se v roce 1918 nedostávalo, takže se badatelé Bible vrátili z Brooklynu do Pittsburghu?|Uhlí|d:1101993036
+3|Kdo jediný podle jednoho tiskaře nemusel pomáhat s tiskem zvláštního čísla Zlatého věku v roce 1920?|Kuchař|d:1101993036
+3|Kterého řemeslníka, který stavěl svatostánek, si připomněl bratr Martin, když měl začít tisknout a vázat knihy?|Becalel|d:1101993036|besaleel;oholiab
+3|Ve kterém německém městě na Labi měli badatelé Bible od roku 1923 velkou tiskárnu a betel?|Magdeburk|d:1101993036|magdeburg;v magdeburku
+3|Ve kterém rumunském městě měla Společnost ve 20. letech tiskárnu pro rumunštinu a maďarštinu?|Kluž|d:1101993036|cluj;v kluži
+3|Ve kterém švýcarském městě založili bratři po první světové válce tiskárnu?|Bern|d:1101993036|v bernu
+3|Jak se jmenoval první prezident společnosti založené v roce 1881, než se jím stal Charles Russell?|Conley|d:1101993036|william conley;w. h. conley
+2|Která učebnice pro začátečníky z roku 1921 nesla v názvu strunný nástroj?|Harfa Boží|d:1101993036|harfa;boží harfa
+1|Jak často podle nápisu na tiskárně svědků Jehovových v Brooklynu máme číst Bibli?|Denně|d:1101993037|každý den
+3|Kdo pořídil moderní anglický překlad s Božím jménem, který svědkové vydali až v roce 1972?|Steven Byington|d:1101993037|byington
+3|V kolika samostatných svazcích postupně vycházela Hebrejská písma Překladu nového světa?|V pěti|d:1101993037|pět;5
+3|Jak se jmenovala plachetnice, která od roku 1948 sloužila v Karibiku jako plovoucí misionářský domov?|Sibia|d:1101993030
+3|Kam naházel surinamský šaman Paitu své modly a amulety, když přijal poselství Bible?|Do řeky|d:1101993030|řeka
+2|Co se v kurzech svědků Jehovových v Mexiku a v Africe naučily tisíce negramotných lidí?|Číst a psát|d:1101993030|číst;psát;čtení a psaní
+3|Jaký sport dříve provozoval Akakpo Agbetor, jeden z prvních hlasatelů dobré zprávy v Togu?|Box|d:1101993030|boxer;boxování
+3|Jak se říkalo Williamu Brownovi, který měl v Libérii a Nigérii působivé přednášky a stále se odvolával na Písmo?|Biblický Brown|d:1101993030|bible brown
+3|Ve které zemi byli misionáři Harold King a Stanley Jones odsouzeni k mnoha letům vězení?|Čína|d:1101993030|v číně
+3|V Dahome předpověděli sekretářce kláštera smrt do sedmi dnů, protože poznala pravdu. Co se tam uctívalo?|Fetiše|d:1101993030|fetiš;fetišismus
+2|Na kterém pražském stadionu se v srpnu 1991 konal mezinárodní sjezd svědků Jehovových?|Strahov|d:1101993031|na strahově;strahovský stadion
+3|Která berlínská stavba se začala bourat čtyři měsíce před zrušením zákazu svědků v NDR?|Berlínská zeď|d:1101993031|zeď
+3|Ve kterém chorvatském městě byli v roce 1991 na mezinárodním sjezdu pokojně spolu Chorvaté i Srbové?|Záhřeb|d:1101993031|v záhřebu
+3|Jak se jmenuje budapešťský stadion, na kterém se v roce 1991 konal mezinárodní sjezd?|Népstadion|d:1101993031|nepstadion;na népstadionu
+3|Ve kterém estonském městě se konal jeden z prvních veřejných sjezdů svědků v Sovětském svazu v roce 1991?|Tallinn|d:1101993031|v tallinnu;talin
+3|Jaké zvíře táhlo bryčku kolportéra, který s ní ke konci 19. století procestoval západ USA?|Kůň|d:1101993035|koně;koněm
+3|Výstava v Chicagu v roce 1893 přinesla badatelům Bible levné jízdné na sjezd. Kterého mořeplavce připomínala?|Kolumbus|d:1101993020|kolumba;kryštof kolumbus
+3|Jak se nazývala slavnost na konci prvních sjezdů, při které si účastníci brali chléb a podávali si ruce?|Hod lásky|d:1101993020|hody lásky
+3|Co si najal bratr z Chicaga, aby v letech 1911 a 1913 stovky lidí mohly cestovat s Charlesem Russellem na sjezdy?|Vlak|d:1101993020|vlaky
+3|Jakou knihu dostali na sjezdu v St. Louis v roce 1941 nejmladší posluchači? Jmenuje se stejně jako oni.|Děti|d:1102014250
+2|Jakou přezdívku podle příjmení dostali badatelé Bible, i když s ní nesouhlasili?|Russellité|d:1101993013|russelité
+2|Jak se v prvním století říkalo křesťanskému způsobu života?|Cesta|d:1101993013|ta cesta
+3|Ve kterém španělském městě stavěli dobrovolníci sál Království a noviny o tom psaly „Víra hory přenáší“?|Martos|d:1102014258|v martosu
+2|Jaký zvyk museli od roku 1973 opustit lidé, kteří se chtěli dát pokřtít?|Kouření|d:1101993015|kouřit;kouření tabáku;užívání tabáku
+2|Jak se říká mnohoženství, které svědkové v Africe podle Bible nemohou praktikovat?|Polygamie|d:1101993015
+3|Co nazvala Strážná věž v roce 1935 „odporným plevelem“?|Tabák|d:1102014250
+3|Ve které zemi uznal Nejvyšší soud v roce 2000, že lékaři neměli dát sestře Takedaové krev?|Japonsko|d:1102014254|v japonsku
+3|Nejvyšší soud které severské země vrátil sestře Hansenové do péče dceru Amandu?|Dánsko|d:1102014254|dánska
+3|Ve které zemi chtěly úřady svědkům vyměřit obrovskou daň z darů, než zasáhl Evropský soud pro lidská práva?|Francie|d:1102014254|ve francii
+3|Jak se jmenovala učebnice pro teokratickou školu z roku 1946?|Vyzbrojený ke každému dobrému dílu|d:1102014247
+3|Podle obyvatel kterého biblického města se od roku 1905 jmenovaly kroužky biblického studia?|Berea|d:1102014255|beroja;beroe;bereané
+3|Na co Charles Russell „namířil hadici a oheň uhasil“, jak řekl po diskuzích jeden duchovní?|Na peklo|d:1101993012|peklo;pekelný oheň
+3|Co podle Charlese Russella ve skutečnosti znamená biblický šeol a hádes?|Hrob|d:1101993012|stav smrti
+3|Jak se jmenovala brožura Johna Edgara, díky které student Frederick Franz poznal pravdu?|Kde jsou mrtví?|d:1101993012|kde jsou mrtví
+3|Duchovním které církve se chtěl stát Frederick Franz, než poznal pravdu?|Presbyteriánské|d:1101993012|presbyteriánská;presbyteriáni
+1|Jak se říká, když svědek znovu přijde za člověkem, který projevil zájem o Bibli?|Opětovná návštěva|d:1102014255|opětovné návštěvy
+1|Jaký plat dostávají za svou práci lidé, kteří slouží v betelu?|Žádný|d:1102012162|žádný plat;nic;nedostávají plat;zdarma
+1|Jak se říká člověku, který žije a pracuje v pobočce svědků Jehovových?|Betelita|d:1102012162|betelitka;člen rodiny betel
+1|Kdo je podle Bible hlavou vdané ženy?|Manžel|d:1102014953|její manžel;muž
+2|Co je jediným biblickým důvodem k rozvodu, po kterém lze uzavřít nové manželství?|Sexuální nemravnost|d:1102014953|nemravnost;smilstvo;cizoložství;nevěra
+1|Co musí člověk udělat v modlitbě, než se může dát pokřtít?|Zasvětit se Jehovovi|d:1102014954|zasvětit se;zasvětit se bohu;zasvěcení
+1|Kterou radostnou událost dvou lidí lze se souhlasem starších oslavit obřadem v sále Království?|Svatba|d:1102014941|svatbu;svatební obřad;uzavření manželství
+1|Na čem vystavují svědkové publikace, když stojí na ulicích a nádražích?|Na stojánku|d:1102014939|stojan;stojánek;vozík;stojánky;na stojanu;na vozíku
+2|Jak se říká průkopníkům, kteří věnují službě méně hodin, třeba jen jeden měsíc?|Pomocní|d:1102012154|pomocní průkopníci;pomocný;pomocný průkopník
+2|Jak se říká průkopníkům, které organizace vysílá na místa, kde je mimořádně třeba pomoci?|Zvláštní|d:1101993021|zvláštní průkopníci;zvláštní průkopník
+2|Jak se říká částem sboru, které spolu chodí kázat?|Služební skupiny|d:1102014935|služební skupina
+2|Jak se říká staršímu, který mimo jiné předsedá schůzkám sborových starších?|Koordinátor|d:1102014935|koordinátor rady starších
+3|Kolik starších tvoří služební výbor sboru?|Tři|d:1102014935|3
+3|Co prodával Joseph Rutherford dům od domu, aby se uživil při studiu práv?|Encyklopedie|d:1101993007|encyklopedii
+3|Kam spadl mladý Joseph Rutherford, když jako prodejce obcházel farmy, a málem při tom zemřel?|Do ledové říčky|d:1101993007|říčka;do říčky;ledová říčka;do řeky;řeka;do potoka
+2|Jaký titul se používal před jménem Josepha Rutherforda, protože tento úřad v Missouri příležitostně zastával?|Soudce|d:1101993007|soudce rutherford
+3|Ve kterém americkém státě se Joseph Rutherford narodil?|Missouri|d:1101993007|v missouri
+3|Jméno kterého biblického města mělo rodiště Nathana Knorra v Pensylvánii?|Betlém|d:1101993009|bethlehem
+3|V jaké vodě byl v roce 1923 pokřtěn osmnáctiletý Nathan Knorr?|V řece|d:1101993009|řeka;little lehigh
+3|S kým se v roce 1947 vydal Nathan Knorr na služební cestu kolem světa?|Milton Henschel|d:1101993009|henschel;s miltonem henschelem
+3|Jak se jmenoval dům v Kalifornii, kde Joseph Rutherford strávil poslední dny života?|Beth-Sarim|d:1101993008|bet sarim
+3|Jak se jmenoval adventistický kazatel, který mladému Charlesi Russellovi posílil kolísající víru?|Jonas Wendell|d:1101993006|wendell
+3|Kolik let bylo Charlesi Russellovi, když se stal společníkem svého otce v obchodě?|Jedenáct|d:1101993006|11
+3|Na čem jezdila kolportérka Earlyová na Novém Zélandu, a později se o ně při chůzi opírala?|Na kole|d:1101993021|kolo;jízdní kolo;bicykl
+3|Na který indonéský ostrov odjel v roce 1931 kázat z Austrálie Frank Rice?|Jáva|d:1101993021|na jávu
+3|Na čem cestovala Freida Johnsonová po severním pobřeží Hondurasu, kde kázala ve 30. letech?|Na koni|d:1101993021|kůň;koně
+3|Jaké ovoce se pěstovalo na plantážích v Hondurasu, které navštěvovala Freida Johnsonová?|Banány|d:1101993021|banán;banánové
+3|Do které jihoamerické země přijela roku 1934 sama kázat Kathe Palmová?|Kolumbie|d:1101993021|do kolumbie
+3|Kam se v roce 1929 z Anglie vydali kázat Claude Goodman a Ronald Tippin?|Do Indie|d:1101993021|indie
+2|Za co průkopníci často vyměňovali literaturu, když lidé neměli peníze?|Za potraviny|d:1101993021|potraviny;jídlo;za jídlo;vejce;brambory;za vejce;za brambory;za kuřata
+2|Čím se hlasatelé Království na Aljašce dopravovali do odlehlých míst obvodu?|Letadlem|d:1101993025|letadlo
+3|V jaké aréně se sešlo přes 74 000 lidí na sjezdu ve venezuelské Valencii v roce 1988?|V býčí|d:1101993025|býčí;býčí aréna;aréna pro býčí zápasy
+3|Jak se jmenoval časopis pro děti a dospívající, vydávaný ve 30. letech v Bernu?|Jehovova mládež|d:1101993019
+3|Jak se jmenovala kniha z roku 1971, kterou měli rodiče číst s dětmi?|Naslouchat Velkému učiteli|d:1101993019|velký učitel;naslouchej velkému učiteli
+3|Jak se říkalo schůzkám bratrů, kteří se kolem roku 1916 učili veřejně mluvit?|Školy proroků|d:1101993019|škola proroků
+3|Podle čeho Harold King v čínském vězení poznal, kdy má slavit Památnou slavnost?|Podle měsíce|d:1101993019|měsíc;úplněk;podle úplňku
+2|Jak se jmenuje kniha z roku 1991 o Ježíšově životě?|Největší člověk, který kdy žil|d:1101993010|největší člověk
+3|Jak se jmenuje kniha z roku 1990 o různých náboženstvích světa?|Lidstvo hledá Boha|d:1101993010
+3|Kolik správních výborů vedoucího sboru začalo pracovat v lednu 1976?|Šest|d:1101993010|6
+3|Která kniha s radami pro manžele a rodiče vyšla v roce 1978?|Vytvářet šťastný rodinný život|d:1101993010|šťastný rodinný život
+3|Ve které evropské zemi byli v roce 1949 popraveni svědkové Tsukaris a Orphanidis, protože nevzali zbraň?|Řecko|d:1101993016|v řecku
+3|Jak se jmenoval italský badatel Bible, který za první světové války odmítl obléci uniformu?|Remigio Cuminetti|d:1101993016|cuminetti
+2|Kterou mezinárodní organizaci z roku 1919 nazvala Federální rada církví „politickým vyjádřením Božího Království na zemi“?|Společnost národů|d:1101993016
+2|Která světová mírová instituce vznikla v roce 1945, jak to svědkové čekali podle Zjevení 17:8?|Organizace spojených národů|d:1101993016|osn;spojené národy
+3|Ve kterém vozidle spadla misionářka Zola Hoffmanová jednomu muži na klín?|V autobuse|d:1101993032|autobus
+3|Ve které zemi byla v roce 1967 zatčena misionářka Sona Haidostianová i se svými rodiči?|Sýrie|d:1101993032|v sýrii
+3|Na který africký ostrov byla nejdřív přidělena misionářka Margarita Königerová z Německa?|Madagaskar|d:1101993032|na madagaskar
+3|K pytli čeho přirovnal jeden africký svědek sebe a ostatní, kteří byli odvlékáni z domova?|K pytli zrní|d:1101993030|zrní;obilí;semena
+3|Který africký král přivítal průkopníky a shromáždil kvůli nim stovku bojovníků?|Sobhuza|d:1101993028|sobhuza ii;sobhuza druhý
+2|Na jaké palivo upravili australští svědkové auta, když kvůli válce jeli na sjezd přes celou zemi?|Dřevěné uhlí|d:1101993029|uhlí;na dřevěné uhlí
+3|Čím je náboženství podle nápisu, který svědkové nosili na plakátech v roce 1938?|Léčka a podvod|d:1101993029|léčkou a podvodem
+3|Co se kromě potravin sbíralo mezi svědky po druhé světové válce pro potřebné v Evropě?|Oblečení|d:1101993022|oděvy;šaty;ošacení;boty
+3|Co znamenala záhadná písmena ADV, vyvěšená na sjezdu v Cedar Pointu v roce 1922?|Zvěstujte|d:1101993020|advertise;zvěstovat
+3|Čí je podle Charlese Russella „zlato a stříbro na horách“, a proto Strážná věž nikdy nebude prosit o peníze?|Jehovovo|d:1101993024|boží;jehova;bůh;jehovy;boha
+3|Která rubrika pro dospívající začala vycházet v Probuďte se! v roce 1982?|Mladí lidé se ptají|d:1102014250
+2|Jakou barvu mají trojúhelníky v názvu videa o svědcích za nacismu?|Fialovou|d:1101993036|fialová;fialové
+3|Jak se jmenovala rozhlasová stanice badatelů Bible u Chicaga? Je to anglický výraz pro „slovo“.|WORD|d:1102014246
+3|Jak se jmenovala nahraná přednáška, která roku 1938 v New Havenu rozzuřila dva katolíky?|Nepřátelé|d:1102014252
+3|Ve které zemi odmítli bratru Thlimmenosovi povolání účetního, protože byl trestán za odmítnutí uniformy?|Řecko|d:1102014253|v řecku
+3|Kolik let bylo Gerhardu Steinacherovi, když ho popravili za odmítnutí vojenské služby?|Devatenáct|d:1102014253|19
+3|Jaké zařízení pro zábavu předělali svědkové v kanadském Quebeku na sjezdový sál?|Tančírna|d:1101993023|tančírnu;taneční sál
+3|Kolik dnů trvala v roce 1985 stavba sjezdového sálu na kanadském ostrově Vancouver?|Devět|d:1101993023|9
+3|Na čem stál kotlík misionářů Watkinsových v Libérii, kteří neměli sporák?|Na kamenech|d:1101993032|kameny;tři kameny;na třech kamenech
+3|Kdo v roce 1963 obklíčil 400 účastníků sjezdu v liberijské Gbarnze?|Vojáci|d:1101993032|armáda;voják
+3|Ve kterém hlavním městě sloužil Erich Kattner, než se přestěhoval do Brazílie?|Praha|d:1101993029|v praze
+3|Kde měl Bill Barry v roce 1909 šest týdnů času přečíst si Russellovy knihy?|Na lodi|d:1101993027|loď;na plavbě;při plavbě
+3|Do které severské země se v roce 1892 vrátil Knud Hammer, aby vydal svědectví příbuzným?|Norsko|d:1101993027|do norska
+3|Podle kterého apoštola je pojmenovaný karibský ostrov, kam se kolem roku 1905 dostala kniha Božský plán věků?|Tomáš|d:1101993027|svatý tomáš
+1|Jak se říká hrám o peníze, kterým se svědkové Jehovovi vyhýbají?|Hazard|d:1101993015|hazardní hry;hazardní;hazardní hraní
+1|Jak se říká nadměrnému pití alkoholu, kterému se křesťané podle Bible vyhýbají?|Opilství|d:1101993012|opilost
+3|Jak se jmenoval kapitán misionářské lodi Sibia?|Gust Maki|d:1101993030|maki
+3|Jak se jmenovala větší loď, která v Karibiku nahradila Sibii? V překladu to znamená „světlo“.|Light|d:1101993030
+3|Jak se jmenoval film o organizaci svědků Jehovových z roku 1954?|Společnost nového světa v činnosti|d:1101993030|the new world society in action
+3|Ve kterém irském městě označovalo duchovenstvo v roce 1948 svědky za „komunistické ďábly“?|Cork|d:1101993030|v corku
+3|Ve které zemi na Pyrenejském poloostrově byli svědkové zákonně uznáni v roce 1970?|Španělsko|d:1101993030|ve španělsku
+3|Přes kterou poušť cestovali jihoafričtí svědkové, aby kázali botswanským vesničanům?|Kalahari|d:1101993030
+3|Ze kterého ostrova blízko Japonska přijeli delegáti až do Petrohradu na sjezd v roce 1992?|Sachalin|d:1101993031|ze sachalinu
+3|Co podle Charlese Russella ve skutečnosti znamená řecké slovo parousia?|Přítomnost|d:1101993012|osobní přítomnost
+3|Jakou pracovní směnu zavedla v září 1968 tiskárna v Brooklynu kvůli poptávce po knize Pravda?|Noční|d:1102014247|noční směnu
+3|Ve kterém roce začala první velká humanitární akce svědků v novodobé historii?|1945|d:1102014262
+3|Do které africké země poslali evropští svědkové pomoc spoluvěřícím, postiženým genocidou v roce 1994?|Rwanda|d:1102014262|do rwandy
+3|S čím obchodoval svědek, který se v roce 1950 přestěhoval z Egypta do Chartúmu a kázal zákazníkům?|S vlnou|d:1101993030|vlna
+3|K čemu přirovnal pravdu pan Houphouët-Boigny, pozdější prezident Pobřeží slonoviny?|K řece|d:1101993030|řeka;mohutná řeka
+3|Kde našli misionáři na Pobřeží slonoviny své zabavené knihy, aby je koupili zpět?|Na tržišti|d:1101993030|trh;tržiště;na trhu
+3|Která kniha z roku 1967 pomáhala uchazečům o křest opakovat biblické nauky? Název je ze Žalmu 119.|Tvé Slovo je lampou mé noze|d:1101993030
+3|Co si Frank Rice koupil v Saigonu z výdělku za hodiny angličtiny, aby mohl kázat až do Hanoje?|Auto|d:1101993029|staré auto;automobil
+3|Ve kterém dnešním hlavním městě srazil Franka Dewara z kola nákladní vůz?|Kuala Lumpur|d:1101993029|v kuala lumpuru
+3|Do kterého jazyka překládala od roku 1941 bývalá ředitelka dívčí školy v Čiang Mai?|Thajština|d:1101993029|do thajštiny;thajsky
+2|Co měly děti v Belgii podle duchovních házet po svědcích?|Kameny|d:1101993029|kamení;kamením;kámen
+3|Kde mohl Joseph Rutherford přednášet v Sydney roku 1938, když mu úřady odepřely radnici?|Na stadionu|d:1101993029|stadion;sportovní stadion
+3|Název kterého nového časopisu skrývala písmena GA na sjezdu v Cedar Pointu v roce 1919?|Zlatý věk|d:1101993020|the golden age;golden age
+3|Do které země byl v roce 1924 poslán George Phillips, aby sloužil v kanceláři odbočky?|Jižní Afrika|d:1101993021|jihoafrická republika;do jižní afriky
+3|Ke které biblické knize vyšel v roce 1988 komentář vysvětlující každý její verš?|Zjevení|d:1101993010|ke zjevení
+3|Jaké křestní jméno měla manželka Nathana Knorra?|Audrey|d:1101993010|audrey knorrová
+3|Kolik dní v týdnu se od roku 1914 konala shromáždění v cejlonském Kolombu?|Sedm|d:1101993019|7;každý den

@@ -127,3 +127,89 @@
 3|Ve kterém městě byl smrtelně zraněn král Josijáš?|Megiddo|12:23:29|megido
 3|Který judský král byl 37 let ve vyhnanství, než ho propustili z vězení?|Jehojakin|12:25:27|jojakin;jojachin
 3|Kterého správce ustanovil Nebukadnecar nad zbytkem lidu v Judsku?|Gedaljáš|12:25:22|gedalijáš;gedaliáš
+2|Komu slíbila Hana, že dá svého syna na celý život?|Jehovovi|9:1:11|jehova;bohu
+3|Jak se jmenovala druhá Elkanova manželka, která Hanu trápila?|Penina|9:1:2|peninna
+3|Co si myslel Eli o Haně, když se tiše modlila?|Že je opilá|9:1:13-14|je opilá;opilá
+3|Jak zemřel velekněz Eli, když slyšel o ztrátě truhly?|Spadl ze sedadla|9:4:18|spadl ze židle;spadl a zlomil si vaz;zlomil si vaz;pádem ze sedadla;spadl
+3|Jaká zvířata táhla vůz, na kterém Filištíni poslali truhlu zpět?|Krávy|9:6:7|dvě krávy;kráva
+3|Jak se jmenoval prvorozený syn proroka Samuela?|Joel|9:8:2
+1|Koho chtěli mít Izraelité nad sebou jako ostatní národy?|Krále|9:8:5|král
+1|Čím pomazal Samuel Saula za krále?|Olejem|9:10:1|olej
+3|Kde se schoval Saul, když ho měli představit jako krále?|Mezi zavazadly|9:10:21-22|u zavazadel;zavazadla;v zavazadlech
+3|Který ammonitský král chtěl obyvatelům Jabeše vypíchnout pravé oko?|Nachaš|9:11:1-2|nachas
+3|Co snědl Jonatan v lese, přestože to Saul zakázal?|Med|9:14:27
+3|Co se roztrhlo, když Samuel odcházel od neposlušného Saula?|Plášť|9:15:27-28|samuelův plášť;jeho plášť
+1|Na co se podle Bible dívá u člověka Jehova?|Na srdce|9:16:7|srdce
+1|Která zvířata pásl malý David?|Ovce|9:16:11|ovečky
+3|Kolik loktů a píď měřil Goliáš?|Šest loktů|9:17:4|šest;6
+2|Kolik dní vyzýval Goliáš Izraelity k boji?|Čtyřicet|9:17:16|40
+1|Do které části těla zasáhl David Goliáše kamenem?|Do čela|9:17:49|čelo
+3|Kam donesl David Goliášovu hlavu?|Do Jeruzaléma|9:17:54|jeruzalém
+3|Která Saulova dcera byla nejdřív slíbena Davidovi, ale dostal ji jiný muž?|Merab|9:18:19-21
+3|Co položila Mikal do Davidovy postele, aby oklamala Saula?|Sochu terafim|9:19:13|terafim;sochu;socha;domácí modlu
+3|Čím dal Jonatan Davidovi znamení, že má utéct?|Šípy|9:20:20-22|šípem;šíp;vystřelil šípy;střelou
+2|Čí meč dostal David od kněze v Nobu?|Goliášův|9:21:9|goliáš;goliášův meč
+3|Co předstíral David před gatským králem Akišem?|Že je šílený|9:21:13|šílenství;šílený;blázna;že je blázen;bláznovství
+3|Ve které jeskyni našel David útočiště?|Adulam|9:22:1|adullam;v adulamu
+3|Co se stalo s Nabalovým srdcem, když slyšel, co Abigail udělala?|Ztuhlo jako kámen|9:25:37-38|zkamenělo;ochrnulo;přestalo bít;dostal mrtvici
+3|Co vzal David spícímu Saulovi spolu se džbánem na vodu?|Kopí|9:26:7-12|jeho kopí
+3|Které město daroval král Akiš Davidovi?|Ciklag|9:27:6|siklag
+3|Na hradby kterého města pověsili Filištíni Saulovo tělo?|Bet-šan|9:31:10|betšan;bet šan
+3|Který Joabův bratr běhal rychle jako gazela?|Asael|10:2:18-19|asahel
+3|Kdo zabil Abnera v hebronské bráně?|Joab|10:3:27
+3|Co dělal David, když se truhla blížila do Jeruzaléma a Mikal jím pohrdla?|Tančil|10:6:16|tancoval;skákal;tanec;skákal a tančil
+3|Jak se jmenoval Saulův sluha, který Davidovi řekl o Mefibošetovi?|Ciba|10:9:2|cíba
+2|Odkud uviděl David koupat se Bat-šebu?|Ze střechy|10:11:2|střecha;ze střechy paláce
+3|Jaké jméno dal prorok Natan Šalomounovi?|Jedidjáš|10:12:24-25|jedidjah;jedidja
+3|Co vrazil Joab Absalomovi do srdce?|Tři oštěpy|10:18:14|šípy;tři šípy;oštěpy;tři kopí;kopí;tři
+3|Který muž z kmene Benjamín se vzbouřil proti Davidovi po Absalomově smrti?|Šeba|10:20:1
+3|Kolik prstů na každé ruce měl obr z Gatu?|Šest|10:21:20|6
+3|Jaké zvíře zabil Benajáš v jámě, když byl sníh?|Lva|10:23:20|lev
+3|Čím byl Izrael potrestán, když David nechal sečíst lid?|Morem|10:24:10-15|mor;epidemií;epidemie;nákaza
+2|Kolik let bylo Davidovi, když začal kralovat?|Třicet|10:5:4|30
+3|Jak se jmenovala krásná Šunemanka, která pečovala o starého Davida?|Abišag|11:1:3
+3|Na čem jel Šalomoun, když ho vedli, aby byl pomazán za krále?|Na Davidově mulu|11:1:38|mul;na mulu;mezkyně;mezek;na mezkyni;davidova mezkyně;na mezku
+3|Čeho se chytil Joab ve svatostánku, když se bál o život?|Rohů oltáře|11:2:28-34|rohy oltáře;oltáře;oltář
+3|Ve kterém městě se Jehova zjevil Šalomounovi ve snu?|V Gibeonu|11:3:5|gibeon
+2|Kolik žen přišlo za Šalomounem kvůli sporu o dítě?|Dvě|11:3:16-27|2
+3|Co se při stavbě chrámu na místě neozývalo?|Kladiva a sekery|11:6:7|železné nástroje;kladivo;sekera;nástroje;žádný železný nástroj;kladiva
+3|Kolik let stavěl Šalomoun svůj palác?|Třináct|11:7:1|13
+3|Na kolika býcích stála velká nádrž z litého kovu u chrámu?|Na dvanácti|11:7:23-25|dvanáct;12
+3|Které zvíře podobné člověku přivážely Šalomounovy lodě kromě pávů?|Opice|11:10:22|opici
+2|Kdo odvrátil ve stáří Šalomounovo srdce od Jehovy?|Jeho manželky|11:11:4|manželky;ženy;jeho ženy
+3|Co se stalo s rukou krále Jeroboama, kterou napřáhl proti muži pravého Boha?|Uschla|11:13:4-6|ochrnula;ztuhla;odumřela
+3|Které zvíře zabilo proroka, který neposlechl a jedl v Betelu?|Lev|11:13:24
+3|Kterou ženu zbavil Asa postavení královny matky?|Maaku|11:15:13|maaka;maacha
+3|Který izraelský král vládl jen sedm dní?|Zimri|11:16:15-18
+3|Kdo znovu postavil Jericho a přišel přitom o dva syny?|Chiel|11:16:34|hiel;chíel
+2|Koho vzkřísil Elijáš v Carefatu?|Syna vdovy|11:17:21-22|vdovina syna;syn vdovy;chlapce;vdovin syn
+3|Kolik Baalových proroků stálo proti Elijášovi na Karmelu?|Čtyři sta padesát|11:18:22|450
+3|Kolik džbánů vody dal Elijáš pokaždé vylít na oběť?|Čtyři|11:18:33-34|4
+3|Ke které hoře šel Elijáš čtyřicet dní a nocí?|K Chorebu|11:19:8|choreb;sinaj;na choreb
+3|Která zvířata měla podle proroctví sežrat Jezábel?|Psi|11:21:23|pes
+3|Čím byl v bitvě smrtelně zraněn král Achab?|Šípem|11:22:34|šíp;z luku
+3|Kterého boha Ekronu se chtěl král Achazjáš zeptat, zda se uzdraví?|Baal-zebub|12:1:2|baalzebub;belzebub;baal zebub;baal-zebuba
+2|Čím udeřil Elijáš do Jordánu, aby se voda rozdělila?|Pláštěm|12:2:8|plášť;oděvem;oděv;svým oděvem;svým pláštěm
+3|Kolik dílů Elijášova ducha si přál Eliša?|Dvojnásobek|12:2:9|dva díly;dva;dvojnásobný díl;2;dvojitý podíl
+3|Co hodil Eliša do pramene v Jerichu, aby uzdravil vodu?|Sůl|12:2:20-22
+3|Který moabský král choval ovce a vzbouřil se proti Izraeli?|Meša|12:3:4|mesa
+3|Co dal Eliša do hrnce, aby jídlo nebylo jedovaté?|Mouku|12:4:38-41|mouka
+1|Kdo řekl Naamanově manželce o proroku, který ho může uzdravit?|Izraelská dívka|12:5:2-3|malá dívka;dívka;děvče;malá izraelská dívka;služka;děvčátko
+3|Čím zasáhl Jehova syrské vojsko na Elišovu modlitbu?|Slepotou|12:6:18|slepota;oslepli
+3|Jakou nemocí trpěli čtyři muži, kteří našli prázdný syrský tábor?|Malomocenstvím|12:7:3-8|malomocenství;lepra
+3|Kdo zadusil syrského krále Ben-hadada mokrou přikrývkou?|Chazael|12:8:7-15|hazael
+3|Kdo nastoupil k Jehuovi do vozu, aby viděl jeho horlivost pro Jehovu?|Jehonadab|12:10:15|jonadab
+3|Kdo ukradl malého Jehoaše, aby ho zachránil před smrtí?|Jehošeba|12:11:2|jehošabat;jeho teta
+3|Kolikrát udeřil král Jehoaš šípy do země, i když měl víckrát?|Třikrát|12:13:18-19|3x;tři;3
+3|Kterého asyrského krále požádal král Achaz o pomoc?|Tiglat-pilesera|12:16:5-9|tiglatpileser;tiglat-pileser;tiglat pileser
+3|Který asyrský hodnostář křičel před hradbami Jeruzaléma na Ezekjášovy muže?|Rabšake|12:18:17-19|rabšakeh
+3|Z jakého ovoce byl obklad, který přiložili na Ezekjášův vřed?|Z fíků|12:20:7|fíky;fík;sušené fíky
+3|Co udělali Babyloňané králi Sedekjášovi, než ho odvedli do Babylonu?|Oslepili ho|12:25:7|vypíchli mu oči;oslepili
+3|Kdo prosil Jehovu, aby rozšířil jeho území a chránil ho?|Jabec|13:4:9-10|jábec;jabez
+3|Kdo byl jedním ze tří hlavních chrámových hudebníků spolu s Hemanem a Jedutunem?|Asaf|13:25:1|azaf
+3|Kdo dal Šalomounovi plány ke stavbě chrámu?|David|13:28:11-12|jeho otec;král david
+2|Co naplnilo Šalomounův chrám, takže kněží nemohli sloužit?|Oblak|14:5:13-14|jehovova sláva
+3|Který egyptský král přitáhl na Jeruzalém za dnů Rechoboama?|Šišak|14:12:2|šišák
+3|Kterého Jehojadova syna ukamenovali na nádvoří chrámu?|Zecharjáš|14:24:20-21|zecharjáše;zachariáš
+3|Do kterého města odvedli v řetězech krále Manasseho, který pak litoval?|Do Babylonu|14:33:11-13|babylon
+3|Proti kterému egyptskému králi bojoval Josijáš, když byl smrtelně zraněn?|Nekó|14:35:20-23|neko;necho;nécho

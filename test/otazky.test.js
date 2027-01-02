@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { QUESTIONS, VOICED, ANSWERS_VOICED, hash } from '../server/questions.js';
+import { QUESTIONS, VOICED, ANSWERS_VOICED, answerVoice, spokenAnswer, hash } from '../server/questions.js';
 import { isCorrect, initials, normalize } from '../server/answers.js';
 
 const { OPEN, YESNO } = QUESTIONS.cs;
@@ -69,8 +69,9 @@ test('číslo napsané číslicí', () => {
 });
 
 test('každá namluvená odpověď patří k nějaké otázce', () => {
-  const known = new Set(OPEN.map((q) => hash(q.answer)));
+  const known = new Set([...OPEN, ...YESNO].map(spokenAnswer).filter(Boolean).map(hash));
   for (const id of ANSWERS_VOICED) assert.ok(known.has(id), `odpovedi/${id}.mp3 nemá otázku`);
+  for (const q of YESNO) assert.equal(Boolean(answerVoice(q)), Boolean(q.note), `vysvětlení bez nahrávky: ${q.text}`);
 });
 
 test('všechny jazykové verze mají stejné otázky a zdroje ve svém jazyce', () => {

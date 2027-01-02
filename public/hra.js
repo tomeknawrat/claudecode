@@ -232,13 +232,13 @@ function unlockVoice() {
   track.src = '/hlas/ticho.mp3';
   track.play().catch(() => {});
 }
-// Hláška moderátora; po „Ano, správná odpověď.“ odpověď zopakuje, pokud je namluvená.
+// Hláška moderátora; po „Ano, správná odpověď.“ odpověď zopakuje, pokud je namluvená. U ano/ne přečte vysvětlení, i po chybě.
 function sayVerdict(ok) {
   hush();
   busy = verdict = true;
   const run = readRun;
   const files = [`/zvuky/${ok ? t.sounds.right : t.sounds.wrong}.mp3`];
-  if (ok && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
+  if ((ok || state.question.yesno) && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
   const play = () => {
     if (run !== readRun) return;
     if (!files.length) return readDone(run);

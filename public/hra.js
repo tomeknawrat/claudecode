@@ -83,7 +83,7 @@ function receive(msg) {
   speakLanguage();
   error = '';
   deadline = msg.remaining === null ? null : performance.now() + msg.remaining;
-  if (!before) send({ type: 'reading', on: reading });
+  if (!before) send({ type: 'reading', on: sound });
   session = { code: msg.code, token: msg.token, watch: !msg.seated, tab: true };
   saveSession();
   if (msg.host || msg.mode === 'solo' || msg.mode === 'local') {
@@ -204,9 +204,8 @@ function headline(s) {
 }
 
 /* ---------- Čtení nahlas ---------- */
-// Nahrávky z /hlas/; otázka bez nahrávky se nečte. Volba platí jen pro tohle zařízení.
+// Nahrávky z /hlas/ hrají samy, dokud je zapnutý zvuk; otázka bez nahrávky se nečte.
 const track = new Audio(); // jediný prvek: iPhone ho odemkne prvním klepnutím
-let reading = store.get('reading', false);
 let readId = null; // naposledy přečtená otázka
 let unlocked = false;
 let readRun = 0; // pořadí čtení, ať konec starého nespustí poslech
@@ -217,7 +216,7 @@ let readySent = null;
 function tellReady() {
   if (!['answer', 'steal'].includes(state?.phase)) { readySent = null; return; }
   const key = `${state.question.id}/${state.phase}`;
-  if (!reading || busy || readySent === key) return;
+  if (!sound || busy || readySent === key) return;
   readySent = key;
   send({ type: 'ready', key });
 }
@@ -247,7 +246,7 @@ function sayVerdict(ok) {
   play();
 }
 function readQuestion() {
-  if (!reading) return;
+  if (!sound) return;
   const asked = state?.phase === 'answer' || state?.phase === 'steal' ? state.question : null;
   if (!asked) { if (readId !== null && !verdict) hush(); readId = null; return; }
   if (asked.id === readId) return;
@@ -483,8 +482,7 @@ function panelView(s) {
     if (s.mode === 'solo') return `${title}<p>${t.score(s.right, s.asked)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.again}</button>${leave}`)}`}`;
     return `${title}<p>${t.matches(...s.wins)}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">${t.rematch}</button>${leave}`)}`}`;
   }
-  const read = s.phase === 'result' || !q.voice ? '' : `<button class="read" type="button" data-do="read" aria-pressed="${reading}" aria-label="${t.readLabel}">${ICON.talk}${t.read}</button>`;
-  const body = `<div class="ask"><h2 class="question">${esc(q.text)}</h2>${read}</div>`;
+  const body = `<h2 class="question">${esc(q.text)}</h2>`;
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
       <p class="muted">${t.source}: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
@@ -500,7 +498,6 @@ function panelView(s) {
 
 const ICON = {
   mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 013 3v5a3 3 0 01-6 0V6a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4"/></svg>',
-  talk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-4 4v-4H4zM8 9v3M12 8v5M16 9v3"/></svg>',
   ok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4.500 4.500L19 7"/></svg>',
   on: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16.500 8.500a5 5 0 010 7M19 6a8.500 8.500 0 010 12"/></svg>',
   off: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM17 9.500l5 5M22 9.500l-5 5"/></svg>',
@@ -641,14 +638,15 @@ const ACTIONS = {
     else { talking = true; listen(); }
     store.set('talking', talking);
   },
-  read: () => {
-    reading = !reading; store.set('reading', reading);
-    send({ type: 'reading', on: reading });
-    readId = null; unlocked = true;
-    if (reading) readQuestion(); else hush();
+  // Ztlumí hned všechno: znělku, tikání, hlášky i čtení. Po zapnutí dočte otázku, která nezazněla celá.
+  sound: () => {
+    sound = !sound; store.set('sound', sound);
+    if (sound) { unlocked = true; if (rec) readId = state.question.id; } // do mikrofonu se nečte
+    else { if (busy && !verdict) readId = null; hush(); tune.pause(); ticking.pause(); audio?.suspend(); }
+    send({ type: 'reading', on: sound });
     render();
+    if (!sound && !rec) autoListen();
   },
-  sound: () => { sound = !sound; if (!sound) tune.pause(); store.set('sound', sound); render(); },
   leave: () => {
     if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.stage === 'semi' && state.winner === state.me)) && !confirm(t.leaveSure)) return;
     send({ type: 'leave' });
@@ -669,7 +667,7 @@ function activate(target) {
   const el = target.closest('[data-do],[data-go],[data-look],[data-set],[data-yes],.hex.can');
   if (!el) return;
   // iPhone dovolí mluvit až po prvním klepnutí.
-  if ((reading || sound) && !unlocked && target.closest('[data-do=read]') === null) unlockVoice();
+  if (sound && !unlocked) unlockVoice();
   if (sound && !tuneReady) { tuneReady = true; for (const el of [tune, ticking]) { el.src = '/hlas/ticho.mp3'; el.play().catch(() => {}); } }
   const { do: action, go: to, look, set, value, yes, cell } = el.dataset;
   if (to) return go(to);

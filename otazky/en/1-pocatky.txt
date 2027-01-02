@@ -1,0 +1,121 @@
+1|What was the name of the first man?|Adam|1:3:20|
+1|What was the name of the first woman?|Eve|1:3:20|
+1|In which garden did the first humans live?|Eden|1:2:8|garden of eden
+1|Which animal spoke to the first woman and deceived her?|Serpent|1:3:1|snake
+2|Out of what did God form the first man?|Dust|1:2:7|dust of the ground;dust from the ground;soil;clay
+2|What part of the man’s body did God use to make the woman?|Rib|1:2:22|ribs
+1|Who killed his brother Abel?|Cain|1:4:8|
+2|What was Abel’s occupation?|Shepherd|1:4:2|shepherd of the flock;herder;herdsman;keeper of sheep
+2|What was the name of the son born to the first woman after Abel’s death?|Seth|1:4:25|
+3|Which woman was the mother of Jabal and Jubal?|Adah|1:4:20|ada
+3|Who was the forefather of all those who play the harp and the pipe?|Jubal|1:4:21|
+3|Who forged every sort of tool of copper and iron?|Tubal-cain|1:4:22|
+2|Which man lived to be 969 years old?|Methuselah|1:5:27|
+3|What was the name of Noah’s father?|Lamech|1:5:28-29|
+2|Which descendant of Adam walked with the true God, and God took him?|Enoch|1:5:24|
+1|Who built the ark?|Noah|1:6:13-14|
+1|By what means did God destroy the ungodly world in Noah’s day?|Flood|1:6:17|deluge;water;by a flood;floodwaters
+2|Which bird did Noah send out of the ark first?|Raven|1:8:7|
+2|From what tree was the leaf that the dove brought to Noah?|Olive|1:8:11|olive tree;olive leaf
+2|On what mountains did the ark come to rest?|Ararat|1:8:4|mountains of ararat;mount ararat
+1|What did God put in the clouds as a sign of the covenant that there would never again be a global flood?|Rainbow|1:9:13|
+2|Which son of Noah was an ancestor of Abraham?|Shem|1:11:10-26|
+2|Which son saw Noah naked and told his brothers about it?|Ham|1:9:22|
+2|Who was a mighty hunter in opposition to Jehovah?|Nimrod|1:10:9|
+1|At the building of which city did God confuse the people’s language?|Babel|1:11:9|babylon;tower of babel
+3|In what land was the plain where people began to build a city with a tower?|Shinar|1:11:2|
+2|What was the name of Abraham’s father?|Terah|1:11:27|
+2|From which city of the Chaldeans did Abraham come?|Ur|1:11:31|ur of the chaldeans
+1|What was Abraham’s original name?|Abram|1:17:5|
+2|What was the original name of Abraham’s wife Sarah?|Sarai|1:17:15|
+1|Which nephew of Abraham lived in Sodom?|Lot|1:14:12|
+1|What did Lot’s wife become when she looked back?|Pillar of salt|1:19:26|salt;salt pillar
+1|Which city was destroyed by fire and sulfur along with Sodom?|Gomorrah|1:19:24|
+3|To which small town did Lot flee before Sodom was destroyed?|Zoar|1:19:22-23|
+2|Which king and priest brought out bread and wine to Abram?|Melchizedek|1:14:18|
+3|In which city was Melchizedek king?|Salem|1:14:18|
+2|What was the name of Sarah’s Egyptian servant?|Hagar|1:16:1|
+2|What was the name of the son that Abraham had with Hagar?|Ishmael|1:16:15|
+1|Which son was Abraham told to offer up?|Isaac|1:22:2|
+2|In what land was Abraham to offer up his son?|Moriah|1:22:2|
+2|What animal did Abraham offer up in place of his son?|Ram|1:22:13|
+1|What was the name of Isaac’s wife?|Rebekah|1:24:67|rebecca
+3|What was the name of Rebekah’s father?|Bethuel|1:24:24|
+3|In what cave did Abraham bury Sarah?|Machpelah|1:23:19|cave of machpelah
+3|From whom did Abraham buy the field with the cave for a burial place?|Ephron|1:23:17-18|ephron the hittite
+3|What was the name of the wife whom Abraham married after Sarah’s death?|Keturah|1:25:1|
+1|Who was Jacob’s twin?|Esau|1:25:24-26|
+2|For what food did Esau sell his birthright?|Lentil stew|1:25:34|lentils;stew;lentil soup;bread and lentil stew
+2|What name was given to Esau because of the red stew?|Edom|1:25:30|
+1|What did Jacob see in a dream reaching from the earth up to the heavens?|Stairway|1:28:12|ladder;stairs;staircase
+2|What did Jacob name the place where he had the dream about angels?|Bethel|1:28:19|
+1|For which relative did Jacob work in order to get a wife?|Laban|1:29:15-18|uncle laban
+1|Which daughter of Laban did Jacob love?|Rachel|1:29:18|
+1|Which of the sisters was given to Jacob as a wife first?|Leah|1:29:23-25|
+1|What new name did Jacob receive after he had wrestled with an angel?|Israel|1:32:28|
+3|What did Jacob name the place where he wrestled with the angel?|Peniel|1:32:30|penuel
+3|What was the name of Jacob’s daughter?|Dinah|1:34:1|
+2|Who was Jacob’s firstborn son?|Reuben|1:35:23|
+2|Who was the youngest of Jacob’s 12 sons?|Benjamin|1:35:16-18|
+2|Near which city was Rachel buried?|Bethlehem|1:35:19|ephrath;ephrathah
+1|Which son of Jacob received a special long robe from his father?|Joseph|1:37:3|
+2|To what land did the merchants take Joseph?|Egypt|1:37:28|
+2|Who bought Joseph as a slave in Egypt?|Potiphar|1:39:1|
+2|To which prisoner did Joseph explain the dream about a vine?|Cupbearer|1:40:9|chief cupbearer;chief of the cupbearers;butler
+2|How many fat cows did Pharaoh see in his dream?|Seven|1:41:2|7
+2|Which brother did Joseph have bound and keep in Egypt as a hostage?|Simeon|1:42:24|
+2|What did Joseph have hidden in Benjamin’s bag?|Silver cup|1:44:2|cup
+2|In what part of Egypt did Jacob settle with his family?|Goshen|1:47:6|land of goshen
+2|What was the name of Joseph’s firstborn son?|Manasseh|1:41:51|
+2|Which of Joseph’s sons was given preference by Jacob even though he was younger?|Ephraim|1:48:19-20|
+3|What was the name of Joseph’s Egyptian wife?|Asenath|1:41:45|
+2|About which son did Jacob foretell that the scepter would not depart from him?|Judah|1:49:10|
+3|Which son did Jacob compare to a wolf that tears its prey?|Benjamin|1:49:27|
+2|What is the name of the land that Jehovah promised to Abraham’s offspring?|Canaan|1:17:8|land of canaan
+1|Which faithful man lost his children, possessions, and health but did not curse God?|Job|18:1:20-22|
+2|In what land did Job live?|Uz|18:1:1|land of uz
+3|Which of Job’s three companions was the first to speak?|Eliphaz|18:4:1|eliphaz the temanite
+3|Which young man became angry at Job and at his three companions?|Elihu|18:32:2-6|
+1|What did God create on the first day? "Let there be …"|Light|1:1:3|
+2|Into how many rivers did the river flowing out of Eden divide?|Four|1:2:10|4
+3|What is the name of the river in Genesis that encircled the land of Havilah, where there is gold?|Pishon|1:2:11|
+2|From what leaves did the first couple sew loin coverings?|Fig|1:3:7|fig leaves;fig tree
+2|What kind of garments did God make for Adam and Eve? Long garments from …|Skins|1:3:21|skin;leather;animal skins
+3|What was the land "to the east of Eden" called where Cain settled? The land of …|Exile|1:4:16|nod;land of exile;the land of exile;land of nod;wandering
+2|How many decks was Noah’s ark to have? Lower, second, and …|Third|1:6:16|three;3
+2|How many cubits long was Noah’s ark?|Three hundred|1:6:15|300
+2|How many people survived the Flood?|Eight|60:3:20|8
+1|How many days and nights did it rain during the Flood?|Forty|1:7:12|40
+1|What did Noah build for Jehovah after coming out of the ark?|Altar|1:8:20|
+2|What did Noah plant after the Flood?|Vineyard|1:9:20|vine;grapevine;vines;grapes
+3|In which place did Abraham’s father Terah die?|Haran|1:11:32|
+2|How old was Abraham when Isaac was born?|One hundred|1:21:5|100;hundred;a hundred;100 years
+3|Which king of Elam led the campaign in which Lot was captured?|Chedorlaomer|1:14:1-12|
+2|What portion of everything did Abram give to Melchizedek?|Tenth|1:14:20|a tenth;one tenth;tithe;10 percent
+2|When God told Abraham to look up to the heavens, to what did he compare the number of Abraham’s offspring?|Stars|1:15:5|the stars
+3|Who was Abraham’s servant from Damascus, whom he regarded as his heir?|Eliezer|1:15:2|
+2|What did Sarah do when she heard that she would have a son?|She laughed|1:18:12|laughed;laugh;laughed to herself
+3|At the big trees of what place in Hebron did three men come to Abraham?|Mamre|1:18:1|
+2|How many righteous people would have been enough for God not to destroy Sodom?|Ten|1:18:32|10
+2|For what animals did Rebekah draw water for Abraham’s servant?|Camels|1:24:19|camel
+2|What was the name of Rebekah’s brother?|Laban|1:24:29|
+2|How many years did Jacob work for Rachel before he was given Leah?|Seven|1:29:20|7;seven years
+3|What was the name of Rachel’s servant, the mother of Dan and Naphtali?|Bilhah|1:35:25|
+3|What was the name of Leah’s servant, the mother of Gad and Asher?|Zilpah|1:35:26|
+3|What did Rachel steal from her father?|Teraphim statues|1:31:19|teraphim;teraphim statue;idols;household gods;gods
+2|How many men were with Esau when he was about to meet Jacob again?|Four hundred|1:33:1|400
+3|Which man violated Jacob’s daughter Dinah?|Shechem|1:34:2|
+2|What part of Jacob’s body was dislocated as he wrestled with the angel?|Hip|1:32:25|hip socket;hip joint
+2|In the dream, what bowed down to Joseph besides the sun and the moon?|Eleven stars|1:37:9|stars;11 stars
+1|For how many silver pieces did Joseph’s brothers sell him?|Twenty|1:37:28|20;twenty silver pieces;20 silver pieces
+2|In the blood of what animal did the brothers dip Joseph’s robe?|Male goat|1:37:31|goat;he goat;billy goat;kid
+3|Which daughter-in-law of Judah had twins by him?|Tamar|1:38:6-27|
+3|What were the names of the twins that Judah had with Tamar? Perez and …|Zerah|1:38:29-30|
+3|To which prisoner did Joseph foretell that Pharaoh would have him executed?|Baker|1:40:16-19|chief baker;chief of the bakers
+2|How many years of famine did Joseph foretell?|Seven|1:41:27|7;seven years
+2|How old was Joseph when he stood before Pharaoh?|Thirty|1:41:46|30;30 years
+2|What did Pharaoh see in his second dream, in which seven fat ones and seven thin ones appeared instead of cows?|Ears of grain|1:41:5-7|heads of grain;grain;ears of corn;ears
+2|To what age did Joseph live?|One hundred ten|1:50:26|110;one hundred and ten;a hundred and ten;hundred ten
+2|How many daughters did Job have?|Three|18:1:2|3
+3|What was the name of Job’s companion who was a Shuhite?|Bildad|18:2:11|bildad the shuhite
+3|What was the name of Job’s companion who was a Naamathite?|Zophar|18:2:11|zophar the naamathite

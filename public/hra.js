@@ -12,7 +12,9 @@ const store = {
 
 // Ve hře platí jazyk místnosti, jinak pozvánka (?lang=no), uložená volba a jazyk prohlížeče.
 const known = (code) => (Object.hasOwn(TEXTS, code ?? '') ? code : null);
-let chosen = known(new URLSearchParams(location.search).get('lang')) ?? known(store.get('lang', null)) ?? (/^(no|nb|nn)\b/i.test(navigator.language) ? 'no' : 'cs');
+const params = new URLSearchParams(location.search);
+const native = navigator.language.slice(0, 2).toLowerCase();
+let chosen = known(params.get('lang')) ?? known(store.get('lang', null)) ?? known(/^n[bn]$/.test(native) ? 'no' : native) ?? 'cs';
 let lang = null;
 let t = TEXTS.cs;
 function speakLanguage() {
@@ -26,7 +28,7 @@ function speakLanguage() {
   $('#rules ol').innerHTML = t.rules.map((rule) => `<li>${esc(rule)}</li>`).join('');
   $('#rules .btn').textContent = t.close;
 }
-const gamePath = (code, l) => `?hra=${code}${l === 'cs' ? '' : `&lang=${l}`}`;
+const gamePath = (code, l) => `?hra=${code}&lang=${l}`;
 
 let state = null; // poslední stav ze serveru
 let deadline = null;
@@ -228,13 +230,13 @@ function unlockVoice() {
   track.src = '/hlas/ticho.mp3';
   track.play().catch(() => {});
 }
-// Hláška moderátora; po „Ano, správná odpověď.“ odpověď zopakuje, pokud je namluvená.
+// Hláška moderátora; po „Ano, správná odpověď.“ odpověď zopakuje, pokud je namluvená. U ano/ne ji řekne i po chybě.
 function sayVerdict(ok) {
   hush();
   busy = verdict = true;
   const run = readRun;
   const files = [`/zvuky/${ok ? t.sounds.right : t.sounds.wrong}.mp3`];
-  if (ok && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
+  if ((ok || state.question.yesno) && state.question.answerVoice) files.push(`/odpovedi/${state.question.answerVoice}.mp3`);
   const play = () => {
     if (run !== readRun) return;
     if (!files.length) return readDone(run);

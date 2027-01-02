@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { QUESTIONS, VOICED, ANSWERS_VOICED, hash } from '../server/questions.js';
+import { QUESTIONS, VOICED, ANSWERS_VOICED, hash, spokenAnswer } from '../server/questions.js';
 import { isCorrect, initials, normalize } from '../server/answers.js';
 
 const { OPEN, YESNO } = QUESTIONS.cs;
@@ -69,17 +69,30 @@ test('číslo napsané číslicí', () => {
 });
 
 test('každá namluvená odpověď patří k nějaké otázce', () => {
-  const known = new Set(OPEN.map((q) => hash(q.answer)));
+  const known = new Set([...OPEN, ...YESNO].map((q) => hash(spokenAnswer(q))));
   for (const id of ANSWERS_VOICED) assert.ok(known.has(id), `odpovedi/${id}.mp3 nemá otázku`);
 });
 
-test('obě jazykové verze mají stejné otázky', () => {
+test('všechny jazykové verze mají stejné otázky a zdroje ve svém jazyce', () => {
   const shape = ({ OPEN, YESNO }) => [...OPEN.map((q) => `${q.topic} ${q.level} ${Boolean(q.kids)}`), ...YESNO.map((q) => `${q.yes} ${Boolean(q.kids)}`)];
-  assert.deepEqual(shape(QUESTIONS.no), shape(QUESTIONS.cs));
-  for (const q of [...QUESTIONS.no.OPEN, ...QUESTIONS.no.YESNO]) {
-    assert.ok(!/[ěščřžýíůťďň]/i.test(q.text + (q.answer ?? '') + (q.note ?? '') + (q.accept ?? '') + q.sources.map((x) => x.label)), q.text);
-    for (const x of q.sources) assert.match(x.url, /^https:\/\/(wol\.jw\.org\/no\/wol\/[bd]\/r3\/lp-n\/|www\.jw\.org\/no\/)/);
+  const foreign = { en: /[ěščřžýíůťďňąęłśźżćńåæø]/i, no: /[ěščřžýíůťďň]/i, pl: /[ěščřžýíáúůťďňôľĺ]/i, sk: /[ěřůąęłśźżćń]/i };
+  const wol = { en: 'r1/lp-e', no: 'r3/lp-n', pl: 'r12/lp-p', sk: 'r38/lp-v' };
+  for (const [lang, set] of Object.entries(QUESTIONS)) {
+    if (lang === 'cs') continue;
+    assert.deepEqual(shape(set), shape(QUESTIONS.cs), lang);
+    for (const q of [...set.OPEN, ...set.YESNO]) {
+      assert.ok(!foreign[lang].test(q.text + (q.answer ?? '') + (q.note ?? '') + (q.accept ?? '') + q.sources.map((x) => x.label)), `${lang}: ${q.text} ${q.answer}`);
+      for (const x of q.sources) assert.match(x.url, new RegExp(`^https://(wol\\.jw\\.org/${lang}/wol/[bd]/${wol[lang]}/|www\\.jw\\.org/${lang}/)`));
+    }
   }
+});
+
+test('anglické, polské a slovenské odpovědi: čísla, členy a diakritika', () => {
+  const ok = (lang, list) => { for (const [a, g, right = true] of list) assert.equal(isCorrect({ lang, accept: [a] }, g), right, `${lang} ${a} ${g}`); };
+  ok('en', [['Jordan', 'the Jordan'], ['The ark', 'ark'], ['Forty', '40'], ['Sixty-six', '66'], ['Sixty-six', 'sixty six'], ['Three times', '3x'], ['Three times', 'two times', false], ['Forty', 'fifty', false]]);
+  ok('pl', [['Łukasz', 'lukasz'], ['Czterdzieści', '40'], ['Sześćdziesiąt sześć', '66'], ['Trzy razy', '3 razy'], ['Dwa', 'trzy', false]]);
+  ok('sk', [['Štyridsať', '40'], ['Šesťdesiatšesť', '66'], ['Trikrát', '3x'], ['Jób', 'job'], ['Dva', 'tri', false]]);
+  assert.deepEqual(initials('Chlieb', 'sk'), ['Ch']); assert.deepEqual(initials('Chleb', 'pl'), ['C']);
 });
 
 test('norské odpovědi: æ, ø, å, překlepy a čísla', () => {

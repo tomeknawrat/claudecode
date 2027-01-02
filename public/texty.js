@@ -1,4 +1,4 @@
-// Texty hry v jednotlivých jazycích. Klíče musí být v obou stejné (hlídá test/texty.test.js).
+// Texty hry v jednotlivých jazycích. Klíče musí být ve všech stejné (hlídá test/texty.test.js).
 const cs = {
   title: 'Bible Bee – vědomostní hra', offline: 'Spojení se přerušilo, připojuji znovu…', elsewhere: 'Hra pokračuje v jiném okně nebo na jiném zařízení.',
   errors: { full: 'Server je teď plný, zkuste to za chvíli.', crowded: 'Místnost je plná.', missing: 'Místnost s tímto kódem neexistuje nebo už skončila.', code: 'Zadejte čtyřpísmenný kód hry.' },
@@ -49,7 +49,7 @@ const cs = {
   sounds: { intro: 'uvitani3', right: 'spravne', wrong: 'spatne' },
 };
 
-// Norská verze není namluvená: znělka je jen hudba a místo hlášek zní tóny.
+// Ostatní jazyky nejsou namluvené: znělka je jen hudba a místo hlášek zní tóny.
 const no = {
   title: 'Bible Bee – kunnskapsspill', offline: 'Forbindelsen ble brutt, kobler til på nytt …', elsewhere: 'Spillet fortsetter i et annet vindu eller på en annen enhet.',
   errors: { full: 'Serveren er full akkurat nå. Prøv igjen om litt.', crowded: 'Rommet er fullt.', missing: 'Det finnes ikke noe spill med denne koden, eller det er avsluttet.', code: 'Skriv inn spillkoden på fire bokstaver.' },
@@ -99,4 +99,151 @@ const no = {
   sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne' },
 };
 
-export const TEXTS = { cs, no };
+const en = {
+  title: 'Bible Bee – a knowledge game', offline: 'The connection was lost, reconnecting…', elsewhere: 'The game continues in another window or on another device.',
+  errors: { full: 'The server is full right now. Please try again in a while.', crowded: 'The room is full.', missing: 'There is no game with this code, or it has already ended.', code: 'Enter the four-letter game code.' },
+  language: 'Language', back: 'Back', rulesTitle: 'Rules of the game', close: 'Close',
+  rules: [
+    'The player whose turn it is picks a field and gets a question. The first letters of the answer are given as a clue.',
+    'A correct answer wins the field. Capital letters, accents and small typing errors do not matter.',
+    'If the answer is wrong or time runs out, the opponent may win the field.',
+    'If nobody gets it right, the field turns black. Whoever picks it later gets a yes/no question. A wrong answer gives the field to the opponent.',
+    'You take turns. The first to connect all three sides with an unbroken path wins. A corner field belongs to two sides.',
+    'Was the computer unfair? You can see your opponent’s wrong answer and accept it.',
+    'Tap Answer by voice to say your answer. Next time, the microphone turns on by itself when it is your turn. Tap again while it is listening to turn it off. Your browser recognizes the speech, often over the internet.',
+    'In training, you play without an opponent. You win a black field by answering a yes/no question correctly.',
+    'A tournament has four players. They are drawn into two semifinals played at the same time, and the winners meet in the final.',
+  ],
+  alone: 'I’m alone', together: 'There are more of us', kids: 'Game for kids', disclaimer: 'This is not an official app of Jehovah’s Witnesses or of Czech Television.',
+  training: 'Training', start: 'Start the game', how: 'How would you like to play?', oneDevice: 'Two on one device', invite: 'Invite an opponent', what: 'What would you like to play?',
+  semifinal: 'Semifinal', semiHint: 'four players, each on their own device', final: 'Final', finalHint: 'two players, each on their own device',
+  first: 'First player', second: 'Second player', playerN: (n) => `Player ${n}`, player: 'Player', yourName: 'Your name', newGame: 'Create a new game', newGameInstead: 'Create a new game instead',
+  gameCode: 'Game code', join: 'Join the game', watch: 'Watch the game',
+  difficulty: 'Difficulty', levels: { lehka: 'Easy', tezka: 'Hard', mix: 'Mixed' }, time: 'Time to answer', noLimit: 'No limit',
+  lobbyWatch: 'You are watching. The game begins when its creator starts it.', lobbyLast: 'Waiting for the last player.', lobbyMissing: (n) => `Waiting for ${n} more players.`, lobbySecond: 'Waiting for the second player.', lobbyHost: 'Waiting for the creator to start the game.',
+  qr: 'QR code with a link to the game', scan: (cup) => `Scan the code with the other ${cup ? 'devices' : 'device'},<br>or send the link.`, share: 'Send link',
+  shareText: (code) => `Come and play! The game code is ${code}.`, copied: 'Link copied', link: 'Link to the game:',
+  cupPlayers: 'Tournament for four', players: 'Players', drawn: 'The semifinal pairs are drawn at random.', you: ' (you)', away: ' – disconnected', free: 'free place', drawStart: 'Draw and start', leave: 'Leave',
+  noAnswer: 'no answer', granted: '(accepted by the opponent)', semiN: (n) => `semifinal ${n}`, playing: 'in progress',
+  claim: 'The opponent is missing, end the match', watchMatch: (match) => `Watch ${match}`, change: 'Change settings',
+  gone: (name, code) => `${name} was disconnected. The game will wait. To return, use the link or the code ${code}.`,
+  waitFinal: 'Waiting for the finalists to start the final.', waitSemi: 'Waiting for the other semifinal to finish.', startFinal: 'Start the final', newCup: 'New tournament',
+  score: (right, asked) => `${right} of ${asked} questions answered correctly.`, again: 'Play again', matches: (a, b) => `All three sides are connected. Matches: ${a}–${b}`, rematch: 'Rematch',
+  read: 'Read', readLabel: 'Read the questions aloud', source: 'Source', next: 'Continue', grantMine: 'Accept my answer', grantOf: (name) => `Accept: ${name}`, grant: 'Accept the opponent’s answer',
+  yes: 'Yes', no: 'No', yourAnswer: 'Your answer', write: 'Type your answer', send: 'Send answer', dontKnow: 'I don’t know',
+  wins: 'wins', soundOff: 'Turn sound off', soundOn: 'Turn sound on', leaveGame: 'Leave the game', leaveSure: 'Do you really want to leave the game before it ends?',
+  board: 'Game board', cell: (n) => `Field ${n}`, has: (name) => `, held by ${name}`, black: ', black, yes/no question', initials: (list) => `First letters: ${list}`, cellYesno: (n) => `Field ${n}, yes/no question`,
+  opponent: 'the opponent', pickSolo: 'Pick a field', pickMine: 'Your turn, pick a field', pickOf: (name) => `${name} is picking a field`, answerMine: 'Your turn to answer', answerOf: (name) => `${name} is answering`,
+  stealMine: 'Your opponent missed it, now you can answer', stealOf: (name) => `Now ${name} can answer`, grayAgain: 'Not this time, the field stays black', graySolo: 'Not this time, the field turned black', gray: 'Nobody got it, the field turned black',
+  cellMine: 'The field is yours', cellOf: (name) => `${name} wins the field`, done: 'Done, you have connected the three sides!', toFinal: 'You are in the final!', toFinalOf: (name) => `${name} is in the final`,
+  cupWon: 'You have won the tournament!', cupWonOf: (name) => `${name} has won the tournament`, won: 'You have won!', wonOf: (name) => `${name} has won`,
+  listening: 'Listening…', micStarting: 'Turning on the microphone…', speak: 'Answer by voice',
+  keyboard: 'Speech recognition does not work here. Tap the field and use the microphone on your keyboard, or open the game in Safari or Chrome.',
+  micDenied: 'The microphone is not allowed. Tap again and allow it, or type your answer.', micFailed: 'The microphone could not be turned on. Tap to try again.', micNetwork: 'Speech recognition could not connect. Try again, or type your answer.',
+  willSend: 'Your answer is sent when you stop speaking. Tap the field to correct it.', hear: (text) => `I hear: ${text}`, heardOdd: (text) => `I heard “${text}”. Say yes or no.`,
+  speech: {
+    lang: 'en-US', pass: /^(?:i (?:don.?t|do not) know|pass|skip)$/i, yes: ['yes', 'yeah', 'yep'], no: ['no', 'nope'],
+    filler: /^(?:(?:i think|maybe)(?: that)? )?(?:(?:it|he|she|they|that) (?:is|was|were|are)|(?:it|that|he|she).s|(?:his|her) name (?:is|was)) (?=\S)/i, // “It was Noah.” → “Noah”
+  },
+  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne' },
+};
+
+const pl = {
+  title: 'Bible Bee – gra wiedzy', offline: 'Połączenie zostało przerwane, łączę ponownie…', elsewhere: 'Gra toczy się dalej w innym oknie lub na innym urządzeniu.',
+  errors: { full: 'Serwer jest teraz pełny. Spróbuj za chwilę.', crowded: 'Pokój jest pełny.', missing: 'Nie ma gry z takim kodem albo już się skończyła.', code: 'Wpisz czteroliterowy kod gry.' },
+  language: 'Język', back: 'Wstecz', rulesTitle: 'Zasady gry', close: 'Zamknij',
+  rules: [
+    'Gracz, na którego przypada kolej, wybiera pole i otrzymuje pytanie. Podpowiedzią są pierwsze litery odpowiedzi.',
+    'Poprawna odpowiedź daje pole. Wielkość liter, polskie znaki i drobne literówki nie mają znaczenia.',
+    'Gdy odpowiedź jest błędna albo skończy się czas, pole może zdobyć przeciwnik.',
+    'Gdy nikt nie zna odpowiedzi, pole staje się czarne. Kto je później wybierze, dostanie pytanie tak/nie. Po błędnej odpowiedzi pole przypada przeciwnikowi.',
+    'Gracie na zmianę. Wygrywa ten, kto pierwszy połączy nieprzerwaną drogą wszystkie trzy boki. Pole narożne należy do dwóch boków.',
+    'Komputer był niesprawiedliwy? Widzisz błędną odpowiedź przeciwnika i możesz ją uznać.',
+    'Przycisk Odpowiedz głosem pozwala powiedzieć odpowiedź. Następnym razem mikrofon włączy się sam, gdy przyjdzie twoja kolej. Aby go wyłączyć, dotknij przycisku, gdy słucha. Mowę rozpoznaje twoja przeglądarka, często przez internet.',
+    'W treningu grasz bez przeciwnika. Czarne pole zdobywasz, gdy poprawnie odpowiesz na pytanie tak/nie.',
+    'W turnieju gra czterech graczy. Losowanie dzieli ich na dwa półfinały rozgrywane jednocześnie, a zwycięzcy spotykają się w finale.',
+  ],
+  alone: 'Gram sam/sama', together: 'Jest nas więcej', kids: 'Gra dla dzieci', disclaimer: 'To nie jest oficjalna aplikacja Świadków Jehowy ani Telewizji Czeskiej.',
+  training: 'Trening', start: 'Zacznij grę', how: 'Jak będziecie grać?', oneDevice: 'Dwie osoby na jednym urządzeniu', invite: 'Zaproś przeciwnika', what: 'W co zagracie?',
+  semifinal: 'Półfinał', semiHint: 'czterech graczy, każdy na swoim urządzeniu', final: 'Finał', finalHint: 'dwóch graczy, każdy na swoim urządzeniu',
+  first: 'Pierwszy gracz', second: 'Drugi gracz', playerN: (n) => `Gracz ${n}`, player: 'Gracz', yourName: 'Twoje imię', newGame: 'Utwórz nową grę', newGameInstead: 'Utwórz jednak nową grę',
+  gameCode: 'Kod gry', join: 'Dołącz do gry', watch: 'Oglądaj grę',
+  difficulty: 'Poziom trudności', levels: { lehka: 'Łatwy', tezka: 'Trudny', mix: 'Mieszany' }, time: 'Czas na odpowiedź', noLimit: 'Bez limitu',
+  lobbyWatch: 'Oglądasz grę. Zacznie się, gdy uruchomi ją założyciel.', lobbyLast: 'Czekamy na ostatniego gracza.', lobbyMissing: (n) => `Czekamy jeszcze na graczy: ${n}.`, lobbySecond: 'Czekamy na drugiego gracza.', lobbyHost: 'Czekamy, aż założyciel uruchomi grę.',
+  qr: 'Kod QR z linkiem do gry', scan: (cup) => `Zeskanuj kod ${cup ? 'pozostałymi urządzeniami' : 'drugim urządzeniem'}<br>albo wyślij link.`, share: 'Wyślij link',
+  shareText: (code) => `Zagraj z nami! Kod gry to ${code}.`, copied: 'Link skopiowany', link: 'Link do gry:',
+  cupPlayers: 'Turniej czterech graczy', players: 'Gracze', drawn: 'Pary półfinałowe wyłoni losowanie.', you: ' (ty)', away: ' – brak połączenia', free: 'wolne miejsce', drawStart: 'Losuj i zacznij', leave: 'Wyjdź',
+  noAnswer: 'brak odpowiedzi', granted: '(uznana przez przeciwnika)', semiN: (n) => `${n}. półfinał`, playing: 'w trakcie',
+  claim: 'Brak przeciwnika, zakończ mecz', watchMatch: (match) => `Oglądaj: ${match}`, change: 'Zmień ustawienia',
+  gone: (name, code) => `${name} – brak połączenia. Gra poczeka, można wrócić przez link lub kod ${code}.`,
+  waitFinal: 'Czekamy, aż finaliści zaczną finał.', waitSemi: 'Czekamy na koniec drugiego półfinału.', startFinal: 'Zacznij finał', newCup: 'Nowy turniej',
+  score: (right, asked) => `Poprawne odpowiedzi: ${right} z ${asked}.`, again: 'Zagraj ponownie', matches: (a, b) => `Wszystkie trzy boki są połączone. Stan meczów: ${a}:${b}`, rematch: 'Rewanż',
+  read: 'Czytaj', readLabel: 'Czytaj pytania na głos', source: 'Źródło', next: 'Dalej', grantMine: 'Uznaj moją odpowiedź', grantOf: (name) => `Uznaj: ${name}`, grant: 'Uznaj odpowiedź przeciwnika',
+  yes: 'Tak', no: 'Nie', yourAnswer: 'Twoja odpowiedź', write: 'Wpisz odpowiedź', send: 'Wyślij odpowiedź', dontKnow: 'Nie wiem',
+  wins: 'wygrane', soundOff: 'Wyłącz dźwięk', soundOn: 'Włącz dźwięk', leaveGame: 'Wyjdź z gry', leaveSure: 'Czy na pewno chcesz wyjść z rozpoczętej gry?',
+  board: 'Plansza', cell: (n) => `Pole ${n}`, has: (name) => `, należy do: ${name}`, black: ', czarne, pytanie tak/nie', initials: (list) => `Pierwsze litery: ${list}`, cellYesno: (n) => `Pole ${n}, pytanie tak/nie`,
+  opponent: 'przeciwnik', pickSolo: 'Wybierz pole', pickMine: 'Twoja kolej, wybierz pole', pickOf: (name) => `Pole wybiera ${name}`, answerMine: 'Odpowiadasz ty', answerOf: (name) => `Odpowiada ${name}`,
+  stealMine: 'Przeciwnik nie zgadł, teraz odpowiadasz ty', stealOf: (name) => `Teraz może odpowiedzieć ${name}`, grayAgain: 'Tym razem nie, pole pozostaje czarne', graySolo: 'Tym razem nie, pole stało się czarne', gray: 'Nikt nie zgadł, pole stało się czarne',
+  cellMine: 'Pole jest twoje', cellOf: (name) => `Pole zdobywa ${name}`, done: 'Gotowe, trzy boki są połączone!', toFinal: 'Przechodzisz do finału!', toFinalOf: (name) => `Do finału przechodzi ${name}`,
+  cupWon: 'Wygrywasz turniej!', cupWonOf: (name) => `Turniej wygrywa ${name}`, won: 'Wygrywasz!', wonOf: (name) => `Wygrywa ${name}`,
+  listening: 'Słucham…', micStarting: 'Włączam mikrofon…', speak: 'Odpowiedz głosem',
+  keyboard: 'Rozpoznawanie mowy tu nie działa. Dotknij pola i użyj mikrofonu na klawiaturze albo otwórz grę w Safari lub Chrome.',
+  micDenied: 'Mikrofon jest zablokowany. Dotknij ponownie i zezwól na niego albo wpisz odpowiedź.', micFailed: 'Nie udało się włączyć mikrofonu. Dotknij i spróbuj ponownie.', micNetwork: 'Rozpoznawanie mowy nie połączyło się. Spróbuj ponownie albo wpisz odpowiedź.',
+  willSend: 'Wyślę, gdy skończysz mówić. Dotknij pola, aby poprawić odpowiedź.', hear: (text) => `Słyszę: ${text}`, heardOdd: (text) => `Usłyszałem „${text}”. Powiedz tak lub nie.`,
+  speech: {
+    lang: 'pl-PL', pass: /^(?:nie wiem|pas|dalej)$/i, yes: ['tak', 'no tak'], no: ['nie'],
+    filler: /^(?:(?:myślę|chyba),? (?:że )?)?(?:(?:to|jest|był[aoy]?|byli|są) (?:to|jest|był[aoy]?|byli|są)|(?:to|nazywał[ao]? się|ma na imię|miał[ao]? na imię)) (?=\S)/i, // „To był Noe.” → „Noe”
+  },
+  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne' },
+};
+
+const sk = {
+  title: 'Bible Bee – vedomostná hra', offline: 'Spojenie sa prerušilo, pripájam znova…', elsewhere: 'Hra pokračuje v inom okne alebo na inom zariadení.',
+  errors: { full: 'Server je teraz plný, skúste to o chvíľu.', crowded: 'Miestnosť je plná.', missing: 'Miestnosť s týmto kódom neexistuje alebo sa už skončila.', code: 'Zadajte štvorpísmenový kód hry.' },
+  language: 'Jazyk', back: 'Späť', rulesTitle: 'Pravidlá hry', close: 'Zavrieť',
+  rules: [
+    'Hráč na ťahu si vyberie pole a dostane otázku. Nápovedou sú začiatočné písmená odpovede.',
+    'Za správnu odpoveď pole získa. Na diakritike, veľkosti písmen ani drobnom preklepe nezáleží.',
+    'Keď neodpovie správne alebo nestihne čas, môže pole získať súper.',
+    'Keď neuhádne nikto, pole sčernie. Kto si ho neskôr vyberie, dostane otázku áno/nie. Pri chybe pole pripadne súperovi.',
+    'V ťahoch sa striedate. Vyhráva ten, kto prvý súvislou cestou spojí všetky tri strany. Rohové pole patrí k dvom stranám.',
+    'Nebol počítač spravodlivý? Chybnú odpoveď súpera vidíte a môžete mu ju uznať.',
+    'Tlačidlom Odpovedať hlasom odpoveď poviete nahlas. Nabudúce sa mikrofón zapne sám, keď budete na rade. Vypnete ho klepnutím, keď počúva. Reč rozpoznáva váš prehliadač, často cez internet.',
+    'V tréningu hráte bez súpera. Čierne pole získate, až keď správne odpoviete na otázku áno/nie.',
+    'V turnaji hrajú štyria hráči. Žreb ich rozdelí do dvoch semifinále, ktoré sa hrajú súčasne, a víťazi sa stretnú vo finále.',
+  ],
+  alone: 'Som sám/sama', together: 'Je nás viac', kids: 'Hra pre deti', disclaimer: 'Toto nie je oficiálna aplikácia Jehovových svedkov ani Českej televízie.',
+  training: 'Tréning', start: 'Začať hru', how: 'Ako budete hrať?', oneDevice: 'Dvaja na jednom zariadení', invite: 'Pozvať súpera', what: 'Čo si zahráte?',
+  semifinal: 'Semifinále', semiHint: 'štyria hráči, každý na svojom zariadení', final: 'Finále', finalHint: 'dvaja hráči, každý na svojom zariadení',
+  first: 'Prvý hráč', second: 'Druhý hráč', playerN: (n) => `Hráč ${n}`, player: 'Hráč', yourName: 'Vaše meno', newGame: 'Založiť novú hru', newGameInstead: 'Založiť radšej novú hru',
+  gameCode: 'Kód hry', join: 'Pripojiť sa do hry', watch: 'Sledovať hru',
+  difficulty: 'Obťažnosť', levels: { lehka: 'Ľahká', tezka: 'Ťažká', mix: 'Mix' }, time: 'Čas na odpoveď', noLimit: 'Bez limitu',
+  lobbyWatch: 'Sledujete hru. Začne sa, keď ju zakladateľ spustí.', lobbyLast: 'Čaká sa na posledného hráča.', lobbyMissing: (n) => `Čaká sa na ďalších hráčov: ${n}.`, lobbySecond: 'Čaká sa na druhého hráča.', lobbyHost: 'Čaká sa, kým zakladateľ hru spustí.',
+  qr: 'QR kód s odkazom do hry', scan: (cup) => `Naskenujte kód ${cup ? 'ďalšími zariadeniami' : 'druhým zariadením'}<br>alebo pošlite odkaz.`, share: 'Poslať odkaz',
+  shareText: (code) => `Poďte si zahrať, kód hry je ${code}.`, copied: 'Odkaz skopírovaný', link: 'Odkaz do hry:',
+  cupPlayers: 'Turnaj štyroch hráčov', players: 'Hráči', drawn: 'Dvojice pre semifinále určí žreb.', you: ' (vy)', away: ' – odpojené', free: 'voľné miesto', drawStart: 'Žrebovať a začať', leave: 'Odísť',
+  noAnswer: 'bez odpovede', granted: '(uznané súperom)', semiN: (n) => `${n}. semifinále`, playing: 'hrá sa',
+  claim: 'Súper chýba, ukončiť zápas', watchMatch: (match) => `Sledovať ${match}`, change: 'Zmeniť nastavenia',
+  gone: (name, code) => `${name} sa odpojil. Hra počká, vrátiť sa môže odkazom alebo kódom ${code}.`,
+  waitFinal: 'Čaká sa, kým finalisti začnú finále.', waitSemi: 'Čaká sa na koniec druhého semifinále.', startFinal: 'Začať finále', newCup: 'Nový turnaj',
+  score: (right, asked) => `Správne odpovede: ${right} z ${asked}.`, again: 'Hrať znova', matches: (a, b) => `Všetky tri strany sú spojené. Stav zápasov: ${a}:${b}`, rematch: 'Odveta',
+  read: 'Čítať', readLabel: 'Čítať otázky nahlas', source: 'Zdroj', next: 'Pokračovať', grantMine: 'Uznať moju odpoveď', grantOf: (name) => `Uznať: ${name}`, grant: 'Uznať odpoveď súpera',
+  yes: 'Áno', no: 'Nie', yourAnswer: 'Vaša odpoveď', write: 'Napíšte odpoveď', send: 'Odoslať odpoveď', dontKnow: 'Neviem',
+  wins: 'výhry', soundOff: 'Vypnúť zvuk', soundOn: 'Zapnúť zvuk', leaveGame: 'Odísť z hry', leaveSure: 'Naozaj chcete odísť z rozohranej hry?',
+  board: 'Hracie pole', cell: (n) => `Pole ${n}`, has: (name) => `, má ho ${name}`, black: ', čierne, otázka áno/nie', initials: (list) => `Začiatočné písmená: ${list}`, cellYesno: (n) => `Pole ${n}, otázka áno/nie`,
+  opponent: 'súper', pickSolo: 'Vyberte pole', pickMine: 'Ste na ťahu, vyberte pole', pickOf: (name) => `Pole vyberá ${name}`, answerMine: 'Odpovedáte vy', answerOf: (name) => `Odpovedá ${name}`,
+  stealMine: 'Súper neuhádol, odpovedáte vy', stealOf: (name) => `Teraz môže odpovedať ${name}`, grayAgain: 'Tentoraz nie, pole zostáva čierne', graySolo: 'Tentoraz nie, pole sčernelo', gray: 'Neuhádol nikto, pole sčernelo',
+  cellMine: 'Pole je vaše', cellOf: (name) => `Pole získava ${name}`, done: 'Hotovo, spojili ste tri strany!', toFinal: 'Postupujete do finále!', toFinalOf: (name) => `Do finále postupuje ${name}`,
+  cupWon: 'Vyhrali ste turnaj!', cupWonOf: (name) => `Víťazom turnaja je ${name}`, won: 'Vyhrali ste!', wonOf: (name) => `Vyhráva ${name}`,
+  listening: 'Počúvam…', micStarting: 'Zapínam mikrofón…', speak: 'Odpovedať hlasom',
+  keyboard: 'Rozpoznávanie reči tu nefunguje. Klepnite do poľa a použite mikrofón na klávesnici alebo otvorte hru v Safari či Chrome.',
+  micDenied: 'Mikrofón nie je povolený. Klepnite znova a povoľte ho, alebo odpoveď napíšte.', micFailed: 'Mikrofón sa nepodarilo zapnúť. Klepnite a skúste to znova.', micNetwork: 'Rozpoznávanie reči sa nepripojilo. Skúste to znova alebo odpoveď napíšte.',
+  willSend: 'Odošlem, keď dohovoríte. Klepnutím do poľa odpoveď opravíte.', hear: (text) => `Počujem: ${text}`, heardOdd: (text) => `Počul som „${text}“. Povedzte áno alebo nie.`,
+  speech: {
+    lang: 'sk-SK', pass: /^(?:neviem|pas|ďalej)$/i, yes: ['áno', 'hej', 'jasné'], no: ['nie'],
+    filler: /^(?:(?:myslím,? )?že )?(?:(?:je|bol[aoi]?|sú) to|to (?:je|bol[aoi]?|sú)|volal[ao]? sa) (?=\S)/i, // „Bol to Noe.“ → „Noe“
+  },
+  sounds: { intro: 'znelka', right: 'ton-spravne', wrong: 'ton-spatne' },
+};
+
+export const TEXTS = { cs, en, no, pl, sk };

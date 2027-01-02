@@ -6,7 +6,7 @@ import { SIZE, winningGroup } from './board.js';
 export const TIMES = [30, 45];
 export const KIDS_TIMES = [0, 60];
 export const DIFFICULTIES = ['lehka', 'mix', 'tezka'];
-const YES_NO = { cs: ['NE', 'ANO'], no: ['NEI', 'JA'] };
+const YES_NO = { cs: ['NE', 'ANO'], no: ['NEI', 'JA'], en: ['NO', 'YES'], pl: ['NIE', 'TAK'], sk: ['NIE', 'ÁNO'] };
 const TIERS = { lehka: [[1], [2], [3]], mix: [[1, 2, 3]], tezka: [[3], [2], [1]] };
 
 export class Game {
@@ -183,7 +183,7 @@ export class Game {
         voice: VOICED.has(q.id), topic: q.topicName ?? null, level: q.level ?? null, initials: cur.yesno ? null : initials(q.answer, this.lang),
         ...(done && {
           outcome: cur.outcome, answer: cur.yesno ? YES_NO[this.lang][+q.yes] : q.answer, note: q.note ?? '', sources: q.sources,
-          answerVoice: cur.yesno ? null : answerVoice(q.answer),
+          answerVoice: answerVoice(q),
           grantable: this.grantable(), canGrant: player !== null && this.canGrant(player),
         }),
       };

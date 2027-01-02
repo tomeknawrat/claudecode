@@ -1,0 +1,124 @@
+1|V ktorom meste sa narodil Ježiš?|Betlehem|40:2:1|
+1|Ako sa volala Ježišova matka?|Mária|40:1:18|panna mária
+1|V ktorom meste Ježiš vyrastal?|Nazaret|40:2:23|
+1|Akému remeslu sa Ježiš vyučil?|Tesár|41:6:3|tesárstvo;stolár;tesárske
+1|Ktorý anjel oznámil Márii, že porodí Ježiša?|Gabriel|42:1:26-27|
+1|Kto sa ako prvý dozvedel od anjela, že sa narodil Ježiš?|Pastieri|42:2:8-11|pastier;betlehemskí pastieri
+1|Do čoho uložila Mária novonarodeného Ježiša?|Jasle|42:2:7|do jaslí;jasličky
+2|Kto prišiel z východu do Jeruzalema hľadať narodeného kráľa Židov?|Astrológovia|40:2:1-2|astrológ;mágovia;mudrci;hvezdári;traja mudrci;traja králi
+2|Aký dar priniesli astrológovia Ježišovi okrem zlata a myrhy?|Kadidlo|40:2:11|
+2|Ktorý kráľ dal pozabíjať chlapcov v Betleheme?|Herodes|40:2:16|herodes veľký;kráľ herodes
+1|Do ktorej krajiny utiekol Jozef s Máriou a malým Ježišom?|Egypt|40:2:13-14|do egypta
+2|Ktorý starý muž vzal v chráme do náručia malého Ježiša?|Simeon|42:2:25-28|simeón
+2|Ako sa volala stará prorokyňa, ktorá bola stále v chráme?|Anna|42:2:36-37|
+2|Koľko rokov mal Ježiš, keď sa v chráme rozprával s učiteľmi?|Dvanásť|42:2:42|12;dvanásť rokov;12 rokov
+1|Kto pokrstil Ježiša?|Ján Krstiteľ|40:3:13|ján
+1|V ktorej rieke bol Ježiš pokrstený?|Jordán|40:3:13|
+2|V podobe akého vtáka zostúpil na Ježiša svätý duch?|Holubica|40:3:16|holub
+2|Kto bol matkou Jána Krstiteľa?|Alžbeta|42:1:13|
+2|Ako sa volal otec Jána Krstiteľa?|Zachariáš|42:1:13|
+2|Zo srsti akého zvieraťa mal Ján Krstiteľ odev?|Ťava|40:3:4|z ťavy;ťavia;ťavy;ťavia srsť
+2|Aký hmyz jedol Ján Krstiteľ?|Kobylky|40:3:4|kobylka;saranče;sarančatá
+1|Kto pokúšal Ježiša v pustatine?|Diabol|40:4:1|satan;satan diabol
+2|Koľko dní sa Ježiš v pustatine postil?|Štyridsať|40:4:2|40;štyridsať dní;40 dní
+2|Na čo mal Ježiš podľa pokušiteľa premeniť kamene?|Chlieb|40:4:3|na chlieb;chleby;bochníky chleba
+1|Koľko apoštolov si Ježiš vybral?|Dvanásť|40:10:2|12
+1|Aké povolanie mali Peter a Andrej?|Rybári|40:4:18|rybár;rybármi
+1|Ako sa volal Petrov brat, ktorý bol tiež apoštolom?|Andrej|40:10:2|ondrej
+2|Kto bol otcom apoštolov Jakuba a Jána?|Zebedej|40:4:21|zebedeus
+2|Aké aramejské meno dal Ježiš Šimonovi?|Kéfas|43:1:42|kefas
+2|Ktorý apoštol bol vyberačom daní?|Matúš|40:10:3|lévi;levi
+2|Ktorý apoštol najprv neveril, že Ježiš vstal z mŕtvych?|Tomáš|43:20:24-25|dvojča
+2|Kto priviedol Natanaela k Ježišovi?|Filip|43:1:45|
+3|Aké meno, ktoré znamená „synovia hromu“, dal Ježiš Jakubovi a Jánovi?|Boanerges|41:3:17|
+1|V ktorom meste premenil Ježiš vodu na víno?|Kána|43:2:1-11|kana;kána galilejská;v káne
+1|Koľkými chlebmi nasýtil Ježiš päťtisíc mužov?|Piatimi|40:14:17-21|päť;5;päť chlebov
+2|Koľko košov zostalo, keď Ježiš nasýtil päťtisíc mužov?|Dvanásť|40:14:20|12;dvanásť košov
+1|Ktorý apoštol kráčal po vode k Ježišovi?|Peter|40:14:29|šimon peter;šimon
+1|Koho vzkriesil Ježiš štyri dni po smrti?|Lazar|43:11:39-44|lazára;lazár;lazara
+2|Ako sa volala Lazarova sestra, ktorú zamestnávali domáce práce?|Marta|42:10:40|
+2|V ktorej dedine býval Lazar so svojimi sestrami?|Betánia|43:11:1|betania;v betánii
+2|Ako sa volal otec dvanásťročného dievčaťa, ktoré Ježiš vzkriesil?|Jair|42:8:41-42|jairus
+2|Pri ktorom meste vzkriesil Ježiš syna vdovy?|Nain|42:7:11-15|naim
+2|Ktorý farizej prišiel za Ježišom v noci?|Nikodém|43:3:1-2|nikodem
+2|Ktorý hlavný vyberač daní vyliezol na strom, aby videl Ježiša?|Zachej|42:19:2-4|zacheus
+3|Na aký strom vyliezol malý muž, aby videl Ježiša?|Sykomora|42:19:4|na sykomoru;sykomoru
+3|Ako sa volal slepý žobrák pri Jerichu?|Bartimej|41:10:46|bartimeus
+2|Pri studni ktorého patriarchu sa Ježiš rozprával so Samaritánkou?|Jakob|43:4:6|Jákob;jákoba;jakub;jákobova studňa;jákobova
+2|Koľko malomocných Ježiš uzdravil naraz? Len jeden sa vrátil poďakovať.|Desať|42:17:12-17|10;desiatich
+2|V akom rybníku sa mal umyť slepý muž, ktorého Ježiš uzdravil?|Siloam|43:9:7|Siloe;šiloach
+3|Pri akom rybníku uzdravil Ježiš muža chorého 38 rokov?|Betzata|43:5:2-9|betsata;bethesda;betezda
+1|Kto v podobenstve pomohol zranenému mužovi pri ceste?|Samaritán|42:10:33|milosrdný samaritán;samaritan
+2|Do ktorého mesta cestoval muž z podobenstva, ktorého prepadli lupiči?|Jericho|42:10:30|do jericha
+1|Koľko oviec nechal pastier v podobenstve, aby hľadal jednu stratenú?|Deväťdesiatdeväť|42:15:4|99;deväťdesiat deväť
+2|Aké zvieratá pásol márnotratný syn?|Svine|42:15:15|sviňa;prasatá;ošípané;prasa
+2|K zrnku akej rastliny prirovnal Ježiš nebeské Kráľovstvo?|Horčica|40:13:31|horčičné;horčice;horčičné zrnko
+2|Koľko z desiatich panien bolo pochabých?|Päť|40:25:2|5
+2|Čo pochabým pannám chýbalo do lámp?|Olej|40:25:3|
+2|Aké peniaze zveril pán v podobenstve svojim trom otrokom?|Talenty|40:25:14-15|talent
+2|Čo podľa podobenstva našiel muž ukryté na poli?|Poklad|40:13:44|skrytý poklad
+2|Akú vzácnu vec hľadal v podobenstve obchodník?|Perla|40:13:45-46|perly;perlu;krásne perly
+1|Na čom si postavil dom rozvážny muž?|Skala|40:7:24|na skale;skale
+1|Na čom si postavil dom pochabý muž?|Piesok|40:7:26|na piesku;piesku
+2|Ako sa volá prejav, v ktorom Ježiš povedal: „Šťastní sú tí, ktorí prinášajú pokoj“?|Kázeň na vrchu|40:5:1-9|reč na vrchu;kázanie na vrchu;horská reč;kázeň na hore
+1|Na akom zvierati prišiel Ježiš slávnostne do Jeruzalema?|Osol|40:21:5-7|na oslovi;somár;na somárovi;oslík;osliatko;somárik;oslica
+2|Koľko drobných mincí vhodila chudobná vdova do pokladnice?|Dve|42:21:2|2;dve mince
+1|Kto zradil Ježiša?|Judáš Iškariotský|40:26:14-16|judáš;judas;judáš iškariot
+1|Koľko strieborných dostal zradca za Ježiša?|Tridsať|40:26:15|30;tridsať strieborných
+2|Ako sa volá záhrada, kde sa Ježiš modlil pred zatknutím?|Getsemane|40:26:36|getsemany;getsemanská záhrada
+2|Aké znamenie použil zradca, aby označil Ježiša?|Bozk|40:26:48-49|bozkom;pobozkanie
+3|Ako sa volal otrok, ktorému Peter odťal ucho?|Malchos|43:18:10|Malchus
+1|Koľkokrát Peter zaprel Ježiša?|Trikrát|40:26:75|tri;3;tri razy
+1|Ktoré zviera zaspievalo po tom, čo Peter zaprel Ježiša?|Kohút|40:26:74|
+2|Ktorý veľkňaz predsedal súdu s Ježišom?|Kaifáš|40:26:57|kajfáš
+2|Ktorý rímsky miestodržiteľ vydal Ježiša na smrť?|Pontský Pilát|42:3:1;40:27:26|Poncius Pilát;pilát;pontius pilát
+1|Koho si ľudia vybrali, aby bol prepustený namiesto Ježiša?|Barabáš|40:27:20-21|barabbáš
+1|Z čoho bola koruna, ktorú vojaci dali Ježišovi na hlavu?|Tŕnie|40:27:29|z tŕnia;tŕňová;tŕne;tŕnia
+2|Kto bol prinútený niesť Ježišov mučenícky kôl?|Šimon z Kyrény|40:27:32|Šimon z Cyrény;šimon;simon z cyrény;šimon cyrénsky
+2|Názov ktorého miesta znamená „Miesto lebky“?|Golgota|40:27:33|kalvária
+2|Kto z Arimatie uložil Ježiša do svojej hrobky?|Jozef|40:27:57-60|jozef z arimatie
+2|Čo sa v chráme roztrhlo odvrchu až dolu, keď Ježiš zomrel?|Opona|40:27:51|záves;chrámová opona
+1|Koľký deň po smrti bol Ježiš vzkriesený?|Tretí|42:24:46|tretí deň;3;tri
+2|Ktorej žene sa zjavil vzkriesený Ježiš a ona si myslela, že je to záhradník?|Mária Magdaléna|43:20:15-18|magdaléna;mária;márii magdaléne
+3|Do ktorej dediny šli dvaja učeníci, keď sa k nim pripojil vzkriesený Ježiš?|Emauzy|42:24:13|emaus;do emauz
+2|Koľko dní sa vzkriesený Ježiš zjavoval učeníkom?|Štyridsať|44:1:3|40;štyridsať dní
+2|Z ktorého vrchu vystúpil Ježiš do neba?|Olivový vrch|44:1:9-12|olivový;olivová hora;olivetská hora;vrch olív
+2|Ako sa volal Ježišov adoptívny otec, tesár z Nazareta?|Jozef|40:1:20|
+3|Ako sa inak volal apoštol Matúš, syn Alfeja?|Lévi|41:2:14|levi
+2|Čo viedlo astrológov k malému Ježišovi?|Hviezda|40:2:9|
+2|Ktorý cézar nariadil súpis ľudu v čase Ježišovho narodenia?|Augustus|42:2:1|cézar augustus;august
+2|Koľký deň po narodení bol Ježiš obrezaný?|Ôsmy|42:2:21|8;osem;ôsmy deň
+3|Na čo napísal Zachariáš meno svojho syna, keď nemohol hovoriť?|Tabuľka|42:1:63|na tabuľku;tabuľku;doštička
+2|Čo máme podľa Ježiša hľadať na prvom mieste? Jeho…|Kráľovstvo|40:6:33|božie kráľovstvo;kráľovstvo a spravodlivosť
+1|O čo máme podľa Ježišovej vzorovej modlitby žiadať na každý deň?|Chlieb|40:6:11|o chlieb;jedlo
+2|Ktoré kvety podľa Ježiša prekonajú Šalamúnovu slávu?|Ľalie|40:6:28-29|ľalia;poľné ľalie
+2|Aká cesta vedie podľa Ježiša k životu? Široká, alebo…|Úzka|40:7:13-14|tesná;úzka cesta
+2|Koľko rýb mal chlapec pri nasýtení päťtisíc ľudí?|Dve|43:6:9|2
+3|Koľkými chlebmi nasýtil Ježiš štyritisíc mužov?|Siedmimi|40:15:34-38|sedem;7
+2|Čo utíšil Ježiš, keď bola veľká víchrica a učeníci sa báli? Vietor a…|More|41:4:39|moru;vlny
+3|Aké meno uviedli démoni v mužovi, ktorý býval medzi hrobmi?|Légia|41:5:9|legion;légio
+2|Do ktorých zvierat vošli démoni, ktorých Ježiš vyhnal?|Svine|41:5:12-13|sviňa;prasatá;ošípané;do svíň
+3|Koľko rokov trpela krvácaním žena, ktorá sa dotkla Ježišovho odevu?|Dvanásť|42:8:43-44|12;dvanásť rokov
+2|Ktorých troch apoštolov vzal Ježiš na vrch premenenia? Petra, Jána a…|Jakuba|40:17:1|jakub
+3|Kto sa ukázal pri Ježišovom premenení spolu s Mojžišom?|Eliáš|40:17:3|elijáš
+3|V ktorom zvierati našiel Peter mincu na chrámovú daň?|Ryba|40:17:27|v rybe;rybe
+2|Ktorá Lazarova sestra pomazala Ježišovi nohy drahým olejom?|Mária|43:12:3|
+3|Akým vonným olejom pomazala Mária Ježišovi nohy?|Nard|43:12:3|nardový;nardový olej;nardovým olejom
+2|Čo Ježiš preklial, takže to uschlo?|Figovník|40:21:19|figa
+2|Ratolesti z akých stromov držali ľudia, keď vítali Ježiša?|Palmy|43:12:13|palma;paliem;palmové
+2|Koho obraz bol na minci, ktorú Ježišovi ukázali v súvislosti s daňou?|Cisára|40:22:20-21|cisár;cézar;cézara;cisárov
+2|Komu Ježiš v posledný večer umyl nohy? Svojim…|Učeníkom|43:13:5|učeníci;apoštolom
+3|Kde sa konala posledná večera? Vo veľkej hornej…|Miestnosti|42:22:12|miestnosť;izbe;sieni
+2|Čo dostali v podobenstve robotníci vo vinici ako mzdu za deň?|Denár|40:20:2|jeden denár
+3|Kam ukryl otrok v podobenstve jediný talent, ktorý dostal? Do…|Zeme|40:25:18|zem;v zemi;zemi
+2|Od ktorých zvierat oddeľuje pastier v podobenstve ovce?|Capy|40:25:32|capov;cap;kozy;kozly;kozľatá
+3|Ako sa volal žobrák z Ježišovho podobenstva, ktorý ležal pri bráne bohatého muža?|Lazar|42:16:20|lazár
+3|Ako sa volal Annášov zať, ktorý bol veľkňazom v čase Ježišovej smrti?|Kaifáš|43:18:13|kajfáš
+3|V koľkých jazykoch bol nápis na kole nad Ježišom?|V troch|43:19:20|tri;3;troch
+2|Kto varoval Piláta pre sen o Ježišovi? Jeho…|Manželka|40:27:19|žena
+2|Akú farbu malo rúcho, do ktorého vojaci obliekli Ježiša?|Purpurová|43:19:2|purpurové;purpur;fialová
+2|Koľko zločincov popravili spolu s Ježišom?|Dvoch|42:23:32|2;dva;dvaja
+3|O čo vojaci losovali po Ježišovej poprave? O jeho…|Odev|43:19:23-24|odevy;šaty;spodný odev
+3|Kto priniesol zmes myrhy a aloy na Ježišov pohreb?|Nikodém|43:19:39|nikodem
+3|Koľko rýb chytili učeníci, keď im vzkriesený Ježiš poradil, kam hodiť sieť? Stopäťdesiat…|Tri|43:21:11|153;stopäťdesiattri;sto päťdesiat tri
+2|Koľkokrát sa Ježiš Petra opýtal, či ho miluje?|Trikrát|43:21:15-17|tri;3;tri razy

@@ -6,7 +6,7 @@ Online vědomostní hra ve stylu televizních kvízů se šestiúhelníky. Hrá�
 - Jeden hráč založí hru, ostatní se připojí kódem, odkazem nebo QR kódem. Další zařízení (třeba televize) mohou hru sledovat.
 - 1105 otázek ve třech obtížnostech a osmi tématech, která se ve hře míchají, a 103 otázek ano/ne pro černá pole.
 - Hra pro děti má vlastní výběr 140 lehkých otázek a 54 otázek ano/ne.
-- Hra je česky a norsky (přepínač CS/NO vpravo nahoře). Hráči v jedné místnosti hrají v jazyce, ve kterém byla založena.
+- Hra je česky, anglicky, norsky, polsky a slovensky (přepínač CS/EN/NO/PL/SK vpravo nahoře). Při první návštěvě se řídí jazykem prohlížeče. Hráči v jedné místnosti hrají v jazyce, ve kterém byla založena.
 - Otázky vycházejí z Překladu nového světa a stránek jw.org. U každé odpovědi je odkaz na zdroj.
 
 Soukromý projekt, není to oficiální aplikace svědků Jehovových ani České televize.
@@ -31,17 +31,18 @@ npm test
 
 ## Čtení nahlas
 
-Nahrávky otázek jsou v `public/hlas/<id>.mp3` (hlas Zazy z ElevenLabs, jen pro nekomerční použití). Otázka bez nahrávky se nečte a tlačítko Číst u ní není. Id závisí na znění: po přepsání otázky test ohlásí osiřelou nahrávku, kterou je potřeba smazat a případně namluvit znovu.
+Všechny české otázky a odpovědi jsou namluvené (hlas Zazy z ElevenLabs, jen pro nekomerční použití): otázky v `public/hlas/<id>.mp3`, odpovědi v `public/odpovedi/<hash odpovědi>.mp3`. Otázka bez nahrávky se nečte a tlačítko Číst u ní není. Id závisí na znění: po přepsání otázky nebo odpovědi test ohlásí osiřelou nahrávku, kterou je potřeba smazat a případně namluvit znovu.
 
 ## Zvuky a hlas
 
-Znělky a tikání v `public/zvuky/` jsou vlastní, uvítání v `uvitani3.mp3` a hlášky `spravne.mp3` a `spatne.mp3` mluví Zazy. Po správné odpovědi zazní i ta odpověď, pokud je v `public/odpovedi/`. Zvuky prohlížeč drží den v paměti, změněný soubor proto přejmenujte. Když některé zařízení otázku předčítá, server spustí odpočet až po dočtení (nejpozději po 20 s). Odpovědi hlasem rozpoznává prohlížeč.
+Znělky a tikání v `public/zvuky/` jsou vlastní, uvítání v `uvitani3.mp3` a hlášky `spravne.mp3` a `spatne.mp3` mluví Zazy. Po správné odpovědi zazní i ta odpověď, u otázek ano/ne zazní s vysvětlením vždy. Zvuky prohlížeč drží den v paměti, změněný soubor proto přejmenujte. Když některé zařízení otázku předčítá, server spustí odpočet až po dočtení (nejpozději po 20 s). Odpovědi hlasem rozpoznává prohlížeč.
 
 ## Jazykové verze
 
-- Texty rozhraní a pravidel jsou v `public/texty.js`, otázky v `otazky/` (česky) a `otazky/no/` (norsky, ověřené podle norského Překladu nového světa a norských publikací na wol.jw.org a jw.org).
-- Soubory obou jazyků mají stejné otázky na stejných řádcích. Když otázku přidáte nebo zrušíte, udělejte to v obou, jinak test neprojde.
-- Norská verze není namluvená: hraje `znelka.mp3` bez hlasu a místo hlášek zní `ton-spravne.mp3` a `ton-spatne.mp3`. Odkaz s `&lang=no` otevře pozvánku norsky.
+- Texty rozhraní a pravidel jsou v `public/texty.js`, otázky v `otazky/` (česky) a `otazky/en/`, `otazky/no/`, `otazky/pl/`, `otazky/sk/`. Každá verze je ověřená podle Překladu nového světa a publikací na wol.jw.org a jw.org v daném jazyce.
+- Soubory všech jazyků mají stejné otázky na stejných řádcích. Když otázku přidáte nebo zrušíte, udělejte to ve všech, jinak test neprojde.
+- Namluvená je jen čeština. Ostatní jazyky hrají `znelka.mp3` bez hlasu, tikání a místo hlášek `ton-spravne.mp3` a `ton-spatne.mp3`.
+- Pozvánka má v odkazu jazyk místnosti (`&lang=pl`).
 
 ## Úprava otázek
 

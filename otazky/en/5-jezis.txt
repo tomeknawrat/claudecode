@@ -1,0 +1,124 @@
+1|In which town was Jesus born?|Bethlehem|40:2:1|
+1|What was the name of Jesus’ mother?|Mary|40:1:18|
+1|In which city did Jesus grow up?|Nazareth|40:2:23|
+1|What trade did Jesus learn?|Carpenter|41:6:3|carpentry;woodworker
+1|Which angel told Mary that she would give birth to Jesus?|Gabriel|42:1:26-27|
+1|Who were the first to hear from an angel that Jesus had been born?|Shepherds|42:2:8-11|shepherd
+1|Where did Mary lay the newborn Jesus?|Manger|42:2:7|in a manger;feeding trough
+2|Who came from the East to Jerusalem looking for the one born king of the Jews?|Astrologers|40:2:1-2|astrologer;magi;wise men;three wise men
+2|What gift did the astrologers bring to Jesus besides gold and myrrh?|Frankincense|40:2:11|incense
+2|Which king had the young boys of Bethlehem killed?|Herod|40:2:16|herod the great;king herod
+1|To what land did Joseph flee with Mary and young Jesus?|Egypt|40:2:13-14|
+2|Which elderly man took young Jesus into his arms in the temple?|Simeon|42:2:25-28|
+2|What was the name of the elderly prophetess who was never missing from the temple?|Anna|42:2:36-37|
+2|How old was Jesus when he talked with the teachers in the temple?|Twelve|42:2:42|12;12 years;twelve years
+1|Who baptized Jesus?|John the Baptist|40:3:13|john;john the baptizer
+1|In which river was Jesus baptized?|Jordan|40:3:13|jordan river
+2|In the form of what bird did the holy spirit come down on Jesus?|Dove|40:3:16|
+2|Who was the mother of John the Baptist?|Elizabeth|42:1:13|
+2|What was the name of John the Baptist’s father?|Zechariah|42:1:13|
+2|From the hair of what animal was John the Baptist’s clothing made?|Camel|40:3:4|camels;camel’s hair
+2|What insects did John the Baptist eat?|Locusts|40:3:4|locust;grasshoppers
+1|Who tempted Jesus in the wilderness?|Devil|40:4:1|the devil;satan;satan the devil
+2|How many days did Jesus fast in the wilderness?|Forty|40:4:2|40;40 days
+2|Into what did the Tempter say that Jesus should turn the stones?|Bread|40:4:3|loaves of bread;loaves;into bread
+1|How many apostles did Jesus choose?|Twelve|40:10:2|12
+1|What was the occupation of Peter and Andrew?|Fishermen|40:4:18|fisherman;fishers;fishing
+1|What was the name of Peter’s brother, who was also an apostle?|Andrew|40:10:2|
+2|Who was the father of the apostles James and John?|Zebedee|40:4:21|
+2|What Aramaic name did Jesus give to Simon?|Cephas|43:1:42|
+2|Which apostle was a tax collector?|Matthew|40:10:3|levi
+2|Which apostle at first did not believe that Jesus had been raised from the dead?|Thomas|43:20:24-25|didymus;the twin
+2|Who brought Nathanael to Jesus?|Philip|43:1:45|
+3|What name, which means "Sons of Thunder," did Jesus give to James and John?|Boanerges|41:3:17|
+1|In which town did Jesus turn water into wine?|Cana|43:2:1-11|cana of galilee
+1|With how many loaves did Jesus feed 5,000 men?|Five|40:14:17-21|5;five loaves
+2|How many baskets were left over when Jesus fed 5,000 men?|Twelve|40:14:20|12;twelve baskets
+1|Which apostle walked on water toward Jesus?|Peter|40:14:29|simon peter;simon
+1|Whom did Jesus resurrect four days after he had died?|Lazarus|43:11:39-44|
+2|What was the name of Lazarus’ sister who was distracted with many duties?|Martha|42:10:40|
+2|In which village did Lazarus live with his sisters?|Bethany|43:11:1|
+2|What was the name of the father of the 12-year-old girl whom Jesus resurrected?|Jairus|42:8:41-42|
+2|Near which city did Jesus resurrect a widow’s son?|Nain|42:7:11-15|
+2|Which Pharisee came to Jesus during the night?|Nicodemus|43:3:1-2|
+2|Which chief tax collector climbed a tree in order to see Jesus?|Zacchaeus|42:19:2-4|
+3|What kind of tree did a short man climb in order to see Jesus?|Sycamore|42:19:4|sycamore tree;sycamore fig
+3|What was the name of the blind beggar near Jericho?|Bartimaeus|41:10:46|
+2|At the well of which patriarch did Jesus speak with the Samaritan woman?|Jacob|43:4:6|jacob’s;jacob’s well
+2|How many lepers did Jesus heal at the same time? Only one came back to thank him.|Ten|42:17:12-17|10
+2|In what pool was the blind man whom Jesus healed told to wash?|Siloam|43:9:7|pool of siloam
+3|At what pool did Jesus heal a man who had been sick for 38 years?|Bethzatha|43:5:2-9|bethesda
+1|Who in Jesus’ illustration helped an injured man by the road?|Samaritan|42:10:33|good samaritan;a samaritan
+2|To which city was the man in the illustration traveling when robbers attacked him?|Jericho|42:10:30|
+1|How many sheep did the shepherd in the illustration leave behind to look for a lost one?|Ninety-nine|42:15:4|99
+2|What animals did the prodigal son herd?|Pigs|42:15:15|swine;pig;hogs
+2|To the grain of what plant did Jesus compare the Kingdom of the heavens?|Mustard|40:13:31|mustard grain;mustard seed
+2|How many of the ten virgins were foolish?|Five|40:25:2|5
+2|What did the foolish virgins fail to take along for their lamps?|Oil|40:25:3|
+2|What kind of money did a master in Jesus’ illustration entrust to his three slaves?|Talents|40:25:14-15|talent
+2|According to the illustration, what did a man find hidden in a field?|Treasure|40:13:44|a treasure;hidden treasure
+2|What precious thing was the merchant in the illustration seeking?|Pearl|40:13:45-46|pearls;fine pearls
+1|On what did the discreet man build his house?|Rock|40:7:24|rock mass;on rock
+1|On what did the foolish man build his house?|Sand|40:7:26|on sand
+2|What is the name of the talk in which Jesus said: "Happy are the peacemakers"?|Sermon on the Mount|40:5:1-9|the sermon on the mount
+1|On what animal did Jesus ride when he triumphantly entered Jerusalem?|Donkey|40:21:5-7|colt;ass;on a donkey;donkey’s colt
+2|How many small coins did a poor widow drop into the treasury chest?|Two|42:21:2|2;two coins
+1|Who betrayed Jesus?|Judas Iscariot|40:26:14-16|judas
+1|How many silver pieces did the traitor receive for Jesus?|Thirty|40:26:15|30;thirty pieces of silver
+2|What was the name of the garden where Jesus prayed before he was arrested?|Gethsemane|40:26:36|garden of gethsemane
+2|What sign did the traitor use to identify Jesus?|Kiss|40:26:48-49|a kiss
+3|What was the name of the slave whose ear Peter cut off?|Malchus|43:18:10|
+1|How many times did Peter disown Jesus?|Three|40:26:75|three times;3;3 times
+1|What animal crowed after Peter had disowned Jesus?|Rooster|40:26:74|cock
+2|Which high priest presided at Jesus’ trial?|Caiaphas|40:26:57|
+2|Which Roman governor handed Jesus over to be executed?|Pontius Pilate|42:3:1;40:27:26|pilate
+1|Whom did the people choose to be released instead of Jesus?|Barabbas|40:27:20-21|
+1|Of what was the crown made that the soldiers put on Jesus’ head?|Thorns|40:27:29|thorn
+2|Who was compelled to carry Jesus’ torture stake?|Simon of Cyrene|40:27:32|simon;simon the cyrenian
+2|Which place has a name that means "Skull Place"?|Golgotha|40:27:33|calvary
+2|Who from Arimathea laid Jesus in his own tomb?|Joseph|40:27:57-60|joseph of arimathea
+2|What in the temple was torn from top to bottom when Jesus died?|Curtain|40:27:51|veil;curtain of the sanctuary
+1|On what day after his death was Jesus raised up?|Third|42:24:46|third day;3;three;3rd
+2|To which woman did the resurrected Jesus appear, who thought that he was the gardener?|Mary Magdalene|43:20:15-18|magdalene;mary
+3|To what village were two disciples going when the resurrected Jesus joined them?|Emmaus|42:24:13|
+2|For how many days did the resurrected Jesus appear to his disciples?|Forty|44:1:3|40;40 days
+2|From which mountain did Jesus ascend to heaven?|Mount of Olives|44:1:9-12|olives;mountain of olives
+2|What was the name of Jesus’ adoptive father, a carpenter from Nazareth?|Joseph|40:1:20|
+3|What was another name of the apostle Matthew, the son of Alphaeus?|Levi|41:2:14|
+2|What led the astrologers to young Jesus?|Star|40:2:9|a star
+2|Which Caesar ordered the people to be registered around the time Jesus was born?|Augustus|42:2:1|caesar augustus
+2|On what day after birth was Jesus circumcised?|Eighth|42:2:21|8;eight;8th;eighth day
+3|On what did Zechariah write his son’s name when he was unable to speak?|Tablet|42:1:63|a tablet;writing tablet
+2|According to Jesus, what should we keep on seeking first? God’s …|Kingdom|40:6:33|the kingdom
+1|According to Jesus’ model prayer, what should we ask for for each day?|Bread|40:6:11|our bread;food
+2|According to Jesus, what flowers surpass the glory of Solomon?|Lilies|40:6:28-29|lily;lilies of the field
+2|According to Jesus, what kind of road leads off into life? Broad or …|Cramped|40:7:13-14|narrow;cramped road
+2|How many fish did a boy have when Jesus fed the 5,000?|Two|43:6:9|2
+3|With how many loaves did Jesus feed 4,000 men?|Seven|40:15:34-38|7
+2|What did Jesus calm when there was a great windstorm and the disciples were afraid? The wind and the …|Sea|41:4:39|the sea;waves
+3|What name did the demons in the man who lived among the tombs give?|Legion|41:5:9|
+2|Into what animals did the demons that Jesus expelled go?|Pigs|41:5:12-13|swine;pig;herd of swine
+3|For how many years did the woman who touched Jesus’ garment suffer from a flow of blood?|Twelve|42:8:43-44|12;12 years
+2|Which three apostles did Jesus take with him up the mountain where he was transfigured? Peter, John, and …|James|40:17:1|
+3|Who appeared along with Moses at Jesus’ transfiguration?|Elijah|40:17:3|
+3|In what creature did Peter find a coin for the temple tax?|Fish|40:17:27|in a fish
+2|Which sister of Lazarus poured costly oil on Jesus’ feet?|Mary|43:12:3|
+3|With what perfumed oil did Mary anoint Jesus’ feet?|Nard|43:12:3|spikenard;genuine nard
+2|What did Jesus curse so that it withered?|Fig tree|40:21:19|fig
+2|From what trees did people take branches when they welcomed Jesus?|Palm|43:12:13|palms;palm trees;palm tree
+2|Whose image was on the coin that Jesus was shown in connection with the tax?|Caesar’s|40:22:20-21|caesar
+2|Whose feet did Jesus wash on his last evening? The feet of his …|Disciples|43:13:5|disciples’;apostles
+3|Where was the last supper held? In a large upper …|Room|42:22:12|
+2|In the illustration, what did the workers in the vineyard receive as wages for a day?|Denarius|40:20:2|a denarius;one denarius
+3|Where did a slave in the illustration hide the one talent that he had received? In the …|Ground|40:25:18|earth;soil
+2|In the illustration, from what animals does the shepherd separate the sheep?|Goats|40:25:32|goat
+3|What was the name of the beggar in Jesus’ illustration who used to be put at the gate of a rich man?|Lazarus|42:16:20|
+3|What was the name of Annas’ son-in-law, who was high priest at the time Jesus died?|Caiaphas|43:18:13|
+3|In how many languages was the title above Jesus on the stake written?|Three|43:19:20|3
+2|Who warned Pilate because of a dream about Jesus? His …|Wife|40:27:19|
+2|What color was the robe in which the soldiers dressed Jesus?|Purple|43:19:2|
+2|How many criminals were executed along with Jesus?|Two|42:23:32|2
+3|For what did the soldiers cast lots after executing Jesus? For his …|Garment|43:19:23-24|garments;clothes;inner garment;clothing
+3|Who brought a mixture of myrrh and aloes for Jesus’ burial?|Nicodemus|43:19:39|
+3|How many fish did the disciples catch when the resurrected Jesus told them where to cast the net? One hundred fifty- …|Three|43:21:11|153;one hundred fifty three;one hundred and fifty three
+2|How many times did Jesus ask Peter if he loved him?|Three|43:21:15-17|three times;3;3 times

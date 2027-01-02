@@ -1,0 +1,78 @@
+1|Aké je Božie meno?|Jehova|19:83:18|jahve
+1|Ako sa volá prvá kniha Biblie?|Prvá Mojžišova|d:1001061171|1 mojžišova;genezis;genesis;mojžišova
+1|Ako sa volá posledná kniha Biblie?|Zjavenie|d:1001061171|zjavenie jána;apokalypsa
+2|Koľko kníh má Biblia?|Šesťdesiatšesť|d:1001061171|66;šesťdesiat šesť
+2|V ktorom jazyku bola napísaná väčšina Písem pred Kristom?|Hebrejčina|d:1001061203|hebrejsky;po hebrejsky;hebrejský
+2|Ktorá biblická kniha obsahuje 150 posvätných piesní?|Žalmy|19:150:1|žalm;kniha žalmov
+2|Ktorý kráľ zložil mnoho žalmov, napríklad žalm „Jehova je môj pastier“?|Dávid|19:23:1|
+2|Kto je podľa 23. žalmu Dávidovým pastierom?|Jehova|19:23:1|boh;jehova boh
+2|Čím je podľa Žalmu 119 Božie slovo pre naše nohy?|Lampa|19:119:105|lampou;svetlo;svetlom;svetidlo
+2|Od ktorého hmyzu sa má učiť leňoch?|Mravec|20:6:6|od mravca;mravce
+2|Čo podľa Prísloví predchádza pádu?|Pýcha|20:16:18|povýšenosť;namyslenosť;domýšľavosť;pyšný duch
+2|Čo podľa Prísloví odvráti hnev?|Mierna odpoveď|20:15:1|láskavá odpoveď;vľúdna odpoveď;odpoveď;jemná odpoveď
+2|Bázeň pred kým je začiatkom múdrosti?|Jehova|20:9:10|pred jehovom;jehovom;boh;bohom
+3|Než čo má podľa Prísloví väčšiu cenu schopná manželka?|Koraly|20:31:10|korály;koral;než koraly;koralov
+2|Kto zložil tritisíc prísloví?|Šalamún|11:4:30-32|
+3|Čie výroky obsahuje 30. kapitola Prísloví?|Agúr|20:30:1|Agur;agura
+3|Čia matka ho učila to, čo je zapísané v 31. kapitole Prísloví?|Lemuel|20:31:1|lemuela;kráľ lemuel
+2|Ku ktorému vtákovi prirovnal Izaiáš tých, čo dúfajú v Jehovu a neunavia sa?|Orol|23:40:31|orly;orlovi;k orlovi
+3|Ktorého vodného tvora z knihy Jób nemožno chytiť na háčik?|Leviatan|18:41:1|leviatán;leviatana;krokodíl
+2|Ktorý veľký vták sa smeje z koňa aj jazdca?|Pštros|18:39:13-18|pštrosica;samica pštrosa
+2|Ktoré mesto bolo hlavným mestom severného izraelského kráľovstva?|Samária|11:16:29|samaria
+2|V ktorom meste stál chrám, ktorý postavil Šalamún?|Jeruzalem|14:3:1|v jeruzaleme
+3|Ako dnes voláme Soľné more, do ktorého sa vlieva Jordán?|Mŕtve more|d:1001061226|mŕtve
+2|Ako sa volá more, po ktorom sa Ježiš často plavil s učeníkmi?|Galilejské more|40:4:18|galilejské;genezaretské jazero;tiberiadske more
+3|Ktorý vrch na severe Izraela volali Sidónci Sirjon?|Hermon|5:3:8-9|vrch hermon
+2|Ako sa nazývala prenosná stavba na uctievanie Boha v pustatine?|Svätostánok|2:26:1|stánok;stan stretnutia
+2|Ako sa nazývala najvnútornejšia miestnosť svätostánku?|Najsvätejšia|2:26:33|svätyňa svätých;veľsvätyňa;najsvätejšia miestnosť;najsvätejšie miesto
+2|Kto smel raz za rok vojsť do Najsvätejšej?|Veľkňaz|3:16:2;58:9:7|najvyšší kňaz
+2|Ktorá rímska strieborná minca zodpovedala jednodňovej mzde?|Denár|d:1001061236|denáre
+2|Ako sa volala židovská medená minca, ktorú darovala chudobná vdova?|Leptón|d:1001061236|lepton;lepta
+2|Ktorá jednotka hmotnosti a peňazí u Izraelitov vážila asi 11,4 gramu?|Šekel|d:1001061236|šekely
+3|Koľko šekelov mala jedna mina?|Päťdesiat|d:1001061236|50
+3|Koľko mín mal jeden talent?|Šesťdesiat|d:1001061236|60
+2|Ako sa nazývala dĺžková miera od ohybu ruky po špičku prostredníka?|Lakeť|d:1001061175|lakte
+2|V ktorom hebrejskom mesiaci sa slávil Pesach?|Nisan|d:1001061237|abib
+3|V ktorom hebrejskom mesiaci bol Deň zmierenia?|Tišri|d:1001061237|etanim
+3|Ako sa volá dvanásty mesiac židovského kalendára, v ktorom sa slávi Purim?|Adar|17:9:17-26|
+2|Ako sa volá deň, keď veľkňaz obetoval za hriechy celého národa?|Deň zmierenia|3:23:27-28|jom kippur;jom kipur
+2|Ako sa nazýval každý päťdesiaty rok, keď sa v Izraeli vyhlasovala sloboda?|Jubilejný rok|3:25:10|jubileum;jubilejný;milostivé leto;rok jubilea
+1|Ako sa volal týždenný deň odpočinku u Izraelitov?|Sabat|2:20:8|šabat;sobota
+2|Ako sa nazýval židovský najvyšší súd v Jeruzaleme?|Sanhedrin|d:1001061175|synedrium;veľrada
+2|Ktorá židovská náboženská skupina neverila vo vzkriesenie?|Saduceji|44:23:8|saducej;saduceovia
+2|Ktorá židovská skupina prísne dodržiavala tradície a často odporovala Ježišovi?|Farizeji|41:7:3|farizej;farizeovia
+2|Ako sa nazývala budova, kde sa Židia schádzali na čítanie Písem a modlitby?|Synagóga|d:1001061175|synagoga
+2|Ako sa nazývali tí, ktorí zložili sľub a nesmeli piť víno ani si strihať vlasy?|Nazirejci|4:6:2-5|Nazireji;nazirej;nazorejci
+2|Akým slovom sa vyjadruje súhlas na konci modlitby?|Amen|d:1001061175|
+2|Ktorý hebrejský výraz sa prekladá ako „chváľte Jah“?|Haleluja|66:19:1|aleluja
+2|Ktoré grécke slovo označuje spoločný hrob ľudstva?|Hádes|d:1001061175|hades
+3|Ktoré hebrejské slovo zodpovedá gréckemu slovu hádes?|Šeol|d:1001061175|
+2|Ktorý grécky názov údolia Hinnom je symbolom úplného zničenia?|Gehenna|d:1001061175|gehena
+3|Ako sa volal prvý Kainov syn, synovec Ábela a Seta?|Enoch|1:4:17|henoch
+3|Ktoré predmety nosil veľkňaz v náprsníku spolu s urim?|Tumim|2:28:30|Tummim
+2|Čo voňavé sa pálilo na osobitnom oltári?|Kadidlo|2:30:7|voňavé kadidlo
+2|Koľko kmeňov mal izraelský národ?|Dvanásť|1:49:28|12
+2|Ktorý kmeň nedostal v Zasľúbenej krajine dedičné územie?|Lévi|6:13:33|levi;leviti
+1|Kto stvoril nebo a zem?|Boh|1:1:1|jehova;jehova boh
+1|Ktorý deň podľa 1. Mojžišovej Boh začal odpočívať?|Siedmy|1:2:2|siedmy deň;7;sedem
+3|Ako sa odborne nazývajú štyri hebrejské písmená Božieho mena?|Tetragram|d:1001061204|tetragramaton;tetragrammaton
+2|Ktorá svetová veľmoc podľa Daniela nasledovala po Babylone?|Médo-Perzia|d:1001061229|perzia;médoperzia;medoperzia
+2|Ktorá svetová veľmoc zničila Jeruzalem v roku 70 n. l.?|Rím|d:1001061229|rimania;rímska ríša
+3|Ktorý grécky panovník dobyl Perziu v roku 331 pred n. l.?|Alexander Veľký|d:1001061229|alexander;alexander macedónsky
+2|Čo doslova znamenajú tituly Mesiáš a Kristus?|Pomazaný|d:1001061175|boží pomazaný;pomazanec
+2|Od koho podľa Žalmu 121 prichádza pomoc? Od…|Jehovu|19:121:2|jehova;boha;boh
+2|Ktoré zviera podľa Žalmu 42 prahne po bystrinách?|Jeleň|19:42:1|laň
+2|Čo podľa Žalmu 37:11 budú vlastniť mierni?|Zem|19:37:11|krajinu
+2|Kto si podľa Žalmu 14 hovorí: „Jehova neexistuje“?|Hlupák|19:14:1|hlupáci;blázon;blázni;hlúpy;pochabý
+1|Čím máme podľa Prísloví 3:5 dôverovať Jehovovi? Celým…|Srdcom|20:3:5|srdce;celým srdcom
+2|Čím je podľa Prísloví radostné srdce? Dobrým…|Liekom|20:17:22|liek;dobrý liek
+3|Ktorá múdra kniha hovorí: „Všetko má svoj čas“?|Kazateľ|21:3:1|kniha kazateľ
+2|Čo sa podľa Kazateľa nedá ľahko pretrhnúť? Trojitý…|Povraz|21:4:12|šnúra;trojitý povraz;trojitá šnúra
+3|Ako sama seba opisuje Šulamitka v Šalamúnovej piesni? „Som len poľný…“|Kvet|22:2:1|kvietok;poľný kvet
+2|Čo podľa knihy Jób zavesil Boh „na ničom“?|Zem|18:26:7|zemeguľa;zeme
+3|Ktoré mohutné zviera z knihy Jób žerie trávu ako býk?|Behemot|18:40:15|hroch
+2|Ktorá biblická kniha nasleduje po Jánovom evanjeliu?|Skutky|d:1001061171|skutky apoštolov
+3|Ktorá biblická kniha má jedinú kapitolu a je adresovaná Gájovi?|Tretí Jána|64:1:1|3 jána;tretí list jána;tretia jána
+2|Ktorá biblická kniha obsahuje ľúbostnú pieseň o Šulamitke?|Šalamúnova pieseň|22:1:1|pieseň piesní;veľpieseň;pieseň
+2|V ktorom ďalšom jazyku okrem hebrejčiny boli napísané časti Hebrejských Písem?|Aramejčina|d:1001061203|aramejsky;v aramejčine;aramejský
+2|V ktorom jazyku boli napísané evanjeliá a listy kresťanom?|Gréčtina|d:1001061203|grécky;v gréčtine;koiné

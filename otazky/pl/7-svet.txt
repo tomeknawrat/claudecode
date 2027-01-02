@@ -1,0 +1,78 @@
+1|Jakie imię ma Bóg?|Jehowa|19:83:18|jahwe
+1|Jak nazywa się pierwsza księga Biblii?|Rodzaju|d:1001061171|księga rodzaju;genesis;genezis;1 mojżeszowa;pierwsza mojżeszowa
+1|Jak nazywa się ostatnia księga Biblii?|Objawienie|d:1001061171|księga objawienia;apokalipsa;objawienia
+2|Ile ksiąg ma Biblia?|Sześćdziesiąt sześć|d:1001061171|66
+2|W jakim języku napisano większość Pism sprzed czasów Jezusa?|Hebrajski|d:1001061203|po hebrajsku;hebrajskim;w hebrajskim
+2|Która księga biblijna zawiera 150 świętych pieśni?|Psalmów|19:150:1|psalmy;księga psalmów;psalm
+2|Który król ułożył wiele psalmów, na przykład psalm „Jehowa jest moim Pasterzem”?|Dawid|19:23:1|
+2|Kto według Psalmu 23 jest pasterzem Dawida?|Jehowa|19:23:1|bóg;jehowa bóg
+2|Czym według Psalmu 119 jest słowo Boże dla naszych stóp?|Lampa|19:119:105|lampą;światło;światłem;pochodnia
+2|Od jakiego owada ma się uczyć leniwy?|Mrówka|20:6:6|mrówki;od mrówki
+2|Co według Księgi Przysłów poprzedza upadek?|Pycha|20:16:18|duma;wyniosłość;wyniosły duch
+2|Co według Księgi Przysłów uśmierza gniew?|Łagodna odpowiedź|20:15:1|spokojna odpowiedź;odpowiedź
+2|Przed kim bojaźń jest początkiem mądrości?|Jehowa|20:9:10|jehową;przed jehową;bóg;bogiem
+3|Od czego według Księgi Przysłów cenniejsza jest dzielna żona?|Korale|20:31:10|od korali;korali;koral
+2|Kto ułożył trzy tysiące przysłów?|Salomon|11:4:30-32|
+3|Czyje słowa zawiera 30. rozdział Księgi Przysłów?|Agur|20:30:1|agura
+3|Czyja matka pouczała go słowami zapisanymi w 31. rozdziale Księgi Przysłów?|Lemuel|20:31:1|lemuela;król lemuel
+2|Do jakiego ptaka Izajasz przyrównał tych, którzy pokładają nadzieję w Jehowie i się nie męczą?|Orzeł|23:40:31|orły;orła;do orła;orłów
+3|Jakiego wodnego stworzenia z Księgi Hioba nie da się złowić na haczyk?|Lewiatan|18:41:1|lewiatana;krokodyl
+2|Jaki duży ptak śmieje się z konia i jeźdźca?|Struś|18:39:13-18|strusica;struś samica
+2|Jakie miasto było stolicą północnego królestwa Izraela?|Samaria|11:16:29|
+2|W jakim mieście stała świątynia zbudowana przez Salomona?|Jerozolima|14:3:1|w jerozolimie
+3|Jak dziś nazywamy Morze Słone, do którego wpada Jordan?|Morze Martwe|d:1001061226|martwe;martwym
+2|Jak nazywa się jezioro, po którym Jezus często pływał łodzią z uczniami?|Jezioro Galilejskie|40:4:18|morze galilejskie;galilejskie;genezaret;jezioro genezaret;tyberiadzkie
+3|Jaka góra na północy Izraela nazywana była przez Sydończyków Sirionem?|Hermon|5:3:8-9|góra hermon
+2|Jak nazywała się przenośna budowla do oddawania czci Bogu na pustkowiu?|Przybytek|2:26:1|namiot spotkania
+2|Jak nazywało się najbardziej wewnętrzne pomieszczenie przybytku?|Miejsce Najświętsze|2:26:33|najświętsze;święte świętych;najświętszym
+2|Kto mógł raz w roku wejść do Miejsca Najświętszego?|Arcykapłan|3:16:2;58:9:7|najwyższy kapłan
+2|Jaka rzymska srebrna moneta odpowiadała dniówce?|Denar|d:1001061236|denary
+2|Jak nazywała się żydowska miedziana moneta, którą ofiarowała uboga wdowa?|Lepton|d:1001061236|lepta;leptony
+2|Jaka jednostka wagi i pieniężna u Izraelitów wynosiła około 11,4 grama?|Sykl|d:1001061236|syklu;szekel;sykle
+3|Ile sykli miała jedna mina?|Pięćdziesiąt|d:1001061236|50
+3|Ile min miał jeden talent?|Sześćdziesiąt|d:1001061236|60
+2|Jak nazywała się miara długości od łokcia do czubka środkowego palca? Nazwa to ta część ręki.|Łokieć|d:1001061175|łokcie
+2|W jakim hebrajskim miesiącu obchodzono Paschę?|Nisan|d:1001061237|abib
+3|W jakim hebrajskim miesiącu był Dzień Przebłagania?|Tiszri|d:1001061237|etanim;tiszri
+3|Jak nazywa się 12 miesiąc kalendarza żydowskiego, w którym obchodzi się Purim?|Adar|17:9:17-26|
+2|Jak nazywa się dzień, w którym arcykapłan składał ofiary za grzechy całego narodu?|Dzień Przebłagania|3:23:27-28|przebłagania;jom kippur;dzień pojednania
+2|Jak nazywano każdy 50 rok, w którym ogłaszano w Izraelu wolność?|Jubileusz|3:25:10|rok jubileuszowy;jubileuszowy;jubileuszem;jubileuszu
+1|Jak nazywał się cotygodniowy dzień odpoczynku u Izraelitów?|Szabat|2:20:8|sabat;sobota
+2|Jak nazywał się żydowski sąd najwyższy w Jerozolimie?|Sanhedryn|d:1001061175|
+2|Jakie żydowskie ugrupowanie religijne nie wierzyło w zmartwychwstanie?|Saduceusze|44:23:8|saduceusz
+2|Jakie żydowskie ugrupowanie ściśle przestrzegało tradycji i często sprzeciwiało się Jezusowi?|Faryzeusze|41:7:3|faryzeusz
+2|Jak nazywał się budynek, w którym Żydzi zbierali się na czytanie Pism i modlitwę?|Synagoga|d:1001061175|
+2|Jak nazywano tych, którzy złożyli ślub i nie mogli pić wina ani obcinać włosów?|Nazirejczycy|4:6:2-5|nazirejczyk;nazyrejczycy;nazirejczykami
+2|Jakim słowem wyraża się zgodę na koniec modlitwy?|Amen|d:1001061175|
+2|Jakie hebrajskie wyrażenie tłumaczy się na „wysławiajcie Jah”?|Alleluja|66:19:1|hallelujah;haleluja
+2|Jakie greckie słowo odnosi się do wspólnego grobu ludzkości?|Hades|d:1001061175|
+3|Jakie hebrajskie słowo odpowiada greckiemu słowu hades?|Szeol|d:1001061175|
+2|Jaka grecka nazwa Doliny Hinnoma jest symbolem całkowitej zagłady?|Gehenna|d:1001061175|
+3|Jak miał na imię pierwszy syn Kaina, bratanek Abla i Seta?|Henoch|1:4:17|enoch
+3|Jakie przedmioty arcykapłan nosił w napierśniku razem z Urim?|Tummim|2:28:30|tumim
+2|Co wonnego spalano na specjalnym ołtarzu?|Kadzidło|2:30:7|kadzidła;wonne kadzidło
+2|Ile plemion miał naród izraelski?|Dwanaście|1:49:28|12
+2|Które plemię nie otrzymało dziedzicznej ziemi w Ziemi Obiecanej?|Lewi|6:13:33|lewici;lewiego
+1|Kto stworzył niebo i ziemię?|Bóg|1:1:1|jehowa;jehowa bóg
+1|Którego dnia według Księgi Rodzaju Bóg zaczął odpoczywać?|Siódmego|1:2:2|siódmy;7;siódmego dnia;siedem
+3|Jak nazywają się cztery hebrajskie litery imienia Bożego?|Tetragram|d:1001061204|
+2|Jakie mocarstwo światowe według Daniela nastąpiło po Babilonie?|Medo-Persja|d:1001061229|persja;medopersja;medowie i persowie
+2|Jakie mocarstwo światowe zburzyło Jerozolimę w 70 roku n.e.?|Rzym|d:1001061229|rzymianie;imperium rzymskie;cesarstwo rzymskie
+3|Który władca grecki podbił Persję w 331 roku p.n.e.?|Aleksander Wielki|d:1001061229|aleksander;aleksander macedoński
+2|Co dosłownie znaczą tytuły Mesjasz i Chrystus?|Pomazaniec|d:1001061175|namaszczony;pomazany;boży pomazaniec
+2|Od kogo według Psalmu 121 przychodzi pomoc? Od…|Jehowy|19:121:2|jehowa;boga;bóg
+2|Jakie zwierzę według Psalmu 42 pragnie strumieni wody?|Łania|19:42:1|jeleń;sarna
+2|Co według Psalmu 37:11 posiądą potulni?|Ziemię|19:37:11|ziemia
+2|Kto według Psalmu 14 mówi w sercu: „Nie ma Jehowy”?|Głupi|19:14:1|głupiec;nierozumny;głupcy
+1|Czym według Przysłów 3:5 mamy ufać Jehowie? Całym…|Sercem|20:3:5|serce;całym sercem
+2|Czym według Księgi Przysłów jest radosne serce? Dobrym…|Lekarstwem|20:17:22|lekarstwo;lek;lekiem
+3|Która księga mówi: „Wszystko ma swój czas”?|Kaznodziei|21:3:1|księga kaznodziei;kaznodzieja;kohelet;koheleta;eklezjastesa
+2|Czego według Księgi Kaznodziei nie da się szybko rozerwać? Potrójnego…|Sznura|21:4:12|sznur;powrozu;powróz;sznurka;liny
+3|Jak opisuje siebie Szulamitka w Pieśni nad Pieśniami? „Jestem tylko polnym…”|Kwiatkiem|22:2:1|kwiatek;kwiat;kwiatem;polnym kwiatkiem
+2|Co według Księgi Hioba Bóg zawiesza „na niczym”?|Ziemia|18:26:7|ziemię
+3|Jakie potężne zwierzę z Księgi Hioba je trawę jak byk?|Behemot|18:40:15|hipopotam
+2|Która księga biblijna następuje po Ewangelii według Jana?|Dzieje Apostolskie|d:1001061171|dzieje
+3|Która księga biblijna ma tylko jeden rozdział i jest skierowana do Gajusa?|Trzeci Jana|64:1:1|3 jana;trzeci list jana;3 list jana
+2|Która księga Pism Hebrajskich zawiera pieśń miłosną o Szulamitce?|Pieśń nad Pieśniami|22:1:1|pieśni nad pieśniami;pieśń salomona
+2|W jakim innym języku oprócz hebrajskiego napisano fragmenty Pism Hebrajskich?|Aramejski|d:1001061203|aramejskim;po aramejsku
+2|W jakim języku napisano Ewangelie i listy do chrześcijan?|Grecki|d:1001061203|greckim;po grecku;greka;koine

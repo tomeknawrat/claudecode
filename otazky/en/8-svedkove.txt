@@ -1,0 +1,300 @@
+1|What is the official website of Jehovah’s Witnesses?|Jw.org|u:/en/|jw org;jworg;www.jw.org;jw
+1|What is the name of the place where Jehovah’s Witnesses meet for worship?|Kingdom Hall|f:jehovahs-witnesses-church-kingdom-hall|hall
+1|Which magazine do Jehovah’s Witnesses study at their weekend meeting?|The Watchtower|f:jw-training-for-personal-ministry|watchtower
+1|What is the name of the Bible that is published by Jehovah’s Witnesses?|New World Translation|f:jw-bible-nwt|the new world translation;nwt
+2|What were the associates of Charles Russell called in the late 19th century?|Bible Students|f:founder|bible student;international bible students
+2|Who was the first publisher of The Watchtower?|Charles Taze Russell|f:founder|russell;charles russell
+3|Near which American city did a group of Bible students begin to examine the Bible in the late 19th century?|Pittsburgh|f:founder|pittsburg
+2|In which town is the world headquarters of Jehovah’s Witnesses?|Warwick|f:congregations-organized|warwick new york
+2|In which U.S. state is the world headquarters of Jehovah’s Witnesses?|New York|f:congregations-organized|
+2|What is the group of mature Christians who provide direction for the Witnesses worldwide called?|Governing Body|f:governing-body-jw-helpers|the governing body
+2|Who supervises each congregation of Jehovah’s Witnesses? A …|Body of elders|f:congregations-organized|elders
+2|What is a traveling elder who visits congregations called?|Circuit overseer|f:congregations-organized|a circuit overseer
+3|About how many congregations form a circuit?|Twenty|f:congregations-organized|20;about 20
+2|What is the name of the Watchtower missionary school that was established in 1943?|Gilead|f:missionary-work|gilead school;school of gilead
+2|What is the yearly observance of Jesus’ death called?|Memorial|f:lords-supper|the memorial;lord’s evening meal;lord’s supper;memorial of christ’s death
+2|On what day of the month of Nisan is the Memorial held?|Fourteenth|f:lords-supper|14;14th;nisan 14;14 nisan
+2|What drink is used at the Memorial?|Red wine|f:lords-supper|wine
+2|What kind of bread is used at the Memorial?|Unleavened|f:lords-supper|unleavened bread
+2|Whom do Jehovah’s Witnesses regard as the founder of Christianity?|Jesus Christ|f:founder|jesus;christ
+3|In which U.S. state was the Watch Tower Society incorporated in 1884?|Pennsylvania|f:watchtower-society|
+3|Which committee of the Governing Body is responsible for meetings, schools, and audio and video programs?|Teaching|f:governing-body-jw-helpers|teaching committee
+3|Which committee of the Governing Body cares for the Bethel family members?|Personnel|f:governing-body-jw-helpers|personnel committee
+3|Which committee of the Governing Body directs the preparation of printed instruction and translation work?|Writing|f:governing-body-jw-helpers|writing committee
+1|How many times a week are congregation meetings held?|Two|f:jw-training-for-personal-ministry|twice;2;two times
+1|In what kind of store did young Charles Russell become a partner with his father? It sold men’s …|Clothing|d:1101993006|clothes;clothing store;suits
+3|In which town, now part of Pittsburgh, was Charles Russell born?|Allegheny|d:1101993006|
+3|What was the name of the publisher from Rochester who convinced Charles Russell that Christ was already invisibly present?|Nelson Barbour|d:1101993006|barbour
+3|What was the name of the publisher of the Bible Examiner who helped Charles Russell to understand the Bible better?|George Storrs|d:1101993006|storrs;george stores
+2|In which year was the first issue of the Watch Tower published?|1879|d:1102014241|
+3|On what means of transportation did Charles Russell die in 1916?|Train|d:1101993007|on a train;a train
+3|In which U.S. state did Charles Russell die in 1916?|Texas|d:1101993007|in texas
+2|What was the name of the eight-hour production of the Bible Students that combined film, slides, and sound?|Photo-Drama of Creation|d:1101993006|photo drama;photodrama;photodrama of creation;the photo drama of creation
+2|In which year did the Bible Students begin to show the "Photo-Drama of Creation"?|1914|d:1102014246|
+3|What was the simpler version of the "Photo-Drama of Creation" for smaller towns called?|Eureka Drama|d:1102014246|eureka;the eureka drama
+3|In how many parts was the "Photo-Drama of Creation" shown?|Four|d:1101993024|4
+3|To which part of New York did the Bible Students move their headquarters in 1909?|Brooklyn|d:1101993006|
+1|What is the home called where those who serve at the branches of Jehovah’s Witnesses live and work?|Bethel|d:1102012162|
+2|What does the word Bethel mean?|House of God|d:1102012162|god’s house;the house of god
+2|What were pioneers who distributed Bible literature formerly called?|Colporteurs|d:1101993007|colporteur
+2|What is a Witness called who has arranged his life so that he can preach far more than others?|Pioneer|d:1102012154|regular pioneer;a pioneer
+2|Who became the Society’s president after the death of Charles Russell?|Joseph Rutherford|d:1101993007|rutherford;joseph franklin rutherford
+3|What was Joseph Rutherford’s profession before he became the Society’s president?|Lawyer|d:1101993007|attorney;judge;legal counsel
+3|To how many years in prison were Joseph Rutherford and his associates sentenced in 1918?|Twenty|d:1101993007|20;20 years
+3|In which city was Joseph Rutherford imprisoned in 1918 and 1919?|Atlanta|d:1101993007|
+3|What game was Brother Macmillan playing in prison when Brother Rutherford came looking for him?|Tennis|d:1101993008|
+2|In which year did Joseph Rutherford urge his audience: "Advertise the King and his Kingdom"?|1922|d:1101993008|
+3|What was the name of the place in Ohio where the call "Advertise the King and his Kingdom" was heard?|Cedar Point|d:1101993008|
+2|In which year did the Bible Students adopt the name Jehovah’s Witnesses?|1931|d:1102014243|
+3|In which city did the Bible Students adopt the new name Jehovah’s Witnesses?|Columbus|d:1102014243|columbus ohio
+2|From which Bible book come the words "you are my witnesses," on which the name Jehovah’s Witnesses is based?|Isaiah|d:1102012143|book of isaiah
+2|What was the original name of the magazine now known as Awake!?|The Golden Age|d:1101993007|golden age
+3|What was the name of the magazine that was replaced by Awake! in 1946?|Consolation|d:1101993009|
+3|In which American city did Joseph Rutherford give a talk in April 1922 that was heard by about 50,000 people on the radio?|Philadelphia|d:1102014246|
+2|In which decade did the Bible Students begin to use radio to spread the good news? In the …|1920’s|d:1102014246|1920s;twenties;20s;nineteen twenties
+3|Which four letters made up the name of the Bible Students’ own radio station in New York?|WBBR|d:1101993008|w b b r
+2|What device did the Witnesses carry to the doors in the 1930’s in order to play a recorded Bible talk?|Phonograph|d:1101993035|portable phonograph;record player;gramophone
+3|What kind of card did the Witnesses hand to people at the door from 1933 on?|Testimony|d:1101993035|testimony card
+2|What did the Witnesses wear in parades to advertise public talks?|Placards|d:1101993020|placard;sandwich boards;signs
+3|Who suggested the name "Kingdom Hall" in 1935?|Joseph Rutherford|d:1101993023|rutherford
+3|In which capital city was the talk given in 1935 that identified "the great multitude"?|Washington|d:1102014244|washington d c;washington dc
+2|After which Bible character, a companion of King Jehu, were those with the hope of life on earth named in the 1930’s?|Jonadab|d:1101993008|jehonadab;jonadabs
+2|According to the Bible, what hope does the "great multitude" have? Everlasting life on …|Earth|d:1102014244|the earth
+3|In which year did the workers at Brooklyn Bethel celebrate Christmas for the last time?|1926|d:1102014249|
+3|What badge of identification did the Bible Students wear? A cross and …|Crown|d:1101993016|a crown
+3|Which ancient structure at Gizeh did Charles Russell consider to be God’s stone witness?|Great Pyramid|d:1101993016|pyramid;the great pyramid
+2|Who was elected president of the Society in 1942?|Nathan Knorr|d:1101993018|knorr;nathan homer knorr
+3|Who became the fourth president of the Society in 1977?|Frederick Franz|d:1101993021|franz;fred franz
+3|What was the name of the lawyer who was elected vice president of the Society in 1942?|Hayden Covington|d:1101993009|covington
+2|How many students were in the first class of Gilead School?|One hundred|d:1101993009|100;hundred;a hundred
+2|For training what kind of ministers was Gilead School established in 1943?|Missionaries|d:1101993009|missionary
+3|In which month of 1943 did the first class of Gilead begin?|February|d:1101993009|in february
+3|At which New York stadium was the New World Translation first released?|Yankee|d:1101993020|yankee stadium
+2|In which year was the first part of the New World Translation released?|1950|d:1101993020|
+3|In which city did more than a quarter of a million people attend a convention in 1958?|New York|d:1101993020|new york city
+3|Which New York stadium was used along with Yankee Stadium in 1958 to accommodate all the delegates?|Polo Grounds|d:1101993020|the polo grounds
+3|In which German city was a convention held in 1946 at a place where Hitler had formerly held military parades?|Nuremberg|d:1101993020|nurnberg
+2|What is the name of the video about the integrity of a German Witness family during the Nazi era? Purple …|Triangles|d:1101993036|purple triangles;triangle
+2|What did 12-year-old Lillian Gobitas refuse to salute at school?|Flag|d:1102014253|the flag;american flag
+3|In which year did the U.S. Supreme Court rule that no one may be forced to salute the flag?|1943|d:1101993016|
+3|In which country was Minos Kokkinakis convicted many times for preaching?|Greece|d:1102014252|
+3|In which African country were the Witnesses brutally persecuted because they would not buy a party card?|Malawi|d:1101993016|
+2|What is the name of the illustrated publication for children from 1978? My Book of Bible …|Stories|d:1101993010|my book of bible stories;story
+3|What study book was released in 1968? The Truth That Leads to …|Eternal Life|d:1101993009|the truth that leads to eternal life;life
+3|In which year did a body of elders take over the supervision of each congregation in place of one congregation servant?|1972|d:1102014251|
+2|What are the four letters of the computer system used for typesetting publications in many languages?|MEPS|d:1101993010|m e p s
+2|What is the name of the study book that is now used to teach interested ones basic Bible truths? Enjoy …|Life Forever|d:1102014948|enjoy life forever;life
+1|What is the evening when the family studies the Bible together at home called? Family …|Worship|d:1102012151|family worship;worship evening
+1|What are brothers called who help the elders with practical duties in the congregation? Ministerial …|Servants|d:1102012157|ministerial servants;servant
+2|Which elder handles the congregation records?|Secretary|d:1102014935|the secretary
+2|Which elder directs the working of the congregation’s territory? The … overseer|Service|d:1102014939|service overseer
+2|What is the name of the meeting that is held during the week? Our Christian Life and …|Ministry|d:1102014937|our christian life and ministry;life and ministry
+2|How many circuit assemblies are held each year?|Two|d:1102014255|2;twice
+2|What kind of convention, other than the circuit assembly, do Jehovah’s Witnesses attend once a year?|Regional|d:1102014255|regional convention
+1|How is the work of Jehovah’s Witnesses financed? By voluntary …|Donations|d:1102012165|donation;contributions;voluntary donations
+2|What is never taken at the meetings of Jehovah’s Witnesses?|Collections|d:1101993024|collection;a collection;money
+2|According to Jesus’ illustration, who gives spiritual food "at the proper time"? The faithful and discreet …|Slave|d:1102012160|faithful and discreet slave;servant
+1|How are new Witnesses baptized? By complete immersion in …|Water|d:1101993031|in water
+2|What are the committees called that assist Witnesses who need treatment without blood? … Liaison Committees|Hospital|d:1102014935|hospital liaison;hospital liaison committees
+1|What medical treatment do Jehovah’s Witnesses refuse on the basis of the Bible?|Blood transfusions|d:1102014250|blood transfusion;blood;transfusion
+3|In what kind of writing did publications for the blind begin to be produced in 1924?|Braille|d:1101993036|in braille
+1|How many parts does the meeting Our Christian Life and Ministry have?|Three|d:1102012148|3
+2|What is the name of the first part of the midweek meeting? Treasures From God’s …|Word|d:1102012148|treasures from god’s word
+2|What is the name of the part of the midweek meeting with demonstrations of how to discuss the Bible with others? Apply Yourself to the Field …|Ministry|d:1102012148|apply yourself to the field ministry
+2|What is the name of the last part of the midweek meeting? Living as …|Christians|d:1102012148|christian;living as christians
+2|How many minutes does the public discourse on the weekend last?|Thirty|d:1102012148|30;30 minutes
+2|How long does the Watchtower Study at the meeting last?|One hour|d:1102012148|hour;an hour;1 hour;60 minutes
+1|How are the meetings of Jehovah’s Witnesses opened and closed? With song and …|Prayer|d:1101993020|a prayer
+2|What is the name of the publication on which the midweek meeting is based? Life and Ministry Meeting …|Workbook|d:1102012148|meeting workbook
+1|How many assemblies and conventions do Jehovah’s Witnesses have each year?|Three|d:1102012152|3
+2|How many days does a regional convention last?|Three|d:1102012152|3;three days
+2|How many days does a circuit assembly last?|One|d:1102012152|1;one day
+2|What is presented at regional conventions in order to bring Bible accounts to life? Bible …|Dramas|d:1102012152|drama
+2|How many times a year does the circuit overseer visit each congregation?|Two|d:1102012158|twice;2;two times
+2|How long does the circuit overseer stay with one congregation during his visit?|One week|d:1102012158|week;a week;7 days;1 week
+3|Which companion of the apostle Paul does the lesson about circuit overseers mention as an example of a traveling overseer?|Barnabas|d:1102012158|
+3|How many days does the Pioneer Service School last?|Six|d:1102012155|6;six days
+3|How many months does the School for Kingdom Evangelizers last?|Two|d:1102012155|2;two months
+3|What does the Hebrew word Gilead mean? Witness …|Pile|d:1102012155|witness pile;heap
+1|What are Christians called who preach in a foreign land after attending Gilead School?|Missionaries|d:1102012155|missionary
+2|What is a person called who welcomes those arriving at the meeting and helps them to find a seat?|Attendant|d:1102012157|attendants;usher
+1|Who cleans the Kingdom Hall? Members of the …|Congregation|d:1102012167|local congregation
+2|How often is a thorough cleaning of the Kingdom Hall done? At least … a year|Once|d:1102012167|one;1;one time
+2|What does every Kingdom Hall of Jehovah’s Witnesses bear? God’s …|Name|d:1102012167|god’s name
+2|What can you find in the Kingdom Hall if you want to look something up in the publications?|Library|d:1102012168|a library
+3|What is the name of the computer program with the publications of Jehovah’s Witnesses?|Watchtower Library|d:1102012168|
+2|Who cares for the library at the Kingdom Hall? The Life and … Meeting overseer|Ministry|d:1102012168|life and ministry
+2|In what language are the publications of Jehovah’s Witnesses originally written?|English|d:1102012164|in english
+2|Who builds the Kingdom Halls? Unpaid …|Volunteers|d:1102012166|volunteer
+2|How often does the Governing Body of Jehovah’s Witnesses meet?|Every week|d:1102012161|weekly;each week;once a week
+3|What is the minimum number of elders on a Branch Committee?|Three|d:1102012163|3
+2|Who oversees the activity of Bethel in a given country? The … Committee|Branch|d:1102012163|branch committee
+2|In which city was the governing body of the first century located?|Jerusalem|d:1102012161|
+2|According to Jehovah’s Witnesses, who is the Head of the congregation?|Jesus|d:1102012161|jesus christ;christ
+2|What kind of committee organizes help after disasters?|Relief|d:1102012159|relief committee;disaster relief;disaster relief committee
+2|Christians in which city sent relief to those suffering from famine in Judea in the first century?|Antioch|d:1102012159|
+1|In whose name do Jehovah’s Witnesses pray to God?|Jesus’|d:1102014952|jesus;jesus christ
+1|According to Jehovah’s Witnesses, in which year did Jesus become King in heaven?|1914|d:1102014245|
+2|Complete the title of a well-known talk by Joseph Rutherford: "Millions Now Living Will …"|Never Die|d:1102014246|never die;not die
+3|In which year was a convention program of the Bible Students broadcast on radio for the first time?|1923|d:1102014246|
+3|On which island in New York was the radio station WBBR located?|Staten Island|d:1102014246|staten
+3|In which year was the station WBBR closed down?|1957|d:1102014246|
+3|In which year did the organization of Jehovah’s Witnesses begin to use the Internet?|1997|d:1102014246|
+3|From which year did the Witnesses use cars with sound equipment?|1933|d:1102014246|
+3|From which year has the Witnesses’ organization produced videos for the public?|1990|d:1102014246|
+3|From which year have the Witnesses done organized preaching in public places in large cities?|2011|d:1102014246|
+2|In what were Charles Russell’s sermons published from 1903 on?|Newspapers|d:1102014246|newspaper
+3|In how many newspapers did Charles Russell’s sermons appear in 1914? In more than …|Two thousand|d:1102014246|2000;2 thousand
+3|In which country did the radio stations of the Bible Students lose their licenses in 1928?|Canada|d:1102014246|
+3|How long did it take the Bible Students to prepare the Photo-Drama of Creation? About …|Three years|d:1102014246|three;3;3 years
+3|About which Bible character was a story filmed for the Photo-Drama in 1913 with animals from a zoo?|Noah|d:1102014246|
+3|In which year was the first issue of The Golden Age published?|1919|d:1102014247|
+2|From which year has the magazine Awake! had its present name?|1946|d:1102014247|
+3|In which year was the complete New World Translation published in one volume?|1961|d:1102014247|
+3|In which year was the revised English edition of the New World Translation released with a gray cover?|2013|d:1102014247|
+3|Which word was added to the name of the Watch Tower corporation in 1896?|Bible|d:1102014247|
+3|Who translated The Emphatic Diaglott, which the Society printed in 1926?|Benjamin Wilson|d:1102014247|wilson
+3|What English translation of the Bible did the Witnesses print from 1942 on?|King James Version|d:1102014247|king james;king james bible;authorized version
+3|What English translation with the name Jehovah did the Witnesses begin to print in 1944?|American Standard Version|d:1102014247|american standard
+3|In which year was the book What Does the Bible Really Teach? released?|2005|d:1102014247|
+2|What is the name of the study book from 2005? What Does the Bible Really …|Teach|d:1102014247|what does the bible really teach;say
+3|How does the title of a textbook from 2001 end? Benefit From Theocratic Ministry School …|Education|d:1102014247|school education
+3|In which year was the book The Truth That Leads to Eternal Life first published?|1968|d:1102014247|
+2|What is it that, according to Jehovah’s Witnesses, began in 1919 and resembles the gathering of a crop?|Harvest|d:1102014248|the harvest
+3|In which year could sisters enroll in the Theocratic Ministry School for the first time?|1959|d:1102014255|
+2|In which year did all congregations begin to hold the Theocratic Ministry School?|1943|d:1102014256|
+3|What were the traveling ministers called who recommended a study of The Watch Tower in 1922?|Pilgrims|d:1102014255|pilgrim;pilgrim brothers
+3|To how many minutes were public talks shortened in January 2008? From 45 to …|Thirty|d:1102014255|30
+3|Since which year has one evening a week been set aside for family worship instead of a meeting?|2009|d:1102014255|
+3|On which days of the week were meetings held in Pittsburgh in 1881? On Sunday and …|Wednesday|d:1102014255|
+3|How many attended the Memorial in Pittsburgh in 1889, the first recorded attendance?|Two hundred twenty-five|d:1102014255|225;two hundred and twenty five
+3|In how many cities was the New World Theocratic Assembly held in 1942?|Eighty-five|d:1102014255|85
+3|What was the title of the talk in 1942 that explained Revelation chapter 17? "Peace—Can It …?"|Last|d:1102014255|peace can it last
+3|What was the name of the convention in New York in 1950? "… Increase"|Theocracy’s|d:1102014255|theocracy
+3|What was the name of the international convention in New York in 1958? "Divine …"|Will|d:1102014255|divine will
+3|How many lands were represented at the convention in New York in 1958?|One hundred twenty-three|d:1102014255|123;one hundred and twenty three
+3|In which Russian city was the "Light Bearers" International Convention held in 1992?|St. Petersburg|d:1101993031|saint petersburg;petersburg;st petersburg
+3|In which city were more than 7,000 people baptized at one convention in 1993?|Kyiv|d:1102014255|kiev
+3|In which state is Cedar Point, where the conventions of 1919 and 1922 were held?|Ohio|d:1102014245|
+3|On which lake is Cedar Point located?|Erie|d:1101993020|lake erie
+3|In which city was a convention of the Bible Students held in 1900 that was attended by about 250?|Chicago|d:1101993009|
+3|At which London stadium was the Clean Worship Assembly held in 1951?|Wembley|d:1101993020|wembley stadium
+3|What was the name of the hall in London from which Joseph Rutherford gave the talk "Face the Facts" in 1938?|Royal Albert Hall|d:1101993008|albert hall;royal albert
+3|How does the title of the 1931 talk in Columbus that was broadcast on radio end? "The Kingdom, the Hope of the …"|World|d:1101993008|hope of the world
+3|From which country did 20 Witnesses go to Italy in 1932 with the booklet The Kingdom, the Hope of the World?|Switzerland|d:1101993028|
+3|In which year was the printing work of the Witnesses in Germany banned?|1933|d:1101993036|
+3|On what kind of duplicating machine was The Watchtower secretly printed in occupied Austria?|Mimeograph|d:1101993036|mimeograph machine;on a mimeograph
+3|In which year did the German Democratic Republic lift the ban on Jehovah’s Witnesses?|1990|d:1101993031|
+3|How many years did the ban on Jehovah’s Witnesses in Czechoslovakia last? About …|Forty|d:1101993016|40;40 years
+3|In which country were the largest stadiums made available to the Witnesses for four conventions in August 1985?|Poland|d:1101993031|
+3|In which country were the Witnesses legally recognized in 1992 after the breakup of the Soviet Union?|Russia|d:1102014254|russian federation
+3|To what area were families of Witnesses from Ukraine deported?|Siberia|d:1102014248|
+3|In which city was the Witnesses’ legal entity banned in 2004?|Moscow|d:1102014254|
+3|Which European court ruled in favor of the Witnesses in Moscow in 2010? The European Court of Human …|Rights|d:1102014254|human rights
+3|What was the name of the Armenian Witness who won a case about conscientious objection in 2011? Vahan …|Bayatyan|d:1102014253|vahan bayatyan
+3|What was the name of William Gobitas’ sister, who also refused to salute the flag?|Lillian|d:1102014253|lilian
+3|What was the name of the pioneer family who were arrested in April 1938 while preaching in Connecticut?|Cantwell|d:1102014252|the cantwells;cantwells
+3|In which American city were the Cantwells arrested in 1938? New …|Haven|d:1102014252|new haven
+3|In which Canadian province were the Witnesses charged with sedition in the 1940’s?|Quebec|d:1102014252|
+3|Who was the father of the family from Quebec whose case was heard by the Supreme Court of Canada in 1950? Aimé …|Boucher|d:1102014252|aime boucher
+3|What was the name of the Canadian lawyer for Jehovah’s Witnesses who won hundreds of cases? Glen …|How|d:1102014252|glen how;w glen how
+3|How many of 13 cases did the Witnesses win before the U.S. Supreme Court on May 3, 1943?|Twelve|d:1102014252|12
+3|In which African country were the Witnesses declared illegal in 1986? Today it is the Democratic Republic of Congo.|Zaire|d:1102014252|
+3|In which African country was the work of the Witnesses banned in 1976, with the ban announced on the radio in every language?|Benin|d:1102014248|
+3|In which country did the High Court overturn a ban on Jehovah’s Witnesses in 1943? It is also a continent.|Australia|d:1102014254|
+2|What do Jehovah’s Witnesses conscientiously refuse to do? Military …|Service|d:1102014253|military service
+3|What was the title of the landmark article in The Watchtower of November 1, 1939?|Neutrality|d:1102014253|
+3|What was the name of the book series that Charles Russell began to publish in 1886? … Dawn|Millennial|d:1101993006|millennial dawn
+3|What new name was given to the series Millennial Dawn? Studies in the …|Scriptures|d:1101993006|studies in the scriptures
+3|What was the title of the first volume of Millennial Dawn from 1886? The Divine Plan of the …|Ages|d:1101993036|divine plan of the ages
+3|How many volumes of Millennial Dawn did Charles Russell personally write?|Six|d:1101993036|6
+3|What was the title of the seventh volume of Studies in the Scriptures, from 1917? The Finished …|Mystery|d:1101993028|the finished mystery
+3|For which magazine, published by Nelson Barbour, did Charles Russell also write? Herald of the …|Morning|d:1101993006|herald of the morning
+3|In which month of 1879 was the first issue of the Watch Tower published?|July|d:1101993006|in july
+3|How many preachers did the Watch Tower say were wanted in April 1881?|One thousand|d:1101993021|1000;thousand;a thousand
+3|How many U.S. cents did a yearly subscription for the first issue of the Watch Tower cost?|Fifty|d:1101993024|50
+2|Who could receive the Watch Tower free as early as 1879? Those who were too …|Poor|d:1101993024|
+3|What was the name of the Bible Students’ building in Allegheny? Bible …|House|d:1101993036|bible house
+3|In which year did the Bible Students set up their own printery in Brooklyn?|1920|d:1101993036|
+3|In which town in New York State did the Society build a large printery from the 1970’s on?|Wallkill|d:1101993036|
+3|In which German town was the second-largest printing complex opened in 1984?|Selters|d:1101993023|
+3|In which Japanese city was a printery built that was three times the size of the one in Numazu?|Ebina|d:1101993023|
+3|In which year did Branch Committees begin to oversee the branches instead of one servant?|1976|d:1101993018|
+3|In which year did the Governing Body approve its division into committees?|1975|d:1101993010|
+3|What was a circuit overseer originally called when the term was adopted in 1948? Circuit …|Servant|d:1101993018|circuit servant
+3|In which year did several congregations first come together for what became known as a circuit assembly?|1946|d:1101993018|
+3|In which year was the first Kingdom Ministry School held?|1959|d:1102014256|
+3|What was the name of the town where Gilead School was originally located? South …|Lansing|d:1102014256|south lansing
+3|In which town in New York State is Gilead School located today?|Patterson|d:1102012155|
+3|Which brother was the first to oversee Gilead School and later served on the Governing Body? Albert …|Schroeder|d:1101993009|albert schroeder
+3|Which country received the first 12 missionaries from Gilead, including Charles Eisenhower, in 1943?|Cuba|d:1101993032|
+3|Who arrived in Tokyo as a missionary in January 1949? Don …|Haslett|d:1101993030|don haslett
+3|In which city was an international convention held in 1990 shortly after the ban in East Germany was lifted?|Berlin|d:1101993020|
+3|In which year was the Pioneer Service School introduced?|1977|d:1101993010|
+3|In which year was the Ministerial Training School for single brothers established?|1987|d:1101993021|
+3|How many Witnesses came to the first quick-build of a Kingdom Hall in the United States? A little over …|Fifty|d:1101993023|50
+3|What was the building in London called before it became a Kingdom Hall in 1937-38? London …|Tabernacle|d:1101993023|london tabernacle;the tabernacle
+3|What had been the building in which the first Assembly Hall in the United States was made in 1965?|Theater|d:1101993023|theatre;a theater;movie theater;cinema
+3|In which city in Hawaii was a building named Kingdom Hall in 1935?|Honolulu|d:1101993023|
+3|To what was Gerhard Steinacher sentenced in 1939 when he refused to join the German army?|Death|d:1102014253|to death;death sentence;death penalty
+2|To what kind of camps did the Nazis send Jehovah’s Witnesses?|Concentration|d:1101993015|concentration camps;concentration camp
+3|Whom does the German name Ernste Bibelforscher, banned in Germany, refer to? Earnest …|Bible Students|d:1101993028|bible student;earnest bible students
+3|In which month of 1931 did the Witnesses adopt their name in Columbus?|July|d:1102014243|in july
+3|How many times did the name Jehovah appear on the front cover of The Watchtower from March 1939 on?|Three|d:1102014243|three times;3;3 times
+3|What was The Watchtower titled from 1939 on? The Watchtower Announcing Jehovah’s …|Kingdom|d:1101993012|jehovah’s kingdom
+3|How does the title of the reference work from about 1970 end? Aid to Bible …|Understanding|d:1102014251|bible understanding
+3|How many members did the Governing Body have after it was expanded in 1971?|Eleven|d:1102014251|11
+3|What was the brother called who from 1919 to 1936 organized the preaching work in the congregation? Service …|Director|d:1102014251|service director
+3|In which year did the yearly elections of elders in the congregations end?|1932|d:1102014251|
+3|In which Nordic country did Kaarlo Harteva publish The Watch Tower?|Finland|d:1102014251|
+3|In which year was the textbook Course in Theocratic Ministry published?|1943|d:1102014247|
+3|What was the title of the 1932 booklet that urged families to study the Bible? Home and …|Happiness|d:1102014255|home and happiness
+3|In which year did a worldwide campaign of public meetings begin?|1945|d:1102014255|
+3|What were the group studies called that were held from 1895 on with the help of Russell’s books? Dawn …|Circles|d:1102014255|dawn circles;circle
+3|What was the publication Director later called before it became Our Kingdom Ministry?|Informant|d:1102014255|the informant
+1|What do Jehovah’s Witnesses call one another? Brother and …|Sister|d:1101993020|
+1|What is a person called who preaches the good news along with Jehovah’s Witnesses? A Kingdom …|Publisher|d:1102014938|kingdom publisher;a publisher
+2|What is a person called who already preaches with the Witnesses but has not yet been baptized? An … publisher|Unbaptized|d:1102014938|unbaptised;unbaptized publisher
+1|What is the name of Jehovah’s Witnesses’ mobile app that contains the Bible and publications?|JW Library|d:1102014937|jwlibrary;library
+1|What is the name of Jehovah’s Witnesses’ Internet television station?|JW Broadcasting|d:1102012151|broadcasting;jwbroadcasting
+2|What is the payment of one tenth of a person’s income called, which is not required in the congregations of Jehovah’s Witnesses?|Tithe|d:1102012165|tithing;tithes
+1|Which winter holiday did the Bible Students stop celebrating after 1926?|Christmas|d:1102014249|
+2|What yearly personal celebration did only Pharaoh and Herod have in the Bible, which the Witnesses do not observe?|Birthday|d:1102014249|birthdays
+2|Which holiday did The Golden Age call a pagan holiday grafted on to the church? It is in the spring.|Easter|d:1102014249|
+2|What holiday in February did The Golden Age say had nothing very saintly about it? St. … Day|Valentine’s|d:1102014249|valentine;valentines;valentine’s day
+2|According to Jehovah’s Witnesses, on what did Jesus die?|Stake|d:1102014249|a stake;torture stake
+3|What Greek word is translated "cross" in many Bibles?|Stauros|d:1102014249|
+3|In which city was the 1928 convention held where it was shown that the cross-and-crown symbol was objectionable?|Detroit|d:1102014249|
+3|In which country was the first branch office outside the United States set up in 1900?|Britain|d:1102014258|great britain;england;united kingdom
+3|In which country was the second foreign branch office set up in 1903?|Germany|d:1102014258|
+3|In which country was the third foreign branch office set up in 1904?|Australia|d:1102014258|
+3|In which year did the name Kingdom Hall come into use?|1935|d:1102014258|
+3|What was the building that the Bible Students erected in Mount Lookout called? The New … church|Light|d:1102014258|new light
+3|In which U.S. state did the Bible Students construct one of their first buildings in 1890? West …|Virginia|d:1102014258|west virginia
+3|How many stories did the printery that was built in Brooklyn in 1927 have?|Eight|d:1102014258|8
+2|What disaster struck Japan in 2011, where volunteers then went to help?|Tsunami|d:1102014262|a tsunami
+3|What Greek word for ministry did Paul also use for relief work for fellow believers?|Diakonia|d:1102014262|
+3|Who, along with Saul, delivered the relief from Antioch to the elders in Jerusalem?|Barnabas|d:1102014262|
+1|According to Jehovah’s Witnesses, how many people will go to heaven to rule with Christ? One hundred forty-four …|Thousand|d:1101993005|144000;144 thousand
+2|What doctrine about three divine persons do Jehovah’s Witnesses reject?|Trinity|d:1101993012|the trinity
+2|What is the name of the war of God that Jehovah’s Witnesses expect?|Armageddon|d:1101993008|har magedon
+1|According to Jehovah’s Witnesses, into what will the earth be transformed under God’s Kingdom?|Paradise|d:1101993005|a paradise
+2|What distinction did not exist among first-century Christians? Between clergy and …|Laity|d:1101993004|laymen;the laity
+1|What is the position of Jehovah’s Witnesses toward politics?|Neutral|d:1101993012|neutrality;they are neutral
+2|How old was Charles Russell when he died? Sixty- …|Four|d:1101993007|64;sixty four
+3|In which city was Charles Russell’s funeral service held at Carnegie Hall?|Pittsburgh|d:1101993007|pittsburg
+2|What is the name of a 1982 study book about life on a restored earth? You Can Live Forever in … on Earth|Paradise|d:1101993010|in paradise
+3|What was the title of the book released in 1958? From Paradise Lost to Paradise …|Regained|d:1101993009|paradise regained
+3|From which country was the Witness Martin Poetzinger, who was imprisoned in Dachau and Mauthausen?|Germany|d:1101993029|
+3|To which northernmost U.S. state did Brother Day travel for more than 12 years to preach?|Alaska|d:1101993028|
+3|What was the name of the motorboat that Witnesses used for preaching along the coast of Norway?|Esther|d:1101993028|ester
+3|In which African country did two Witnesses from South Africa begin to preach in 1931?|Kenya|d:1101993025|
+1|In what kind of language for the deaf can you find videos on jw.org?|Sign|d:1102012169|sign language;in sign language
+3|How many songs did the 1984 songbook Sing Praises to Jehovah contain?|Two hundred twenty-five|d:1101993019|225;two hundred and twenty five
+3|In which South American country is Pacaembu Stadium, where a convention of the Witnesses was held in 1973?|Brazil|d:1102014248|
+1|What can interested ones study with Jehovah’s Witnesses?|Bible|d:1102012153|the bible
+1|When is the public discourse given in the congregation? On the …|Weekend|d:1102012148|weekends;sunday
+2|What is the method of preaching called in which Witnesses call at people’s homes? From house to …|House|d:1102012153|door;from house to house
+3|Near which Texas town did Charles Russell die on a train?|Pampa|d:1101993007|
+3|In which year did Minos Kokkinakis win his case at the European Court of Human Rights?|1993|d:1102014252|
+3|On which Greek island did the Witness Manoussakis live, who rented a room for meetings?|Crete|d:1102014254|

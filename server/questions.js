@@ -1,4 +1,4 @@
-// Načte otázky z textových souborů ve složce otazky/ (česky) a otazky/no/ (norsky).
+// Načte otázky z textových souborů ve složce otazky/ (česky) a otazky/<jazyk>/ (en, no, pl, sk).
 //
 // Otevřené otázky:  obtížnost|otázka|odpověď|zdroj|další uznávané odpovědi;oddělené;středníkem
 // ANO/NE (ano-ne.txt): A nebo N|otázka|zdroj|upřesnění
@@ -25,6 +25,17 @@ const LANGS = {
     docs: { 1101993: 'Hlasatelé Božího Království', 1102012: 'Kdo dnes jedná podle Jehovovy vůle?', 11020142: 'Boží království panuje!', 11020149: 'Organizovaně sloužíme Jehovovi',
       1001061171: 'Přehled biblických knih', 1001061175: 'Slovníček biblických pojmů', 10010612: 'Bible, příloha' },
   },
+  en: {
+    dir: 'en/', wol: 'https://wol.jw.org/en/wol/%/r1/lp-e', faq: 'https://www.jw.org/en/jehovahs-witnesses/faq/', faqName: 'Frequently Asked Questions',
+    topics: ['The Beginning and the Patriarchs', 'Moses and the Promised Land', 'Kings and Kingdoms', 'The Prophets and the Exile', 'The Life of Jesus', 'The First Christians', 'The Bible World and Its Terms', 'Jehovah’s Witnesses'],
+    books: ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'Ruth', '1 Samuel', '2 Samuel', '1 Kings', '2 Kings', '1 Chronicles', '2 Chronicles',
+      'Ezra', 'Nehemiah', 'Esther', 'Job', 'Psalm', 'Proverbs', 'Ecclesiastes', 'Song of Solomon', 'Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel', 'Daniel', 'Hosea', 'Joel', 'Amos',
+      'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi', 'Matthew', 'Mark', 'Luke', 'John', 'Acts', 'Romans', '1 Corinthians', '2 Corinthians',
+      'Galatians', 'Ephesians', 'Philippians', 'Colossians', '1 Thessalonians', '2 Thessalonians', '1 Timothy', '2 Timothy', 'Titus', 'Philemon', 'Hebrews', 'James', '1 Peter', '2 Peter',
+      '1 John', '2 John', '3 John', 'Jude', 'Revelation'],
+    docs: { 1101993: 'Jehovah’s Witnesses—Proclaimers of God’s Kingdom', 1102012: 'Who Are Doing Jehovah’s Will Today?', 11020142: 'God’s Kingdom Rules!', 11020149: 'Organized to Do Jehovah’s Will',
+      1001061171: 'Table of the Books of the Bible', 1001061175: 'Glossary of Bible Terms', 10010612: 'Bible, Appendix' },
+  },
   no: {
     dir: 'no/', wol: 'https://wol.jw.org/no/wol/%/r3/lp-n', faq: 'https://www.jw.org/no/jehovas-vitner/faq/', faqName: 'Ofte stilte spørsmål',
     topics: ['Begynnelsen og patriarkene', 'Moses og det lovte land', 'Konger og kongeriker', 'Profetene og landflyktigheten', 'Jesu liv', 'De første kristne', 'Bibelens verden og begreper', 'Jehovas vitner'],
@@ -36,6 +47,28 @@ const LANGS = {
       'Hebreerne', 'Jakob', '1. Peter', '2. Peter', '1. Johannes', '2. Johannes', '3. Johannes', 'Judas', 'Åpenbaringen'],
     docs: { 1101993: 'Jehovas vitner – forkynnere av Guds rike', 1102012: 'Hvem gjør Jehovas vilje i dag?', 11020142: 'Guds rike hersker!', 11020149: 'Organisert for å gjøre Jehovas vilje',
       1001061171: 'Oversikt over Bibelens bøker', 1001061175: 'Ordforklaringer', 10010612: 'Bibelen, tillegg' },
+  },
+  pl: {
+    dir: 'pl/', wol: 'https://wol.jw.org/pl/wol/%/r12/lp-p', faq: 'https://www.jw.org/pl/%C5%9Bwiadkowie-jehowy/faq/', faqName: 'Często zadawane pytania',
+    topics: ['Początki i patriarchowie', 'Mojżesz i Ziemia Obiecana', 'Królowie i królestwa', 'Prorocy i wygnanie', 'Życie Jezusa', 'Pierwsi chrześcijanie', 'Świat Biblii i pojęcia', 'Świadkowie Jehowy'],
+    books: ['Rodzaju', 'Wyjścia', 'Kapłańska', 'Liczb', 'Powtórzonego Prawa', 'Jozuego', 'Sędziów', 'Rut', '1 Samuela', '2 Samuela', '1 Królów', '2 Królów', '1 Kronik', '2 Kronik',
+      'Ezdrasza', 'Nehemiasza', 'Estery', 'Hioba', 'Psalm', 'Przysłów', 'Kaznodziei', 'Pieśń nad Pieśniami', 'Izajasza', 'Jeremiasza', 'Lamentacje', 'Ezechiela', 'Daniela', 'Ozeasza', 'Joela', 'Amosa',
+      'Abdiasza', 'Jonasza', 'Micheasza', 'Nahuma', 'Habakuka', 'Sofoniasza', 'Aggeusza', 'Zachariasza', 'Malachiasza', 'Mateusza', 'Marka', 'Łukasza', 'Jana', 'Dzieje', 'Rzymian', '1 Koryntian', '2 Koryntian',
+      'Galatów', 'Efezjan', 'Filipian', 'Kolosan', '1 Tesaloniczan', '2 Tesaloniczan', '1 Tymoteusza', '2 Tymoteusza', 'Tytusa', 'Filemona', 'Hebrajczyków', 'Jakuba', '1 Piotra', '2 Piotra',
+      '1 Jana', '2 Jana', '3 Jana', 'Judy', 'Objawienie'],
+    docs: { 1101993: 'Świadkowie Jehowy — głosiciele Królestwa Bożego', 1102012: 'Kto dzisiaj spełnia wolę Jehowy?', 11020142: 'Królestwo Boże panuje!', 11020149: 'Zorganizowani do spełniania woli Jehowy',
+      1001061171: 'Zestawienie ksiąg biblijnych', 1001061175: 'Słowniczek pojęć biblijnych', 10010612: 'Biblia, dodatek' },
+  },
+  sk: {
+    dir: 'sk/', wol: 'https://wol.jw.org/sk/wol/%/r38/lp-v', faq: 'https://www.jw.org/sk/jehovovi-svedkovia/caste-otazky/', faqName: 'Časté otázky',
+    topics: ['Počiatky a patriarchovia', 'Mojžiš a Zasľúbená krajina', 'Králi a kráľovstvá', 'Proroci a vyhnanstvo', 'Ježišov život', 'Prví kresťania', 'Biblický svet a pojmy', 'Jehovovi svedkovia'],
+    books: ['1. Mojžišova', '2. Mojžišova', '3. Mojžišova', '4. Mojžišova', '5. Mojžišova', 'Jozua', 'Sudcovia', 'Rút', '1. Samuelova', '2. Samuelova', '1. Kráľov', '2. Kráľov', '1. Kroník', '2. Kroník',
+      'Ezdráš', 'Nehemiáš', 'Ester', 'Jób', 'Žalm', 'Príslovia', 'Kazateľ', 'Šalamúnova pieseň', 'Izaiáš', 'Jeremiáš', 'Plač Jeremiáša', 'Ezechiel', 'Daniel', 'Ozeáš', 'Joel', 'Amos',
+      'Abdiáš', 'Jonáš', 'Micheáš', 'Náhum', 'Habakuk', 'Sofoniáš', 'Aggeus', 'Zachariáš', 'Malachiáš', 'Matúš', 'Marek', 'Lukáš', 'Ján', 'Skutky', 'Rimanom', '1. Korinťanom', '2. Korinťanom',
+      'Galaťanom', 'Efezanom', 'Filipanom', 'Kolosanom', '1. Tesaloničanom', '2. Tesaloničanom', '1. Timotejovi', '2. Timotejovi', 'Títovi', 'Filemonovi', 'Hebrejom', 'Jakub', '1. Petra', '2. Petra',
+      '1. Jána', '2. Jána', '3. Jána', 'Júda', 'Zjavenie'],
+    docs: { 1101993: 'Jehovovi svedkovia — Hlásatelia Božieho Kráľovstva', 1102012: 'Kto dnes koná Jehovovu vôľu?', 11020142: 'Božie Kráľovstvo panuje!', 11020149: 'Organizovaní, aby sme konali Jehovovu vôľu',
+      1001061171: 'Tabuľka biblických kníh', 1001061175: 'Slovník pojmov', 10010612: 'Biblia, dodatok' },
   },
 };
 
@@ -102,5 +135,7 @@ export const VOICED = new Set(readdirSync(VOICE_DIR).filter((f) => f.endsWith('.
 
 // Namluvené odpovědi: public/odpovedi/<hash odpovědi>.mp3, stejná odpověď má jednu nahrávku.
 export const ANSWERS_VOICED = new Set(readdirSync(new URL('../public/odpovedi/', import.meta.url)).map((f) => f.slice(0, -4)));
-export const answerVoice = (answer) => { const id = hash(answer); return ANSWERS_VOICED.has(id) ? id : null; };
+// U ano/ne se čte i upřesnění: „Ne. Kain se narodil první.“
+export const spokenAnswer = (q) => q.answer ?? `${q.yes ? 'Ano.' : 'Ne.'}${q.note ? ` ${q.note}` : ''}`;
+export const answerVoice = (q) => { const id = hash(spokenAnswer(q)); return q.lang === 'cs' && ANSWERS_VOICED.has(id) ? id : null; };
 export { hash };

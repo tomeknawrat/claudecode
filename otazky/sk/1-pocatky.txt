@@ -1,0 +1,121 @@
+1|Ako sa volal prvý človek?|Adam|1:3:20|
+1|Ako sa volala prvá žena?|Eva|1:3:20|
+1|V akej záhrade žili prví ľudia?|Eden|1:2:8|záhrada eden;v edene
+1|Ktoré zviera prehovorilo k prvej žene a oklamalo ju?|Had|1:3:1|
+2|Z čoho Boh vytvoril prvého človeka?|Prach zeme|1:2:7|prach;z prachu;z prachu zeme;hlina
+2|Ktorú časť tela Boh vzal mužovi, aby vytvoril ženu?|Rebro|1:2:22|
+1|Kto zabil svojho brata Ábela?|Kain|1:4:8|
+2|Čím sa živil Ábel?|Pastier oviec|1:4:2|pastier;pásol ovce;pastier stáda
+2|Ako sa volal syn, ktorý sa prvej žene narodil po Ábelovej smrti?|Set|1:4:25|
+3|Ktorá žena bola matkou Jabala a Jubala?|Ada|1:4:20|
+3|Kto bol predkom všetkých, čo hrajú na harfe a píšťale?|Jubal|1:4:21|
+3|Kto koval najrôznejšie medené a železné nástroje?|Tubal-kain|1:4:22|
+2|Ktorý muž sa dožil 969 rokov?|Matuzalem|1:5:27|Metuzalem;metušelach
+3|Ako sa volal Noemov otec?|Lámech|1:5:28-29|Lamech
+2|Ktorý potomok Adama chodil s pravým Bohom a Boh ho vzal?|Enoch|1:5:24|henoch
+1|Kto postavil koráb?|Noe|1:6:13-14|noach;noema
+1|Čím Boh zničil bezbožný svet za Noemových dní?|Potopa|1:6:17|potopou;voda;vodou
+2|Ktorého vtáka vypustil Noe z korábu ako prvého?|Krkavec|1:8:7|krkavca;havran;havrana
+2|List z akého stromu priniesla holubica Noemovi?|Oliva|1:8:11|olivovník;olivový;olivový list;z olivy;z olivovníka
+2|Na ktorých vrchoch spočinul koráb?|Ararat|1:8:4|vrchy ararat;araratské vrchy;pohorie ararat
+1|Čo Boh dal do oblakov ako znamenie zmluvy, že už nepríde celosvetová potopa?|Dúha|1:9:13|dúhu
+2|Ktorý Noemov syn bol predkom Abraháma?|Sem|1:11:10-26|šem
+2|Ktorý syn videl Noema nahého a povedal to svojim bratom?|Cham|1:9:22|chám
+2|Kto bol mocným lovcom, ktorý odporoval Jehovovi?|Nimród|1:10:9|Nimrod
+1|Pri stavbe ktorého mesta Boh zmiatol ľuďom jazyk?|Bábel|1:11:9|Babel;babylon
+3|V ktorej krajine bola planina, kde ľudia začali stavať mesto s vežou?|Šineár|1:11:2|Šinar
+2|Ako sa volal Abrahámov otec?|Terach|1:11:27|tárach
+2|Z ktorého chaldejského mesta pochádzal Abrahám?|Ur|1:11:31|
+1|Aké bolo pôvodné meno Abraháma?|Abram|1:17:5|
+2|Aké bolo pôvodné meno Abrahámovej manželky Sáry?|Sáraj|1:17:15|Sarai;saraj
+1|Ktorý Abrahámov synovec býval v Sodome?|Lót|1:14:12|Lot
+1|Na čo sa premenila Lótova manželka, keď sa obzrela?|Soľný stĺp|1:19:26|na soľný stĺp;stĺp soli;soľ
+1|Ktoré mesto bolo zničené ohňom a sírou spolu so Sodomou?|Gomora|1:19:24|gomorra
+3|Do ktorého malého mesta utiekol Lót pred zničením Sodomy?|Coár|1:19:22-23|Coar;zoar;sóar;cóar
+2|Ktorý kráľ a kňaz vyšiel Abramovi naproti s chlebom a vínom?|Melchisedek|1:14:18|melchizedek
+3|V ktorom meste vládol Melchisedek?|Sálem|1:14:18|šalem
+2|Ako sa volala Sárina egyptská slúžka?|Hagar|1:16:1|agar
+2|Ako sa volal syn, ktorého mal Abrahám s Hagar?|Izmael|1:16:15|išmael;ismael
+1|Ktorého syna mal Abrahám obetovať?|Izák|1:22:2|izáka
+2|V ktorej krajine mal Abrahám obetovať svojho syna?|Moria|1:22:2|moriah;morija
+2|Aké zviera obetoval Abrahám namiesto svojho syna?|Baran|1:22:13|barana
+1|Ako sa volala Izákova manželka?|Rebeka|1:24:67|
+3|Ako sa volal Rebekin otec?|Betuel|1:24:24|bethuel
+3|V akej jaskyni Abrahám pochoval Sáru?|Machpela|1:23:19|makpela;jaskyňa machpela
+3|Od koho Abrahám kúpil pole s jaskyňou na hrob?|Efron|1:23:17-18|efron chetita;od efrona
+3|Ako sa volala manželka, s ktorou sa Abrahám oženil po Sárinej smrti?|Ketura|1:25:1|
+1|Kto bol Jakobovým dvojčaťom?|Ezau|1:25:24-26|
+2|Za aké jedlo predal Ezau svoje prvorodenstvo?|Dusená šošovica|1:25:34|šošovica;šošovicu;šošovicový pokrm;šošovicová polievka;pokrm zo šošovice;varená šošovica
+2|Aké meno dostal Ezau podľa červeného pokrmu?|Edom|1:25:30|
+1|Čo videl Jakob vo sne siahať zo zeme až k nebu?|Schody|1:28:12|schodisko;rebrík
+2|Ako Jakob nazval miesto, kde mal sen o anjeloch?|Bétel|1:28:19|Betel;bethel
+1|U ktorého príbuzného Jakob slúžil, aby získal manželku?|Lában|1:29:15-18|laban;u lábana
+1|Ktorú Lábanovu dcéru Jakob miloval?|Ráchel|1:29:18|rachel
+1|Ktorú zo sestier dostal Jakob za manželku ako prvú?|Lea|1:29:23-25|leu
+1|Aké nové meno dostal Jakob po zápase s anjelom?|Izrael|1:32:28|
+3|Ako Jakob nazval miesto, kde zápasil s anjelom?|Peniel|1:32:30|penuel
+3|Ako sa volala Jakobova dcéra?|Dína|1:34:1|Dina
+2|Kto bol Jakobov prvorodený syn?|Rúben|1:35:23|Ruben
+2|Kto bol najmladší z Jakobových 12 synov?|Benjamín|1:35:16-18|
+2|Pri ktorom meste pochovali Ráchel?|Betlehem|1:35:19|efrat;efrata
+1|Ktorý Jakobov syn dostal od otca zvláštne dlhé rúcho?|Jozef|1:37:3|
+2|Do ktorej krajiny odviedli obchodníci Jozefa?|Egypt|1:37:28|do egypta
+2|Kto kúpil Jozefa ako otroka v Egypte?|Putifár|1:39:1|potifar
+2|Ktorému väzňovi Jozef vyložil sen o viniči?|Čašník|1:40:9|hlavný čašník;čašníkovi;vrchný čašník
+2|Koľko tučných kráv videl faraón vo sne?|Sedem|1:41:2|7
+2|Ktorého brata dal Jozef spútať a nechal si ho v Egypte ako rukojemníka?|Simeon|1:42:24|simeón;simeona
+2|Čo dal Jozef ukryť do Benjamínovho vreca?|Strieborný pohár|1:44:2|pohár;strieborná čaša;čaša;kalich
+2|V ktorej egyptskej oblasti sa usadil Jakob so svojou rodinou?|Góšen|1:47:6|Gošen;krajina gošen
+2|Ako sa volal Jozefov prvorodený syn?|Manašše|1:41:51|Manasses;manases;menaše
+2|Ktorý z Jozefových synov dostal od Jakoba prednosť, hoci bol mladší?|Efraim|1:48:19-20|efrajim
+3|Ako sa volala Jozefova egyptská manželka?|Asenat|1:41:45|asenath
+2|Ktorému synovi Jakob predpovedal, že sa od neho nevzdiali žezlo?|Júda|1:49:10|juda;júdovi
+3|Ktorého syna Jakob prirovnal k vlkovi, ktorý trhá korisť?|Benjamín|1:49:27|benjamína
+2|Ako sa volá krajina, ktorú Jehova sľúbil Abrahámovmu potomstvu?|Kanaán|1:17:8|kanán
+1|Ktorý verný muž prišiel o deti, majetok aj zdravie, ale nepreklial Boha?|Jób|18:1:20-22|job
+2|V ktorej krajine žil Jób?|Úc|18:1:1|Uc;krajina uc
+3|Ktorý z troch Jóbových spoločníkov prehovoril ako prvý?|Elifaz|18:4:1|elífaz
+3|Ktorý mladý muž sa rozhneval na Jóba aj na jeho troch spoločníkov?|Elíhu|18:32:2-6|Elihu
+1|Čo stvoril Boh prvý deň? „Nech je…“|Svetlo|1:1:3|
+2|Na koľko riek sa rozdeľovala rieka, ktorá vytekala z Edenu?|Štyri|1:2:10|4;na štyri
+3|Ako sa volá rieka z 1. Mojžišovej, ktorá obtekala krajinu Chavila, kde je zlato?|Píšon|1:2:11|Pišon
+2|Z akého lístia si prví ľudia zošili bedrové zástery?|Figové|1:3:7|figovník;figového;figa;figové listy
+2|Aké odevy urobil Boh Adamovi a Eve? Dlhé…|Kožené|1:3:21|z kože;koža;kožený
+3|Ako sa volala krajina „na východ od Edenu“, kde sa usadil Kain?|Nód|1:4:16|nod;krajina nód
+2|Koľko podlaží mal mať Noemov koráb? Prvé, druhé a…|Tretie|1:6:16|tri;3
+2|Koľko lakťov na dĺžku mal Noemov koráb?|Tristo|1:6:15|300;tri sto
+2|Koľko ľudí prežilo potopu?|Osem|60:3:20|8
+1|Koľko dní a nocí pršalo pri potope?|Štyridsať|1:7:12|40
+1|Čo postavil Noe Jehovovi, keď vyšiel z korábu?|Oltár|1:8:20|
+2|Čo vysadil Noe po potope?|Vinica|1:9:20|vinicu;vinič;víno
+3|Kde zomrel Abrahámov otec Terach?|Cháran|1:11:32|Charan;v charane;haran
+2|Koľko rokov mal Abrahám, keď sa mu narodil Izák?|Sto|1:21:5|100;sto rokov
+3|Ktorý elámsky kráľ viedol výpravu, pri ktorej bol zajatý Lót?|Kedorlaomer|1:14:1-12|kedorlaómer;kedarlaomer
+2|Akú časť zo všetkého dal Abram Melchisedekovi?|Desatina|1:14:20|desatinu;desiatok;desiata časť;jednu desatinu
+2|K čomu Boh prirovnal počet Abrahámových potomkov, keď sa mal pozrieť na nebo?|Hviezdy|1:15:5|hviezdam;k hviezdam;hviezda
+3|Kto bol Abrahámov sluha z Damasku, ktorého pokladal za dediča?|Eliezer|1:15:2|
+2|Čo urobila Sára, keď počula, že bude mať syna?|Zasmiala sa|1:18:12|smiala sa;smiech
+3|Pri ktorých veľkých stromoch v Hebrone prišli k Abrahámovi traja muži? Pri stromoch…|Mamre|1:18:1|
+2|Koľko spravodlivých by stačilo, aby Boh nezničil Sodomu?|Desať|1:18:32|10
+2|Aké zvieratá napojila Rebeka Abrahámovmu sluhovi?|Ťavy|1:24:19|ťava
+2|Ako sa volal Rebekin brat?|Lában|1:24:29|laban
+2|Koľko rokov slúžil Jakob za Ráchel, kým dostal Leu?|Sedem|1:29:20|7;sedem rokov
+3|Ako sa volala Ráchelina slúžka, matka Dána a Naftaliho?|Bilha|1:35:25|
+3|Ako sa volala Leina slúžka, matka Gáda a Ašera?|Zilpa|1:35:26|
+3|Čo ukradla Ráchel svojmu otcovi?|Terafim|1:31:19|sošky;terafimy;domáci bohovia;domácich bohov
+2|Koľko mužov šlo s Ezauom, keď sa mal znovu stretnúť s Jakobom?|Štyristo|1:33:1|400
+3|Ktorý muž zneuctil Jakobovu dcéru Dínu?|Sichem|1:34:2|Šechem;šekem
+2|Ktorá časť Jakobovho tela sa vykĺbila pri zápase s anjelom?|Bedro|1:32:25|bedrový kĺb;bedrá;bok
+2|Čo sa vo sne klaňalo Jozefovi okrem slnka a mesiaca?|Jedenásť hviezd|1:37:9|hviezdy;11 hviezd
+1|Za koľko strieborných predali Jozefa jeho bratia?|Dvadsať|1:37:28|20;dvadsať strieborných;za dvadsať
+2|V krvi akého zvieraťa namočili bratia Jozefovo rúcho?|Cap|1:37:31|capa;koza;kozliatko;kozľa;kozol
+3|Ktorá Júdova nevesta s ním mala dvojčatá?|Támar|1:38:6-27|Tamar
+3|Ako sa volali dvojčatá, ktoré mal Júda s Támar? Perec a…|Zerach|1:38:29-30|zerah;zárach
+3|Ktorému väzňovi predpovedal Jozef, že ho faraón dá popraviť?|Pekár|1:40:16-19|hlavný pekár;pekárovi;vrchný pekár
+2|Koľko rokov hladu predpovedal Jozef?|Sedem|1:41:27|7;sedem rokov
+2|Koľko rokov mal Jozef, keď sa postavil pred faraóna?|Tridsať|1:41:46|30;tridsať rokov
+2|Čo videl faraón v druhom sne, kde sa namiesto kráv objavilo sedem plných a sedem tenkých?|Klasy|1:41:5-7|klas;klasy obilia
+2|Koľkých rokov sa dožil Jozef?|Stodesať|1:50:26|110;sto desať
+2|Koľko dcér mal Jób?|Tri|18:1:2|3
+3|Ako sa volal Jóbov spoločník zo Šuachovho rodu?|Bildad|18:2:11|
+3|Ako sa volal Jóbov spoločník, ktorý pochádzal z Naamy?|Cófar|18:2:11|cofar;zofar;sofar

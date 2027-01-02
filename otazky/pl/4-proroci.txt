@@ -1,0 +1,112 @@
+1|Kogo połknęła wielka ryba?|Jonasz|32:1:17|jonasza
+1|Do jakiego miasta Jehowa posłał Jonasza?|Niniwa|32:1:2|do niniwy;niniwy
+2|Do jakiego miasta Jonasz chciał uciec statkiem z Joppy?|Tarszisz|32:1:3|tarszysz;do tarszisz
+2|Jak długo Jonasz był we wnętrznościach ryby?|Trzy dni|32:1:17|trzy;3;3 dni;trzy dni i trzy noce
+2|Jaka roślina dała Jonaszowi cień?|Tykwa|32:4:6|tykwa flaszowa;rycynus;dynia
+2|Co zniszczyło roślinę, która dawała Jonaszowi cień?|Robak|32:4:7|robaki;czerw
+1|Który prorok został wrzucony do lwiej jamy?|Daniel|27:6:16|
+1|Jakim zwierzętom anioł Boży zamknął paszcze, żeby nie zrobiły krzywdy Danielowi?|Lwy|27:6:22|lew;lwom
+2|Jakie babilońskie imię otrzymał Daniel?|Belteszaccar|27:1:7|baltazar
+2|Jakie babilońskie imię otrzymał przyjaciel Daniela Chananiasz?|Szadrach|27:1:7|
+2|Jakie babilońskie imię otrzymał przyjaciel Daniela Miszael?|Meszach|27:1:7|
+2|Jakie babilońskie imię otrzymał przyjaciel Daniela Azariasz?|Abed-Nego|27:1:7|abednego
+1|Gdzie król kazał wrzucić trzech Żydów, którzy nie pokłonili się jego złotemu posągowi?|Piec ognisty|27:3:20|piec;do pieca;ognisty piec;do pieca ognistego;rozpalony piec
+2|Z jakiego metalu była głowa posągu ze snu króla Babilonu?|Złoto|27:2:32|ze złota;złota
+2|Z czego były stopy posągu ze snu króla Babilonu? Częściowo z żelaza, a częściowo z…|Gliny|27:2:33|glina;z gliny;wypalonej gliny
+2|Co we śnie zmiażdżyło ogromny posąg?|Kamień|27:2:34|kamieniem;skała
+2|Który król żył jak zwierzę i jadł roślinność?|Nabuchodonozor|27:4:33|Nebukadneccar;nabuchodonozor;nebukadnecar
+2|Na uczcie którego króla ręka pisała na ścianie?|Baltazar|27:5:1-5|Belszaccar;belszacar;baltazar;belszaccara
+3|Jakie słowo napisano na ścianie dwa razy?|Mene|27:5:25|
+2|Który medyjski władca kazał wrzucić Daniela do lwiej jamy?|Dariusz|27:6:9-16|dariusz med
+2|Który anioł wyjaśnił Danielowi wizję?|Gabriel|27:8:16|
+2|Jakie zwierzę w wizji przedstawiało królów Medii i Persji?|Baran|27:8:20|
+3|Jakie zwierzę w wizji przedstawiało króla Grecji?|Kozioł|27:8:21|kosmaty kozioł;włochaty kozioł
+2|Który król Persji pozwolił Żydom wrócić i zbudować świątynię?|Cyrus|15:1:1-3|
+2|Pod czyim przewodnictwem wracali z Babilonu pierwsi Żydzi? Był namiestnikiem Judy.|Zerubbabel|15:2:2|zerubbabela;zorobabel
+3|Który arcykapłan usługiwał razem z Zerubbabelem w okresie odbudowy świątyni?|Jeszua|15:3:2|jozue
+2|Który przepisywacz i kapłan prowadził Żydów z Babilonu i uczył ich Prawa?|Ezdrasz|15:7:6|
+1|Kto przybył z Persji do Jerozolimy, żeby odbudować jej mury?|Nehemiasz|16:1:1;16:2:11-18|
+2|Jaką pracę wykonywał Nehemiasz u króla Persji?|Podczaszy|16:1:11|podczaszym;cześnik
+3|Któremu królowi Persji usługiwał Nehemiasz?|Artakserkses|16:2:1|artakserksesowi
+3|Który Choronita drwił z Żydów, gdy budowali mur?|Sanballat|16:2:10;16:4:1|
+1|Która żydowska dziewczyna została królową Persji?|Estera|17:2:17|
+2|Jakie hebrajskie imię miała Estera?|Hadassa|17:2:7|hadasa
+1|Kto wychował osieroconą Esterę?|Mardocheusz|17:2:7|mordechaj;mordochaj
+1|Kto chciał zgładzić wszystkich Żydów w imperium perskim?|Haman|17:3:5-6|
+2|Która królowa nie chciała przyjść na ucztę do króla Persji?|Waszti|17:1:12|
+2|Jak miał na imię mąż Estery, król Persji?|Aswerus|17:2:16|ahaswerus;kserkses;achaszwerosz
+2|W której stolicy rozgrywają się wydarzenia z Księgi Estery?|Suza|17:1:2|szuszan;w suzie;suzan
+2|Jakie święto upamiętnia ocalenie Żydów za dni Estery?|Purim|17:9:26|
+3|Jak miała na imię żona Hamana?|Zeresz|17:5:10|
+2|Kto w domu garncarza otrzymał lekcję o władzy Jehowy nad narodami?|Jeremiasz|24:18:1-6|
+2|Kto był sekretarzem proroka Jeremiasza?|Baruch|24:36:4|
+3|Który król spalił zwój ze słowami Jeremiasza?|Jehojakim|24:36:22-28|jojakim
+3|Gdzie spuszczono na powrozach proroka Jeremiasza, tak że zaczął się zapadać w błoto?|Cysterna|24:38:6|do cysterny;studnia;dół
+3|Który Etiopczyk uratował Jeremiasza z cysterny?|Ebed-Melech|24:38:7-13|ebedmelech
+2|Ile lat miało potrwać spustoszenie Judy przepowiedziane przez Jeremiasza?|Siedemdziesiąt|24:25:11|70;siedemdziesiąt lat
+2|Z jakiego miasta pochodził Jeremiasz?|Anatot|24:1:1|z anatot
+3|Który fałszywy prorok złamał jarzmo, które Jeremiasz miał na karku?|Chananiasz|24:28:10|hananiasz
+3|Czyj ród był przykładem posłuszeństwa, bo nie pił wina?|Rechabici|24:35:5-6|rechabitów;rechab
+2|Który prorok miał wizję doliny pełnej suchych kości?|Ezechiel|26:37:1;26:24:24|
+2|Nad jaką rzeką w Babilonii Ezechiel miał wizję?|Kebar|26:1:1|chebar;nad kebarem
+2|Który prorok poślubił niewierną Gomer?|Ozeasz|28:1:2-3|
+2|Który prorok zapowiedział, że z Betlejem wyjdzie ten, kto ma władać w Izraelu?|Micheasz|33:1:1;33:5:2|
+2|Który prorok był pasterzem i nacinał owoce sykomory?|Amos|30:7:14|
+3|W jakiej miejscowości mieszkał prorok Amos?|Tekoa|30:1:1|w tekoa
+2|Który prorok powiedział: „Oto jestem! Poślij mnie!”?|Izajasz|23:1:1;23:6:8|
+2|Jakie imię oznacza „z nami jest Bóg”?|Immanuel|40:1:23|emmanuel;emanuel
+2|Na co ludzie mieli według Izajasza przekuć swoje miecze?|Lemiesze|23:2:4|na lemiesze;pługi;lemiesz
+2|Jaki drapieżnik będzie według Izajasza przebywał przez jakiś czas z barankiem?|Wilk|23:11:6|
+2|Jakie wielkie miasto zdobyli Medowie i Persowie w noc, gdy zginął król Baltazar?|Babilon|d:1001061229|
+3|O upadku jakiego miasta prorokował Nahum?|Niniwa|34:1:1|niniwy;o upadku niniwy
+3|Przeciwko jakiemu narodowi prorokował Abdiasz?|Edom|31:1:1|edomici;edomowi;edomitom
+3|Który prorok zapowiedział, że Bóg wyleje swojego ducha na najróżniejszych ludzi?|Joel|29:1:1;29:2:28|
+3|Który prorok napisał, że prawy będzie żył dzięki swojej wierności?|Habakuk|35:1:1;35:2:4|
+2|Która księga jest ostatnia w Pismach Hebrajskich?|Malachiasza|d:1001061171|malachiasz;księga malachiasza
+3|Kto razem z prorokiem Zachariaszem zachęcał Żydów do odbudowy świątyni?|Aggeusz|15:5:1|
+2|Na jakim zwierzęciu miał według Zachariasza przyjechać pokorny król?|Osioł|38:9:9|na ośle;osiołek;ośle;źrebię oślicy;oślica
+3|Za ile dni według słów Jonasza Niniwa miała być zburzona?|Czterdzieści|32:3:4|40;czterdzieści dni
+2|Co Niniwczycy włożyli na znak skruchy?|Wór|32:3:5|wory;worki;włosiennica;wór pokutny
+2|Co Daniel i jego przyjaciele jedli zamiast królewskich przysmaków?|Warzywa|27:1:12|jarzyny
+3|Ile dni trwała próba, podczas której Daniel jadł tylko proste jedzenie?|Dziesięć|27:1:12|10;dziesięć dni
+2|Ilu mężczyzn król widział chodzących w piecu ognistym?|Czterech|27:3:25|4;cztery
+2|Ile razy dziennie modlił się Daniel?|Trzy|27:6:10|3;trzy razy;3 razy
+3|Z jakiego metalu była pierś posągu ze snu króla Babilonu?|Srebro|27:2:32|ze srebra;srebrna
+2|Z jakiego metalu były nogi posągu ze snu króla Babilonu?|Żelazo|27:2:33|z żelaza;żelazne
+3|Na jakiej równinie w Babilonii król postawił złoty posąg?|Dura|27:3:1|równina dura
+3|Ile łokci wysokości miał złoty posąg, który wykonał Nabuchodonozor?|Sześćdziesiąt|27:3:1|60
+2|Ile ogromnych bestii wychodzących z morza zobaczył Daniel?|Cztery|27:7:3|4
+3|Do jakiego zwierzęcia podobna była bestia z czterema skrzydłami i czterema głowami, którą zobaczył Daniel?|Lampart|27:7:6|lamparta;do lamparta;leopard;pantera
+3|Jak miał na imię przełożony dworzan, który odpowiadał za młodych Żydów w Babilonie?|Aszpenaz|27:1:3-7|
+2|Ile dni trwała odbudowa murów Jerozolimy?|Pięćdziesiąt dwa|16:6:15|52
+3|Który Ammonita drwił, że mur Żydów zburzyłby nawet lis?|Tobiasz|16:4:3|
+3|Co Ezdrasz czytał ludowi na placu? Księgę Mojżeszowego…|Prawa|16:8:1-3|prawo;prawo mojżeszowe
+3|Jak miał na imię ojciec Hamana?|Hammedata|17:3:1|hamedata
+2|Komu Mardocheusz nie chciał oddać pokłonu?|Haman|17:3:5|hamanowi
+2|Co król wyciągnął do Estery, żeby mogła do niego podejść? Złote…|Berło|17:5:2|złote berło
+3|Ile łokci wysokości miał pal, który Haman kazał postawić dla Mardocheusza?|Pięćdziesiąt|17:5:14|50
+2|Na czym jechał Mardocheusz, gdy Haman musiał okazać mu publicznie szacunek?|Koń|17:6:11|na koniu;koniu;królewski koń
+3|Ile prowincji miało imperium króla Aswerusa?|Sto dwadzieścia siedem|17:1:1|127
+2|Jak wymawiał się Jeremiasz, gdy Jehowa go powołał? „Jestem tylko…”|Chłopcem|24:1:6|chłopiec;dzieckiem;młodzieńcem
+3|Gałązkę jakiego drzewa zobaczył Jeremiasz w pierwszej wizji?|Migdałowiec|24:1:11|migdałowca;drzewo migdałowe;migdał
+2|Co Jeremiasz zobaczył w dwóch koszach przed świątynią?|Figi|24:24:1|figa
+3|Do jakiego kraju zabrano Jeremiasza wbrew jego woli po zburzeniu Jerozolimy?|Egipt|24:43:6-7|do egiptu
+3|Jakie zwierzę według Jeremiasza nie może zmienić swoich cętek?|Lampart|24:13:23|leopard;pantera
+2|Co Ezechiel zjadł w wizji? Było słodkie jak miód.|Zwój|26:3:1-3|księga;księgę;rulon
+3|Ile twarzy miała każda z istot w wizji Ezechiela?|Cztery|26:1:6|4
+3|Na którym boku Ezechiel leżał 390 dni?|Lewym|26:4:4-5|lewy;na lewym
+3|Jak nazywa się władca ziemi Magog, przeciwko któremu prorokował Ezechiel?|Gog|26:38:2|
+3|Jak miał na imię pierworodny syn Ozeasza?|Jizreel|28:1:3-4|jezreel
+3|Który kapłan w Betel chciał wypędzić proroka Amosa?|Amacjasz|30:7:12-13|amazjasz
+2|Na co według Micheasza zostaną przekute włócznie? Noże…|Ogrodnicze|33:4:3|noże ogrodnicze;sierpy;noże do przycinania
+3|Jak miał na imię ojciec proroka Sofoniasza?|Kuszi|36:1:1|kuszy
+2|Jaki przedmiot unosił się w powietrzu w wizji proroka Zachariasza?|Zwój|38:5:1|lecący zwój;latający zwój
+2|Ile srebrników odważono według proroctwa Zachariasza jako zapłatę?|Trzydzieści|38:11:12|30
+2|Którego proroka według Malachiasza Jehowa obiecał posłać przed wielkim dniem?|Eliasz|39:4:5|eliasza
+2|Co według Malachiasza należy przynieść do spichlerza, żeby Bóg otworzył śluzy niebios?|Dziesięcina|39:3:10|dziesięcinę;dziesięciny;dziesiątą część
+2|Czego według Izajasza nie powie żaden mieszkaniec? „Jestem…”|Chory|23:33:24|chora
+2|Jakie zwierzę będzie według Izajasza jadło słomę jak byk?|Lew|23:11:7|
+3|Ile lat Izajasz chodził nagi i boso jako znak?|Trzy|23:20:3|3;trzy lata
+3|Ile skrzydeł miał każdy z serafów w wizji Izajasza?|Sześć|23:6:2|6
+2|Czym seraf dotknął ust Izajasza?|Żarzący się węgiel|23:6:6-7|węgiel;węglem;żarzącym się węglem;rozżarzony węgiel;węgielek
+3|Na co według Izajasza prowadzono tego, który milczał i był jak owca? Na…|Rzeź|23:53:7|na rzeź;zabicie

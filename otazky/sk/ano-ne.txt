@@ -1,0 +1,103 @@
+N|Bol Kain mladší ako Ábel?|1:4:1-2|Kain sa narodil prvý.
+N|Mal Noemov koráb štyri podlažia?|1:6:16|Mal tri.
+A|Vypustil Noe z korábu holubicu?|1:8:8
+A|Bol Abrahám o desať rokov starší ako Sára?|1:17:17
+N|Bol Jakob Ezauovým starším bratom?|1:25:25-26|Prvý sa narodil Ezau.
+A|Bola Lea Ráchelinou staršou sestrou?|1:29:16
+N|Predali Jozefa jeho bratia za tridsať strieborných?|1:37:28|Predali ho za dvadsať.
+A|Bol Jozef predaný do Egypta, keď bol mladý?|1:37:2
+A|Splnil sa sen o siedmich chudých kravách tým, že prišiel hlad?|1:41:27
+N|Mal Jakob trinásť synov?|1:35:22|Mal ich dvanásť.
+A|Dožil sa Abrahám 175 rokov?|1:25:7
+N|Zomrel Abrahám pred narodením Izáka?|1:21:5|Keď sa Izák narodil, mal Abrahám 100 rokov.
+A|Mal Mojžiš 80 rokov, keď hovoril s faraónom?|2:7:7
+N|Bol Áron mladší ako Mojžiš?|2:7:7|Áron bol o tri roky starší.
+A|Dostal Mojžiš Desať prikázaní na kamenných tabuľkách?|2:31:18
+N|Vstúpil Mojžiš do Zasľúbenej krajiny?|5:34:4-5|Len si ju prezrel z vrchu Nebo.
+A|Dožil sa Mojžiš 120 rokov?|5:34:7
+N|Jedli Izraeliti mannu štyri roky?|2:16:35|Jedli ju 40 rokov.
+A|Bol Káleb z kmeňa Júda?|4:13:6
+N|Obišli Izraeliti Jericho na siedmy deň iba raz?|6:6:15|Obišli ho sedemkrát.
+A|Bola Rachab prostitútka?|6:2:1
+A|Bola Debora prorokyňa?|7:4:4
+N|Porazil Gedeon Madiancov s 10 000 mužmi?|7:7:7|Stačilo mu 300 mužov.
+A|Bol Samson od narodenia nazirejcom?|7:13:7
+N|Bola Rút Izraelitka?|8:1:4|Bola Moábka.
+A|Bola Rút Dávidovou prababičkou?|8:4:17
+N|Bol Goliáš nižší ako Saul?|9:17:4|Goliáš meral vyše šesť lakťov.
+A|Bol Saul o hlavu vyšší ako ostatní?|9:9:2
+N|Bol Dávid najstarší z bratov?|9:16:11|Bol najmladší.
+A|Vybral si Dávid z potoka päť hladkých kameňov?|9:17:40
+N|Zabil Dávid kráľa Saula?|9:31:4|Saul padol na vlastný meč.
+A|Mal Dávid 30 rokov, keď sa stal kráľom?|10:5:4
+N|Postavil Jehovov chrám kráľ Dávid?|13:28:3-6|Postavil ho jeho syn Šalamún.
+A|Vládol Šalamún v Jeruzaleme 40 rokov?|11:11:42
+N|Bol Jonatán Dávidovým bratom?|9:18:1|Bol Saulovým synom a Dávidovým priateľom.
+A|Dostal Eliáš chlieb a vodu od anjela?|11:19:5-6
+A|Bol prorok Elizeus plešatý?|12:2:23
+A|Vzkriesil Elizeus syna ženy zo Šunemu?|12:4:32-37
+N|Bol Joziáš zlý kráľ?|12:22:1-2|Robil to, čo bolo správne v Jehovových očiach.
+N|Strávil Jonáš v rybe sedem dní?|32:1:17|Bol v nej tri dni a tri noci.
+A|Uverili obyvatelia Ninive Bohu, keď im Jonáš kázal?|32:3:5
+N|Bol Daniel v levovej jame dva týždne?|27:6:16-19|Bol tam jednu noc.
+A|Mal Daniel pri modlitbe otvorené okná smerom k Jeruzalemu?|27:6:10
+N|Bolo v ohnivej peci vidieť len troch mužov?|27:3:25|Kráľ videl štyroch mužov.
+A|Bola pec rozpálená sedemkrát viac ako zvyčajne?|27:3:19
+N|Bola Ester Mardochejovou manželkou?|17:2:7|Bola dcérou jeho strýka.
+A|Bol Háman popravený na kole, ktorý pripravil pre Mardocheja?|17:7:10
+N|Bol Jób chudobný muž?|18:1:3|Mal tisíce kusov dobytka a veľa sluhov.
+A|Mal Jób po svojej skúške znovu desať detí?|18:42:13
+N|Je Ester jedinou biblickou knihou pomenovanou po žene?|8:1:4|Po žene je pomenovaná aj kniha Rút.
+A|Bol prorok Amos pastier?|30:7:14
+A|Nariadil Kýros, aby bol v Jeruzaleme znovu postavený chrám?|15:1:2-3
+N|Trvala oprava jeruzalemských hradieb za Nehemiáša rok?|16:6:15|Hotové boli za 52 dní.
+A|Narodil sa Ježiš za vlády kráľa Herodesa?|40:2:1
+N|Uvádza Biblia, že astrológovia, ktorí hľadali Ježiša, boli traja?|40:2:1|Biblia ich počet neuvádza.
+A|Navštívili astrológovia Ježiša v dome?|40:2:11
+N|Bol Ján Krstiteľ jedným z dvanástich apoštolov?|40:10:2-4|Medzi apoštolov nepatril.
+A|Mal Ježiš asi 30 rokov, keď začal svoju službu?|42:3:23
+N|Postil sa Ježiš v pustatine sedem dní?|40:4:2|Postil sa 40 dní.
+A|Bolo prvým Ježišovým zázrakom premenenie vody na víno?|43:2:11
+N|Bol apoštol Peter slobodný?|40:8:14|Biblia hovorí o jeho svokre.
+A|Bol Andrej Petrovým bratom?|40:4:18
+A|Bol Matúš vyberačom daní?|40:10:3
+N|Bol Lazar v hrobe dva dni, kým ho Ježiš vzkriesil?|43:11:39|Bol tam štyri dni.
+A|Plakal Ježiš, prv než vzkriesil Lazara?|43:11:35
+N|Vrátilo sa všetkých desať uzdravených malomocných poďakovať?|42:17:15-18|Vrátil sa len jeden.
+A|Bol malomocný, ktorý prišiel Ježišovi poďakovať, Samaritán?|42:17:16
+N|Nasýtil Ježiš päťtisíc mužov siedmimi chlebmi a piatimi rybami?|40:14:17|Mal päť chlebov a dve ryby.
+A|Umyl Ježiš učeníkom nohy?|43:13:5
+N|Umyl si ruky pred zástupom Herodes?|40:27:24|Urobil to Pilát.
+A|Vrátil Judáš strieborné mince?|40:27:3-5
+N|Zaprel Peter Ježiša dvakrát?|40:26:75|Zaprel ho trikrát.
+A|Boli spolu s Ježišom popravení dvaja zločinci?|42:23:32-33
+N|Zomrel Ježiš ráno pri východe slnka?|42:23:44-46|Zomrel asi o deviatej hodine, teda asi o tretej popoludní.
+A|Videli prázdnu hrobku ako prvé ženy?|40:28:1-6
+N|Bol Tomáš pri tom, keď sa vzkriesený Ježiš prvýkrát ukázal učeníkom?|43:20:24|Tomáš vtedy s nimi nebol.
+A|Vystúpil Ježiš do neba pred očami učeníkov?|44:1:9
+N|Bol Štefan popravený mečom?|44:7:58|Bol ukameňovaný.
+A|Bol Saul pri tom, keď kameňovali Štefana?|44:7:58
+N|Bol apoštol Ján popravený mečom?|44:12:2|Mečom bol popravený jeho brat Jakub.
+A|Bol Pavol rímskym občanom?|44:22:25-28
+N|Stroskotal Pavol počas svojho života len raz?|47:11:25|Píše, že stroskotal trikrát.
+A|Bol Lukáš lekár?|51:4:14
+N|Napísal knihu Skutky apoštol Pavol?|d:1001061171|Napísal ju Lukáš.
+A|Napísal apoštol Ján knihu Zjavenie?|d:1001061171
+N|Je poslednou knihou Biblie Júdov list?|d:1001061171|Posledná je Zjavenie.
+A|Napísal knihu Sudcovia Samuel?|d:1001061171
+N|Boli Kresťanské grécke Písma pôvodne napísané po latinsky?|d:1001061171|Boli napísané po grécky.
+N|Je najdlhším žalmom Žalm 23?|19:119:176|Najdlhší je Žalm 119, má 176 veršov.
+A|Má Žalm 117 len dva verše?|19:117:2
+A|Označuje Biblia lásku k peniazom za koreň všelijakého zla?|54:6:10
+N|Je radosť poslednou uvedenou vlastnosťou z ovocia ducha?|48:5:22-23|Je druhá, posledné je sebaovládanie.
+A|Patrí sebaovládanie k ovociu ducha?|48:5:23
+N|Patrí kopija k duchovnej výzbroji opísanej v Efezanom?|49:6:13-17|Kopija sa tam nespomína.
+A|Bude podľa Zjavenia odstránená smrť?|66:21:4
+N|Je Diabol v Zjavení označený ako lev?|66:12:9|Je opísaný ako drak a had.
+A|Má nebeský Jeruzalem v Zjavení dvanásť brán?|66:21:12
+N|Sedel na bielom koni jazdec s váhami?|66:6:2;66:6:5|Váhy mal jazdec na čiernom koni, ten na bielom mal luk.
+A|Používa sa na zhromaždeniach Jehovových svedkov časopis Strážna veža?|f:ake-skolenie-dostavaju-jehovovi-svedkovia
+N|Robia sa na zhromaždeniach Jehovových svedkov zbierky?|f:ake-skolenie-dostavaju-jehovovi-svedkovia|Zbierky sa tam nerobia.
+A|Je vstup na zhromaždenia Jehovových svedkov otvorený verejnosti?|f:ake-skolenie-dostavaju-jehovovi-svedkovia
+N|Slávia Jehovovi svedkovia Pamätnú slávnosť každý mesiac?|f:panova-vecera|Slávia ju raz za rok.
+A|Funguje škola Gileád od roku 1943?|f:misionarska-cinnost

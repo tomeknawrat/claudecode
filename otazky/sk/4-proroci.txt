@@ -1,0 +1,112 @@
+1|Koho prehltla veľká ryba?|Jonáš|32:1:17|jonáša
+1|Do ktorého mesta Jehova poslal Jonáša?|Ninive|32:1:2|
+2|Do ktorého mesta chcel Jonáš utiecť loďou z Joppy?|Taršíš|32:1:3|Taršiš;tarziš
+2|Ako dlho bol Jonáš v bruchu ryby?|Tri dni|32:1:17|tri;3;3 dni;tri dni a tri noci
+2|Ktorá rastlina poskytla Jonášovi tieň?|Tekvica|32:4:6|fľašková tekvica;tekvica fľašková;tykva
+2|Čo zničilo rastlinu, ktorá tienila Jonášovi?|Červ|32:4:7|červík;červy;červíky
+1|Ktorý prorok bol hodený do levovej jamy?|Daniel|27:6:16|
+1|Ktorým zvieratám zavrel Boží anjel papule, aby Danielovi neublížili?|Levy|27:6:22|lev;levom
+2|Aké babylonské meno dostal Daniel?|Baltazár|27:1:7|Beltešacar;beltešacar;beltsacar
+2|Aké babylonské meno dostal Danielov priateľ Chananjah?|Šadrach|27:1:7|šadrak;sidrach
+2|Aké babylonské meno dostal Danielov priateľ Mišael?|Méšach|27:1:7|Mešach;mešak;misach
+2|Aké babylonské meno dostal Danielov priateľ Azariah?|Abednego|27:1:7|abed nego;abdenago
+1|Kam dal kráľ hodiť troch Židov, ktorí sa nepoklonili jeho zlatej soche?|Ohnivá pec|27:3:20|pec;do ohnivej pece;do pece;rozpálená pec
+2|Z akého kovu bola hlava sochy v sne babylonského kráľa?|Zlato|27:2:32|zo zlata;zlatá
+2|Z čoho boli v sne babylonského kráľa chodidlá sochy? Zo železa a z…|Hliny|27:2:33|hlina;z hliny;íl;pálená hlina
+2|Čo v sne rozdrvilo obrovskú sochu?|Kameň|27:2:34|kameňom
+2|Ktorý kráľ žil ako zviera a jedol trávu?|Nabuchodonozor|27:4:33|nebukadnecar;nebukadnesar
+2|Na hostine ktorého kráľa písala ruka na stenu?|Balsazár|27:5:1-5|Belšacar;belšazar;baltazár;belšacara
+3|Ktoré slovo bolo na stene napísané dvakrát?|Mene|27:5:25|
+2|Ktorý médsky panovník dal Daniela hodiť do levovej jamy?|Dárius|27:6:9-16|darius;dareios;dárius médsky
+2|Ktorý anjel vysvetlil Danielovi videnie?|Gabriel|27:8:16|
+2|Ktoré zviera vo videní predstavovalo kráľov Médie a Perzie?|Baran|27:8:20|
+3|Aké zviera predstavovalo vo videní gréckeho kráľa?|Cap|27:8:21|chlpatý cap;kozol
+2|Ktorý perzský kráľ dovolil Židom vrátiť sa a postaviť chrám?|Kýros|15:1:1-3|Cýrus;cyrus
+2|Pod koho vedením sa prví Židia vracali z Babylona? Bol judským miestodržiteľom.|Zorobábel|15:2:2|Zerubbábel;zerubbabel;zerubábel
+3|Ktorý veľkňaz slúžil v čase obnovy chrámu spolu so Zorobábelom?|Ješua|15:3:2|jozua;ješúa;jošua
+2|Ktorý prepisovač a kňaz viedol Židov z Babylona a učil ich Zákon?|Ezdráš|15:7:6|Ezra
+1|Kto prišiel z Perzie do Jeruzalema, aby znova postavil jeho hradby?|Nehemiáš|16:1:1;16:2:11-18|nechemja
+2|Akú prácu robil Nehemiáš u perzského kráľa?|Čašník|16:1:11|kráľovský čašník;čašníka
+3|Ktorému perzskému kráľovi slúžil Nehemiáš?|Artaxerxes|16:2:1|artaxerxovi
+3|Ktorý muž, nazývaný Choronský, sa posmieval Židom pri stavbe hradieb?|Sanballat|16:2:10;16:4:1|sanbalat
+1|Ktoré židovské dievča sa stalo perzskou kráľovnou?|Ester|17:2:17|estera
+2|Aké bolo Esterino hebrejské meno?|Hadasa|17:2:7|Hadassa
+1|Kto vychoval osirelú Ester?|Mardochej|17:2:7|Mordochaj;mordechaj;mordekai
+1|Kto chcel vyhladiť všetkých Židov v Perzskej ríši?|Háman|17:3:5-6|Haman;hámán
+2|Ktorá kráľovná odmietla prísť na hostinu k perzskému kráľovi?|Vašti|17:1:12|
+2|Ako sa volal Esterin manžel, perzský kráľ?|Ahasver|17:2:16|ahasverus;xerxes;achašveroš
+2|V ktorom hlavnom meste sa odohráva kniha Ester?|Šušan|17:1:2|Šúšan;súzy;susa
+2|Ktorý sviatok pripomína záchranu Židov za dní Ester?|Purim|17:9:26|púrim
+3|Ako sa volala Hámanova manželka?|Zereš|17:5:10|
+2|Kto dostal v dome hrnčiara názorné poučenie o Jehovovej moci nad národmi?|Jeremiáš|24:18:1-6|
+2|Kto bol tajomníkom proroka Jeremiáša?|Báruch|24:36:4|baruch
+3|Ktorý kráľ spálil zvitok s Jeremiášovými slovami?|Jehojakim|24:36:22-28|jojakim
+3|Kam bol spustený prorok Jeremiáš na povrazoch, takže sa začal zabárať do blata?|Cisterna|24:38:6|do cisterny;nádrž;nádrž na vodu;studňa;jama
+3|Ktorý Etiópčan zachránil Jeremiáša z cisterny?|Ebed-melech|24:38:7-13|ebedmelech
+2|Na koľko rokov predpovedal Jeremiáš spustošenie Judska?|Sedemdesiat|24:25:11|70;sedemdesiat rokov
+2|Z ktorého mesta pochádzal Jeremiáš?|Anatót|24:1:1|Anatot
+3|Ktorý falošný prorok zlomil jarmo, ktoré mal Jeremiáš na krku?|Chananjah|24:28:10|Chananiáš;hananiáš
+3|Čí rod bol príkladom poslušnosti, lebo nepil víno?|Rechabovci|24:35:5-6|rechabiti;rechabovcov;rechab
+2|Ktorý prorok mal videnie údolia plného suchých kostí?|Ezechiel|26:37:1;26:24:24|
+2|Pri ktorej rieke v Babylonii mal Ezechiel videnie?|Kebár|26:1:1|Kebar;chebar
+2|Ktorý prorok si vzal za manželku nevernú Gomer?|Ozeáš|28:1:2-3|hozeáš
+2|Ktorý prorok predpovedal, že z Betlehema vyjde ten, kto bude vládnuť v Izraeli?|Micheáš|33:1:1;33:5:2|
+2|Ktorý prorok bol pastier a pestoval figy?|Amos|30:7:14|ámos
+3|Z ktorého mesta bol prorok Amos?|Tekoa|30:1:1|tekóa
+2|Ktorý prorok povedal: „Tu som! Pošli mňa!“?|Izaiáš|23:1:1;23:6:8|izajáš
+2|Ktoré meno znamená „S nami je Boh“?|Immanuel|40:1:23|emanuel;imanuel
+2|Na čo mali ľudia podľa Izaiáša prekuť svoje meče?|Pluhy|23:2:4|na pluhy;radlice;na radlice;lemeše;pluh
+2|S ktorým dravcom bude podľa Izaiáša chvíľu odpočívať baránok?|Vlk|23:11:6|s vlkom;vlkom
+2|Ktoré veľkomesto dobyli Médovia a Peržania v noci, keď zomrel kráľ Balsazár?|Babylon|d:1001061229|
+3|O páde ktorého mesta prorokoval Náhum?|Ninive|34:1:1|
+3|Proti ktorému národu prorokoval Abdiáš?|Edom|31:1:1|edomčania;edomu
+3|Ktorý prorok predpovedal, že Boh vyleje svojho ducha na ľudí každého druhu?|Joel|29:1:1;29:2:28|jóel
+3|Ktorý prorok napísal, že spravodlivý bude žiť pre svoju vernosť?|Habakuk|35:1:1;35:2:4|abakuk
+2|Ktorá kniha je posledná v Hebrejských Písmach?|Malachiáš|d:1001061171|
+3|Kto spolu s prorokom Zachariášom povzbudzoval Židov k obnove chrámu?|Aggeus|15:5:1|Haggai;haggeus;ageus
+2|Na akom zvierati mal podľa Zachariáša prísť pokorný kráľ?|Osol|38:9:9|na oslovi;somár;na somárovi;oslík;osliatko;somárik
+3|O koľko dní malo byť podľa Jonáša Ninive zničené?|Štyridsať|32:3:4|40;štyridsať dní;o štyridsať
+2|Čo si na znak ľútosti obliekli Ninivčania?|Vrecovina|32:3:5|vrecovinu;vrece
+2|Čo jedli Daniel a jeho priatelia namiesto kráľovských lahôdok?|Zelenina|27:1:12|zeleninu;strukoviny
+3|Koľko dní trvala skúška, pri ktorej Daniel jedol len jednoduchú stravu?|Desať|27:1:12|10;desať dní
+2|Koľko mužov videl kráľ chodiť v ohnivej peci?|Štyroch|27:3:25|4;štyri;štyria
+2|Koľkokrát denne sa Daniel modlil?|Trikrát|27:6:10|tri;3;tri razy
+3|Z akého kovu bola hruď sochy v sne babylonského kráľa?|Striebro|27:2:32|zo striebra;strieborná
+2|Z akého kovu boli nohy sochy v sne babylonského kráľa?|Železo|27:2:33|zo železa;železné
+3|Na ktorej planine v Babylonii dal kráľ postaviť zlatú sochu?|Dúra|27:3:1|Dura;planina dura
+3|Koľko lakťov bola vysoká zlatá socha, ktorú dal postaviť Nabuchodonozor?|Šesťdesiat|27:3:1|60
+2|Koľko obrovských zvierat videl Daniel vystupovať z mora?|Štyri|27:7:3|4
+3|Ktoré zviera so štyrmi krídlami a štyrmi hlavami videl Daniel?|Leopard|27:7:6|levhart
+3|Ako sa volal hlavný dvorný úradník, ktorý mal na starosti mladých Židov v Babylone?|Ašpenáz|27:1:3-7|Ašpenaz
+2|Koľko dní trvala obnova jeruzalemských hradieb?|Päťdesiatdva|16:6:15|52;päťdesiat dva
+3|Ktorý ammónsky úradník sa posmieval, že by hradby Židov zbúrala aj líška?|Tobiáš|16:4:3|tobijáš
+3|Čo čítal Ezdráš ľudu na námestí? Knihu Mojžišovho…|Zákona|16:8:1-3|zákon;mojžišov zákon
+3|Ako sa volal Hámanov otec?|Hammedáta|17:3:1|Hammedata;hamedata
+2|Komu sa Mardochej odmietol pokloniť?|Háman|17:3:5|Haman;hamanovi
+2|Čo kráľ vystrel k Ester, aby mohla predstúpiť? Zlaté…|Žezlo|17:5:2|zlaté žezlo
+3|Koľko lakťov bol vysoký kôl, ktorý dal Háman postaviť pre Mardocheja?|Päťdesiat|17:5:14|50
+2|Na čom išiel Mardochej, keď ho Háman musel verejne poctiť?|Kôň|17:6:11|na koni;koni;kráľovský kôň
+3|Koľko provincií mala ríša kráľa Ahasvera?|Stodvadsaťsedem|17:1:1|127;sto dvadsať sedem
+2|Na čo sa vyhováral Jeremiáš, keď ho Jehova povolal? „Som len…“|Chlapec|24:1:6|mladík;dieťa
+3|Vetvičku akého stromu videl Jeremiáš v prvom videní?|Mandľovník|24:1:11|mandľa;mandľovníka
+2|Čo videl Jeremiáš v dvoch košoch pred chrámom?|Figy|24:24:1|figa
+3|Do ktorej krajiny odviedli Jeremiáša proti jeho vôli po zničení Jeruzalema?|Egypt|24:43:6-7|do egypta
+3|Ktoré zviera podľa Jeremiáša nedokáže zmeniť svoje škvrny?|Leopard|24:13:23|levhart
+2|Čo zjedol Ezechiel vo videní? Bolo to sladké ako med.|Zvitok|26:3:1-3|kniha;knihu
+3|Koľko tvárí mala každá z bytostí v Ezechielovom videní?|Štyri|26:1:6|4
+3|Na ktorom boku ležal Ezechiel 390 dní?|Ľavom|26:4:4-5|ľavý;na ľavom
+3|Ako sa volá vládca krajiny Magóg, proti ktorému prorokoval Ezechiel?|Góg|26:38:2|gog
+3|Ako sa volal Ozeášov prvorodený syn?|Jezreel|28:1:3-4|jizreel
+3|Ktorý kňaz v Bételi chcel vyhnať proroka Amosa?|Amaciah|30:7:12-13|Amaciáš;amacjáš;amasiáš
+2|Na čo budú podľa Micheáša prekuté kopije? Na vinohradnícke…|Nože|33:4:3|nôž;vinohradnícke nože;nožnice
+3|Ako sa volal otec proroka Sofoniáša?|Kúši|36:1:1|Kuši;chuši
+2|Aký predmet lietal vo videní proroka Zachariáša?|Zvitok|38:5:1|letiaci zvitok
+2|Koľko strieborných navážili podľa Zachariášovho proroctva ako mzdu?|Tridsať|38:11:12|30
+2|Ktorého proroka sľúbil Jehova poslať podľa Malachiáša pred veľkým dňom?|Eliáš|39:4:5|eliáša;elijáš
+2|Čo máme podľa Malachiáša priniesť do skladu, aby Boh otvoril stavidlá nebies?|Desiatky|39:3:10|desiatok;desatinu;celý desiatok;desatiny
+2|Čo podľa Izaiáša nepovie nijaký obyvateľ? „Som…“|Chorý|23:33:24|chorá
+2|Aké zviera bude podľa Izaiáša žrať slamu ako býk?|Lev|23:11:7|levy
+3|Koľko rokov chodil Izaiáš nahý a bosý ako znamenie?|Tri|23:20:3|3;tri roky
+3|Koľko krídel mal každý seraf v Izaiášovom videní?|Šesť|23:6:2|6
+2|Čím sa seraf dotkol Izaiášových pier?|Žeravý uhlík|23:6:6-7|uhlík;žeravým uhlíkom;uhlíkom;uhlie;žeravý uhoľ
+3|Kam bol podľa Izaiáša vedený ten, kto bol ako ovca a mlčal? Na…|Zabitie|23:53:7|na zabitie;porážku;porážka

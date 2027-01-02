@@ -1,0 +1,78 @@
+1|What is God’s name?|Jehovah|19:83:18|yahweh
+1|What is the name of the first book of the Bible?|Genesis|d:1001061171|
+1|What is the name of the last book of the Bible?|Revelation|d:1001061171|revelations;apocalypse
+2|How many books does the Bible have?|Sixty-six|d:1001061171|66
+2|In what language was most of the Bible from before the time of Jesus written?|Hebrew|d:1001061203|in hebrew
+2|Which Bible book contains 150 sacred songs?|Psalms|19:150:1|psalm;book of psalms
+2|Which king composed many psalms, such as the one that says "Jehovah is my Shepherd"?|David|19:23:1|
+2|According to Psalm 23, who shepherds David?|Jehovah|19:23:1|god;jehovah god
+2|According to Psalm 119, what is God’s word to our foot?|Lamp|19:119:105|a lamp;light
+2|From what insect should a lazy person learn?|Ant|20:6:6|the ant;ants
+2|According to Proverbs, what goes before a crash?|Pride|20:16:18|haughtiness;haughty spirit
+2|According to Proverbs, what turns away rage?|Mild answer|20:15:1|a mild answer;gentle answer;soft answer;answer;mild response
+2|The fear of whom is the beginning of wisdom?|Jehovah|20:9:10|god;jehovah god
+3|According to Proverbs, a capable wife is worth far more than what?|Corals|20:31:10|coral
+2|Who composed 3,000 proverbs?|Solomon|11:4:30-32|
+3|Whose words are contained in Proverbs chapter 30?|Agur|20:30:1|agur’s
+3|Whose mother gave him the instruction found in Proverbs chapter 31?|Lemuel|20:31:1|king lemuel;lemuel’s
+2|To what birds did Isaiah compare those who hope in Jehovah and do not grow weary?|Eagles|23:40:31|eagle
+3|What water creature in the book of Job cannot be caught with a fishhook?|Leviathan|18:41:1|crocodile
+2|What large bird laughs at the horse and its rider?|Ostrich|18:39:13-18|ostriches
+2|Which city was the capital of the northern kingdom of Israel?|Samaria|11:16:29|
+2|In which city was the temple that Solomon built?|Jerusalem|14:3:1|
+3|What do we today call the Salt Sea, into which the Jordan flows?|Dead Sea|d:1001061226|dead;the dead sea
+2|What is the name of the sea that Jesus often crossed by boat with his disciples?|Sea of Galilee|40:4:18|galilee;lake of gennesaret;sea of tiberias
+3|Which mountain in the north of Israel was called Sirion by the Sidonians?|Hermon|5:3:8-9|mount hermon
+2|What was the portable structure for worshipping God in the wilderness called?|Tabernacle|2:26:1|tent of meeting
+2|What was the innermost compartment of the tabernacle called?|Most Holy|2:26:33|the most holy;holy of holies;most holy place
+2|Who was allowed to enter the Most Holy once a year?|High priest|3:16:2;58:9:7|the high priest
+2|Which Roman silver coin was equal to a day’s wages?|Denarius|d:1001061236|denarii
+2|What was the name of the Jewish copper coin that the poor widow contributed?|Lepton|d:1001061236|lepta;mite
+2|Which unit of weight and money among the Israelites weighed about 11.4 grams?|Shekel|d:1001061236|shekels
+3|How many shekels equaled one mina?|Fifty|d:1001061236|50
+3|How many minas equaled one talent?|Sixty|d:1001061236|60
+2|What was the measure of length from the elbow to the tip of the middle finger called?|Cubit|d:1001061175|cubits
+2|In which Hebrew month was the Passover celebrated?|Nisan|d:1001061237|abib
+3|In which Hebrew month was the Day of Atonement?|Tishri|d:1001061237|ethanim
+3|What is the name of the 12th month of the Jewish calendar, in which Purim is celebrated?|Adar|17:9:17-26|
+2|What is the name of the day on which the high priest made sacrifices for the sins of the whole nation?|Day of Atonement|3:23:27-28|atonement day;yom kippur
+2|What was every 50th year called, in which liberty was proclaimed in Israel?|Jubilee|3:25:10|jubilee year
+1|What was the Israelites’ weekly day of rest called?|Sabbath|2:20:8|the sabbath;saturday
+2|What was the Jewish high court in Jerusalem called?|Sanhedrin|d:1001061175|
+2|Which Jewish religious group did not believe in the resurrection?|Sadducees|44:23:8|sadducee
+2|Which Jewish group strictly observed traditions and often opposed Jesus?|Pharisees|41:7:3|pharisee
+2|What was the building called where Jews gathered for Scripture reading and prayer?|Synagogue|d:1001061175|
+2|What were those called who made a vow and were not to drink wine or cut their hair?|Nazirites|4:6:2-5|nazirite
+2|What word is used to express agreement at the end of a prayer?|Amen|d:1001061175|
+2|What Hebrew expression is translated "praise Jah"?|Hallelujah|66:19:1|halleluiah;alleluia
+2|What Greek word refers to the common grave of mankind?|Hades|d:1001061175|
+3|What Hebrew word corresponds to the Greek word Hades?|Sheol|d:1001061175|
+2|What Greek name for the Valley of Hinnom is a symbol of complete destruction?|Gehenna|d:1001061175|
+3|What was the name of Cain’s first son, a nephew of Abel and Seth?|Enoch|1:4:17|
+3|What objects did the high priest carry in the breastpiece along with the Urim?|Thummim|2:28:30|
+2|What perfumed substance was burned on an altar?|Incense|2:30:7|perfumed incense
+2|How many tribes did the nation of Israel have?|Twelve|1:49:28|12
+2|Which tribe did not receive an inheritance of land in the Promised Land?|Levi|6:13:33|levites
+1|Who created the heavens and the earth?|God|1:1:1|jehovah;jehovah god
+1|According to Genesis, on what day did God begin to rest?|Seventh|1:2:2|seventh day;7;seven;7th
+3|What term is used for the four Hebrew letters of God’s name?|Tetragrammaton|d:1001061204|
+2|According to Daniel, which world power came after Babylon?|Medo-Persia|d:1001061229|persia;medo persian;medes and persians
+2|Which world power destroyed Jerusalem in the year 70 C.E.?|Rome|d:1001061229|romans;roman empire
+3|Which Greek ruler conquered Persia in 331 B.C.E.?|Alexander the Great|d:1001061229|alexander
+2|What is the literal meaning of the titles Messiah and Christ?|Anointed One|d:1001061175|anointed;the anointed one
+2|According to Psalm 121, from whom does help come? From …|Jehovah|19:121:2|god
+2|According to Psalm 42, what animal longs for streams of water?|Deer|19:42:1|hind;doe
+2|According to Psalm 37:11, what will the meek possess?|Earth|19:37:11|the earth
+2|According to Psalm 14, who says in his heart: "There is no Jehovah"?|Foolish one|19:14:1|fool;the fool;foolish;foolish person
+1|According to Proverbs 3:5, with what should we trust in Jehovah? With all our …|Heart|20:3:5|
+2|According to Proverbs, what is a joyful heart? Good …|Medicine|20:17:22|
+3|Which book says: "There is an appointed time for everything"?|Ecclesiastes|21:3:1|
+2|According to Ecclesiastes, what cannot quickly be torn apart? A threefold …|Cord|21:4:12|rope
+3|What flower of the coastal plain is mentioned in the Song of Solomon? "I am but a …"|Saffron|22:2:1|saffron of the coastal plain;rose
+2|According to the book of Job, what does God suspend "upon nothing"?|Earth|18:26:7|the earth
+3|What mighty animal in the book of Job eats grass as a bull does?|Behemoth|18:40:15|hippopotamus;hippo
+2|Which Bible book follows the Gospel of John?|Acts|d:1001061171|acts of the apostles
+3|Which Bible book has just one chapter and is addressed to Gaius?|Third John|64:1:1|3 john;3rd john
+2|Which book of the Hebrew Scriptures contains a love song about a Shulammite girl?|Song of Solomon|22:1:1|song of songs;canticles
+2|Besides Hebrew, in what other language were parts of the Hebrew Scriptures written?|Aramaic|d:1001061203|
+2|In what language were the Gospels and the letters to Christians written?|Greek|d:1001061203|koine;koine greek

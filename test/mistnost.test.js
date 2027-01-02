@@ -142,19 +142,21 @@ test('odpočet začne, až všechna předčítající zařízení dočtou', () =
   room.stop();
 });
 
-test('norská místnost: otázky, jména i odpovědi norsky, neznámý jazyk je čeština', () => {
-  const { room, all: [a] } = open('solo', 1, { lang: 'no', kids: true });
-  const { game } = room.matches[0];
-  assert.equal(a.state.lang, 'no'); assert.equal(a.state.players[0].name, 'Jeg');
-  room.handle(a, { type: 'pick', cell: 0 });
-  assert.equal(game.current.question.lang, 'no'); assert.equal(a.state.question.voice, false);
-  room.handle(a, { type: 'answer', question: game.current.question.id, value: null });
-  room.handle(a, { type: 'next' });
-  room.handle(a, { type: 'pick', cell: 0 });
-  assert.equal(game.current.question.lang, 'no');
-  room.handle(a, { type: 'answer', question: game.current.question.id, value: right(game) });
-  assert.match(a.state.question.answer, /^(JA|NEI)$/);
-  room.destroy();
+test('místnost v cizím jazyce: otázky, jména i odpovědi v něm, neznámý jazyk je čeština', () => {
+  for (const [lang, me, yesno] of [['no', 'Jeg', /^(JA|NEI)$/], ['en', 'Me', /^(YES|NO)$/], ['pl', 'Ja', /^(TAK|NIE)$/], ['sk', 'Ja', /^(ÁNO|NIE)$/]]) {
+    const { room, all: [a] } = open('solo', 1, { lang, kids: true });
+    const { game } = room.matches[0];
+    assert.equal(a.state.lang, lang); assert.equal(a.state.players[0].name, me);
+    room.handle(a, { type: 'pick', cell: 0 });
+    assert.equal(game.current.question.lang, lang); assert.equal(a.state.question.voice, false);
+    room.handle(a, { type: 'answer', question: game.current.question.id, value: null });
+    room.handle(a, { type: 'next' });
+    room.handle(a, { type: 'pick', cell: 0 });
+    assert.equal(game.current.question.lang, lang);
+    room.handle(a, { type: 'answer', question: game.current.question.id, value: right(game) });
+    assert.match(a.state.question.answer, yesno);
+    room.destroy();
+  }
   const local = Room.create({ mode: 'local', lang: 'no' }); assert.equal(local.players[1].name, 'Spiller 2'); local.destroy();
   for (const lang of ['de', '__proto__', undefined]) { const r = Room.create({ lang }); assert.equal(r.lang, 'cs'); r.destroy(); }
 });

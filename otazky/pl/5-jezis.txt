@@ -1,0 +1,124 @@
+1|W jakim mieście urodził się Jezus?|Betlejem|40:2:1|w betlejem
+1|Jak miała na imię matka Jezusa?|Maria|40:1:18|
+1|W jakim mieście wychował się Jezus?|Nazaret|40:2:23|w nazarecie
+1|Jakiego zawodu nauczył się Jezus?|Cieśla|41:6:3|stolarz;cieśli;ciesielstwo;stolarstwo
+1|Który anioł oznajmił Marii, że urodzi Jezusa?|Gabriel|42:1:26-27|
+1|Kto jako pierwszy dowiedział się od anioła o narodzinach Jezusa?|Pasterze|42:2:8-11|pasterz
+1|Gdzie Maria położyła nowo narodzonego Jezusa?|Żłób|42:2:7|w żłobie;żłóbek;w żłobku
+2|Kto przybył ze Wschodu do Jerozolimy, szukając nowo narodzonego króla Żydów?|Astrolodzy|40:2:1-2|astrologowie;astrolog;mędrcy;magowie;trzej mędrcy;trzej królowie
+2|Jaki dar oprócz złota i mirry astrolodzy przynieśli Jezusowi?|Kadzidło|40:2:11|wonna żywica;olibanum
+2|Który król kazał zabić chłopców w Betlejem?|Herod|40:2:16|herod wielki;król herod
+1|Do jakiego kraju Józef uciekł z Marią i małym Jezusem?|Egipt|40:2:13-14|do egiptu
+2|Który starszy mężczyzna wziął w świątyni małego Jezusa na ręce?|Symeon|42:2:25-28|
+2|Jak miała na imię sędziwa prorokini, która zawsze przebywała w świątyni?|Anna|42:2:36-37|
+2|Ile lat miał Jezus, gdy rozmawiał w świątyni z nauczycielami?|Dwanaście|42:2:42|12;dwanaście lat;12 lat
+1|Kto ochrzcił Jezusa?|Jan Chrzciciel|40:3:13|jan
+1|W jakiej rzece został ochrzczony Jezus?|Jordan|40:3:13|w jordanie
+2|Pod postacią jakiego ptaka zstąpił na Jezusa duch święty?|Gołąb|40:3:16|gołębica;gołębia;gołębicy
+2|Kto był matką Jana Chrzciciela?|Elżbieta|42:1:13|
+2|Jak miał na imię ojciec Jana Chrzciciela?|Zachariasz|42:1:13|
+2|Z sierści jakiego zwierzęcia było ubranie Jana Chrzciciela?|Wielbłąd|40:3:4|wielbłąda;z wielbłąda;wielbłądzia
+2|Jakie owady jadł Jan Chrzciciel?|Szarańcze|40:3:4|szarańcza;szarańczę
+1|Kto kusił Jezusa na pustkowiu?|Diabeł|40:4:1|szatan;szatan diabeł
+2|Ile dni Jezus pościł na pustkowiu?|Czterdzieści|40:4:2|40;czterdzieści dni;40 dni
+2|W co Jezus miał według kusiciela zamienić kamienie?|Chleb|40:4:3|w chleb;chleby;bochenki chleba
+1|Ilu apostołów wybrał Jezus?|Dwunastu|40:10:2|12;dwanaście
+1|Jaki zawód wykonywali Piotr i Andrzej?|Rybacy|40:4:18|rybak;rybakami;rybołówstwo
+1|Jak miał na imię brat Piotra, który też był apostołem?|Andrzej|40:10:2|
+2|Kto był ojcem apostołów Jakuba i Jana?|Zebedeusz|40:4:21|
+2|Jakie aramejskie imię Jezus nadał Szymonowi?|Kefas|43:1:42|
+2|Który apostoł był poborcą podatkowym?|Mateusz|40:10:3|lewi
+2|Który apostoł początkowo nie wierzył, że Jezus zmartwychwstał?|Tomasz|43:20:24-25|didymos;bliźniak
+2|Kto przyprowadził Natanaela do Jezusa?|Filip|43:1:45|
+3|Jakie imię, oznaczające „Synowie Gromu”, Jezus nadał Jakubowi i Janowi?|Boanerges|41:3:17|
+1|W jakim mieście Jezus zamienił wodę w wino?|Kana|43:2:1-11|kana galilejska;w kanie
+1|Iloma chlebami Jezus nakarmił 5000 mężczyzn?|Pięcioma|40:14:17-21|pięć;5;pięć chlebów
+2|Ile koszy pozostało, gdy Jezus nakarmił 5000 mężczyzn?|Dwanaście|40:14:20|12;dwanaście koszy
+1|Który apostoł szedł po wodzie do Jezusa?|Piotr|40:14:29|szymon piotr;szymon
+1|Kogo Jezus wskrzesił cztery dni po śmierci?|Łazarz|43:11:39-44|łazarza
+2|Jak miała na imię siostra Łazarza, którą pochłaniały liczne obowiązki domowe?|Marta|42:10:40|
+2|W jakiej wiosce mieszkał Łazarz ze swoimi siostrami?|Betania|43:11:1|w betanii
+2|Jak miał na imię ojciec 12-letniej dziewczynki, którą Jezus wskrzesił?|Jair|42:8:41-42|
+2|Przy jakim mieście Jezus wskrzesił syna wdowy?|Nain|42:7:11-15|
+2|Który faryzeusz przyszedł do Jezusa nocą?|Nikodem|43:3:1-2|
+2|Który naczelny poborca podatkowy wszedł na drzewo, żeby zobaczyć Jezusa?|Zacheusz|42:19:2-4|
+3|Na jakie drzewo wszedł niski mężczyzna, żeby zobaczyć Jezusa?|Sykomora|42:19:4|na sykomorę;sykomorę;figowiec sykomora
+3|Jak miał na imię niewidomy żebrak spod Jerycha?|Bartymeusz|41:10:46|
+2|Przy studni którego patriarchy Jezus rozmawiał z Samarytanką?|Jakub|43:4:6|jakuba;studnia jakuba
+2|Ilu trędowatych Jezus uzdrowił naraz? Tylko jeden wrócił, żeby podziękować.|Dziesięciu|42:17:12-17|10;dziesięć
+2|W jakiej sadzawce miał się umyć niewidomy, którego uzdrowił Jezus?|Siloam|43:9:7|sadzawka siloam
+3|Przy jakiej sadzawce Jezus uzdrowił człowieka chorego od 38 lat?|Betzata|43:5:2-9|betesda
+1|Kto w przypowieści pomógł rannemu człowiekowi przy drodze?|Samarytanin|42:10:33|miłosierny samarytanin;samarytanin miłosierny
+2|Do jakiego miasta szedł człowiek z przypowieści, którego napadli bandyci?|Jerycho|42:10:30|do jerycha
+1|Ile owiec zostawił pasterz w przypowieści, żeby szukać jednej zaginionej?|Dziewięćdziesiąt dziewięć|42:15:4|99
+2|Jakie zwierzęta pasł syn marnotrawny?|Świnie|42:15:15|świnia;wieprze
+2|Do ziarnka jakiej rośliny Jezus przyrównał Królestwo Niebios?|Gorczyca|40:13:31|gorczycy;ziarnko gorczycy
+2|Ile z dziesięciu dziewic było głupich?|Pięć|40:25:2|5
+2|Czego głupie dziewice nie wzięły do swoich lamp?|Oliwa|40:25:3|oliwy;olej
+2|Jakie pieniądze pan z przypowieści powierzył swoim trzem niewolnikom?|Talenty|40:25:14-15|talent
+2|Co według przypowieści człowiek znalazł ukryte w polu?|Skarb|40:13:44|ukryty skarb
+2|Jakiej cennej rzeczy szukał w przypowieści kupiec?|Perła|40:13:45-46|perły;pereł;piękne perły
+1|Na czym rozsądny człowiek zbudował swój dom?|Skała|40:7:24|na skale;skale
+1|Na czym głupi człowiek zbudował swój dom?|Piasek|40:7:26|na piasku;piasku
+2|Jak nazywa się przemówienie, w którym Jezus powiedział: „Szczęśliwi ci, którzy krzewią pokój”?|Kazanie na Górze|40:5:1-9|kazanie na gorze
+1|Na jakim zwierzęciu Jezus uroczyście wjechał do Jerozolimy?|Osioł|40:21:5-7|na ośle;osiołek;ośle;źrebię;oślica
+2|Ile drobnych monet wrzuciła uboga wdowa do skarbony?|Dwie|42:21:2|2;dwie monety
+1|Kto zdradził Jezusa?|Judas Iskariot|40:26:14-16|judasz;judasz iskariota;judas
+1|Ile srebrników dostał zdrajca za Jezusa?|Trzydzieści|40:26:15|30;trzydzieści srebrników
+2|Jak nazywa się ogród, w którym Jezus modlił się przed aresztowaniem?|Getsemani|40:26:36|ogród getsemani;getsemane
+2|Jakiego znaku użył zdrajca, żeby wskazać Jezusa?|Pocałunek|40:26:48-49|pocałunku;pocałunkiem;całus
+3|Jak miał na imię niewolnik, któremu Piotr odciął ucho?|Malchus|43:18:10|
+1|Ile razy Piotr zaparł się Jezusa?|Trzy|40:26:75|3;trzy razy;3 razy;trzykrotnie
+1|Jakie zwierzę zapiało po tym, jak Piotr zaparł się Jezusa?|Kogut|40:26:74|kur
+2|Który arcykapłan przewodniczył procesowi Jezusa?|Kajfasz|40:26:57|
+2|Który rzymski namiestnik wydał Jezusa na śmierć?|Poncjusz Piłat|42:3:1;40:27:26|piłat;poncki piłat
+1|Kogo ludzie wybrali do uwolnienia zamiast Jezusa?|Barabasz|40:27:20-21|barabbasz;barabasza
+1|Z czego była korona, którą żołnierze włożyli Jezusowi na głowę?|Ciernie|40:27:29|cierni;z cierni;cierniowa
+2|Kto został zmuszony do niesienia pala męki Jezusa?|Szymon z Cyreny|40:27:32|szymon;szymon cyrenejczyk
+2|Nazwa jakiego miejsca oznacza „Miejsce Czaszki”?|Golgota|40:27:33|kalwaria
+2|Kto z Arymatei złożył Jezusa w swoim grobowcu?|Józef|40:27:57-60|józef z arymatei
+2|Co w świątyni rozdarło się od góry do dołu, gdy Jezus umarł?|Zasłona|40:27:51|kotara;kurtyna;zasłona świątyni
+1|Którego dnia po śmierci Jezus został wskrzeszony?|Trzeciego|42:24:46|trzeci;3;trzeciego dnia;trzy
+2|Której kobiecie ukazał się wskrzeszony Jezus, a ona wzięła go za ogrodnika?|Maria Magdalena|43:20:15-18|magdalena;maria;marii magdalenie
+3|Do jakiej wioski szli dwaj uczniowie, gdy przyłączył się do nich wskrzeszony Jezus?|Emaus|42:24:13|do emaus
+2|Przez ile dni wskrzeszony Jezus ukazywał się uczniom?|Czterdzieści|44:1:3|40;czterdzieści dni
+2|Z jakiej góry Jezus wstąpił do nieba?|Góra Oliwna|44:1:9-12|oliwna;z góry oliwnej
+2|Jak miał na imię przybrany ojciec Jezusa, cieśla z Nazaretu?|Józef|40:1:20|
+3|Jakie drugie imię nosił apostoł Mateusz, syn Alfeusza?|Lewi|41:2:14|
+2|Co prowadziło astrologów do małego Jezusa?|Gwiazda|40:2:9|
+2|Który cezar nakazał spis ludności w czasie narodzin Jezusa?|August|42:2:1|cezar august;oktawian august
+2|Którego dnia po narodzeniu Jezus został obrzezany?|Ósmego|42:2:21|ósmy;8;osiem;ósmego dnia
+3|Na czym Zachariasz napisał imię swojego syna, gdy nie mógł mówić?|Tabliczka|42:1:63|na tabliczce;tabliczce;tabliczkę
+2|Czego według Jezusa mamy stale szukać na pierwszym miejscu? Jego…|Królestwa|40:6:33|królestwo;królestwo boże
+1|O co mamy według modlitwy wzorcowej Jezusa prosić na każdy dzień?|Chleb|40:6:11|o chleb;chleba;jedzenie
+2|Jakie kwiaty według Jezusa przewyższają pięknem chwałę Salomona?|Lilie|40:6:28-29|lilia;lilie polne
+2|Jaka droga prowadzi według Jezusa do życia? Przestronna czy…|Wąska|40:7:13-14|ciasna;wąska droga
+2|Ile ryb miał chłopiec, gdy Jezus nakarmił 5000?|Dwie|43:6:9|2
+3|Iloma chlebami Jezus nakarmił 4000 mężczyzn?|Siedmioma|40:15:34-38|siedem;7
+2|Co uciszył Jezus, gdy była wielka wichura, a uczniowie się bali? Wiatr i…|Jezioro|41:4:39|morze;fale;wody
+3|Jakie imię podały demony, które opętały mężczyznę mieszkającego wśród grobów?|Legion|41:5:9|
+2|W jakie zwierzęta weszły demony, które wypędził Jezus?|Świnie|41:5:12-13|świnia;w świnie;wieprze
+3|Ile lat cierpiała na krwotok kobieta, która dotknęła szaty Jezusa?|Dwanaście|42:8:43-44|12;dwanaście lat
+2|Których trzech apostołów Jezus zabrał na górę przemienienia? Piotra, Jana i…|Jakuba|40:17:1|jakub
+3|Kto ukazał się razem z Mojżeszem podczas przemienienia Jezusa?|Eliasz|40:17:3|
+3|W jakim zwierzęciu Piotr znalazł monetę na podatek świątynny?|Ryba|40:17:27|w rybie;rybie
+2|Która siostra Łazarza natarła stopy Jezusa drogim olejkiem?|Maria|43:12:3|
+3|Jakim wonnym olejkiem Maria natarła stopy Jezusa?|Nard|43:12:3|nardowy;olejek nardowy;nardem
+2|Co Jezus przeklął, tak że uschło?|Drzewo figowe|40:21:19|figowiec;figa
+2|Gałązki jakich drzew trzymali ludzie, gdy witali Jezusa?|Palmy|43:12:13|palma;palm;palmowe
+2|Czyja podobizna była na monecie, którą pokazano Jezusowi w związku z podatkiem?|Cezara|40:22:20-21|cezar
+2|Komu Jezus umył nogi ostatniego wieczoru? Swoim…|Uczniom|43:13:5|uczniowie;apostołom
+3|Gdzie odbyła się ostatnia wieczerza? W dużym górnym…|Pokoju|42:22:12|pokój;sali;sala;pomieszczeniu
+2|Ile w przypowieści otrzymali robotnicy w winnicy za dzień pracy?|Denar|40:20:2|denara;jeden denar;jednego denara
+3|Gdzie niewolnik w przypowieści ukrył jedyny talent, który dostał? W…|Ziemi|40:25:18|ziemia;ziemię
+2|Od jakich zwierząt pasterz w przypowieści oddziela owce?|Kozły|40:25:32|kozłów;kozioł;kozy;od kozłów
+3|Jak miał na imię żebrak z przypowieści Jezusa, którego kładziono przy bramie bogacza?|Łazarz|42:16:20|
+3|Jak miał na imię zięć Annasza, który był arcykapłanem w czasie śmierci Jezusa?|Kajfasz|43:18:13|
+3|W ilu językach był napis na palu nad Jezusem?|W trzech|43:19:20|trzy;3;trzech
+2|Kto ostrzegł Piłata z powodu snu o Jezusie? Jego…|Żona|40:27:19|
+2|Jakiego koloru była szata, w którą żołnierze ubrali Jezusa?|Purpurowa|43:19:2|purpurowy;purpura;fioletowa;fioletowy
+2|Ilu przestępców stracono razem z Jezusem?|Dwóch|42:23:32|2;dwaj;dwa
+3|O co żołnierze rzucali losy po straceniu Jezusa? O jego…|Szatę|43:19:23-24|szaty;szata;ubranie;spodnią szatę
+3|Kto przyniósł mieszaninę mirry i aloesu na pogrzeb Jezusa?|Nikodem|43:19:39|
+3|Ile ryb złowili uczniowie, gdy wskrzeszony Jezus powiedział im, gdzie zarzucić sieć? Sto pięćdziesiąt…|Trzy|43:21:11|153;sto pięćdziesiąt trzy
+2|Ile razy Jezus zapytał Piotra, czy go kocha?|Trzy|43:21:15-17|3;trzy razy;3 razy

@@ -1,0 +1,112 @@
+1|Whom did a huge fish swallow?|Jonah|32:1:17|
+1|To which city did Jehovah send Jonah?|Nineveh|32:1:2|
+2|To which city did Jonah want to flee by ship from Joppa?|Tarshish|32:1:3|
+2|How long was Jonah in the belly of the fish?|Three days|32:1:17|three;3;3 days;three days and three nights
+2|What plant gave Jonah shade?|Bottle-gourd|32:4:6|gourd;bottle gourd plant;gourd plant
+2|What destroyed the plant that had given Jonah shade?|Worm|32:4:7|a worm
+1|Which prophet was thrown into a pit of lions?|Daniel|27:6:16|
+1|What animals’ mouths did God’s angel shut so that Daniel would not be harmed?|Lions|27:6:22|lion
+2|What Babylonian name was given to Daniel?|Belteshazzar|27:1:7|
+2|What Babylonian name was given to Daniel’s friend Hananiah?|Shadrach|27:1:7|
+2|What Babylonian name was given to Daniel’s friend Mishael?|Meshach|27:1:7|
+2|What Babylonian name was given to Daniel’s friend Azariah?|Abednego|27:1:7|
+1|Into what did the king have three Jews thrown because they would not bow down to his golden image?|Fiery furnace|27:3:20|furnace;burning fiery furnace;fire
+2|Of what metal was the head of the image in the dream of the king of Babylon?|Gold|27:2:32|
+2|Of what were the feet of the image in the dream of the king of Babylon? Partly of iron and partly of …|Clay|27:2:33|molded clay
+2|What crushed the immense image in the dream?|Stone|27:2:34|a stone;rock
+2|Which king lived like an animal and ate vegetation?|Nebuchadnezzar|27:4:33|
+2|At the feast of which king did a hand write on the wall?|Belshazzar|27:5:1-5|
+3|What word was written twice on the wall?|Mene|27:5:25|
+2|Which Median ruler had Daniel thrown into the lions’ pit?|Darius|27:6:9-16|darius the mede
+2|Which angel explained a vision to Daniel?|Gabriel|27:8:16|
+2|What animal in the vision represented the kings of Media and Persia?|Ram|27:8:20|two-horned ram
+3|What animal in the vision represented the king of Greece?|Male goat|27:8:21|goat;hairy male goat;he goat
+2|Which king of Persia allowed the Jews to return and build the temple?|Cyrus|15:1:1-3|
+2|Under whose leadership did the first Jews return from Babylon? He was governor of Judah.|Zerubbabel|15:2:2|
+3|Which high priest served along with Zerubbabel when the temple was rebuilt?|Jeshua|15:3:2|joshua
+2|Which copyist and priest led Jews from Babylon and taught them the Law?|Ezra|15:7:6|
+1|Who came from Persia to Jerusalem to rebuild its walls?|Nehemiah|16:1:1;16:2:11-18|
+2|What was Nehemiah’s work for the king of Persia?|Cupbearer|16:1:11|king’s cupbearer
+3|Which king of Persia did Nehemiah serve?|Artaxerxes|16:2:1|
+3|Which Horonite mocked the Jews while they were building the wall?|Sanballat|16:2:10;16:4:1|
+1|Which Jewish girl became queen of Persia?|Esther|17:2:17|
+2|What was Esther’s Hebrew name?|Hadassah|17:2:7|
+1|Who raised the orphaned Esther?|Mordecai|17:2:7|
+1|Who wanted to annihilate all the Jews in the Persian Empire?|Haman|17:3:5-6|
+2|Which queen refused to come to the king of Persia’s banquet?|Vashti|17:1:12|
+2|What was the name of Esther’s husband, the king of Persia?|Ahasuerus|17:2:16|xerxes
+2|In which citadel does the account of Esther take place?|Shushan|17:1:2|susa
+2|What festival commemorates the deliverance of the Jews in the days of Esther?|Purim|17:9:26|
+3|What was the name of Haman’s wife?|Zeresh|17:5:10|
+2|Who was taught a lesson at a potter’s house about Jehovah’s power over nations?|Jeremiah|24:18:1-6|
+2|Who was the secretary of the prophet Jeremiah?|Baruch|24:36:4|
+3|Which king burned the scroll containing Jeremiah’s words?|Jehoiakim|24:36:22-28|
+3|Into what was the prophet Jeremiah lowered by means of ropes, so that he began to sink down into mud?|Cistern|24:38:6|well;pit
+3|Which Ethiopian rescued Jeremiah from the cistern?|Ebed-melech|24:38:7-13|ebedmelech
+2|How many years of servitude to Babylon did Jeremiah foretell?|Seventy|24:25:11|70;70 years
+2|From which city was Jeremiah?|Anathoth|24:1:1|
+3|Which false prophet broke the yoke that was on Jeremiah’s neck?|Hananiah|24:28:10|
+3|Whose family set an example of obedience by not drinking wine?|Rechabites|24:35:5-6|rechab;jehonadab
+2|Which prophet had a vision of a valley full of dry bones?|Ezekiel|26:37:1;26:24:24|
+2|By which river in Babylonia did Ezekiel have a vision?|Chebar|26:1:1|river chebar
+2|Which prophet married unfaithful Gomer?|Hosea|28:1:2-3|
+2|Which prophet foretold that the one to be ruler in Israel would come out of Bethlehem?|Micah|33:1:1;33:5:2|
+2|Which prophet was a herdsman and a tender of sycamore figs?|Amos|30:7:14|
+3|From which town was the prophet Amos?|Tekoa|30:1:1|
+2|Which prophet said: "Here I am! Send me!"?|Isaiah|23:1:1;23:6:8|
+2|What name means "With Us Is God"?|Immanuel|40:1:23|emmanuel;emanuel
+2|According to Isaiah, into what would people beat their swords?|Plowshares|23:2:4|plowshare;plows;ploughshares
+2|According to Isaiah, what predator will reside for a while with the lamb?|Wolf|23:11:6|the wolf
+2|What great city was conquered by the Medes and Persians the night that King Belshazzar died?|Babylon|d:1001061229|
+3|About the downfall of which city did Nahum prophesy?|Nineveh|34:1:1|
+3|Against which nation did Obadiah prophesy?|Edom|31:1:1|edomites
+3|Which prophet foretold that God would pour out his spirit on every sort of flesh?|Joel|29:1:1;29:2:28|
+3|Which prophet wrote that the righteous one will live by his faithfulness?|Habakkuk|35:1:1;35:2:4|
+2|What is the last book of the Hebrew Scriptures?|Malachi|d:1001061171|
+3|Who, along with the prophet Zechariah, encouraged the Jews to rebuild the temple?|Haggai|15:5:1|
+2|According to Zechariah, on what animal would the humble king come riding?|Donkey|38:9:9|colt;foal of a donkey;ass
+3|In how many days did Jonah say that Nineveh would be overthrown?|Forty|32:3:4|40;40 days
+2|What did the Ninevites put on as a sign of repentance?|Sackcloth|32:3:5|
+2|What did Daniel and his friends eat instead of the king’s delicacies?|Vegetables|27:1:12|vegetable
+3|How many days did the test last during which Daniel ate only simple food?|Ten|27:1:12|10;ten days
+2|How many men did the king see walking in the fiery furnace?|Four|27:3:25|4
+2|How many times a day did Daniel pray?|Three|27:6:10|three times;3;3 times
+3|Of what metal were the chest and arms of the image in the dream of the king of Babylon?|Silver|27:2:32|
+2|Of what metal were the legs of the image in the dream of the king of Babylon?|Iron|27:2:33|
+3|On what plain in the province of Babylon did the king set up a golden image?|Dura|27:3:1|plain of dura
+3|How many cubits high was the golden image that Nebuchadnezzar made?|Sixty|27:3:1|60
+2|How many huge beasts did Daniel see coming out of the sea?|Four|27:7:3|4
+3|What beast with four wings and four heads did Daniel see?|Leopard|27:7:6|
+3|What was the name of the chief court official in charge of the young Jews in Babylon?|Ashpenaz|27:1:3-7|
+2|How many days did it take to rebuild the walls of Jerusalem?|Fifty-two|16:6:15|52;52 days
+3|Which Ammonite mocked that even a fox would break down the Jews’ wall?|Tobiah|16:4:3|
+3|What did Ezra read aloud to the people in the public square? The book of Moses’ …|Law|16:8:1-3|the law;law of moses
+3|What was the name of Haman’s father?|Hammedatha|17:3:1|
+2|To whom did Mordecai refuse to bow down?|Haman|17:3:5|
+2|What did the king hold out to Esther so that she could approach him? The golden …|Scepter|17:5:2|golden scepter;sceptre
+3|How many cubits high was the stake that Haman had put up for Mordecai?|Fifty|17:5:14|50
+2|On what did Mordecai ride when Haman had to honor him publicly?|Horse|17:6:11|a horse;king’s horse;royal horse
+3|Over how many provinces did King Ahasuerus rule?|One hundred twenty-seven|17:1:1|127;one hundred and twenty seven;a hundred and twenty seven
+2|What excuse did Jeremiah give when Jehovah called him? "I am just a …"|Boy|24:1:6|child;youth
+3|The branch of what tree did Jeremiah see in his first vision?|Almond|24:1:11|almond tree
+2|What did Jeremiah see in the two baskets in front of the temple?|Figs|24:24:1|fig
+3|To what land was Jeremiah taken after the destruction of Jerusalem?|Egypt|24:43:6-7|
+3|According to Jeremiah, what animal cannot change its spots?|Leopard|24:13:23|
+2|What did Ezekiel eat in the vision? It was as sweet as honey.|Scroll|26:3:1-3|book;a scroll
+3|How many faces did each of the living creatures in Ezekiel’s vision have?|Four|26:1:6|4
+3|On which side did Ezekiel lie for 390 days?|Left|26:4:4-5|his left;left side;the left
+3|What is the name of the ruler of the land of Magog against whom Ezekiel prophesied?|Gog|26:38:2|
+3|What was the name of Hosea’s first son?|Jezreel|28:1:3-4|
+3|Which priest at Bethel wanted to drive out the prophet Amos?|Amaziah|30:7:12-13|
+2|According to Micah, into what will spears be beaten? Pruning …|Shears|33:4:3|pruning shears;hooks
+3|What was the name of the prophet Zephaniah’s father?|Cushi|36:1:1|
+2|What object was flying in the prophet Zechariah’s vision?|Scroll|38:5:1|flying scroll
+2|According to Zechariah’s prophecy, how many silver pieces were paid as wages?|Thirty|38:11:12|30;30 pieces of silver
+2|According to Malachi, which prophet did Jehovah promise to send before the great day?|Elijah|39:4:5|
+2|According to Malachi, what should be brought into the storehouse so that God will open the floodgates of the heavens?|Tithe|39:3:10|tithes;entire tithe;tenth part;tenth parts
+2|According to Isaiah, what will no resident say? "I am …"|Sick|23:33:24|ill
+2|According to Isaiah, what animal will eat straw like the bull?|Lion|23:11:7|the lion
+3|For how many years did Isaiah walk about naked and barefoot as a sign?|Three|23:20:3|3;three years
+3|How many wings did each seraph in Isaiah’s vision have?|Six|23:6:2|6
+2|With what did the seraph touch Isaiah’s mouth?|Glowing coal|23:6:6-7|coal;burning coal;hot coal;live coal
+3|According to Isaiah, to what was the one who kept silent led like a sheep? To the …|Slaughter|23:53:7|

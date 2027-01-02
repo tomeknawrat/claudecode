@@ -2,7 +2,7 @@
 import { QUESTIONS } from './questions.js';
 
 export function normalize(text) {
-  return String(text).toLowerCase().replace(/ø/g, 'o').replace(/æ/g, 'ae').normalize('NFD').replace(/\p{M}/gu, '').replace(/aa/g, 'a')
+  return String(text).toLowerCase().replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/ł/g, 'l').normalize('NFD').replace(/\p{M}/gu, '').replace(/aa/g, 'a')
     .replace(/(\d)[\s.](?=\d{3}\b)/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
@@ -29,21 +29,38 @@ const CS_NUMBERS = ['nula', 'jeden', 'jedna', 'dva', 'dve', 'tri', 'ctyri', 'pet
 const CS_DIGITS = { 1: ['jeden', 'jedna', 'jedno'], 2: ['dva', 'dve', 'dvema'], 3: ['tri', 'treti'], 4: ['ctyri', 'ctvrty'], 5: ['pet', 'paty'], 6: ['sest', 'sesty'], 7: ['sedm', 'sedmy'], 8: ['osm', 'osmy'], 9: ['devet'], 10: ['deset'], 12: ['dvanact'], 1000: ['tisic'] };
 const CS_TIMES = { 1: 'jednou', 2: 'dvakrat', 3: 'trikrat', 4: 'ctyrikrat', 5: 'petkrat', 7: 'sedmkrat', 10: 'desetkrat' };
 
-// Norsky do 99: „sekstiseks“, sedm a dvacet mají dvě podoby.
-const NO_ONES = ['null', 'en', 'to', 'tre', 'fire', 'fem', 'seks', 'sju', 'atte', 'ni', 'ti', 'elleve', 'tolv', 'tretten', 'fjorten', 'femten', 'seksten', 'sytten', 'atten', 'nitten'];
-const NO_TENS = { 20: 'tjue', 30: 'tretti', 40: 'forti', 50: 'femti', 60: 'seksti', 70: 'sytti', 80: 'atti', 90: 'nitti' };
-const NO_DIGITS = { ...NO_ONES.map((w) => [w]), 1: ['en', 'ett', 'ei', 'forste'], 2: ['to', 'andre'], 3: ['tre', 'tredje'], 7: ['sju', 'syv'], 100: ['hundre', 'ett hundre', 'et hundre'], 1000: ['tusen', 'ett tusen', 'et tusen'] };
-for (const [n, w] of Object.entries(NO_TENS)) for (let i = 0; i < 10; i++) NO_DIGITS[+n + i] = i ? NO_DIGITS[i].map((o) => w + o) : [w];
-const NO_TIMES = Object.fromEntries(Object.entries(NO_DIGITS).map(([n, words]) => [n, words.map((w) => `${w} ganger`)]));
-NO_TIMES[1] = ['en gang'];
-const NO_NUMBERS = [...Object.values(NO_DIGITS).flat(), 'tyve', 'fjerde', 'femte', 'sjette', 'sjuende', 'syvende', 'attende', 'niende', 'tiende'];
+// Ostatní jazyky do 99: slova bez diakritiky, desítky a jednotky spojuje `join`, `extra` přidá další tvary.
+function numbers(ones, tens, join, extra) {
+  const digits = Object.fromEntries(ones.split(' ').map((w, i) => [i, [w]]));
+  const forms = (i) => [...(extra[i] ?? []), ...digits[i]];
+  tens.split(' ').forEach((w, t) => { for (let i = 0; i < 10; i++) digits[(t + 2) * 10 + i] = i ? [...new Set(forms(i))].map((o) => w + join + o) : [w]; });
+  for (const [n, words] of Object.entries(extra)) digits[n] = [...new Set([...(digits[n] ?? []), ...words])];
+  return digits;
+}
+const multiples = (digits, make, extra) => ({ ...Object.fromEntries(Object.entries(digits).map(([n, words]) => [n, words.flatMap(make)])), ...extra });
+
+const NO_DIGITS = numbers('null en to tre fire fem seks sju atte ni ti elleve tolv tretten fjorten femten seksten sytten atten nitten',
+  'tjue tretti forti femti seksti sytti atti nitti', '', { 1: ['en', 'ett', 'ei', 'forste'], 2: ['andre'], 3: ['tredje'], 7: ['syv'], 100: ['hundre', 'ett hundre', 'et hundre'], 1000: ['tusen', 'ett tusen', 'et tusen'] });
+const EN_DIGITS = numbers('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen',
+  'twenty thirty forty fifty sixty seventy eighty ninety', ' ', { 1: ['first'], 2: ['second'], 3: ['third'], 100: ['hundred', 'one hundred'], 1000: ['thousand', 'one thousand'] });
+const PL_DIGITS = numbers('zero jeden dwa trzy cztery piec szesc siedem osiem dziewiec dziesiec jedenascie dwanascie trzynascie czternascie pietnascie szesnascie siedemnascie osiemnascie dziewietnascie',
+  'dwadziescia trzydziesci czterdziesci piecdziesiat szescdziesiat siedemdziesiat osiemdziesiat dziewiecdziesiat', ' ',
+  { 1: ['jedna', 'jedno', 'raz'], 2: ['dwie', 'dwoch', 'dwaj'], 3: ['trzech', 'trzej', 'trzeci'], 4: ['czterech', 'czterej', 'czwarty'], 5: ['pieciu', 'piaty'], 6: ['szesciu', 'szosty'], 7: ['siedmiu', 'siodmy'], 8: ['osmiu', 'osmy'], 9: ['dziewieciu'], 10: ['dziesieciu'], 11: ['jedenastu'], 12: ['dwunastu'], 100: ['sto', 'stu'], 1000: ['tysiac'] });
+const SK_DIGITS = numbers('nula jeden dva tri styri pat sest sedem osem devat desat jedenast dvanast trinast strnast patnast sestnast sedemnast osemnast devatnast',
+  'dvadsat tridsat styridsat patdesiat sestdesiat sedemdesiat osemdesiat devatdesiat', '',
+  { 1: ['jedna', 'jedno', 'raz'], 2: ['dve', 'dvaja', 'dvoch'], 3: ['traja', 'troch', 'treti'], 4: ['styria', 'styroch', 'stvrty'], 5: ['piati', 'piaty'], 6: ['siesty'], 7: ['siedmy'], 8: ['osmy'], 100: ['sto'], 1000: ['tisic'] });
 
 // Překlep nesmí z jedné správné odpovědi udělat jinou (Jákob × Jakub, Anna × Hana, šestnáct × sedmnáct).
 const WORDS = {
-  cs: { times: /^(\d+) ?(krat|x)?$/, digits: CS_DIGITS, multiples: CS_TIMES, known: new Set(CS_NUMBERS) },
-  no: { times: /^(\d+) ?(ganger|gang|x)?$/, digits: NO_DIGITS, multiples: NO_TIMES, known: new Set(NO_NUMBERS) },
+  cs: { times: /^(\d+) ?(krat|x)?$/, digits: CS_DIGITS, multiples: CS_TIMES, known: CS_NUMBERS },
+  no: { times: /^(\d+) ?(ganger|gang|x)?$/, digits: NO_DIGITS, multiples: multiples(NO_DIGITS, (w) => `${w} ganger`, { 1: ['en gang'] }), known: ['tyve', 'fjerde', 'femte', 'sjette', 'sjuende', 'syvende', 'attende', 'niende', 'tiende'] },
+  en: { times: /^(\d+) ?(times|time|x)?$/, digits: EN_DIGITS, multiples: multiples(EN_DIGITS, (w) => `${w} times`, { 1: ['once', 'one time'], 2: ['twice', 'two times'] }), known: ['fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'], article: /^(?:the|an?) (?=.)/ },
+  pl: { times: /^(\d+) ?(razy|raz|x)?$/, digits: PL_DIGITS, multiples: multiples(PL_DIGITS, (w) => `${w} razy`, { 1: ['raz', 'jeden raz'], 2: ['dwa razy', 'dwukrotnie'], 3: ['trzy razy', 'trzykrotnie'] }), known: [] },
+  sk: { times: /^(\d+) ?(krat|razy|raz|x)?$/, digits: SK_DIGITS, multiples: multiples(SK_DIGITS, (w) => [`${w}krat`, `${w} razy`], { 1: ['raz', 'jedenkrat'] }), known: [] },
 };
-for (const [lang, { known }] of Object.entries(WORDS)) for (const q of QUESTIONS[lang].OPEN) for (const a of q.accept) known.add(normalize(a));
+for (const [lang, words] of Object.entries(WORDS)) {
+  words.known = new Set([...words.known, ...Object.values(words.digits).flat(), ...QUESTIONS[lang].OPEN.flatMap((q) => q.accept.map(normalize))]);
+}
 
 function spelled(given, { times, digits, multiples }) {
   const [, n, multiple] = times.exec(given) ?? [];
@@ -55,9 +72,10 @@ const sorted = (s) => s.split(' ').sort().join(' ');
 export function isCorrect(question, text) {
   const words = WORDS[question.lang ?? 'cs'];
   const KNOWN = words.known;
-  const given = normalize(text);
+  const clean = (s) => normalize(s).replace(words.article ?? '', ''); // „the Jordan“ = „Jordan“
+  const given = clean(text);
   if (!given) return false;
-  const accepted = question.accept.map(normalize);
+  const accepted = question.accept.map(clean);
   if (accepted.some((a) => a === given || sorted(a) === sorted(given))) return true;
   if (spelled(given, words).some((w) => accepted.includes(w))) return true;
   if (/\d/.test(given) || KNOWN.has(given)) return false;
@@ -77,5 +95,5 @@ export function isCorrect(question, text) {
 // Velikost písmen zůstává jako v odpovědi: Kázání na hoře → K, n, h.
 export function initials(answer, lang = 'cs') {
   return answer.split(/[\s\-.]+/).filter(Boolean)
-    .map((w) => (lang === 'cs' && /^ch/i.test(w) ? w.slice(0, 2) : w[0]));
+    .map((w) => (['cs', 'sk'].includes(lang) && /^ch/i.test(w) ? w.slice(0, 2) : w[0]));
 }

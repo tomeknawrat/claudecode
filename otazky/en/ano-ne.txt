@@ -1,0 +1,103 @@
+N|Was Cain younger than Abel?|1:4:1-2|Cain was born first.
+N|Did Noah’s ark have four decks?|1:6:16|It had three.
+A|Did Noah send out a dove from the ark?|1:8:8
+A|Was Abraham ten years older than Sarah?|1:17:17
+N|Was Jacob Esau’s older brother?|1:25:25-26|Esau was born first.
+A|Was Leah Rachel’s older sister?|1:29:16
+N|Did Joseph’s brothers sell him for 30 silver pieces?|1:37:28|They sold him for 20.
+A|Was Joseph sold into Egypt when he was young?|1:37:2
+A|Was the dream about seven thin cows fulfilled when famine came?|1:41:27
+N|Did Jacob have 13 sons?|1:35:22|He had 12.
+A|Did Abraham live to be 175 years old?|1:25:7
+N|Did Abraham die before Isaac was born?|1:21:5|When Isaac was born, Abraham was 100 years old.
+A|Was Moses 80 years old when he spoke to Pharaoh?|2:7:7
+N|Was Aaron younger than Moses?|2:7:7|Aaron was three years older.
+A|Did Moses receive the Ten Commandments on tablets of stone?|2:31:18
+N|Did Moses enter the Promised Land?|5:34:4-5|He only saw it from Mount Nebo.
+A|Did Moses live to be 120 years old?|5:34:7
+N|Did the Israelites eat manna for four years?|2:16:35|They ate it for 40 years.
+A|Was Caleb of the tribe of Judah?|4:13:6
+N|Did the Israelites march around Jericho only once on the seventh day?|6:6:15|They marched around it seven times.
+A|Was Rahab a prostitute?|6:2:1
+A|Was Deborah a prophetess?|7:4:4
+N|Did Gideon defeat the Midianites with 10,000 men?|7:7:7|All he needed was 300 men.
+A|Was Samson a Nazirite from birth?|7:13:7
+N|Was Ruth an Israelite?|8:1:4|She was a Moabite.
+A|Was Ruth the great-grandmother of David?|8:4:17
+N|Was Goliath shorter than Saul?|9:17:4|Goliath was over six cubits tall.
+A|Was Saul a head taller than all the others?|9:9:2
+N|Was David the oldest of the brothers?|9:16:11|He was the youngest.
+A|Did David choose five smooth stones from the stream?|9:17:40
+N|Did David kill King Saul?|9:31:4|Saul fell on his own sword.
+A|Was David 30 years old when he became king?|10:5:4
+N|Did King David build the temple of Jehovah?|13:28:3-6|His son Solomon built it.
+A|Did Solomon reign in Jerusalem for 40 years?|11:11:42
+N|Was Jonathan David’s brother?|9:18:1|He was Saul’s son and David’s friend.
+A|Did Elijah receive bread and water from an angel?|11:19:5-6
+A|Was the prophet Elisha bald?|12:2:23
+A|Did Elisha resurrect the son of the woman from Shunem?|12:4:32-37
+N|Was Josiah a bad king?|12:22:1-2|He did what was right in Jehovah’s eyes.
+N|Did Jonah spend seven days inside the fish?|32:1:17|He was in it for three days and three nights.
+A|Did the people of Nineveh put faith in God when Jonah preached to them?|32:3:5
+N|Was Daniel in the lions’ pit for two weeks?|27:6:16-19|He was there for one night.
+A|Did Daniel have his windows open toward Jerusalem when he prayed?|27:6:10
+N|Were only three men seen in the fiery furnace?|27:3:25|The king saw four men.
+A|Was the furnace heated seven times hotter than usual?|27:3:19
+N|Was Esther Mordecai’s wife?|17:2:7|She was the daughter of his father’s brother.
+A|Was Haman put to death on the stake that he had prepared for Mordecai?|17:7:10
+N|Was Job a poor man?|18:1:3|He had thousands of animals and many servants.
+A|Did Job have ten children again after his test?|18:42:13
+N|Is Esther the only Bible book named after a woman?|8:1:4|The book of Ruth is also named after a woman.
+A|Was the prophet Amos a herdsman?|30:7:14
+A|Did Cyrus order that the temple in Jerusalem be rebuilt?|15:1:2-3
+N|Did it take a year to repair Jerusalem’s wall in Nehemiah’s time?|16:6:15|It was completed in 52 days.
+A|Was Jesus born during the reign of King Herod?|40:2:1
+N|Does the Bible say that there were three astrologers who came looking for Jesus?|40:2:1|The Bible does not say how many there were.
+A|Did the astrologers visit Jesus in a house?|40:2:11
+N|Was John the Baptist one of the 12 apostles?|40:10:2-4|He was not one of the apostles.
+A|Was Jesus about 30 years old when he began his work?|42:3:23
+N|Did Jesus fast in the wilderness for seven days?|40:4:2|He fasted for 40 days.
+A|Was turning water into wine Jesus’ first miracle?|43:2:11
+N|Was the apostle Peter single?|40:8:14|The Bible mentions his mother-in-law.
+A|Was Andrew Peter’s brother?|40:4:18
+A|Was Matthew a tax collector?|40:10:3
+N|Was Lazarus in the tomb for two days before Jesus resurrected him?|43:11:39|He was there for four days.
+A|Did Jesus weep before he resurrected Lazarus?|43:11:35
+N|Did all ten of the healed lepers return to give thanks?|42:17:15-18|Only one returned.
+A|Was the leper who came back to thank Jesus a Samaritan?|42:17:16
+N|Did Jesus feed 5,000 men with seven loaves and five fish?|40:14:17|He had five loaves and two fish.
+A|Did Jesus wash the feet of his disciples?|43:13:5
+N|Was it Herod who washed his hands before the crowd?|40:27:24|It was Pilate who did it.
+A|Did Judas return the silver pieces?|40:27:3-5
+N|Did Peter disown Jesus twice?|40:26:75|He disowned him three times.
+A|Were two criminals executed along with Jesus?|42:23:32-33
+N|Did Jesus die in the morning at sunrise?|42:23:44-46|He died about the ninth hour, that is, about three in the afternoon.
+A|Were women the first to see the empty tomb?|40:28:1-6
+N|Was Thomas there when the resurrected Jesus first appeared to the disciples?|43:20:24|Thomas was not with them then.
+A|Did Jesus ascend to heaven while the disciples were looking on?|44:1:9
+N|Was Stephen executed with the sword?|44:7:58|He was stoned.
+A|Was Saul present when Stephen was stoned?|44:7:58
+N|Was the apostle John executed with the sword?|44:12:2|It was his brother James who was executed with the sword.
+A|Was Paul a Roman citizen?|44:22:25-28
+N|Was Paul shipwrecked only once during his life?|47:11:25|He wrote that he was shipwrecked three times.
+A|Was Luke a physician?|51:4:14
+N|Did the apostle Paul write the book of Acts?|d:1001061171|Luke wrote it.
+A|Did the apostle John write the book of Revelation?|d:1001061171
+N|Is the letter of Jude the last book of the Bible?|d:1001061171|The last one is Revelation.
+A|Did Samuel write the book of Judges?|d:1001061171
+N|Were the Christian Greek Scriptures originally written in Latin?|d:1001061171|They were written in Greek.
+N|Is Psalm 23 the longest psalm?|19:119:176|The longest is Psalm 119, which has 176 verses.
+A|Does Psalm 117 have just two verses?|19:117:2
+A|Does the Bible call the love of money a root of all sorts of injurious things?|54:6:10
+N|Is joy the last quality listed in the fruitage of the spirit?|48:5:22-23|It is the second; the last is self-control.
+A|Is self-control part of the fruitage of the spirit?|48:5:23
+N|Is a spear part of the spiritual suit of armor described in Ephesians?|49:6:13-17|A spear is not mentioned there.
+A|According to Revelation, will death be no more?|66:21:4
+N|Is the Devil called a lion in Revelation?|66:12:9|He is described as a dragon and a serpent.
+A|Does the heavenly Jerusalem in Revelation have 12 gates?|66:21:12
+N|Was the rider with the scales seated on a white horse?|66:6:2;66:6:5|The one with the scales was on a black horse; the one on the white horse had a bow.
+A|Is The Watchtower used at the meetings of Jehovah’s Witnesses?|f:jw-training-for-personal-ministry
+N|Are collections taken at the meetings of Jehovah’s Witnesses?|f:jw-training-for-personal-ministry|No collections are taken there.
+A|Are the meetings of Jehovah’s Witnesses open to the public?|f:jw-training-for-personal-ministry
+N|Do Jehovah’s Witnesses observe the Memorial every month?|f:lords-supper|They observe it once a year.
+A|Has Gilead School been in operation since 1943?|f:missionary-work

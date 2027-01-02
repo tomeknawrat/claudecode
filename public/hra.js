@@ -686,7 +686,7 @@ app.addEventListener('change', (e) => {
   saveNames();
   chosen = e.target.value; store.set('lang', chosen); error = '';
   render();
-  $('.lang').focus();
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) $('.lang').focus(); // jen myš a klávesnice: na iPhonu by se nabídka znovu rozbalila
 });
 app.addEventListener('click', (e) => activate(e.target));
 app.addEventListener('keydown', (e) => {

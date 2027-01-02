@@ -16,6 +16,8 @@ const saveSession = () => { tabStore.set(session); store.set('session', session)
 let session = tabStore.get() ?? store.get('session', null);
 if (session) session.tab = Boolean(tabStore.get());
 let error = '';
+let page = new URLSearchParams(location.search).get('hra') ? 'more' : 'home'; // home → more → kind → local
+let prefs = store.get('prefs', { difficulty: 'mix', time: 45 });
 let sound = store.get('sound', true);
 
 /* ---------- Spojení ---------- */
@@ -54,9 +56,10 @@ function receive(msg) {
   state = msg;
   error = '';
   deadline = msg.remaining === null ? null : performance.now() + msg.remaining;
-  session = { code: msg.code, token: msg.token, watch: msg.me === null, tab: true };
+  session = { code: msg.code, token: msg.token, watch: !msg.seated, tab: true };
   saveSession();
-  if (location.search !== `?hra=${msg.code}`) history.replaceState(null, '', `?hra=${msg.code}`);
+  if (msg.host || msg.mode === 'solo' || msg.mode === 'local') { prefs = msg.settings; store.set('prefs', prefs); }
+  if (location.search !== `?hra=${msg.code}`) history.replaceState(history.state, '', `?hra=${msg.code}`);
   if (msg.question && msg.question.id !== before?.question?.id) {
     store.set('seen', [...store.get('seen', []).filter((id) => id !== msg.question.id), msg.question.id].slice(-900));
   }
@@ -116,8 +119,8 @@ function bigHex(s) {
   return `<svg class="${cls}" viewBox="-46 -52 92 104" role="img" aria-label="${esc(label)}"><path class="face" d="${HEX}"/>${timed ? `<path class="ring" d="${HEX}" pathLength="1"/><text class="secs" y="31"></text>` : ''}<text class="ini" style="font-size:${size.toFixed(1)}px">${esc(text)}</text></svg>`;
 }
 
-function boardSvg(s, decorative = false) {
-  const mine = !decorative && s.phase === 'pick' && s.me === s.turn;
+function boardSvg(s) {
+  const mine = s.phase === 'pick' && plays(s, s.turn);
   let cells = '';
   for (let r = 0, i = 0; r < 7; r++) for (let c = 0; c <= r; c++, i++) {
     const owner = s.board[i];
@@ -125,52 +128,77 @@ function boardSvg(s, decorative = false) {
     const taken = owner === 0 || owner === 1;
     const cls = ['hex', taken && `o${owner}`, owner === 'gray' && 'gray', can && 'can', s.question?.cell === i && 'now', s.winCells?.includes(i) && 'win'].filter(Boolean).join(' ');
     const label = `Pole ${i + 1}${taken ? `, má ${s.players?.[owner]?.name ?? ''}` : owner === 'gray' ? ', černé, otázka ano/ne' : ''}`;
-    cells += `<g class="${cls}" transform="translate(${303 + (c - r / 2) * 84} ${50 + r * 73})"${decorative ? '' : ` data-cell="${i}" aria-label="${esc(label)}"`}${can ? ' role="button" tabindex="0"' : ''}><path d="${HEX}"/><text>${i + 1}</text></g>`;
+    cells += `<g class="${cls}" transform="translate(${303 + (c - r / 2) * 84} ${50 + r * 73})" data-cell="${i}" aria-label="${esc(label)}"${can ? ' role="button" tabindex="0"' : ''}><path d="${HEX}"/><text>${i + 1}</text></g>`;
   }
-  return `<svg class="${decorative ? 'art' : 'board'}" viewBox="6 0 594 538" ${decorative ? 'aria-hidden="true"' : 'role="group" aria-label="Hrací pole"'}>${FILLS}${cells}</svg>`;
+  return `<svg class="board" viewBox="6 0 594 538" role="group" aria-label="Hrací pole">${FILLS}${cells}</svg>`;
 }
-const ART = (() => { const b = Array(28).fill(null); [10, 11, 7, 8, 5, 16, 22].forEach((i) => { b[i] = 0; }); [12, 13, 17, 3, 20, 25].forEach((i) => { b[i] = 1; }); b[18] = 'gray'; return b; })();
 
 /* ---------- Texty ---------- */
-const name = (s, p) => (p === s.me ? 'vy' : s.players[p]?.name ?? 'soupeř');
+// Na jednom zařízení hrají z téhož okna oba hráči.
+const plays = (s, p) => s.me !== null && (s.mode === 'local' || p === s.me);
+const name = (s, p) => s.players[p]?.name ?? 'soupeř';
 function headline(s) {
   const q = s.question;
-  const my = s.me !== null;
-  if (s.phase === 'pick') return s.turn === s.me ? 'Jste na tahu, vyberte pole' : `Pole vybírá ${name(s, s.turn)}`;
-  if (s.phase === 'answer') return q.answering === s.me ? 'Odpovídáte vy' : `Odpovídá ${name(s, q.answering)}`;
-  if (s.phase === 'steal') return q.answering === s.me ? 'Soupeř neuhodl, odpovídáte vy' : `Teď může odpovědět ${name(s, q.answering)}`;
+  const mine = (p) => s.mode !== 'local' && plays(s, p);
+  const grayed = q?.yesno ? 'zůstává černé' : 'zčernalo';
+  if (s.phase === 'pick') return mine(s.turn) ? (s.mode === 'solo' ? 'Vyberte pole' : 'Jste na tahu, vyberte pole') : `Pole vybírá ${name(s, s.turn)}`;
+  if (s.phase === 'answer') return mine(q.answering) ? 'Odpovídáte vy' : `Odpovídá ${name(s, q.answering)}`;
+  if (s.phase === 'steal') return mine(q.answering) ? 'Soupeř neuhodl, odpovídáte vy' : `Teď může odpovědět ${name(s, q.answering)}`;
   if (s.phase === 'result') {
-    if (q.outcome === 'gray') return 'Neuhodl nikdo, pole zčernalo';
-    return q.outcome === s.me ? 'Pole je vaše' : `Pole získává ${name(s, q.outcome)}`;
+    if (q.outcome === 'gray') return s.mode === 'solo' ? `Tentokrát ne, pole ${grayed}` : 'Neuhodl nikdo, pole zčernalo';
+    return mine(q.outcome) ? 'Pole je vaše' : `Pole získává ${name(s, q.outcome)}`;
   }
-  if (s.phase === 'over') return my ? (s.winner === s.me ? 'Vyhráli jste!' : `Vyhrává ${name(s, s.winner)}`) : `Vyhrává ${name(s, s.winner)}!`;
+  if (s.phase === 'over') {
+    if (s.mode === 'solo') return 'Hotovo, spojili jste tři strany!';
+    if (s.cup?.stage === 'semi') return mine(s.winner) ? 'Postupujete do finále!' : `Do finále postupuje ${name(s, s.winner)}`;
+    if (s.cup) return mine(s.winner) ? 'Vyhráli jste turnaj!' : `Vítězem turnaje je ${name(s, s.winner)}`;
+    return mine(s.winner) ? 'Vyhráli jste!' : `Vyhrává ${name(s, s.winner)}`;
+  }
   return '';
 }
 
 /* ---------- Obrazovky ---------- */
-function homeView() {
-  const invited = new URLSearchParams(location.search).get('hra')?.toUpperCase().slice(0, 4) ?? '';
-  return `<div class="home">
-    <header><h1>Bible Bee</h1><p class="lead">Vědomostní duel pro dva. Odpovídejte, získávejte políčka a spojte všechny tři strany.</p>${boardSvg({ board: ART }, true)}</header>
-    <form id="home" autocomplete="off">
-      ${error ? `<p class="error" role="alert">${esc(error)}</p>` : ''}
-      <label class="field"><span>Vaše jméno</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>
-      ${invited ? '' : '<button class="btn" type="button" data-do="create">Založit novou hru</button>'}
-      <div class="${invited ? '' : 'or'}"><div class="join">
-        <label class="field"><span>Kód hry</span><input type="text" name="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>
-        <button class="btn ${invited ? '' : 'plain'}" type="submit">Připojit se</button></div></div>
-      <button class="link" type="button" data-do="watch">Jen sledovat hru s tímto kódem, třeba na televizi</button>
-      ${invited ? '<button class="link" type="button" data-do="create">Založit raději novou hru</button>' : ''}
-    </form>
-    <details class="rules"><summary>Pravidla hry</summary><ol>
+const RULES = `<details class="rules"><summary>Pravidla hry</summary><ol>
       <li>Hráč na tahu vybere pole a dostane otázku. Nápovědou jsou počáteční písmena odpovědi.</li>
       <li>Za správnou odpověď pole získá. Na diakritice, velikosti písmen ani drobném překlepu nezáleží.</li>
       <li>Když neodpoví správně nebo nestihne čas, může pole získat soupeř.</li>
       <li>Když neuhodne nikdo, pole zčerná. Kdo si ho později vybere, dostane otázku ano/ne. Při chybě pole připadne soupeři.</li>
       <li>V tazích se střídáte. Vyhrává, kdo první souvislou cestou spojí všechny tři strany. Rohové pole patří ke dvěma stranám.</li>
-      <li>Nebyl počítač spravedlivý? Chybnou odpověď vidíte jen vy, ale můžete ji soupeři ukázat a požádat ho o uznání.</li></ol></details>
-    <p class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</p>
-  </div>`;
+      <li>Nebyl počítač spravedlivý? Chybnou odpověď vidíte jen vy, ale můžete ji soupeři ukázat a požádat ho o uznání.</li>
+      <li>V tréninku hrajete bez soupeře. Černé pole získáte, až správně odpovíte na otázku ano/ne.</li>
+      <li>V turnaji hrají čtyři hráči. Los je rozdělí do dvou semifinále, která běží současně, a vítězové se utkají ve finále.</li></ol></details>
+    <p class="foot">Toto není oficiální aplikace svědků Jehovových ani České televize.</p>`;
+const nameField = () => `<label class="field"><span>Vaše jméno</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" autocapitalize="words" enterkeyhint="done"></label>`;
+function startView() {
+  const err = error ? `<p class="error" role="alert">${esc(error)}</p>` : '';
+  const back = page === 'home' ? '<span></span>' : `<button type="button" data-do="back" aria-label="Zpět">${ICON.back}</button>`;
+  const bar = `<div class="tools bar">${back}<button type="button" data-do="sound" aria-label="${sound ? 'Vypnout zvuk' : 'Zapnout zvuk'}">${sound ? ICON.on : ICON.off}</button></div>`;
+  const wrap = (body, foot = '') => `<div class="start">${bar}<div class="middle">${body}</div>${foot}</div>`;
+  if (page === 'home') {
+    return wrap(`<h1 class="logo"><b>Bible</b> Bee</h1>${err}
+      <div class="menu"><button class="big-btn" type="button" data-do="solo">Jsem sám/sama</button><button class="big-btn" type="button" data-go="more">Je nás víc</button></div>`, `<footer>${RULES}</footer>`);
+  }
+  if (page === 'kind') {
+    return wrap(`<h1 class="say">Jak budete hrát?</h1>${err}<div class="menu">
+      <button class="big-btn" type="button" data-go="local">Dva na jednom zařízení</button>
+      <button class="big-btn" type="button" data-do="create" data-mode="duel">Pozvat soupeře</button>
+      <button class="big-btn" type="button" data-do="create" data-mode="cup">Semifinále a finále<small>čtyři hráči, každý na svém zařízení</small></button></div>`);
+  }
+  if (page === 'local') {
+    return wrap(`<h1 class="say">Dva na jednom zařízení</h1>${err}<form id="local" class="card" autocomplete="off">
+      <label class="field"><span>První hráč</span><input type="text" name="name" maxlength="16" value="${esc(store.get('name', ''))}" placeholder="Hráč 1" autocapitalize="words" enterkeyhint="next"></label>
+      <label class="field"><span>Druhý hráč</span><input type="text" name="name2" maxlength="16" value="${esc(store.get('name2', ''))}" placeholder="Hráč 2" autocapitalize="words" enterkeyhint="go"></label>
+      ${settingsView({ host: true, settings: prefs })}
+      <button class="btn" type="submit">Začít hru</button></form>`);
+  }
+  const invited = new URLSearchParams(location.search).get('hra')?.toUpperCase().slice(0, 4) ?? '';
+  return wrap(`<h1 class="logo small"><b>Bible</b> Bee</h1><form id="home" class="card" autocomplete="off">${err}${nameField()}
+      ${invited ? '' : '<button class="btn" type="button" data-go="kind">Založit novou hru</button>'}
+      <div class="${invited ? '' : 'or'}"><div class="join">
+        <label class="field"><span>Kód hry</span><input type="text" name="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" spellcheck="false" enterkeyhint="go"></label>
+        <button class="btn ${invited ? '' : 'plain'}" type="submit">Připojit se</button></div></div>
+      <button class="link" type="button" data-do="watch">Jen sledovat hru s tímto kódem, třeba na televizi</button>
+      ${invited ? '<button class="link" type="button" data-go="kind">Založit raději novou hru</button>' : ''}</form>`);
 }
 
 const DIFF = { lehka: 'Lehká', mix: 'Smíšená', tezka: 'Těžká' };
@@ -183,16 +211,18 @@ function settingsView(s) {
 function lobbyView(s) {
   const link = `${location.origin}/?hra=${s.code}`;
   const ready = s.players.every((p) => p?.online);
-  const status = s.me === null ? 'Sledujete hru. Začne, až ji zakladatel spustí.' : !ready ? 'Čeká se na druhého hráče.' : s.host ? '' : 'Čeká se, až zakladatel hru spustí.';
+  const cup = s.mode === 'cup';
+  const missing = s.players.filter((p) => !p?.online).length;
+  const status = s.me === null ? 'Sledujete hru. Začne, až ji zakladatel spustí.' : !ready ? (cup ? `Čeká se na ${missing === 1 ? 'posledního hráče' : `další ${missing} hráče`}.` : 'Čeká se na druhého hráče.') : s.host ? '' : 'Čeká se, až zakladatel hru spustí.';
   return `<div class="lobby"><section>
       <p class="muted">Kód hry</p><p class="code">${s.code}</p>
       <div class="invite"><img class="qr" src="/qr.svg?t=${encodeURIComponent(link)}" alt="QR kód s odkazem do hry" width="176" height="176">
-        <div><p>Naskenujte kód druhým zařízením,<br>nebo pošlete odkaz.</p><button class="btn plain" type="button" data-do="share">Poslat odkaz</button></div></div>
+        <div><p>Naskenujte kód ${cup ? 'dalšími zařízeními' : 'druhým zařízením'},<br>nebo pošlete odkaz.</p><button class="btn plain" type="button" data-do="share">Poslat odkaz</button></div></div>
     </section><section class="settings">
-      <div><h2 class="say">Hráči</h2><ul class="roster">${[0, 1].map((p) => `<li class="${s.players[p] ? '' : 'empty'}">${mark(p)}${s.players[p] ? esc(s.players[p].name) + (p === s.me ? ' (vy)' : '') + (s.players[p].online ? '' : ' – odpojeno') : 'volné místo'}</li>`).join('')}</ul></div>
+      <div><h2 class="say">${cup ? 'Turnaj čtyř hráčů' : 'Hráči'}</h2>${cup ? '<p class="muted">Dvojice pro semifinále určí los.</p>' : ''}<ul class="roster">${s.players.map((_, p) => `<li class="${s.players[p] ? '' : 'empty'}">${cup ? `<span class="num">${p + 1}</span>` : mark(p)}${s.players[p] ? esc(s.players[p].name) + (p === s.me ? ' (vy)' : '') + (s.players[p].online ? '' : ' – odpojeno') : 'volné místo'}</li>`).join('')}</ul></div>
       ${settingsView(s)}
       ${status ? `<p class="muted">${status}</p>` : ''}
-      <div class="row">${s.host && s.me !== null ? `<button class="btn" type="button" data-do="start" ${ready ? '' : 'disabled'}>Začít hru</button>` : ''}<button class="btn plain" type="button" data-do="leave">Odejít</button></div>
+      <div class="row">${s.host && s.me !== null ? `<button class="btn" type="button" data-do="start" ${ready ? '' : 'disabled'}>${cup ? 'Losovat a začít' : 'Začít hru'}</button>` : ''}<button class="btn plain" type="button" data-do="leave">Odejít</button></div>
     </section></div>`;
 }
 
@@ -200,59 +230,89 @@ function triesView(s) {
   const list = s.question.attempts.map((a) => `<li>${mark(a.player)}<span>${esc(s.players[a.player]?.name)}: ${a.hidden ? '<span class="muted">špatná odpověď</span>' : a.text === null ? '<span class="muted">bez odpovědi</span>' : a.ok ? `<b>${esc(a.text)}</b>${a.granted ? ' <span class="muted">(uznáno soupeřem)</span>' : ''}` : `<s>${esc(a.text)}</s>`}</span></li>`);
   return list.length ? `<ul class="tries">${list.join('')}</ul>` : '';
 }
+const SEMI = (i) => `${i + 1}. semifinále`;
+function bracketView(s) {
+  const row = (label, m, now) => `<li><span class="muted">${label}</span> <span>${m.names.map((n, i) => (m.winner === i ? `<b>${esc(n)}</b>` : esc(n))).join(' – ')}</span>${m.winner === null ? ` <span class="muted">${now}</span>` : ''}</li>`;
+  const { semis, final } = s.cup;
+  return `<ul class="bracket">${semis.map((m, i) => row(SEMI(i), m, 'hraje se')).join('')}${final ? row('Finále', final, 'hraje se') : ''}</ul>`;
+}
+function cupButtons(s) {
+  const c = s.cup;
+  if (!c) return '';
+  return `${c.canClaim ? '<button class="btn plain" type="button" data-do="claim">Soupeř chybí, ukončit zápas</button>' : ''}${c.canLook ? `<button class="btn plain" type="button" data-look="${1 - c.match}">Sledovat ${SEMI(1 - c.match)}</button>` : ''}`;
+}
 function panelView(s) {
   const q = s.question;
   const say = `<p class="say">${esc(headline(s))}</p>`;
+  const row = (html) => (html ? `<div class="row">${html}</div>` : '');
+  const change = `<details class="rules"><summary>Změnit nastavení</summary><div class="settings">${settingsView(s)}</div></details>`;
+  const leave = '<button class="btn plain" type="button" data-do="leave">Odejít</button>';
   if (s.phase === 'pick') {
     const gone = s.players.findIndex((p) => !p?.online);
-    return `${say}${gone >= 0 ? `<p class="muted">${esc(s.players[gone]?.name ?? 'Hráč')} se odpojil. Hra počká, vrátit se může odkazem nebo kódem ${s.code}.</p>` : s.me === s.turn ? '<p class="muted">Spojte všechny tři strany. Za černé pole je otázka ano/ne.</p>' : ''}`;
+    const hint = s.mode === 'solo' ? `<p class="muted">Spojte všechny tři strany.${s.asked ? ` Zatím správně ${s.right} z ${s.asked}.` : ''}</p>${s.me === null ? '' : change}`
+      : gone >= 0 ? `<p class="muted">${esc(s.players[gone]?.name ?? 'Hráč')} se odpojil. Hra počká, vrátit se může odkazem nebo kódem ${s.code}.</p>`
+      : s.cup ? `<p class="muted">${s.cup.stage === 'final' ? 'Finále' : SEMI(s.cup.match)}: ${s.players.map((p) => esc(p?.name)).join(' – ')}</p>`
+      : plays(s, s.turn) ? '<p class="muted">Spojte všechny tři strany. Za černé pole je otázka ano/ne.</p>' : '';
+    return `${say}${hint}${row(cupButtons(s))}`;
   }
   if (s.phase === 'over') {
-    return `<p class="answer">${esc(headline(s))}</p><p>Všechny tři strany jsou spojené. Stav zápasů: ${s.wins[0]}:${s.wins[1]}</p>
-      ${s.me === null ? '' : `<details class="rules"><summary>Změnit nastavení</summary><div class="settings">${settingsView(s)}</div></details><div class="row"><button class="btn" type="button" data-do="start">Odveta</button><button class="btn plain" type="button" data-do="leave">Odejít</button></div>`}`;
+    const title = `<p class="answer">${esc(headline(s))}</p>`;
+    if (s.cup) {
+      const c = s.cup;
+      const wait = c.stage === 'semi' ? (c.canFinal ? '' : c.finalReady ? 'Čeká se, až finalisté začnou finále.' : 'Čeká se na konec druhého semifinále.') : '';
+      return `${title}${bracketView(s)}${wait ? `<p class="muted">${wait}</p>` : ''}${row(`${c.canFinal ? '<button class="btn" type="button" data-do="final">Začít finále</button>' : ''}${c.stage === 'final' && s.seated ? '<button class="btn" type="button" data-do="again">Nový turnaj</button>' : ''}${cupButtons(s)}${leave}`)}`;
+    }
+    if (s.mode === 'solo') return `${title}<p>Správně ${s.right} z ${s.asked} otázek.</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Hrát znovu</button>${leave}`)}`}`;
+    return `${title}<p>Všechny tři strany jsou spojené. Stav zápasů: ${s.wins[0]}:${s.wins[1]}</p>${s.me === null ? '' : `${change}${row(`<button class="btn" type="button" data-do="start">Odveta</button>${leave}`)}`}`;
   }
   const body = `<h2 class="question">${esc(q.text)}</h2>`;
   if (s.phase === 'result') {
     return `${body}<p class="answer">${esc(q.answer)}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${triesView(s)}${say}
       <p class="muted">Zdroj: ${q.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(', ')}</p>
-      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">Pokračovat</button>${q.canGrant ? '<button class="btn plain" type="button" data-do="grant">Uznat odpověď soupeře</button>' : ''}${q.canAppeal ? '<button class="btn plain" type="button" data-do="appeal">Požádat soupeře o uznání</button>' : ''}</div>`}`;
+      ${s.me === null ? '' : `<div class="row"><button class="btn" type="button" data-do="next">Pokračovat</button>${q.grantable.map((p) => `<button class="btn plain" type="button" data-do="grant" data-player="${p}">${s.mode === 'solo' ? 'Uznat mou odpověď' : `Uznat: ${esc(name(s, p))}`}</button>`).join('')}${q.canGrant ? '<button class="btn plain" type="button" data-do="grant">Uznat odpověď soupeře</button>' : ''}${q.canAppeal ? '<button class="btn plain" type="button" data-do="appeal">Požádat soupeře o uznání</button>' : ''}</div>`}`;
   }
-  const mine = q.answering === s.me;
+  const mine = plays(s, q.answering);
   const input = !mine ? '' : q.yesno
     ? '<div class="yesno"><button class="btn" type="button" data-yes="1">Ano</button><button class="btn" type="button" data-yes="0">Ne</button></div>'
     : `<form id="reply"><div class="reply"><input type="text" name="text" maxlength="80" aria-label="Vaše odpověď" placeholder="Napište odpověď" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button class="send" aria-label="Odeslat odpověď">${ICON.ok}</button></div><button class="btn" type="button" data-do="pass">Nevím</button></form>`;
-  return `${body}${mine ? '' : triesView(s)}${mine && s.phase === 'answer' ? '' : say}${input}`;
+  return `${body}${mine && s.mode !== 'local' ? '' : triesView(s)}${mine && s.mode !== 'local' && s.phase === 'answer' ? '' : say}${input}`;
 }
 
 const ICON = {
   ok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4.500 4.500L19 7"/></svg>',
   on: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16.500 8.500a5 5 0 010 7M19 6a8.500 8.500 0 010 12"/></svg>',
   off: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM17 9.500l5 5M22 9.500l-5 5"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>',
   exit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H5v16h5M14 8l4 4-4 4M18 12H9"/></svg>',
 };
 function gameView(s) {
   const active = s.question && s.phase !== 'result' ? s.question.answering : s.phase === 'pick' ? s.turn : -1;
-  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? 'volné místo')}</span><span class="wins" aria-label="výhry">${s.wins[p]}</span></div>`;
+  const player = (p) => `<div class="player p${p} ${p ? 'right' : ''} ${active === p ? 'on' : ''} ${s.players[p]?.online ? '' : 'off'}"><span class="name">${esc(s.players[p]?.name ?? 'volné místo')}</span>${s.mode === 'solo' || s.cup ? '' : `<span class="wins" aria-label="výhry">${s.wins[p]}</span>`}</div>`;
   const asking = ['answer', 'steal', 'result'].includes(s.phase);
-  return `<div class="game ${s.phase === 'over' ? 'over' : ''}"><header class="top">${player(0)}
-      <div class="tools"><button type="button" data-do="sound" aria-label="${sound ? 'Vypnout zvuk' : 'Zapnout zvuk'}">${sound ? ICON.on : ICON.off}</button><button type="button" data-do="leave" aria-label="Odejít ze hry">${ICON.exit}</button></div>${player(1)}</header>
+  return `<div class="game ${s.phase === 'over' ? 'over' : ''}"><header class="top ${s.mode === 'solo' ? 'solo' : ''}">${player(0)}
+      <div class="tools"><button type="button" data-do="sound" aria-label="${sound ? 'Vypnout zvuk' : 'Zapnout zvuk'}">${sound ? ICON.on : ICON.off}</button><button type="button" data-do="leave" aria-label="Odejít ze hry">${ICON.exit}</button></div>${s.mode === 'solo' ? '' : player(1)}</header>
     <div class="stage">${boardSvg(s)}${asking ? bigHex(s) : ''}<section class="panel">${panelView(s)}</section></div></div>`;
 }
 
 let shown = '';
+let shownPage = '';
 let screen = '';
 let popped = null;
 function render() {
-  const view = !state ? homeView() : state.phase === 'lobby' ? lobbyView(state) : gameView(state);
+  const view = !state ? startView() : state.phase === 'lobby' ? lobbyView(state) : gameView(state);
   if (view === shown) return;
   const draft = $('#reply input')?.value;
+  const typed = page === shownPage ? [...app.querySelectorAll('#home input, #local input')].map((i) => [i.name, i.value]) : [];
   const draftOf = $('#reply')?.dataset.q;
   const open = $('details[open]');
   const focus = document.activeElement?.dataset;
   const key = focus?.set ? `[data-set="${focus.set}"][data-value="${focus.value}"]` : focus?.cell ? `[data-cell="${focus.cell}"]` : null;
   app.innerHTML = view;
   shown = view;
-  const now = `${state?.code}/${state?.phase}/${state?.question?.id}`;
+  shownPage = page;
+  const fields = $('#home, #local')?.elements;
+  if (fields) for (const [key, value] of typed) fields[key].value = value;
+  const now = `${page}/${state?.code}/${state?.phase}/${state?.question?.id}`;
   if (now !== screen) window.scrollTo(0, 0);
   else if (open) $('details')?.setAttribute('open', '');
   screen = now;
@@ -260,7 +320,7 @@ function render() {
   popped = state?.question?.id ?? null;
   const form = $('#reply');
   if (form) {
-    form.dataset.q = state.question.id;
+    form.dataset.q = `${state.question.id}/${state.question.answering}`;
     if (draftOf === form.dataset.q) form.elements.text.value = draft;
     form.elements.text.focus({ preventScroll: true });
   } else if (key) $(key)?.focus({ preventScroll: true });
@@ -277,7 +337,7 @@ function tick() {
   $('.secs', clock).textContent = Math.ceil(left / 1000);
   clock.classList.toggle('low', left < 10_000);
   const turn = `${state.question.id}/${state.phase}`;
-  if (left === 0 && expired !== turn && state.question.answering === state.me) {
+  if (left === 0 && expired !== turn && plays(state, state.question.answering)) {
     expired = turn;
     const text = $('#reply input')?.value.trim();
     answer(text || null); // rozepsaná odpověď se ještě počítá
@@ -299,26 +359,50 @@ fit();
 
 /* ---------- Ovládání ---------- */
 const answer = (value) => send({ type: 'answer', question: state.question.id, value });
-function enter(type, extra = {}) {
-  const form = $('#home').elements;
-  store.set('name', form.name.value.trim());
-  const code = form.code.value.trim().toUpperCase();
-  if (type === 'join' && code.length !== 4) { error = 'Zadejte čtyřpísmenný kód hry.'; render(); $('#home').elements.code.focus(); return; }
-  send({ type, code, name: form.name.value, seen: store.get('seen', []), ...extra });
+const saveNames = () => {
+  for (const key of ['name', 'name2']) { const field = $('#home, #local')?.elements[key]; if (field) store.set(key, field.value.trim()); }
+};
+const create = (mode, extra) => send({ type: 'create', mode, name: store.get('name', ''), seen: store.get('seen', []), settings: prefs, ...extra });
+function enter(watch) {
+  saveNames();
+  const code = $('#home').elements.code.value.trim().toUpperCase();
+  if (code.length !== 4) { error = 'Zadejte čtyřpísmenný kód hry.'; render(); $('#home').elements.code.focus(); return; }
+  send({ type: 'join', code, name: store.get('name', ''), seen: store.get('seen', []), watch });
 }
+function go(to) {
+  saveNames();
+  page = to; error = '';
+  history.pushState({ page, inner: true }, '', '/');
+  render();
+}
+addEventListener('popstate', () => {
+  if (state) return;
+  saveNames();
+  page = history.state?.page ?? 'home'; error = '';
+  render();
+});
 const ACTIONS = {
-  create: () => enter('create'),
-  watch: () => enter('join', { watch: true }),
+  solo: () => create('solo', { name: store.get('name', '') || 'Já' }),
+  create: (button) => create(button.dataset.mode),
+  watch: () => enter(true),
+  back: () => {
+    if (history.state?.inner) return history.back();
+    page = 'home'; history.replaceState(null, '', '/'); return render();
+  },
+  final: () => send({ type: 'final' }),
+  again: () => send({ type: 'again' }),
+  claim: () => send({ type: 'claim' }),
   start: () => send({ type: 'start' }),
   next: () => send({ type: 'next' }),
   appeal: () => send({ type: 'appeal' }),
-  grant: () => send({ type: 'grant' }),
+  grant: (button) => send({ type: 'grant', player: Number(button.dataset.player) }),
   pass: () => answer(null),
   sound: () => { sound = !sound; store.set('sound', sound); render(); },
   leave: () => {
-    if (state.me !== null && !['lobby', 'over'].includes(state.phase) && !confirm('Opravdu chcete odejít z rozehrané hry?')) return;
+    if (state.me !== null && (!['lobby', 'over'].includes(state.phase) || (state.cup?.stage === 'semi' && state.winner === state.me)) && !confirm('Opravdu chcete odejít z rozehrané hry?')) return;
     send({ type: 'leave' });
     session = null; state = null; saveSession();
+    page = 'home';
     history.replaceState(null, '', '/');
     render();
   },
@@ -331,11 +415,14 @@ const ACTIONS = {
   },
 };
 function activate(target) {
-  const el = target.closest('[data-do],[data-set],[data-yes],.hex.can');
+  const el = target.closest('[data-do],[data-go],[data-look],[data-set],[data-yes],.hex.can');
   if (!el) return;
-  const { do: action, set, value, yes, cell } = el.dataset;
+  const { do: action, go: to, look, set, value, yes, cell } = el.dataset;
+  if (to) return go(to);
+  if (look) return send({ type: 'look', match: Number(look) });
   if (action) ACTIONS[action](el);
   else if (yes) answer(yes === '1');
+  else if (set && !state) { prefs = { ...prefs, [set]: set === 'time' ? Number(value) : value }; store.set('prefs', prefs); render(); }
   else if (set) send({ type: 'settings', [set]: set === 'time' ? Number(value) : value });
   else if (cell) send({ type: 'pick', cell: Number(cell) });
 }
@@ -345,7 +432,8 @@ app.addEventListener('keydown', (e) => {
 });
 app.addEventListener('submit', (e) => {
   e.preventDefault();
-  if (e.target.id === 'home') enter('join');
+  if (e.target.id === 'home') enter(false);
+  else if (e.target.id === 'local') { saveNames(); create('local', { name2: store.get('name2', '') }); }
   else if (e.target.id === 'reply') {
     const text = e.target.elements.text.value.trim();
     if (text) answer(text);

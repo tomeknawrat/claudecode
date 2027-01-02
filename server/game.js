@@ -8,10 +8,14 @@ export const DIFFICULTIES = ['lehka', 'mix', 'tezka'];
 const TIERS = { lehka: [[1], [2], [3]], mix: [[1, 2, 3]], tezka: [[3], [2], [1]] };
 
 export class Game {
-  constructor(random = Math.random) {
+  // solo: trénink jednoho hráče; open: oba hrají na jednom zařízení, odpovědi se neskrývají
+  constructor(random = Math.random, { solo = false, open = solo, settings, used, seen } = {}) {
     this.random = random;
-    this.settings = { difficulty: 'mix', time: 45 };
-    this.used = new Set();
+    this.solo = solo;
+    this.open = open;
+    this.settings = settings ?? { difficulty: 'mix', time: 45 };
+    this.used = used ?? new Set(); // padlo v této místnosti
+    this.seen = seen ?? new Set(); // hráči už znají z dřívějška, použije se, až dojdou nové
     this.wins = [0, 0];
     this.phase = 'lobby'; // lobby → pick → answer → (steal) → result → pick … → over
     this.turn = 0;
@@ -23,17 +27,20 @@ export class Game {
     this.current = null;
     this.winner = null;
     this.winCells = [];
+    this.asked = 0;
+    this.right = 0;
   }
 
   configure({ difficulty, time }) {
-    if (this.phase !== 'lobby' && this.phase !== 'over') return false;
+    if (this.phase !== 'lobby' && this.phase !== 'over' && !(this.solo && this.phase === 'pick')) return false;
     if (DIFFICULTIES.includes(difficulty)) this.settings.difficulty = difficulty;
     if (TIMES.includes(time)) this.settings.time = time;
     return true;
   }
 
   start() {
-    if (this.phase === 'lobby') this.turn = this.random() < 0.5 ? 0 : 1;
+    if (this.solo && (this.phase === 'lobby' || this.phase === 'over')) this.turn = 0;
+    else if (this.phase === 'lobby') this.turn = this.random() < 0.5 ? 0 : 1;
     else if (this.phase === 'over') this.turn = 1 - this.winner; // odvetu začíná poražený
     else return false;
     this.reset();
@@ -42,9 +49,9 @@ export class Game {
   }
 
   draw(groups) {
-    for (let round = 0; round < 2; round++) {
+    for (let round = 0; round < 3; round++) {
       for (const group of groups) {
-        const free = group.filter((q) => !this.used.has(q.id));
+        const free = group.filter((q) => !this.used.has(q.id) && (round > 0 || !this.seen.has(q.id)));
         if (free.length) {
           const q = free[Math.floor(this.random() * free.length)];
           this.used.add(q.id);
@@ -52,7 +59,7 @@ export class Game {
         }
       }
       // Všechno už padlo: teprve teď se otázky smějí opakovat.
-      for (const q of groups.flat()) this.used.delete(q.id);
+      if (round === 1) for (const q of groups.flat()) this.used.delete(q.id);
     }
     throw new Error('Chybí otázky');
   }
@@ -68,6 +75,7 @@ export class Game {
     const yesno = owner === 'gray';
     this.current = { cell, yesno, question: yesno ? this.draw([YESNO]) : this.drawOpen(), answering: player, attempts: [], outcome: null };
     this.phase = 'answer';
+    this.asked++;
     return true;
   }
 
@@ -79,15 +87,18 @@ export class Game {
       if (value !== null && typeof value !== 'boolean') return false;
       const ok = value === cur.question.yes;
       cur.attempts.push({ player, text: value === null ? null : value ? 'ANO' : 'NE', ok });
-      this.finish(ok ? player : 1 - player);
+      if (ok) this.right++;
+      this.finish(ok ? player : this.solo ? 'gray' : 1 - player);
       return true;
     }
     if (value !== null && typeof value !== 'string') return false;
     const text = value === null ? null : value.trim().slice(0, 80) || null;
     const ok = text !== null && isCorrect(cur.question, text);
-    cur.attempts.push({ player, text, ok });
-    if (ok) this.finish(player);
-    else if (this.phase === 'answer') {
+    cur.attempts.push({ player, text, ok, ...(this.open && { shown: true }) });
+    if (ok) {
+      this.right++;
+      this.finish(player);
+    } else if (this.phase === 'answer' && !this.solo) {
       this.phase = 'steal';
       cur.answering = 1 - player;
     } else this.finish('gray');
@@ -115,16 +126,25 @@ export class Game {
 
   canGrant(player) {
     const cur = this.current;
+    if (this.open) return false; // u jednoho zařízení se uznává přes grantable
     return this.phase === 'result' && cur.outcome !== 1 - player
       && cur.attempts.some((a) => a.player === 1 - player && !a.ok && a.shown);
   }
 
-  grant(player) {
-    if (!this.canGrant(player)) return false;
-    const attempt = this.current.attempts.find((a) => a.player === 1 - player);
+  // Na jednom zařízení se dá uznat odpověď kohokoli, jehož pokus počítač neuznal.
+  grantable() {
+    const cur = this.current;
+    if (!this.open || this.phase !== 'result' || cur.yesno) return [];
+    return cur.attempts.filter((a) => !a.ok && a.text && cur.outcome !== a.player).map((a) => a.player);
+  }
+
+  grant(by, to = 1 - by) {
+    if (this.open ? !this.grantable().includes(to) : to !== 1 - by || !this.canGrant(by)) return false;
+    const attempt = this.current.attempts.find((a) => a.player === to);
     attempt.ok = true;
     attempt.granted = true;
-    this.finish(1 - player);
+    this.right++;
+    this.finish(to);
     return true;
   }
 
@@ -134,15 +154,20 @@ export class Game {
     const group = owner === 'gray' ? null : winningGroup(this.board, owner);
     this.current = null;
     if (group) {
-      this.winner = owner;
       this.winCells = group;
-      this.wins[owner]++;
-      this.phase = 'over';
+      this.win(owner);
     } else {
-      this.turn = 1 - this.turn;
+      if (!this.solo) this.turn = 1 - this.turn;
       this.phase = 'pick';
     }
     return true;
+  }
+
+  win(player) {
+    this.current = null;
+    this.winner = player;
+    this.wins[player]++;
+    this.phase = 'over';
   }
 
   // Stav pro klienta. Správná odpověď se posílá až po vyhodnocení.
@@ -158,10 +183,10 @@ export class Game {
         topic: q.topicName ?? null, level: q.level ?? null, initials: cur.yesno ? null : initials(q.answer),
         ...(done && {
           outcome: cur.outcome, answer: cur.yesno ? (q.yes ? 'ANO' : 'NE') : q.answer, note: q.note ?? '', sources: q.sources,
-          canGrant: player !== null && this.canGrant(player), canAppeal: player !== null && this.canAppeal(player),
+          grantable: this.grantable(), canGrant: player !== null && this.canGrant(player), canAppeal: player !== null && this.canAppeal(player),
         }),
       };
     }
-    return { phase: this.phase, turn: this.turn, board: this.board, winner: this.winner, winCells: this.winCells, wins: this.wins, settings: this.settings, question };
+    return { phase: this.phase, turn: this.turn, board: this.board, winner: this.winner, winCells: this.winCells, wins: this.wins, settings: this.settings, asked: this.asked, right: this.right, question };
   }
 }

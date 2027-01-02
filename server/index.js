@@ -59,7 +59,7 @@ wss.on('connection', (socket) => {
     if (msg.type === 'ping') return undefined;
     if (msg.type === 'create' || msg.type === 'join') {
       if (socket.room) socket.room.leave(socket);
-      const room = msg.type === 'create' ? Room.create() : rooms.get(String(msg.code ?? '').toUpperCase());
+      const room = msg.type === 'create' ? Room.create(msg) : rooms.get(String(msg.code ?? '').toUpperCase());
       if (!room) return msg.type === 'create' ? fail('full', 'Server je teď plný, zkuste to za chvíli.') : fail('missing', 'Místnost s tímto kódem neexistuje nebo už skončila.');
       const problem = room.join(socket, msg);
       return problem ? fail('full', problem) : undefined;
